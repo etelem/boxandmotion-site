@@ -1,0 +1,109 @@
+{
+ "headline": "Buzelis' late layup finishes a 17-point comeback",
+ "dek": "Matas Buzelis had 22 points and the go-ahead layup with 55 seconds left.",
+ "three": [
+  [
+   "Matas Buzelis: 22 points, 7 rebounds",
+   "8 of 18 from the field, 4 of 4 at the line, and the go-ahead layup with 55 seconds left."
+  ],
+  [
+   "Bulls down 8 at the half, then won the fourth quarter 30–23",
+   "Matas Buzelis, Buddy Hield and Tre Jones scored 60 of the 108."
+  ],
+  [
+   "Won it from three and off the bench",
+   "3-pointers made 12–10; bench points 35–32. Chicago made 12 threes to Indiana’s 10."
+  ]
+ ],
+ "battle": [
+  [
+   "3-pointers made",
+   12,
+   10
+  ],
+  [
+   "Bench points",
+   35,
+   32
+  ],
+  [
+   "Defensive rebounds",
+   34,
+   30
+  ],
+  [
+   "Blocks",
+   6,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "IND"
+ ],
+ "top": [
+  [
+   "Matas Buzelis",
+   "CHI",
+   "7 rebounds, the go-ahead layup",
+   22
+  ],
+  [
+   "Buddy Hield",
+   "CHI",
+   "5 threes, 8 assists",
+   19
+  ],
+  [
+   "Tre Jones",
+   "CHI",
+   "8 assists, first start of the season",
+   19
+  ],
+  [
+   "Jordan Hawkins",
+   "CHI",
+   "off the bench",
+   10
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   26,
+   26,
+   23
+  ],
+  "home": [
+   21,
+   29,
+   28,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-28-IND-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Kelly Oubre Jr.",
+    "IND",
+    "6 of 8 from the field · 5 of 5 FT",
+    19
+   ],
+   [
+    "Aaron Nesmith",
+    "IND",
+    "3 of 8 from three · 6 rebounds",
+    19
+   ],
+   [
+    "Ivica Zubac",
+    "IND",
+    "16 rebounds",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

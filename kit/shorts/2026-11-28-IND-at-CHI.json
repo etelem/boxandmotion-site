@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-11-28-IND-CHI.html",
+ "team": "CHI",
+ "home": true,
+ "number": "14",
+ "player": "Matas Buzelis",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 0.9428
+ },
+ "build_note": "Listed 6-8, 196 lb (RealGM, as in our Nov 13 recap); no reported wingspan; No. 14",
+ "kicker": "BULLS 108 · PACERS 107 · NOV 28",
+ "hook": [
+  "Matas Buzelis",
+  "puts Chicago ahead"
+ ],
+ "clock": "Q4 · 0:55.1",
+ "us": "CHI",
+ "them": "IND",
+ "score_before": [
+  106,
+  107
+ ],
+ "score_make": [
+  108,
+  107
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Bulls by 1, 55.1 left.",
+  "Indiana missed its last two shots."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Bulls",
+  "them": "Pacers",
+  "us_pts": 108,
+  "them_pts": 107
+ },
+ "star": {
+  "name": "Matas Buzelis",
+  "big": 22,
+  "big_label": "points, 7 rebounds",
+  "lines": [
+   "8 of 18, 4 of 4 at the line",
+   "Hield and Jones: 19 each"
+  ]
+ },
+ "story": "Chicago trailed by 17 and won without Josh Giddey. Its third straight win.",
+ "aria": "Animated Short: Matas Buzelis' driving layup with 55.1 seconds left that put the Bulls ahead 108 to 107 over Indiana. Bulls win 108 to 107. An original illustration, not traced from footage, not to scale."
+}
