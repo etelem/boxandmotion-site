@@ -1,0 +1,216 @@
+{
+ "team": "MIL",
+ "D": "  const D = {\n    date: 'Sat, Nov 28, 2026',\n    us: 119, them: 111, record: '3–18', usName: 'Bucks', themName: 'Thunder',\n    quarters: [[27, 26], [31, 38], [34, 18], [27, 29]],\n    leadUs: 11, leadThem: 10,\n    star: {name: 'Kel’el Ware', stats: [['Points', 30, 35], ['Rebounds', 13, 15], ['Assists', 1, 5]]},\n    scorers: [\n      {name: 'Kel’el Ware', pts: 30, note: 'off the bench · 12 of 16 · 13 rebounds'},\n      {name: 'Ryan Rollins', pts: 28, note: '7 of 12 from three · 6 assists'},\n      {name: 'Brayden Burries', pts: 20, note: '7 rebounds · 5 assists'},\n      {name: 'Ousmane Dieng', pts: 13, note: 'off the bench · 9 rebounds · 9 assists'},\n      {name: 'Pete Nance', pts: 9, note: 'off the bench'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 51, them: 42},\n      {label: 'Free throws made', us: 19, them: 5},\n      {label: 'Bench points', us: 57, them: 42},\n      {label: 'Assists', us: 30, them: 26},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 16, them: 18},\n    ],\n    next: {opp: 'vs. Spurs', when: 'Mon, Nov 30', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ryan Rollins' 24-foot three off Ousmane Dieng's pass with 2:17 left that made it 110–103, right after Oklahoma City had cut a 10-point lead to two. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Rollins from three",
+  "subP": "Rollins from three, 2:17 left",
+  "subL": "Ryan Rollins from three, 2:17 left, up 107–103",
+  "m0": "Bucks +4",
+  "m1": "Bucks +7",
+  "num": "9",
+  "cap1": "Rollins’ three. Bucks by 7.",
+  "cap2": "110–103, off Ousmane Dieng’s pass.",
+  "clock": [
+   144,
+   137
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Thunder at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Bucks 119, Thunder 111 · Nov 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Thunder at', 'Bucks'] : ['Thunder at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Ware had 30 and 13.', 'Rollins hit 7 threes.'] : ['Kel’el Ware had 30 points and 13 rebounds, and Ryan Rollins made 7 threes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Bucks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a two-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Bucks down 6 at the half,', 'won the third 34–18'] : ['Bucks down 6 at the half, then won the third quarter 34–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bucks ${D.leadUs}, Thunder ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Bucks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Ware: 30 points,', '13 rebounds'] : ['Kel’el Ware: 30 points, 13 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 16 off the bench,', 'and the go-ahead tip.'] : ['12 of 16 off the bench, and his tip-in put Milwaukee ahead for good in the third.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Ware and Rollins:', '58 of the 119'] : ['Kel’el Ware and Ryan Rollins combined for 58 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and at the line'] : ['Won it on the glass and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Thunder in gray.', '19 free throws to OKC’s 5.'] : ['Thunder in gray. Milwaukee made 19 free throws to Oklahoma City’s 5.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'15th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Spurs’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–4';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Oklahoma City has now', 'lost four straight.'] : ['Oklahoma City has now lost four straight.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Bucks 119 · Thunder 111 · Nov 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Rollins from three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Ware'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Bucks' 119 to 111 win over Oklahoma City: Ryan Rollins' three with 2 minutes 17 seconds left that made it 110 to 103, quarter-by-quarter scoring, Kel'el Ware's 30 points and 13 rebounds, the top scorers, how the Bucks won, and the next game.",
+ "figure": {
+  "player": "Ryan Rollins",
+  "home": true,
+  "label": "Ryan Rollins, listed 6-3, 180 lb, No. 9 (RealGM); no sourced wingspan",
+  "tall": 0.9615,
+  "ape": 1.0,
+  "mass": 0.9331
+ },
+ "loser_top": [
+  [
+   "Shai Gilgeous-Alexander",
+   31,
+   "13 of 27 · 8 assists"
+  ],
+  [
+   "Ajay Mitchell",
+   24,
+   "9 of 14 · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports' game page for the Bucks' 119–111 home win over Oklahoma City on Nov 28, 2026; FOX Sports' box score matches the leaders and the quarter scores. All 119 Milwaukee points and all 111 Oklahoma City points add up from the player lines, as do the shooting totals (42 of 87, 16 of 44 from three, 19 of 27 FT for Milwaukee; 44 of 98, 18 of 43, 5 of 9 for Oklahoma City), rebounds (51–42), assists (30–26) and blocks (6–1). Bench points (57–42) are the sums of the bench players' lines. The quarter scores (27–31–34–27 to 26–38–18–29) are on Plain Text Sports and FOX Sports; Oklahoma City led 64–58 at the half, Milwaukee 92–82 after three. The biggest leads (Milwaukee 11, Oklahoma City 10) are from Plain Text Sports. Records and ranks are from the site's standings after Saturday's games.",
+  "Kel'el Ware had 30 points and 13 rebounds off the bench on 12-of-16 shooting, Ryan Rollins scored 28 with seven threes and Ousmane Dieng had 13 points, 9 rebounds and 9 assists (Plain Text Sports; NerdSports; 95.3 The Score). Oklahoma City went on an 18–4 run in the second quarter to lead 54–44 (FOX Sports; Plain Text Sports play-by-play); Milwaukee took the lead for good on Ware's tip-in and free throw at 6:32 of the third, 73–71 (FOX Sports; Plain Text Sports). Shai Gilgeous-Alexander scored 31 for the Thunder, who have lost four straight; Milwaukee ended a two-game skid (95.3 The Score; NerdSports). Next: Milwaukee hosts San Antonio and Oklahoma City plays Brooklyn, both on Monday (NerdSports; the site's schedule).",
+  "The play of the game is an original illustration of Ryan Rollins' three with 2:17 left: Plain Text Sports' play-by-play has \"R. Rollins (MIL) makes 24' 3pt jump shot, assisted by O. Dieng\" at 2:17, from 107–103 to 110–103, and FOX Sports' play-by-play has the same make off Dieng's assist. It came after Gilgeous-Alexander's 27-foot three at 3:15 cut the lead to 105–103 and Ware's tip-in at 2:44. So the board's Bucks +4 to Bucks +7 is 107–103 to 110–103. How he got open is not described, so it is drawn as the template's catch-and-shoot from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Milwaukee Bucks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Rollins' listed 6-foot-3 and 180 pounds (RealGM), in the Bucks' home kit with No. 9 (RealGM). No measured wingspan is reported in a source we use, so his arms are standard length. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Thunder vs. Bucks, November 28, 2026",
+   "https://plaintextsports.com/nba/2026-11-28/okc-mil",
+   "Player box, team totals, biggest leads, play-by-play (2:17, 107–103 to 110–103)"
+  ],
+  [
+   "FOX Sports: Thunder vs. Bucks final score and play-by-play (Nov 28, 2026)",
+   "https://www.foxsports.com/nba/oklahoma-city-thunder-vs-milwaukee-bucks-nov-28-2026-game-boxscore-106816",
+   "Quarter scores, leaders, key plays (18–4 run, lead change), play-by-play cross-check"
+  ],
+  [
+   "NerdSports: Bucks vs. Thunder Recap: Ware Leads Milwaukee to 119-111 Win",
+   "https://nerdsports.com/2026/11/28/bucks-thunder-recap-kelel-ware/",
+   "Ware, Dieng, records, next games"
+  ],
+  [
+   "95.3 The Score: Kel'el Ware, Bucks add to Thunder's losing streak",
+   "https://www.953thescore.com/2026/11/28/kelel-ware-bucks-add-to-thunders-losing-streak/",
+   "Thunder's four straight losses, Bucks' skid"
+  ],
+  [
+   "RealGM: Ryan Rollins",
+   "https://basketball.realgm.com/player/wd/Summary/169177",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}
