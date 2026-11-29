@@ -1,0 +1,221 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Sat, Nov 28, 2026',\n    us: 131, them: 93, record: '15–5', usName: 'Rockets', themName: '76ers',\n    quarters: [[36, 26], [26, 24], [31, 25], [38, 18]],\n    leadUs: 42, leadThem: 8,\n    star: {name: 'Alperen Şengün', stats: [['Points', 21, 25], ['Rebounds', 7, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Alperen Şengün', pts: 21, note: '9 of 15 · 7 rebounds'},\n      {name: 'Amen Thompson', pts: 20, note: '8 of 11 · 5 assists'},\n      {name: 'Jabari Smith Jr.', pts: 17, note: '4 of 7 from three'},\n      {name: 'Kevin Durant', pts: 16, note: '14 in the first quarter'},\n      {name: 'Tari Eason', pts: 15, note: 'off the bench · 3 threes'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 66, them: 48},\n      {label: 'Fast-break points', us: 32, them: 13},\n      {label: 'Assists', us: 36, them: 23},\n      {label: 'Threes made', us: 17, them: 9},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 6, them: 8},\n    ],\n    next: {opp: 'vs Lakers', when: 'Mon, Nov 30, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kevin Durant's 27-foot 3-pointer with 4:02 left in the first quarter, and the free throw after it, that broke a 20–20 tie; Houston led the rest of the way. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Durant’s four-point play",
+  "subP": "Durant from 27 feet, 4:02 in the 1st",
+  "subL": "Kevin Durant from 27 feet, 4:02 left in the first, tied 20–20",
+  "m0": "Tied",
+  "m1": "Rockets +3",
+  "num": "7",
+  "cap1": "Durant’s four-point play. Rockets by 4.",
+  "cap2": "24–20, and Houston led the rest of the way.",
+  "clock": [
+   247,
+   242
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 131, 76ers 93 · Nov 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Rockets'] : ['76ers at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Şengün 21, Thompson 20.', 'Rockets win by 38.'] : ['Alperen Şengün scored 21, Amen Thompson added 20, and Houston won by 38.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets up 12 at the half,', 'won the fourth 38–18'] : ['Rockets up 12 at the half, then won the fourth 38–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}, 76ers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Şengün: 21 points', 'on 9 of 15'] : ['Alperen Şengün: 21 points on 9-of-15 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 rebounds, 4 assists,', 'no turnovers.'] : ['7 rebounds, 4 assists and no turnovers in 31 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Rockets in', 'double figures'] : ['Six Rockets scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside', 'and on the break'] : ['Won it inside and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in gray. Houston scored', '66 in the paint to 48.'] : ['76ers in gray. Houston scored 66 points in the paint to Philadelphia’s 48.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Lakers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–4';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['No LeBron, Embiid or Brown', 'for Philadelphia.'] : ['Philadelphia played without LeBron James, Joel Embiid and Jaylen Brown.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 131 · 76ers 93 · Nov 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Durant’s four-point play'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Şengün'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q1', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 131 to 93 home win over the 76ers: Kevin Durant's 3-pointer and free throw with 4:02 left in the first quarter that broke a 20 to 20 tie, quarter-by-quarter scoring, Alperen Şengün's 21 points, the top scorers, how the Rockets won, and the next game.",
+ "figure": {
+  "player": "Kevin Durant",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0602,
+  "mass": 1.0242,
+  "label": "Kevin Durant, listed 6-11, 240 lb (Basketball-Reference, Wikipedia); 7-4 wingspan (Wikipedia)"
+ },
+ "loser_top": [
+  [
+   "Tyrese Maxey",
+   17,
+   "7 assists"
+  ],
+  [
+   "VJ Edgecombe",
+   14,
+   "7 assists · 4 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's game page for the Rockets' 131–93 home win over Philadelphia on Nov 28, 2026. All 131 Houston points and all 93 Philadelphia points add up from the player lines, as do the shooting totals (51 of 86, 17 of 35 from three, 12 of 13 FT for Houston; 38 of 88, 9 of 34, 8 of 11 for Philadelphia), rebounds (41–35) and assists (36–23). The quarter scores (36–26–31–38 to 26–24–25–18) are from StatMuse; the AP and The Sports Capitol also have Houston up 36–26 after one, and Bleacher Report has 62–50 at the half. Points in the paint (66–48), fast-break points (32–13), offensive rebounds (6–8) and Philadelphia's biggest lead (8) are from StatMuse; Houston's biggest lead, 42 in the fourth quarter, is on StatMuse and in the AP and Sports Capitol stories. Bleacher Report's player lines match StatMuse for every scorer it lists. Records and ranks are from the site's standings after Saturday's games.",
+  "Alperen Şengün scored 21 on 9-of-15 shooting with 7 rebounds and 4 assists, and Amen Thompson had 20 on 8 of 11 (AP; box score). Six Rockets scored in double figures (box score). Houston shot 59.3%, a season high, and had 36 assists, its fifth straight game with 30 or more (AP). Kevin Durant scored 14 in the first quarter, his highest-scoring quarter of the season (AP). Philadelphia, a night after playing at Indiana, was without LeBron James, Joel Embiid and Jaylen Brown, all listed for injury management (AP; The Sports Capitol; Bleacher Report). Tyrese Maxey led the 76ers with 17 and 7 assists (box score). It was Houston's third straight win (the site's results). Next: Houston hosts the Lakers on Monday and Philadelphia hosts Memphis on Tuesday (AP).",
+  "The play of the game is an original illustration of Kevin Durant's 27-foot 3-pointer with 4:02 left in the first quarter and the free throw after it: StatMuse's play-by-play has \"K. Durant makes 27' three\" (assisted by Clint Capela) at 4:02, from 20–20 to 23–20 Houston, then \"K. Durant makes free throw 1/1\" for 24–20, and The Sports Capitol says Durant hit a four-point play in a 16–6 Houston stretch that closed the quarter (20–20 to 36–26). The game's only lead change and only tie both came before it (StatMuse), so Houston led the rest of the way. So the board's Tied to Rockets +3 is 20–20 to 23–20, and the free throw made it 4. How he got the shot off and who defended it are not described, so it is drawn as the template's plain catch-and-rise from deep, and the foul isn't drawn. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Durant's listed 6-foot-11 and 240 pounds (Basketball-Reference, Wikipedia), with arms scaled to the 7-foot-4 wingspan Wikipedia reports, in the Rockets' home kit with No. 7 (Wikipedia) and his proposed look from kit/looks.json. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: 76ers 93-131 Rockets (Nov 28, 2026)",
+   "https://www.statmuse.com/nba/game/11-28-2026-phi-at-hou-78862",
+   "Player box, quarter scores, team stats, biggest leads, play-by-play (4:02 first quarter, 20–20 to 24–20)"
+  ],
+  [
+   "AP via ABC News: Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
+   "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672",
+   "First quarter, 42-point lead, season-high shooting, assists streak, Durant's quarter, absences, next games"
+  ],
+  [
+   "The Sports Capitol: Rockets blow past depleted 76ers to maintain strong form",
+   "https://www.sportscapitoldc.com/2026/11/28/rockets-blow-past-depleted-76ers-to-maintain-strong-form/",
+   "Durant's four-point play, 16–6 close to the first quarter, 42-point lead, absences"
+  ],
+  [
+   "Bleacher Report: 76ers Lose to Rockets with LeBron Out, Box Score Stats & Highlights",
+   "https://bleacherreport.com/articles/25538713-76ers-lose-rockets-lebron-out-box-score-stats-highlights-durant-maxey-top-players",
+   "Halftime score, back-to-back, player lines cross-check"
+  ],
+  [
+   "Basketball-Reference: Kevin Durant",
+   "https://www.basketball-reference.com/players/d/duranke01.html",
+   "Height, weight for the figure"
+  ],
+  [
+   "Wikipedia: Kevin Durant",
+   "https://en.wikipedia.org/wiki/Kevin_Durant",
+   "Height, weight, wingspan, number for the figure"
+  ]
+ ]
+}

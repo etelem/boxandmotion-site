@@ -1,0 +1,103 @@
+{
+ "headline": "Şengün and Thompson lead a 38-point rout",
+ "dek": "Alperen Şengün scored 21, Amen Thompson added 20, and Houston won by 38.",
+ "three": [
+  [
+   "Alperen Şengün: 21 points on 9-of-15 shooting",
+   "7 rebounds, 4 assists and no turnovers in 31 minutes."
+  ],
+  [
+   "Rockets up 12 at the half, then won the fourth 38–18",
+   "Six Rockets scored in double figures."
+  ],
+  [
+   "Won it inside and on the break",
+   "Points in the paint 66–48; fast-break points 32–13. Houston scored 66 points in the paint to Philadelphia’s 48."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   66,
+   48
+  ],
+  [
+   "Fast-break points",
+   32,
+   13
+  ],
+  [
+   "Assists",
+   36,
+   23
+  ],
+  [
+   "Threes made",
+   17,
+   9
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Alperen Şengün",
+   "HOU",
+   "9 of 15, 7 rebounds",
+   21
+  ],
+  [
+   "Amen Thompson",
+   "HOU",
+   "8 of 11, 5 assists",
+   20
+  ],
+  [
+   "Jabari Smith Jr.",
+   "HOU",
+   "4 of 7 from three",
+   17
+  ],
+  [
+   "Kevin Durant",
+   "HOU",
+   "14 in the first quarter",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   24,
+   25,
+   18
+  ],
+  "home": [
+   36,
+   26,
+   31,
+   38
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-28-PHI-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "7 assists",
+    17
+   ],
+   [
+    "VJ Edgecombe",
+    "PHI",
+    "7 assists · 4 rebounds",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

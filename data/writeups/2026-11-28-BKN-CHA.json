@@ -1,0 +1,103 @@
+{
+ "headline": "Randle's 28 and a 27-point lead hold off Charlotte",
+ "dek": "Julius Randle scored 28, and Brooklyn led by 27, then held on to win by 2.",
+ "three": [
+  [
+   "Julius Randle: 28 points on 10-of-17 shooting",
+   "3 of 5 from three and 5 of 6 at the line, with 6 rebounds."
+  ],
+  [
+   "Nets up 23 at the half, then outscored 66–45 after it",
+   "Julius Randle and Michael Porter Jr. combined for 51 of 118."
+  ],
+  [
+   "Won it from three and on the break",
+   "Threes made 17–11; fast-break points 17–10. Brooklyn made 17 threes to Charlotte’s 11."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   11
+  ],
+  [
+   "Fast-break points",
+   17,
+   10
+  ],
+  [
+   "Rebounds",
+   39,
+   35
+  ],
+  [
+   "Second-chance points",
+   22,
+   21
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Julius Randle",
+   "BKN",
+   "10 of 17, 3 threes",
+   28
+  ],
+  [
+   "Michael Porter Jr.",
+   "BKN",
+   "4 threes, 7 rebounds",
+   23
+  ],
+  [
+   "Day’Ron Sharpe",
+   "BKN",
+   "12 rebounds, 5 assists",
+   19
+  ],
+  [
+   "Egor Dëmin",
+   "BKN",
+   "off the bench, 4 threes",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   39,
+   34,
+   23,
+   22
+  ],
+  "home": [
+   21,
+   29,
+   38,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-28-BKN-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Coby White",
+    "CHA",
+    "12 of 18 · 5 threes · 3 steals",
+    37
+   ],
+   [
+    "Naz Reid",
+    "CHA",
+    "8 of 9 FT · the floater at 0:12",
+    27
+   ]
+  ],
+  "source": "box score"
+ }
+}

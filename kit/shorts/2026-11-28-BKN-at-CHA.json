@@ -1,0 +1,57 @@
+{
+ "out": "short-2026-11-28-BKN-CHA.html",
+ "team": "BKN",
+ "home": false,
+ "number": "1",
+ "player": "Keon Ellis",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.914
+ },
+ "build_note": "Listed 6-4, 175 lb (Basketball-Reference; RealGM); no wingspan on record, arms drawn to height; No. 1 (Basketball-Reference 2026-27 Nets roster)",
+ "kicker": "NETS 118 · HORNETS 116 · NOV 28",
+ "hook": [
+  "Keon Ellis’s and-one",
+  "puts the Nets up 14"
+ ],
+ "clock": "Q4 · 4:00",
+ "us": "BKN",
+ "them": "CHA",
+ "score_before": [
+  112,
+  101
+ ],
+ "score_make": [
+  114,
+  101
+ ],
+ "score_ft": [
+  115,
+  101
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "+1 at the line.",
+  "Nets by 14, 4:00 left."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Nets",
+  "them": "Hornets",
+  "us_pts": 118,
+  "them_pts": 116
+ },
+ "star": {
+  "name": "Julius Randle",
+  "big": 28,
+  "big_label": "points on 10-of-17 shooting",
+  "lines": [
+   "Charlotte scored 15 of the last 18",
+   "Coby White had 37 for the Hornets"
+  ]
+ },
+ "story": "Brooklyn led by 27 in the first half. Charlotte got within 2 with 13 seconds left.",
+ "aria": "Animated Short: Keon Ellis drives for a layup with 4:00 left, Nets up 112 to 101 at Charlotte, then makes the free throw for a 115 to 101 lead. Charlotte rallied to within 2. Nets win 118 to 116. An original illustration, not traced from footage, not to scale."
+}

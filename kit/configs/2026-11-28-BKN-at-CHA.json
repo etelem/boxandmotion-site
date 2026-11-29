@@ -1,0 +1,216 @@
+{
+ "team": "BKN",
+ "D": "  const D = {\n    date: 'Sat, Nov 28, 2026',\n    us: 118, them: 116, record: '5–14', usName: 'Nets', themName: 'Hornets',\n    quarters: [[39, 21], [34, 29], [23, 38], [22, 28]],\n    leadUs: 27, leadThem: 2,\n    star: {name: 'Julius Randle', stats: [['Points', 28, 30], ['Rebounds', 6, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Julius Randle', pts: 28, note: '10 of 17 · 3 threes'},\n      {name: 'Michael Porter Jr.', pts: 23, note: '4 threes · 7 rebounds'},\n      {name: 'Day’Ron Sharpe', pts: 19, note: '12 rebounds · 5 assists'},\n      {name: 'Egor Dëmin', pts: 16, note: 'off the bench · 4 threes'},\n      {name: 'Mikel Brown Jr.', pts: 9, note: '5 assists · no turnovers'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 17, them: 11},\n      {label: 'Fast-break points', us: 17, them: 10},\n      {label: 'Rebounds', us: 39, them: 35},\n      {label: 'Second-chance points', us: 22, them: 21},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 42, them: 52},\n      {label: 'Free throws made', us: 15, them: 25},\n    ],\n    next: {opp: 'vs Thunder', when: 'Mon, Nov 30, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Keon Ellis's driving layup with 4:00 left, and the free throw after it, that made it 115–101; Charlotte then scored 15 of the last 18 points. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Ellis’s and-one",
+  "subP": "Ellis on the drive, 4:00 left",
+  "subL": "Keon Ellis on the drive, 4:00 left, up 112–101",
+  "m0": "Nets +11",
+  "m1": "Nets +13",
+  "num": "1",
+  "cap1": "Ellis’s and-one. Nets by 14.",
+  "cap2": "115–101. Charlotte got within 2 at the end.",
+  "clock": [
+   247,
+   240
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nets at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nets 118, Hornets 116 · Nov 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nets at', 'Hornets'] : ['Nets at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Randle 28. Up 27, then', 'held on by 2.'] : ['Julius Randle scored 28, and Brooklyn led by 27, then held on to win by 2.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won on the 2nd night of a back-to-back'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nets up 23 at the half,', 'then outscored 66–45'] : ['Nets up 23 at the half, then outscored 66–45 after it']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nets ${D.leadUs}, Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Randle: 28 points', 'on 10 of 17'] : ['Julius Randle: 28 points on 10-of-17 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['3 of 5 from three,', '5 of 6 at the line.'] : ['3 of 5 from three and 5 of 6 at the line, with 6 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Randle and Porter:', '51 of the 118'] : ['Julius Randle and Michael Porter Jr. combined for 51 of 118']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the break'] : ['Won it from three and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in white, Hornets in gray.', '17 threes to Charlotte’s 11.'] : ['Nets in white, Hornets in gray. Brooklyn made 17 threes to Charlotte’s 11.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Thunder’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Coby White scored 37 in', '31 minutes for Charlotte.'] : ['Coby White scored 37 in 31 minutes for Charlotte.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nets 118 · Hornets 116 · Nov 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Ellis’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Randle'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nets' 118 to 116 win at Charlotte: Keon Ellis's driving layup and free throw with 4 minutes left that made it 115 to 101, quarter-by-quarter scoring, Julius Randle's 28 points, the top scorers, how the Nets won, and the next game.",
+ "figure": {
+  "player": "Keon Ellis",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.914,
+  "label": "Keon Ellis, listed 6-4, 175 lb (Basketball-Reference; RealGM); no wingspan on record, arms drawn to his height"
+ },
+ "loser_top": [
+  [
+   "Coby White",
+   37,
+   "12 of 18 · 5 threes · 3 steals"
+  ],
+  [
+   "Naz Reid",
+   27,
+   "8 of 9 FT · the floater at 0:12"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's game page for the Nets' 118–116 win at Charlotte on Nov 28, 2026; Digest Sports and HoopLife have the same points for every player. All 118 Brooklyn points and all 116 Charlotte points add up from the player lines, as do the shooting totals (43 of 80, 17 of 39 from three, 15 of 22 FT for Brooklyn; 40 of 84, 11 of 36, 25 of 30 for Charlotte), rebounds (39–35) and assists (27–27). The quarter scores (39–34–23–22 to 21–29–38–28) are on StatMuse, Digest Sports and HoopLife; Brooklyn led 39–21 after one quarter and 73–50 at the half (New York Daily News; StatMuse play-by-play). Fast-break points (17–10), points in the paint (42–52) and the biggest leads (Brooklyn 27, Charlotte 2) are from StatMuse; second-chance points (22–21) are from StatMuse, and the Daily News also has Brooklyn's 22. StatMuse's team turnovers (18–12) differ from its own player rows (16–11), so turnovers aren't used. Records and ranks are from the site's standings after Saturday's games.",
+  "Julius Randle had 28 points and Michael Porter Jr. 23 (AP; New York Daily News). Day'Ron Sharpe had 19 points, 12 rebounds and 5 assists, his sixth double-double of the season (Daily News). Brooklyn led by 27 in the first half (AP; Daily News; StatMuse). Charlotte scored 38 in the third quarter and shot 63.6% in the second half (Daily News). Coby White scored 37 in 31 minutes and Naz Reid 27 for the Hornets (AP; box score). It was Brooklyn's first win this season on the second night of a back-to-back, in four tries, a night after a 124–100 loss at Toronto (Daily News; AP). The finish: Brooklyn led 115–101 with 4:00 left (the AP has Charlotte down 14 with four minutes left), Sharpe's putback made it 117–107 with 2:23 left and his free throw 118–107 at 2:08, Brooklyn's last point. Charlotte scored the last 9, the last two on Reid's driving floater with 13 seconds left (AP; StatMuse has 0:12). Coby White blocked Sharpe's dunk attempt, and on Charlotte's last possession White was bumped near midcourt as time ran out, with no foul called (AP; Daily News; Sporting News). Next: Brooklyn hosts Oklahoma City and Charlotte hosts Washington, both on Monday (AP).",
+  "The play of the game is an original illustration of Keon Ellis's driving layup with 4:00 left and the free throw after it: StatMuse's play-by-play has \"K. Ellis makes driving layup\" at 4:00 (112–101 to 114–101) and \"K. Ellis makes free throw 1/1\" (115–101), HoopLife's shot chart has the same driving layup at 4:00, and the AP has Charlotte down 14 with four minutes left. So the board's Nets +11 to Nets +13 is 112–101 to 114–101, and the free throw made it 14. Charlotte then scored 15 of the last 18 points. Where the drive started and who defended it are not described, so it is drawn as the template's plain drive to the rim, and the foul isn't drawn. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Brooklyn Nets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Ellis's listed 6-foot-4 and 175 pounds (Basketball-Reference; RealGM). No wingspan measurement is on record (he went undrafted in 2022), so his arms are drawn to his height. He is in the Nets' road kit with No. 1 (Basketball-Reference's 2026-27 Nets roster). He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Nets 118-116 Hornets (Nov 28, 2026)",
+   "https://www.statmuse.com/nba/game/11-28-2026-bkn-at-cha-78859",
+   "Player box, team stats, biggest leads, play-by-play (4:00, 112–101 to 115–101; the finish)"
+  ],
+  [
+   "Digest Sports: Nets vs Hornets NBA Box Score, Nov 28, 2026",
+   "https://digestsports.com/nba/games/nets-vs-hornets-2026-11-28/",
+   "Second box, quarter scores"
+  ],
+  [
+   "HoopLife: Nets vs Hornets 118-116 Box Score",
+   "https://app.hooplifenba.com/nba/game/401910047/nets-vs-hornets",
+   "Third box, quarter scores, shot chart (Ellis's driving layup at 4:00)"
+  ],
+  [
+   "AP via Yahoo Sports: Julius Randle scores 28 as Nets hang on to beat Hornets 118-116",
+   "https://sports.yahoo.com/nba/articles/julius-randle-scores-28-nets-015739765.html",
+   "Biggest lead, 14 down at 4:00, the finish, Coby White, next games"
+  ],
+  [
+   "New York Daily News via Yahoo Sports: Nets survive late scare in Charlotte, escape with 118-116 win behind Day'Ron Sharpe",
+   "https://sports.yahoo.com/nba/articles/nets-survive-scare-charlotte-escape-023000294.html",
+   "First quarter and halftime scores, third quarter, second-half shooting, Sharpe, back-to-back, the finish"
+  ],
+  [
+   "Sporting News via Yahoo Sports: Coby White and the Hornets were shocked by the referees not calling a crucial foul",
+   "https://sports.yahoo.com/nba/articles/coby-white-hornets-were-shocked-055138035.html",
+   "The last possession"
+  ],
+  [
+   "Basketball-Reference: Keon Ellis",
+   "https://www.basketball-reference.com/players/e/elliske01.html",
+   "Height, weight for the figure"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Brooklyn Nets roster",
+   "https://www.basketball-reference.com/teams/BRK/2027.html",
+   "Number for the figure"
+  ],
+  [
+   "RealGM: Keon Ellis",
+   "https://basketball.realgm.com/player/Keon-Ellis/Summary/136248",
+   "Height, weight cross-check"
+  ]
+ ]
+}
