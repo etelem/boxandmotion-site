@@ -1,0 +1,109 @@
+{
+ "headline": "Carter’s perfect half sends the Magic past Washington",
+ "dek": "Franz Wagner scored 23, Tristan da Silva 22, and Orlando led by 30 at the half.",
+ "three": [
+  [
+   "Franz Wagner: 23 points, 6 assists",
+   "10 of 19 from the field in 30 minutes, with 6 assists."
+  ],
+  [
+   "Magic up 30 at the half after winning the second quarter 38–17",
+   "Four Magic players scored 79 of the 116."
+  ],
+  [
+   "Won it from three and on the glass",
+   "Threes made 18–12; assists 34–22. Orlando made 18 of 38 threes and outrebounded Washington 52–37."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   12
+  ],
+  [
+   "Assists",
+   34,
+   22
+  ],
+  [
+   "Rebounds",
+   52,
+   37
+  ],
+  [
+   "Bench points",
+   54,
+   19
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Franz Wagner",
+   "ORL",
+   "10 of 19, 6 assists",
+   23
+  ],
+  [
+   "Tristan da Silva",
+   "ORL",
+   "off the bench, 6 of 11 from three",
+   22
+  ],
+  [
+   "Jevon Carter",
+   "ORL",
+   "off the bench, 5 of 7 from three",
+   17
+  ],
+  [
+   "Wendell Carter Jr.",
+   "ORL",
+   "7 of 9, 7 rebounds",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   38,
+   27,
+   21
+  ],
+  "home": [
+   21,
+   17,
+   30,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-28-ORL-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Trae Young",
+    "WAS",
+    "4 of 6 from three · 7 assists",
+    19
+   ],
+   [
+    "AJ Dybantsa",
+    "WAS",
+    "6 rebounds",
+    16
+   ],
+   [
+    "Bilal Coulibaly",
+    "WAS",
+    "4 threes",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

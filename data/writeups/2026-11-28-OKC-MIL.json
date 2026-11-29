@@ -1,0 +1,103 @@
+{
+ "headline": "Ware’s 30 and 13 lift the Bucks past the Thunder",
+ "dek": "Kel’el Ware had 30 points and 13 rebounds, and Ryan Rollins made 7 threes.",
+ "three": [
+  [
+   "Kel’el Ware: 30 points, 13 rebounds",
+   "12 of 16 off the bench, and his tip-in put Milwaukee ahead for good in the third."
+  ],
+  [
+   "Bucks down 6 at the half, then won the third quarter 34–18",
+   "Kel’el Ware and Ryan Rollins combined for 58 of 119."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 51–42; free throws made 19–5. Milwaukee made 19 free throws to Oklahoma City’s 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   51,
+   42
+  ],
+  [
+   "Free throws made",
+   19,
+   5
+  ],
+  [
+   "Bench points",
+   57,
+   42
+  ],
+  [
+   "Assists",
+   30,
+   26
+  ]
+ ],
+ "battle_labels": [
+  "MIL",
+  "OKC"
+ ],
+ "top": [
+  [
+   "Kel’el Ware",
+   "MIL",
+   "off the bench, 12 of 16, 13 rebounds",
+   30
+  ],
+  [
+   "Ryan Rollins",
+   "MIL",
+   "7 of 12 from three, 6 assists",
+   28
+  ],
+  [
+   "Brayden Burries",
+   "MIL",
+   "7 rebounds, 5 assists",
+   20
+  ],
+  [
+   "Ousmane Dieng",
+   "MIL",
+   "off the bench, 9 rebounds, 9 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   38,
+   18,
+   29
+  ],
+  "home": [
+   27,
+   31,
+   34,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-28-OKC-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "13 of 27 · 8 assists",
+    31
+   ],
+   [
+    "Ajay Mitchell",
+    "OKC",
+    "9 of 14 · 6 assists",
+    24
+   ]
+  ],
+  "source": "box score"
+ }
+}

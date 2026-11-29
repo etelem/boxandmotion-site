@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-11-28-OKC-MIL.html",
+  "team": "MIL",
+  "home": true,
+  "number": "9",
+  "player": "Ryan Rollins",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9615,
+    "ape": 1.0,
+    "mass": 0.9331
+  },
+  "build_note": "Listed 6-3, 180 lb, No. 9 (RealGM); no sourced wingspan",
+  "kicker": "BUCKS 119 · THUNDER 111 · NOV 28",
+  "hook": [
+    "Ryan Rollins",
+    "answers from three"
+  ],
+  "clock": "Q4 · 2:17",
+  "us": "MIL",
+  "them": "OKC",
+  "score_before": [
+    107,
+    103
+  ],
+  "score_make": [
+    110,
+    103
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "OKC had cut it to 105–103.",
+    "Bucks by 7 with 2:17 left."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Bucks",
+    "them": "Thunder",
+    "us_pts": 119,
+    "them_pts": 111
+  },
+  "star": {
+    "name": "Ryan Rollins",
+    "big": 28,
+    "big_label": "points, 7 of 12 from three",
+    "lines": [
+      "6 assists in 38 minutes",
+      "Kel’el Ware: 30 points, 13 rebounds"
+    ]
+  },
+  "story": "Ryan Rollins hit seven threes and Kel’el Ware had 30 and 13 as the Bucks handed Oklahoma City its fourth straight loss.",
+  "aria": "Animated Short: Ryan Rollins' 24-foot three off Ousmane Dieng's pass with 2:17 left that made it 110–103, on the way to the Bucks' 119–111 win over Oklahoma City. An original illustration, not traced from footage, not to scale."
+}
