@@ -5,9 +5,11 @@ What gets made (the owner's split, Nov 8, 2026):
   game, then the official highlights. The play is our Short animation if the game has one, otherwise the reel's `play` scene cut
   into a looping clip (`?clip=play`, done by build.py). The ~66-second reel still gets built (the clip comes from it) but no
   longer leads the page. Scenes: title, final, drawn play of the game, game flow, star, top scorers, how they won, up next, end card.
-- **YouTube, the best games only:** each run posts at most ONE Short: a ~27-second, play-first cut of its most notable
-  verified game (biggest star line, close finish, or a big play). Three runs = 2-3 Shorts a night. The full reel is never
-  posted to YouTube. Titles lead with the player ("Steph's and-one to win it in OT | Warriors 126, Magic 119").
+- **YouTube and X, two Shorts a morning (the owner, Nov 29, 2026):** each run still BUILDS one ~27-second, play-first Short of
+  its most notable verified game, but no run posts its own. Once the night is published, **run 1 posts exactly two**: the
+  night's top game and the second game, or a waiting deep-dive Short in the second slot (see "The morning's two Shorts"
+  below). The same two go to X. The full reel is never posted to YouTube. Titles lead with the player
+  ("Steph's and-one to win it in OT | Warriors 126, Magic 119").
 
 ## Rules (non-negotiable)
 - Every number and claim is verified against the box score or a named written source. Cite sources in the reel's notes.
@@ -85,7 +87,8 @@ Game key = `YYYY-MM-DD-AWAY-HOME`, e.g. `2026-11-06-POR-LAL` (team codes from da
    - Card image: `python3 kit/make_posters.py <key>` (from the repo root) saves `src/posters/<key>-light.jpg`, the play of
      the game on the site's light court, framed by play type. The site shows it on the night's top game card (or on a
      visitor's followed team's game). If it fails, carry on: the card simply shows no image. Commit it with the reel.
-7. **The YouTube Short (this run's ONE most notable game only).** Pick the game; its play must be a drive (layup or floater,
+7. **The Short (build this run's ONE most notable game only; run 1 decides what gets posted).** Rank this run's games with
+   build.py's `story_score` (`BM_DEBUG=1 python3 build.py` prints each night's games in order). Pick the game; its play must be a drive (layup or floater,
    with or without an and-one) or a jump shot (two or three). If its play is another kind (free throw, dunk, block, lob), use
    this run's next most notable game whose play fits; if none fits, post no Short and say so.
    - Copy the closest example in `kit/shorts/`: `2026-11-07-ORL-at-GSW.json` (drive + and-one, with the free-throw beat) or
@@ -133,10 +136,39 @@ Build everything first (research, configs, reels, frame checks, the Short config
 
 ## After all games in this run
 1. `bash kit/push_site.sh "Recap reels: <date> (<keys>)"` from the repo root. It rebuilds the site on top of the latest main and pushes,
-   retrying if another run pushed first. Cloudflare redeploys in a minute or two. Then wait 3 minutes so the MP4s are live at
+   retrying if another run pushed first. Cloudflare redeploys in a minute or two. The Short's MP4 goes up with it at
    `https://boxandmotion.com/reels/<key>/short.mp4`.
+   **Runs 2 and 3 stop posting here:** they post nothing to YouTube or X, leave `reels/<key>/short.mp4` in place for run 1, and
+   say in the report which Short they built. **Run 1** goes on to "The morning's two Shorts" below.
+
+## The morning's two Shorts (run 1 only; the owner, Nov 29, 2026)
+1. **Wait for the night.** After its own push, run 1 `git pull --rebase`s every 5 minutes until every one of last night's games
+   has `data/writeups/<date>-<key>.json` on main or a commit saying it was skipped or held, or until 9:00 AM ET; then go on with
+   what's published.
+2. **Rank the night** with `BM_DEBUG=1 python3 build.py` (build.py's `story_score`; it prints last night's games best first).
+   - **Slot 1: the top game.** If the top two games tie on points (the first number of the score), or no game scores 3 or more
+     (no close finish, comeback or big night), pick instead by the biggest moment (a game-winner or go-ahead play in the last
+     minute, 40+ points, a triple-double), then by a big-market team (Lakers or Knicks first, then other big markets).
+   - **Slot 2: a waiting deep dive comes first.** If `data/shorts-queue.json` has an entry, its first entry takes slot 2.
+     Otherwise slot 2 is the next game by the same rule.
+   - A game whose play isn't a drive or a jumper can't be a Short (step 7): skip it for the next one. If a chosen game's Short
+     wasn't built (it wasn't its run's top game), build it now from its reel config (step 7), copy it to `reels/<key>/short.mp4`,
+     push and wait 3 minutes before posting.
+3. **Post both**, slot 1 first, to YouTube, X (and TikTok/Instagram if connected) with the settings in step 2 below. For a
+   deep dive: `assets.video.url` is the queue entry's `mp4`; title, description and X main post come from the entry
+   (description followed by the usual site/newsletter/unofficial lines and the entry's hashtags); the X reply is
+   "The full breakdown, in motion: <page>". **Daily limit:** YouTube allows 2 per rolling 24 hours, so a post can be refused
+   until 24 hours after yesterday's posts. On a daily-limit error, retry every 10 minutes until 10:30 AM ET (post the X version
+   right away anyway); still refused at 10:30: send the MP4 to the owner, keep it hosted, and say so in a PushNotification.
+4. **Clean up.** Posted game: write `reels/<key>/youtube.txt` (step 2 below). Posted deep dive: write the video id into the
+   entry's `id_file` at `id_field`, remove the entry from `data/shorts-queue.json`, and `git rm` its `mp4_path`. Then `git rm`
+   EVERY `reels/<date>-*/short.mp4` of last night that wasn't refused (built Shorts that weren't picked are not posted later:
+   never re-post an old Short), and `bash kit/push_site.sh "YouTube links: <date> (<what was posted>)"`.
+
+## Posting settings
+1. (Run 1 only, for each of the two picks.)
 2. **YouTube Shorts through Buffer** (Buffer connector). Organization "My organization" (`get_account`), YouTube channel "Box & Motion"
-   (`list_channels`, service youtube). Post this run's one Short (step 7). If Buffer or YouTube returns a daily-limit error, send the MP4 to the owner and say so:
+   (`list_channels`, service youtube). Post the pick. If Buffer or YouTube returns a daily-limit error, follow the retry rule above:
    `create_post` with `channelId`, `schedulingType: "automatic"`, `mode: "shareNow"`,
    `assets: [{"video": {"url": "https://boxandmotion.com/reels/<key>/short.mp4", "metadata": {"thumbnailOffset": <ms>}}}]`, where <ms>
    is the "thumbnail offset" make_playshort.py printed (the frame with the hook, the stamp and the star; never a chart or the end card),
@@ -165,18 +197,18 @@ Build everything first (research, configs, reels, frame checks, the Short config
    - Success: write the video id (the `v=` value of externalLink) to `reels/<key>/youtube.txt`. The game page then shows our Short as the play of
      the game, with the "Our Short on YouTube" button.
    - Error: leave the reel as is and report the error.
-3. Delete `reels/<key>/short.mp4` (`git rm`), then `bash kit/push_site.sh "YouTube links: <date>"` again
-   (it commits everything under reels/).
+3. Clean-up is step 4 of "The morning's two Shorts" above (`kit/push_site.sh` commits everything under reels/).
 
 ## If something blocks the morning, alert the owner
 Send a **PushNotification** (summary in `<routine_summary>` tags, the first sentence says what broke) when any of these
 happen, not just a note in the report:
 - last night's games still aren't in `data/season.json` at 8:30 AM ET (after run 1's own update), so reels were held back;
 - `kit/push_site.sh` printed `PUSH FAILED`;
-- every YouTube post in this run failed (a daily-limit error on some posts is normal; say so in the report only).
+- run 1: a pick still refused at 10:30 AM ET, or both picks failed on YouTube.
 
 ## Report (SendUserMessage)
 Per game: result, star line, play of the game (who, clock, score), and a YouTube title + one-line description to paste.
+Run 1 also lists the night's ranking, the two picks (and why, if the tie/big-moment rule decided), their YouTube and X links.
 Then any board candidate you logged (one line each: game, coach, clock and score, what the play was), anything skipped or filled
 in from written recaps, and a Sources list. Remind the owner that a YouTube link pasted back can be
 added to the game page.

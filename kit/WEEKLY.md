@@ -84,13 +84,15 @@ Send with SendUserFile: both Shorts MP4s. Then a SendUserMessage with:
 Then wait for his reply in this session. Change whatever he asks and send new previews.
 **On approve:**
 1. Merge the branch into main, then `python3 build.py`, commit, and push. Use the same retry loop as kit/push_site.sh.
-2. Wait 3 minutes, then post each Short through Buffer to YouTube and X, and to TikTok and Instagram if they're connected (the same settings
-   as PROCEDURE.md step 2; on X the reply links the deep-dive page instead of a game page), with
-   `assets.video.url = https://boxandmotion.com/anim/<file>.mp4`.
-   - Titles: "<Player>'s <move>, explained | Box & Motion scouting report" and "<Coach>'s <play>, on the board | <Team> vs <Opp>".
-   - When the video ids come back, add them to the deep-dive data (`youtube` field), `git rm src/anim/*.mp4`, rebuild and push.
-3. Add the Short links to the newsletter draft. Schedule it for Sunday 9:00 AM ET (or the time the owner gave), then report the
-   scheduled time. (9:00, not earlier, so the Sunday top-up can add Saturday's games first.)
+2. **Don't post the Shorts yourself (the owner, Nov 29: two Shorts a morning, and a waiting deep dive takes the second slot).**
+   Keep each Short's MP4 hosted at `src/anim/<file>.mp4` and add one entry per Short to `data/shorts-queue.json` (same fields as
+   the entries there: kind, added, mp4, mp4_path, page, id_file, id_field, title, description, x_text, hashtags), scouting report
+   first. Titles: "<Player>'s <move>, explained | Box & Motion scouting report" and "<Coach>'s <play>, on the board | <Team> vs <Opp>".
+   Recap run 1 posts the first entry the next morning (to YouTube and X), writes the video id and removes the MP4
+   (PROCEDURE.md "The morning's two Shorts"). Commit the queue with the merge.
+3. The Shorts aren't posted yet, so the newsletter links the deep-dive pages only. Schedule it for Sunday 9:00 AM ET (or the time the owner gave), then report the
+   scheduled time. beehiiv's free plan refuses `schedule_post` (Nov 29): if it's refused, send the owner the post's editor link
+   to schedule it by hand. (9:00, not earlier, so the Sunday top-up can add Saturday's games first.)
 Before ending your turn, use send_later to remind yourself in this session at Sunday 7:30 AM ET. If he still hasn't
 replied by then, publish nothing and send him one reminder.
 
