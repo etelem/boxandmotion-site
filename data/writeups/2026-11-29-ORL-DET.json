@@ -1,0 +1,109 @@
+{
+ "headline": "Wagner's 31 and the glass win it in Detroit",
+ "dek": "Franz Wagner scored 31 and Desmond Bane 27, and Orlando outrebounded Detroit 51–31.",
+ "three": [
+  [
+   "Franz Wagner: 31 points, 12 of 14 at the line",
+   "7 assists and 2 steals, and 4 free throws in the last 16.5 seconds."
+  ],
+  [
+   "Magic tied 52–52 at the half, up 81–75 after three, then held on",
+   "Franz Wagner and Desmond Bane combined for 58 of 108."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 51–31; offensive rebounds 20–14. Orlando outrebounded Detroit 51–31."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   51,
+   31
+  ],
+  [
+   "Offensive rebounds",
+   20,
+   14
+  ],
+  [
+   "Free throws made",
+   19,
+   12
+  ],
+  [
+   "Threes made",
+   13,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "DET"
+ ],
+ "top": [
+  [
+   "Franz Wagner",
+   "ORL",
+   "12 of 14 FT, 7 assists",
+   31
+  ],
+  [
+   "Desmond Bane",
+   "ORL",
+   "4 of 9 from three",
+   27
+  ],
+  [
+   "Jalen Suggs",
+   "ORL",
+   "8 rebounds, 4 steals",
+   11
+  ],
+  [
+   "Wendell Carter Jr.",
+   "ORL",
+   "5 offensive rebounds",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   23,
+   29,
+   27
+  ],
+  "home": [
+   18,
+   34,
+   23,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-ORL-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Isaiah Joe",
+    "DET",
+    "off the bench · 4 of 7 from three",
+    23
+   ],
+   [
+    "Paul Reed",
+    "DET",
+    "7 of 12",
+    16
+   ],
+   [
+    "Ronald Holland II",
+    "DET",
+    "6 of 11",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

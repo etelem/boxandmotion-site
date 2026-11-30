@@ -1,0 +1,103 @@
+{
+ "headline": "Barnes ties his career high with 41",
+ "dek": "Scottie Barnes scored 41, tying his career high, and Immanuel Quickley had 14 assists.",
+ "three": [
+  [
+   "Scottie Barnes: 41 points on 16 of 29",
+   "15 in the third quarter, with 10 rebounds and 4 assists."
+  ],
+  [
+   "Raptors tied at the half, down 87–75 in the third, then won the fourth 31–18",
+   "Scottie Barnes and Immanuel Quickley combined for 59 of 118."
+  ],
+  [
+   "Won it with the pass and on the glass",
+   "Assists 32–22; rebounds 40–36. Toronto had 32 assists to Denver’s 22."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   32,
+   22
+  ],
+  [
+   "Rebounds",
+   40,
+   36
+  ],
+  [
+   "Threes made",
+   9,
+   7
+  ],
+  [
+   "Blocks",
+   6,
+   1
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "DEN"
+ ],
+ "top": [
+  [
+   "Scottie Barnes",
+   "TOR",
+   "16 of 29, 10 rebounds",
+   41
+  ],
+  [
+   "Immanuel Quickley",
+   "TOR",
+   "14 assists, 3 threes",
+   18
+  ],
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "off the bench, 6 of 7",
+   18
+  ],
+  [
+   "Ja’Kobe Walter",
+   "TOR",
+   "3 of 6 from three",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   25,
+   35,
+   18
+  ],
+  "home": [
+   30,
+   22,
+   35,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-DEN-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Nikola Jokić",
+    "DEN",
+    "9 of 14 · 8 rebounds",
+    24
+   ],
+   [
+    "Jamal Murray",
+    "DEN",
+    "0 of 5 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

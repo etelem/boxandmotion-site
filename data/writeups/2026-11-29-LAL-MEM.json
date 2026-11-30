@@ -1,0 +1,103 @@
+{
+ "headline": "Dončić's 38 holds off Memphis",
+ "dek": "Luka Dončić scored 38, 10 of them after Memphis tied it 88–88.",
+ "three": [
+  [
+   "Luka Dončić: 38 points on 13 of 27",
+   "6 of 12 from three, and 10 points after Memphis tied it 88–88."
+  ],
+  [
+   "Lakers up 18 at the half, tied 88–88 with 5:03 left, then closed 15–7",
+   "Luka Dončić and Austin Reaves combined for 65 of 103."
+  ],
+  [
+   "Won it on the glass and in the paint",
+   "Rebounds 49–42; points in the paint 40–36. L.A. outrebounded Memphis 49–42."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   49,
+   42
+  ],
+  [
+   "Points in the paint",
+   40,
+   36
+  ],
+  [
+   "Free throws made",
+   22,
+   19
+  ],
+  [
+   "Points off turnovers",
+   14,
+   10
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "13 of 27, 6 threes",
+   38
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "14 of 16 FT, 8 rebounds",
+   27
+  ],
+  [
+   "Walker Kessler",
+   "LAL",
+   "16 rebounds, 8 offensive",
+   11
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "off the bench, 3 of 7",
+   7
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   25,
+   19,
+   26
+  ],
+  "home": [
+   16,
+   24,
+   24,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-LAL-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Cedric Coward",
+    "MEM",
+    "13 rebounds · 4 of 14",
+    16
+   ],
+   [
+    "Kris Murray",
+    "MEM",
+    "6 of 10",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

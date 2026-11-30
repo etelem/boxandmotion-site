@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-11-29-DEN-TOR.html",
+  "team": "TOR",
+  "home": true,
+  "number": "4",
+  "player": "Scottie Barnes",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0844,
+    "mass": 1.0367
+  },
+  "build_note": "Listed 6-8, 237 lb, No. 4 (Basketball-Reference; RealGM); 7-2¾ wingspan at the 2021 draft combine (Bleacher Report)",
+  "kicker": "RAPTORS 118 · NUGGETS 105 · NOV 29",
+  "hook": [
+    "Scottie Barnes",
+    "from 26 feet"
+  ],
+  "clock": "Q4 · 3:59",
+  "us": "TOR",
+  "them": "DEN",
+  "score_before": [
+    105,
+    101
+  ],
+  "score_make": [
+    108,
+    101
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Tied 101–101 at 5:34.",
+    "Then Toronto scored 10 straight."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Raptors",
+    "them": "Nuggets",
+    "us_pts": 118,
+    "them_pts": 105
+  },
+  "star": {
+    "name": "Scottie Barnes",
+    "big": 41,
+    "big_label": "points, tying his career high",
+    "lines": [
+      "16 of 29, 10 rebounds",
+      "Quickley: 18 points, 14 assists"
+    ]
+  },
+  "story": "Denver led 87–75 in the third. Toronto tied it 87–87 by the fourth, then won the fourth 31–18.",
+  "aria": "Animated Short: Scottie Barnes' 26-foot three off Immanuel Quickley's pass with 3:59 left that made it 108–101, in a 10–0 run, on the way to his career-high-tying 41 points and the Raptors' 118–105 win over Denver. An original illustration, not traced from footage, not to scale."
+}
