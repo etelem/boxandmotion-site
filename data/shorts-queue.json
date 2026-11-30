@@ -1,13 +1,19 @@
 {
  "_about": "Deep-dive Shorts waiting for a YouTube slot. The owner (Nov 29): two Shorts a morning; a waiting deep dive takes the second slot. Recap run 1 posts the first entry and removes it here. See kit/PROCEDURE.md 'The morning's two Shorts'.",
  "queue": [
-  {"kind": "scouting report", "added": "2026-11-29",
-   "mp4": "https://boxandmotion.com/anim/victor-wembanyama-fade.mp4", "mp4_path": "src/anim/victor-wembanyama-fade.mp4",
+  {
+   "kind": "scouting report",
+   "added": "2026-11-29",
+   "mp4": "https://boxandmotion.com/anim/victor-wembanyama-fade.mp4",
+   "mp4_path": "src/anim/victor-wembanyama-fade.mp4",
    "page": "boxandmotion.com/players/victor-wembanyama/",
-   "id_file": "data/players/victor-wembanyama.json", "id_field": "move.youtube",
+   "id_file": "data/players/victor-wembanyama.json",
+   "id_field": "move.youtube",
    "title": "Wembanyama's one-legged fade, explained | Box & Motion scouting report",
    "description": "Victor Wembanyama scored 39.7 points a game from Nov 21 to 27, and this is the move he spent the summer building: Dirk Nowitzki's one-legged fade.",
    "x_text": "Victor Wembanyama averaged 39.7 points from Nov 21 to 27. The move he spent the summer building: Dirk Nowitzki's one-legged fade, in motion.",
-   "hashtags": "#NBA #Shorts #Spurs #Wembanyama"}
+   "hashtags": "#NBA #Shorts #Spurs #Wembanyama",
+   "x_posted": "2026-11-30 (X only; YouTube refused: Buffer lost YouTube authorization). Post to YouTube only, never to X again."
+  }
  ]
 }
