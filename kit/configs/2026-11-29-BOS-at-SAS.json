@@ -1,0 +1,231 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 126, them: 105, record: '17–4', usName: 'Spurs', themName: 'Celtics',\n    quarters: [[24, 28], [36, 31], [34, 29], [32, 17]],\n    leadUs: 23, leadThem: 8,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 40, 45], ['Rebounds', 10, 15], ['Blocks', 7, 10]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 40, note: '13 of 23 · 13 of 15 at the line · 7 blocks'},\n      {name: 'Dylan Harper', pts: 21, note: 'off the bench · 9 of 15 · 6 assists'},\n      {name: 'Stephon Castle', pts: 17, note: '9 assists · 3 of 6 from three'},\n      {name: 'Julian Champagnie', pts: 14, note: '10 rebounds'},\n      {name: 'Carter Bryant', pts: 9, note: 'off the bench · 3 threes · 8 rebounds'},\n    ],\n    edges: [\n      {label: 'Blocks', us: 9, them: 0},\n      {label: 'Free throws made', us: 21, them: 12},\n      {label: 'Rebounds', us: 44, them: 37},\n      {label: 'Points in the paint', us: 46, them: 40},\n    ],\n    gaps: [\n    ],\n    next: {opp: 'at Bucks', when: 'Mon, Nov 30', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Victor Wembanyama's driving bank floater off Stephon Castle's pass with 8:48 left that made it 105–90 and capped an 11–2 Spurs start to the fourth quarter. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Wemby banks it in",
+  "subP": "Wembanyama on the drive, 8:48 left",
+  "subL": "Victor Wembanyama on the drive, 8:48 left, up 103–90",
+  "m0": "Spurs +13",
+  "m1": "Spurs +15",
+  "num": "1",
+  "cap1": "Wemby’s bank shot. Spurs by 15.",
+  "cap2": "105–90, the end of an 11–2 start to the fourth.",
+  "clock": [
+   535,
+   528
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Celtics at Spurs Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 126, Celtics 105 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Celtics at', 'Spurs'] : ['Celtics at Spurs']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama: 40 points,', '10 rebounds, 7 blocks.'] : ['Victor Wembanyama had 40 points, 10 rebounds and 7 blocks.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 16 of their last 17'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 1 at the half,', 'won the second half 66–46'] : ['Spurs up 1 at the half, then won the second half 66–46']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Celtics ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 40 points,', '10 rebounds, 7 blocks'] : ['Victor Wembanyama: 40 points, 10 rebounds, 7 blocks']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 points in the first', 'five minutes of the fourth.'] : ['He scored 10 points in the first five minutes of the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Harper:', '61 of the 126'] : ['Victor Wembanyama and Dylan Harper combined for 61 of 126']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Nine blocks to none,', 'and 21 free throws'] : ['Nine blocks to none, and 21 free throws made to 12']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Celtics in gray. Boston', 'turned it over 17 times.'] : ['Celtics in gray. Boston turned it over 17 times to San Antonio’s 13.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '3–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Wembanyama’s sixth 40-point', 'game of the season.'] : ['Wembanyama’s sixth 40-point game of the season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 126 · Celtics 105 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wemby banks it in'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wemby'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 126 to 105 win over Boston: Victor Wembanyama's driving bank shot with 8 minutes 48 seconds left that made it 105 to 90, quarter-by-quarter scoring, Wembanyama's 40 points, 10 rebounds and 7 blocks, the top scorers, how the Spurs won, and the next game.",
+ "figure": {
+  "player": "Victor Wembanyama",
+  "home": true,
+  "tall": 1.1282,
+  "ape": 1.0909,
+  "mass": 0.9843,
+  "label": "Victor Wembanyama, listed 7-4, 235 lb (Basketball-Reference; Wikipedia), No. 1; reported 8-0 wingspan (Wikipedia, an estimate)"
+ },
+ "loser_top": [
+  [
+   "Jayson Tatum",
+   23,
+   "8 of 18 · 7 rebounds · 7 assists"
+  ],
+  [
+   "Derrick White",
+   14,
+   "5 of 9"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box for the Spurs' 126–105 home win over Boston on Nov 29, 2026. All 126 San Antonio points and all 105 Boston points add up from the player lines, as do the shooting totals (44 of 85, 17 of 41 from three, 21 of 24 FT for San Antonio; 39 of 90, 15 of 43, 12 of 13 for Boston), rebounds (44–37), assists (34–30), blocks (9–0), steals (9–5) and turnovers (13–17). Points in the paint (46–40) and the biggest leads (San Antonio 23, Boston 8) are from Covers. The quarter scores (24–36–34–32 to 28–31–29–17) are on Covers and FOX Sports; San Antonio led 60–59 at the half and 94–88 after three. Records and ranks are from the site's standings after Sunday's games.",
+  "Victor Wembanyama had 40 points, 10 rebounds and 7 blocks in 31 minutes, his sixth 40-point game of the season (AP; Field Level Media; NBC Sports Boston). He scored 19 in the first half and 10 in the first five minutes of the fourth quarter (Field Level Media; FOX Sports play-by-play). Dylan Harper scored 21 off the bench and Stephon Castle had 17 points and 9 assists (Covers). Boston led 28–24 after one; the Spurs went ahead for good late in the third, then opened the fourth on an 11–2 run (AP). Jayson Tatum scored 23 for Boston, which has lost six of its last seven (AP; NBC Sports Boston). The Spurs have won 16 of their last 17 (NBC Sports Boston). Next: San Antonio plays at Milwaukee and Boston at Dallas, both on Monday (AP; Yardbarker).",
+  "The play of the game is an original illustration of Victor Wembanyama's driving bank shot with 8:48 left: FOX Sports' play-by-play has \"Victor Wembanyama makes two point driving floating bank jump shot (Stephon Castle assists)\" at 8:48 of the fourth, taking the score from 103–90 to 105–90, and the AP story describes \"a driving bank shot above three defenders\" as part of the 11–2 run that opened the quarter (94–88 to 105–90). So the board's Spurs +13 to Spurs +15 is 103–90 to 105–90. It is drawn as a drive into a short bank shot. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Wembanyama's listed 7-foot-4 and 235 pounds (Basketball-Reference; Wikipedia), in the Spurs' home kit with No. 1, with arms scaled to the 8-foot wingspan Wikipedia reports as an estimate. His look is the approved one on file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Celtics at Spurs box score, Nov 29, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388789",
+   "Player box, team totals, paint points, biggest leads, quarter scores"
+  ],
+  [
+   "FOX Sports: Celtics vs. Spurs play-by-play (Nov 29, 2026)",
+   "https://www.foxsports.com/nba/boston-celtics-vs-san-antonio-spurs-nov-29-2026-game-boxscore-106819?tab=playbyplay",
+   "Play of the game (8:48, 103–90 to 105–90), Wembanyama's fourth quarter, quarter scores"
+  ],
+  [
+   "AP via KSAT: Wembanyama has 40 points, 10 rebounds, seven blocks in powering Spurs past Celtics",
+   "https://www.ksat.com/sports/2026/11/30/wembanyama-has-40-points-10-rebounds-seven-blocks-in-powering-spurs-past-celtics-126-105/",
+   "11–2 run, the driving bank shot, Boston's skid, next games"
+  ],
+  [
+   "Field Level Media: Victor Wembanyama scores 40 in Spurs' win over Celtics",
+   "https://fieldlevelmedia.com/nba/victor-wembanyama-scores-40-pts-in-spurs-win-over-celtics/",
+   "Halves, Wembanyama's scoring by period, sixth 40-point game"
+  ],
+  [
+   "NBC Sports Boston: Celtics vs. Spurs live updates",
+   "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-victor-wembanyamas-spurs-highlights/816206/",
+   "Spurs 16 of 17, records, streaks"
+  ],
+  [
+   "Yardbarker: Spurs beat Celtics 126-105 as Wembanyama scores 40",
+   "https://www.yardbarker.com/nba/articles/spurs_beat_celtics_126_105_as_wembanyama_scores_40/s1_17668_44638423",
+   "Next games"
+  ],
+  [
+   "Basketball-Reference: Victor Wembanyama",
+   "https://www.basketball-reference.com/players/w/wembavi01.html",
+   "Height, weight for the figure"
+  ],
+  [
+   "Wikipedia: Victor Wembanyama",
+   "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+   "Weight, estimated wingspan, number"
+  ]
+ ]
+}

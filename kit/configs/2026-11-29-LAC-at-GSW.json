@@ -1,0 +1,236 @@
+{
+ "team": "GSW",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 105, them: 103, record: '11–9', usName: 'Warriors', themName: 'Clippers',\n    quarters: [[22, 31], [28, 28], [30, 25], [25, 19]],\n    leadUs: 2, leadThem: 16,\n    star: {name: 'Yaxel Lendeborg', stats: [['Points', 26, 30], ['Rebounds', 8, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Yaxel Lendeborg', pts: 26, note: '10 of 18 · 8 rebounds · 6 assists'},\n      {name: 'Brandin Podziemski', pts: 24, note: '5 of 10 from three'},\n      {name: 'Charles Bassey', pts: 17, note: '8 of 12 · 12 rebounds'},\n      {name: 'Georges Niang', pts: 9, note: 'off the bench · 3 threes'},\n      {name: 'Brandon Williams', pts: 9, note: 'off the bench · 5 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 50, them: 41},\n      {label: 'Second-chance points', us: 18, them: 5},\n      {label: 'Threes made', us: 16, them: 12},\n      {label: 'Free throws made', us: 7, them: 5},\n    ],\n    gaps: [\n      {label: 'Points off turnovers', us: 13, them: 26},\n    ],\n    next: {opp: 'vs. Jazz', when: 'Tue, Dec 1', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Gui Santos' layup at the buzzer off Yaxel Lendeborg's pass out of a Warriors timeout with the score tied 103–103. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Santos at the buzzer",
+  "subP": "Santos cuts for the layup, 2 seconds left",
+  "subL": "Gui Santos cuts to the rim, 2 seconds left, tied 103–103",
+  "m0": "Tied",
+  "m1": "Warriors +2",
+  "num": "15",
+  "cap1": "Santos at the buzzer. Warriors win.",
+  "cap2": "105–103, off Yaxel Lendeborg’s pass.",
+  "clock": [
+   2.5,
+   0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Warriors 105, Clippers 103 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Warriors'] : ['Clippers at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 16, then Santos', 'at the buzzer.'] : ['Down 16, then Gui Santos won it at the buzzer.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Warriors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Nine straight home wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Warriors down 9 at the half,', 'won it at the buzzer'] : ['Warriors down 9 at the half, then won it at the buzzer']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Warriors ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Warriors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Lendeborg: 26 points,', '8 rebounds, 6 assists'] : ['Yaxel Lendeborg: 26 points, 8 rebounds, 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['The first lead with a three,', 'and the winning pass.'] : ['His three gave Golden State its first lead at 3:55, and he threw the winning pass.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Lendeborg and Podziemski:', '50 of the 105'] : ['Yaxel Lendeborg and Brandin Podziemski combined for 50 of 105']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and on second chances'] : ['Won it on the glass and on second chances']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Golden State', 'had 13 offensive rebounds to 7.'] : ['Clippers in gray. Golden State had 13 offensive rebounds to the Clippers’ 7.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '4–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Golden State leads the', 'season series 2–0.'] : ['Golden State leads the season series 2–0.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Warriors 105 · Clippers 103 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Santos at the buzzer'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Lendeborg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 150 : 170) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 150 * k, shotX + 110 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 200, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 232, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Warriors' 105 to 103 win over the Clippers: Gui Santos' layup at the buzzer off Yaxel Lendeborg's pass that broke a 103 to 103 tie, quarter-by-quarter scoring, Lendeborg's 26 points, 8 rebounds and 6 assists, the top scorers, how the Warriors won, and the next game.",
+ "figure": {
+  "player": "Gui Santos",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.0006,
+  "label": "Gui Santos, listed 6-7, 218 lb (Basketball-Reference), No. 15; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Rui Hachimura",
+   19,
+   "8 of 15 · 7 rebounds"
+  ],
+  [
+   "Derrick Jones Jr.",
+   16,
+   "7 of 11 · 3 steals"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's game page for the Warriors' 105–103 home win over the Clippers on Nov 29, 2026; FOX Sports' team stats match. All 105 Golden State points and all 103 Clippers points add up from the player lines, as do the shooting totals (41 of 89, 16 of 46 from three, 7 of 10 FT for Golden State; 43 of 87, 12 of 32, 5 of 8 for the Clippers), rebounds (50–41, offensive 13–7), assists (31–32) and turnovers (17–11). Second-chance points (18–5) and points off turnovers (13–26) are from FOX Sports and StatMuse. The quarter scores (22–28–30–25 to 31–28–25–19) are on FOX Sports, StatMuse and NerdSports; the Clippers led 59–50 at the half and 84–80 after three. The biggest leads (Clippers 16, 49–33 with 7:37 left in the second; Golden State 2) are from StatMuse and FOX Sports' play-by-play. Records and ranks are from the site's standings after Sunday's games.",
+  "Yaxel Lendeborg had 26 points, 8 rebounds and 6 assists, Brandin Podziemski scored 24 with five threes and Charles Bassey had 17 points and 12 rebounds (StatMuse; AP; NerdSports). The Clippers led from 11:37 of the first quarter until Lendeborg's three at 3:55 of the fourth gave Golden State its first lead, 99–97 (FOX Sports play-by-play). The Clippers answered with six straight points to lead 103–99, then missed their last four shots (AP; FOX Sports). Podziemski's three made it 103–102 with 1:29 left and Bassey's free throw tied it with 56 seconds left (FOX Sports). Golden State has won nine straight at home; the Clippers have lost seven straight (AP; NerdSports). The Warriors also won the first meeting, 124–112 on Nov 1 (Plain Text Sports). Next: Golden State hosts Utah and the Clippers play at Phoenix, both on Tuesday (Plain Text Sports; AP).",
+  "The play of the game is an original illustration of Gui Santos' winning layup: FOX Sports' play-by-play has a Warriors timeout with 2 seconds left after Darius Garland's missed layup, then \"Gui Santos makes two point cutting layup (Yaxel Lendeborg assists)\" at 0:00, upheld on replay, from 103–103 to 105–103. The AP story says Lendeborg \"found Santos wide open under the hoop\" and that replay confirmed the shot left Santos' hand before the horn; Yahoo's accounts say Lendeborg was doubled after the sideline inbound and threw a bounce pass to Santos, who had come free of Kris Dunn. So the board goes from Tied to Warriors +2. It is drawn as a short run to the rim and a layup. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Golden State Warriors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Santos' listed 6-foot-7 and 218 pounds (Basketball-Reference; Wikipedia lists 185 pounds), in the Warriors' home kit with No. 15 (Basketball-Reference; Wikipedia). No measured wingspan is reported in a source we use, so his arms are standard length. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Clippers at Warriors, November 29, 2026",
+   "https://www.statmuse.com/nba/game/11-29-2026-lac-at-gsw-78871",
+   "Player box, team totals, biggest leads, lead changes"
+  ],
+  [
+   "FOX Sports: Clippers vs. Warriors play-by-play (Nov 29, 2026)",
+   "https://www.foxsports.com/nba/la-clippers-vs-golden-state-warriors-nov-29-2026-game-boxscore-106826?tab=playbyplay",
+   "Play of the game (0:00, 103–103 to 105–103), late sequence, first lead at 3:55"
+  ],
+  [
+   "FOX Sports: Clippers vs. Warriors box score",
+   "https://www.foxsports.com/nba/la-clippers-vs-golden-state-warriors-nov-29-2026-game-boxscore-106826",
+   "Quarter scores, team stats"
+  ],
+  [
+   "AP via ABC News: Gui Santos beats buzzer with layup, Warriors beat Clippers",
+   "https://abcnews.com/Sports/wireStory/gui-santos-beats-buzzer-layup-warriors-beat-clippers-138523924",
+   "The winning play, streaks, next games"
+  ],
+  [
+   "NerdSports: Warriors rally past Clippers 105-103 behind Lendeborg's 26",
+   "https://nerdsports.com/2026/11/29/warriors-clippers-recap-yaxel-lendeborg-comeback/",
+   "Records, home and road marks"
+  ],
+  [
+   "Yahoo: Lendeborg dime sets up Gui Santos for buzzer-beater",
+   "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
+   "How the winning play developed"
+  ],
+  [
+   "Yahoo: Warriors rally from 16-point deficit (4 bold insights)",
+   "https://sports.yahoo.com/nba/articles/warriors-rally-16-point-deficit-053525205.html",
+   "Double-team, Santos free of Kris Dunn"
+  ],
+  [
+   "Plain Text Sports: 2026-27 Golden State Warriors",
+   "https://plaintextsports.com/nba/2026-2027/teams/golden-state-warriors",
+   "First meeting, season series, next game"
+  ],
+  [
+   "Basketball-Reference: Gui Santos",
+   "https://www.basketball-reference.com/players/s/santogu01.html",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

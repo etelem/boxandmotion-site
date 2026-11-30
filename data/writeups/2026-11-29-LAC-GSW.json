@@ -1,0 +1,103 @@
+{
+ "headline": "Santos wins it at the buzzer",
+ "dek": "Down 16, then Gui Santos won it at the buzzer.",
+ "three": [
+  [
+   "Yaxel Lendeborg: 26 points, 8 rebounds, 6 assists",
+   "His three gave Golden State its first lead at 3:55, and he threw the winning pass."
+  ],
+  [
+   "Warriors down 9 at the half, then won it at the buzzer",
+   "Yaxel Lendeborg and Brandin Podziemski combined for 50 of 105."
+  ],
+  [
+   "Won it on the glass and on second chances",
+   "Rebounds 50–41; second-chance points 18–5. Golden State had 13 offensive rebounds to the Clippers’ 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   50,
+   41
+  ],
+  [
+   "Second-chance points",
+   18,
+   5
+  ],
+  [
+   "Threes made",
+   16,
+   12
+  ],
+  [
+   "Free throws made",
+   7,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Yaxel Lendeborg",
+   "GSW",
+   "10 of 18, 8 rebounds, 6 assists",
+   26
+  ],
+  [
+   "Brandin Podziemski",
+   "GSW",
+   "5 of 10 from three",
+   24
+  ],
+  [
+   "Charles Bassey",
+   "GSW",
+   "8 of 12, 12 rebounds",
+   17
+  ],
+  [
+   "Georges Niang",
+   "GSW",
+   "off the bench, 3 threes",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   28,
+   25,
+   19
+  ],
+  "home": [
+   22,
+   28,
+   30,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-LAC-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Rui Hachimura",
+    "LAC",
+    "8 of 15 · 7 rebounds",
+    19
+   ],
+   [
+    "Derrick Jones Jr.",
+    "LAC",
+    "7 of 11 · 3 steals",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

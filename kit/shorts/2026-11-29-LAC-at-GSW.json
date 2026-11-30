@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-11-29-LAC-GSW.html",
+ "team": "GSW",
+ "home": true,
+ "number": "15",
+ "player": "Gui Santos",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.0006
+ },
+ "build_note": "Listed 6-7, 218 lb (Basketball-Reference); no reported wingspan; No. 15",
+ "kicker": "WARRIORS 105 · CLIPPERS 103 · NOV 29",
+ "hook": [
+  "Gui Santos",
+  "wins it at the buzzer"
+ ],
+ "clock": "Q4 · 0:02",
+ "us": "GSW",
+ "them": "LAC",
+ "score_before": [
+  103,
+  103
+ ],
+ "score_make": [
+  105,
+  103
+ ],
+ "stamp": "GAME-WINNER",
+ "beat": [
+  "At the horn. Upheld on replay.",
+  "Lendeborg found him under the rim."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Warriors",
+  "them": "Clippers",
+  "us_pts": 105,
+  "them_pts": 103
+ },
+ "star": {
+  "name": "Yaxel Lendeborg",
+  "big": 26,
+  "big_label": "points, 8 rebounds",
+  "lines": [
+   "10 of 18, 6 assists, the winning pass",
+   "Podziemski: 24, five threes"
+  ]
+ },
+ "story": "Golden State trailed by 16 and led for the first time with 3:55 left. Its ninth straight home win.",
+ "aria": "Animated Short: Gui Santos' layup at the buzzer off Yaxel Lendeborg's pass that beat the Clippers 105 to 103 after the score was tied 103 to 103. An original illustration, not traced from footage, not to scale."
+}

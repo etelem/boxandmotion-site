@@ -1,0 +1,103 @@
+{
+ "headline": "Hawks never trail in New York",
+ "dek": "Jalen Johnson had 26 points and 12 rebounds, and Dyson Daniels made all four of his threes.",
+ "three": [
+  [
+   "Jalen Johnson: 26 points, 12 rebounds, 7 assists",
+   "11 of 18 from the field, and his third straight double-double."
+  ],
+  [
+   "Hawks up 19 at the half, and never trailed",
+   "Eight Hawks scored in double figures, led by Jalen Johnson’s 26."
+  ],
+  [
+   "Won it from three and on the glass",
+   "Threes made 19–11; rebounds 56–37. Atlanta made 19 of 41 threes, New York 11 of 39."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   11
+  ],
+  [
+   "Rebounds",
+   56,
+   37
+  ],
+  [
+   "Assists",
+   36,
+   23
+  ],
+  [
+   "Bench points",
+   55,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Jalen Johnson",
+   "ATL",
+   "11 of 18, 12 rebounds, 7 assists",
+   26
+  ],
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "3 of 8 from three",
+   19
+  ],
+  [
+   "Dyson Daniels",
+   "ATL",
+   "4 of 4 from three, 9 rebounds, 6 assists",
+   17
+  ],
+  [
+   "Luguentz Dort",
+   "ATL",
+   "off the bench, 3 of 4 from three",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   37,
+   34,
+   32,
+   29
+  ],
+  "home": [
+   22,
+   30,
+   23,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-ATL-at-NYK.json",
+ "loser": {
+  "top": [
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "10 of 24 · 11 rebounds",
+    27
+   ],
+   [
+    "Jalen Brunson",
+    "NYK",
+    "8 of 17",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

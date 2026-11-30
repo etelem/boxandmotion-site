@@ -1,0 +1,103 @@
+{
+ "headline": "Wembanyama’s 40 carries the Spurs",
+ "dek": "Victor Wembanyama had 40 points, 10 rebounds and 7 blocks.",
+ "three": [
+  [
+   "Victor Wembanyama: 40 points, 10 rebounds, 7 blocks",
+   "He scored 10 points in the first five minutes of the fourth quarter."
+  ],
+  [
+   "Spurs up 1 at the half, then won the second half 66–46",
+   "Victor Wembanyama and Dylan Harper combined for 61 of 126."
+  ],
+  [
+   "Nine blocks to none, and 21 free throws made to 12",
+   "Blocks 9–0; free throws made 21–12. Boston turned it over 17 times to San Antonio’s 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Blocks",
+   9,
+   0
+  ],
+  [
+   "Free throws made",
+   21,
+   12
+  ],
+  [
+   "Rebounds",
+   44,
+   37
+  ],
+  [
+   "Points in the paint",
+   46,
+   40
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "BOS"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "13 of 23, 13 of 15 at the line, 7 blocks",
+   40
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "off the bench, 9 of 15, 6 assists",
+   21
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "9 assists, 3 of 6 from three",
+   17
+  ],
+  [
+   "Julian Champagnie",
+   "SAS",
+   "10 rebounds",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   31,
+   29,
+   17
+  ],
+  "home": [
+   24,
+   36,
+   34,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-BOS-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Jayson Tatum",
+    "BOS",
+    "8 of 18 · 7 rebounds · 7 assists",
+    23
+   ],
+   [
+    "Derrick White",
+    "BOS",
+    "5 of 9",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}
