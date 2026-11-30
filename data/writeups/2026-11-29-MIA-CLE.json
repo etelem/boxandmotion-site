@@ -1,0 +1,103 @@
+{
+ "headline": "Giannis scores 36 off the bench in Cleveland",
+ "dek": "Giannis Antetokounmpo scored 36 off the bench, the most by a reserve in Heat history.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 36 points off the bench",
+   "13 of 23, 10 of 11 at the line, in his first game off the bench since 2015."
+  ],
+  [
+   "Heat down 2 at the half, then won the third quarter 32–20",
+   "Giannis Antetokounmpo, Bam Adebayo and Klay Thompson combined for 72 of 124."
+  ],
+  [
+   "Won the third quarter and at the line",
+   "Third-quarter points 32–20; free throws made 26–21. Miami made 26 free throws to Cleveland’s 21."
+  ]
+ ],
+ "battle": [
+  [
+   "Third-quarter points",
+   32,
+   20
+  ],
+  [
+   "Free throws made",
+   26,
+   21
+  ],
+  [
+   "Threes made",
+   14,
+   12
+  ],
+  [
+   "Blocks",
+   4,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "off the bench, 10 of 11 FT",
+   36
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "9 rebounds",
+   19
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "3 threes, 6 of 7 FT",
+   17
+  ],
+  [
+   "Davion Mitchell",
+   "MIA",
+   "9 assists, 6 of 8",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   20,
+   32,
+   36
+  ],
+  "home": [
+   29,
+   29,
+   20,
+   41
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-MIA-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "9 assists · 5 steals",
+    27
+   ],
+   [
+    "Jarrett Allen",
+    "CLE",
+    "8 of 10 · 11 rebounds",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

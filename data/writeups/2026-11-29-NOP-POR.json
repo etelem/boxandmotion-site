@@ -1,0 +1,103 @@
+{
+ "headline": "Morant returns, and Holiday’s floater wins it",
+ "dek": "Portland came back from 15 down, and Jrue Holiday’s floater with 22 seconds left won it.",
+ "three": [
+  [
+   "Ja Morant: 24 points and 10 assists",
+   "In his first game back, 9 of 17 from the floor in 28 minutes."
+  ],
+  [
+   "Blazers down 7 after three, then won the fourth quarter 37–27",
+   "Ja Morant, Jrue Holiday and Scoot Henderson combined for 64 of 112."
+  ],
+  [
+   "Won it in the paint and with 13 blocks",
+   "Blocks 13–4; points in the paint 46–38. Portland blocked 13 shots to New Orleans’ 4."
+  ]
+ ],
+ "battle": [
+  [
+   "Blocks",
+   13,
+   4
+  ],
+  [
+   "Points in the paint",
+   46,
+   38
+  ],
+  [
+   "Fourth-quarter points",
+   37,
+   27
+  ],
+  [
+   "Assists",
+   20,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "POR",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Ja Morant",
+   "POR",
+   "10 assists, 9 of 17",
+   24
+  ],
+  [
+   "Jrue Holiday",
+   "POR",
+   "off the bench, 4 steals",
+   20
+  ],
+  [
+   "Scoot Henderson",
+   "POR",
+   "off the bench, 4 assists",
+   20
+  ],
+  [
+   "Sidy Cissoko",
+   "POR",
+   "6 of 6 FT, 3 blocks",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   31,
+   28,
+   27
+  ],
+  "home": [
+   25,
+   25,
+   25,
+   37
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-NOP-at-POR.json",
+ "loser": {
+  "top": [
+   [
+    "Trey Murphy III",
+    "NOP",
+    "9 of 16 · 8 of 8 FT",
+    30
+   ],
+   [
+    "Jordan Poole",
+    "NOP",
+    "off the bench · 10 of 11 FT",
+    23
+   ]
+  ],
+  "source": "box score"
+ }
+}

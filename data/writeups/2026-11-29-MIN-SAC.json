@@ -1,0 +1,103 @@
+{
+ "headline": "Dosunmu’s season-high 34 sinks the Kings",
+ "dek": "Ayo Dosunmu scored a season-high 34, and Minnesota won the paint 62–38.",
+ "three": [
+  [
+   "Ayo Dosunmu: 34 points on 14 of 20",
+   "21 in the first half, and a season high by the end."
+  ],
+  [
+   "Timberwolves up 14 at the half after winning the second quarter 36–20",
+   "Ayo Dosunmu, Rudy Gobert and Bones Hyland combined for 64 of 116."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Points in the paint 62–38; fast-break points 21–8. Minnesota scored 62 points in the paint to Sacramento’s 38."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   62,
+   38
+  ],
+  [
+   "Fast-break points",
+   21,
+   8
+  ],
+  [
+   "Assists",
+   28,
+   14
+  ],
+  [
+   "Second-quarter points",
+   36,
+   20
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Ayo Dosunmu",
+   "MIN",
+   "14 of 20, 6 assists",
+   34
+  ],
+  [
+   "Rudy Gobert",
+   "MIN",
+   "11 rebounds",
+   15
+  ],
+  [
+   "Bones Hyland",
+   "MIN",
+   "off the bench, 3 threes",
+   15
+  ],
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "5 rebounds",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   36,
+   26,
+   29
+  ],
+  "home": [
+   27,
+   20,
+   23,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-MIN-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "11 of 25 · 7 of 7 FT",
+    31
+   ],
+   [
+    "Domantas Sabonis",
+    "SAC",
+    "19 rebounds, 10 on offense",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

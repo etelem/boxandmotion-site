@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-11-29-NOP-POR.html",
+ "team": "POR",
+ "home": true,
+ "number": "5",
+ "player": "Jrue Holiday",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 1.0248
+ },
+ "build_note": "Listed 6-4, 220 lb, No. 5 (Wikipedia); no reported wingspan",
+ "kicker": "BLAZERS 112 · PELICANS 109 · NOV 29",
+ "hook": [
+  "Jrue Holiday",
+  "breaks the tie"
+ ],
+ "clock": "Q4 · 0:22.0",
+ "us": "POR",
+ "them": "NOP",
+ "score_before": [
+  108,
+  108
+ ],
+ "score_make": [
+  110,
+  108
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Blazers by 2, 22 seconds left.",
+  "Holiday: 7 straight Portland points."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Blazers",
+  "them": "Pelicans",
+  "us_pts": 112,
+  "them_pts": 109
+ },
+ "star": {
+  "name": "Jrue Holiday",
+  "big": 20,
+  "big_label": "points off the bench",
+  "lines": [
+   "4 steals · 6 of 6 at the line",
+   "Ja Morant back: 24 and 10"
+  ]
+ },
+ "story": "Portland was down 15 in the fourth. Its fourth straight win.",
+ "aria": "Animated Short: Jrue Holiday's driving floater with 22 seconds left that broke a 108 to 108 tie with New Orleans. Trail Blazers win 112 to 109. An original illustration, not traced from footage, not to scale."
+}

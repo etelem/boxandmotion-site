@@ -1,0 +1,103 @@
+{
+ "headline": "George’s seven threes end Utah’s skid",
+ "dek": "Keyonte George scored 32 with 7 threes, and Jusuf Nurkic had a triple-double in his season debut.",
+ "three": [
+  [
+   "Keyonte George: 32 points and 7 threes",
+   "14 points in the fourth quarter, including the go-ahead three with 1:09 left."
+  ],
+  [
+   "Jazz tied 82–82 after three, then won the fourth quarter 30–23",
+   "Keyonte George, Darryn Peterson and Ace Bailey combined for 69 of 112."
+  ],
+  [
+   "Won it from three and with the pass",
+   "Threes made 19–13; assists 32–22. Utah made 19 threes to Phoenix’s 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   13
+  ],
+  [
+   "Assists",
+   32,
+   22
+  ],
+  [
+   "Points in the paint",
+   42,
+   34
+  ],
+  [
+   "Fourth-quarter points",
+   30,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "UTA",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Keyonte George",
+   "UTA",
+   "7 of 12 from three",
+   32
+  ],
+  [
+   "Darryn Peterson",
+   "UTA",
+   "6 of 14",
+   19
+  ],
+  [
+   "Ace Bailey",
+   "UTA",
+   "4 of 6 from three",
+   18
+  ],
+  [
+   "Brice Sensabaugh",
+   "UTA",
+   "off the bench",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   25,
+   30,
+   23
+  ],
+  "home": [
+   29,
+   24,
+   29,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-29-PHX-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Devin Booker",
+    "PHX",
+    "9 of 19 · tied it with 2:21 left",
+    23
+   ],
+   [
+    "Jalen Green",
+    "PHX",
+    "4 of 12",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
