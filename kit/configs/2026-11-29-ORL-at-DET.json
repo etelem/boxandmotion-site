@@ -1,0 +1,223 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 108, them: 101, record: '9–10', usName: 'Magic', themName: 'Pistons',\n    quarters: [[29, 18], [23, 34], [29, 23], [27, 26]],\n    leadUs: 11, leadThem: 5,\n    star: {name: 'Franz Wagner', stats: [['Points', 31, 35], ['Free throws', 12, 15], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Franz Wagner', pts: 31, note: '12 of 14 FT · 7 assists'},\n      {name: 'Desmond Bane', pts: 27, note: '4 of 9 from three'},\n      {name: 'Jalen Suggs', pts: 11, note: '8 rebounds · 4 steals'},\n      {name: 'Wendell Carter Jr.', pts: 11, note: '5 offensive rebounds'},\n      {name: 'Tristan da Silva', pts: 9, note: 'off the bench · 3 threes'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 51, them: 31},\n      {label: 'Offensive rebounds', us: 20, them: 14},\n      {label: 'Free throws made', us: 19, them: 12},\n      {label: 'Threes made', us: 13, them: 11},\n    ],\n    gaps: [\n      {label: 'Bench points', us: 24, them: 55},\n      {label: 'Fast-break points', us: 13, them: 22},\n    ],\n    next: {opp: 'at Mavericks', when: 'Wed, Dec 2', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Franz Wagner's two free throws with 16.5 seconds left that made it 105–99, after Detroit had cut a 99–95 game to 101–99. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Wagner at the line",
+  "subP": "Wagner at the line, 16.5 left",
+  "subL": "Franz Wagner at the line, up 103–99 with 16.5 seconds left",
+  "m0": "Magic +4",
+  "m1": "Magic +6",
+  "num": "22",
+  "cap1": "Wagner makes both. Magic by 6.",
+  "cap2": "105–99. He made 12 of 14 at the line.",
+  "clock": [
+   19,
+   16
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Magic at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 108, Pistons 101 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Magic at', 'Pistons'] : ['Magic at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wagner 31, Bane 27, and', '51 rebounds to 31.'] : ['Franz Wagner scored 31 and Desmond Bane 27, and Orlando outrebounded Detroit 51–31.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'20 offensive rebounds'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic tied at the half,', 'up 81–75 after three'] : ['Magic tied 52–52 at the half, up 81–75 after three, then held on']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Magic ${D.leadUs}, Pistons ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wagner: 31 points,', '12 of 14 at the line'] : ['Franz Wagner: 31 points, 12 of 14 at the line']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 assists, 2 steals,', '4 points in the last 16.5.'] : ['7 assists and 2 steals, and 4 free throws in the last 16.5 seconds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wagner and Bane:', '58 of the 108'] : ['Franz Wagner and Desmond Bane combined for 58 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and at the line'] : ['Won it on the glass and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Magic in blue, Pistons in gray.', '51 rebounds to Detroit’s 31.'] : ['Magic in blue, Pistons in gray. Orlando outrebounded Detroit 51–31.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Mavericks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of a back-to-back,', 'a day after a 116–91 win at Washington.'] : ['Second night of a back-to-back, a day after a 116–91 win at Washington.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 108 · Pistons 101 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wagner at the line'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wagner'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 190 * k, startX = shotX;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 190 * k, x2: hoopX - 190 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 190 * k, floor + 56 * k + 10, 'Free-throw line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 12 * up : 12 * (1 - down * down);"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "qClock.textContent = '16.5';"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 108 to 101 win at Detroit: Franz Wagner's two free throws with 16.5 seconds left that made it 105 to 99, quarter-by-quarter scoring, Wagner's 31 points, the top scorers, how the Magic won, and the next game.",
+ "figure": {
+  "player": "Franz Wagner",
+  "home": false,
+  "tall": 1.0513,
+  "ape": 1.0244,
+  "mass": 0.9866,
+  "label": "Franz Wagner, listed 6-10, 220 lb (RealGM), reported 7-0 wingspan (CraftedNBA)"
+ },
+ "loser_top": [
+  [
+   "Isaiah Joe",
+   23,
+   "off the bench · 4 of 7 from three"
+  ],
+  [
+   "Paul Reed",
+   16,
+   "7 of 12"
+  ],
+  [
+   "Ronald Holland II",
+   16,
+   "6 of 11"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly's game page for the Magic's 108–101 win at Detroit on Nov 29, 2026; CBS Sports' box has the same points for every player. All 108 Orlando points and all 101 Detroit points add up from the player lines, as do the shooting totals (38 of 80, 13 of 32 from three, 19 of 27 FT for Orlando; 39 of 85, 11 of 33, 12 of 17 for Detroit), which VAVEL and NerdSports also have. The quarter scores (29–23–29–27 to 18–34–23–26) are on Hoops Nightly, VAVEL and NerdSports; it was 52–52 at the half and 81–75 after three (AP). Rebounds are 51–31 in the AP, VAVEL and NerdSports (Hoops Nightly's 62–39 counts team rebounds), offensive rebounds 20–14 (NerdSports; Hoops Nightly). Bench points (24–55) are on Hoops Nightly, and the AP has Detroit's reserves outscoring its starters 55–46; fast-break points (13–22) are on Hoops Nightly and NerdSports. The biggest leads (Orlando 11, Detroit 5) are from Hoops Nightly. Wagner's rebounds (6 or 7) and field-goal attempts (20 or 21) differ between sources, so his ring shows free throws instead of rebounds; turnovers also differ (20–12 or 21–13) and aren't used. Records and ranks are from the site's standings after Sunday's games.",
+  "Franz Wagner scored 31 and Desmond Bane 27 (AP). Orlando outrebounded Detroit 51–31 with 20 offensive rebounds (AP). Detroit's bench carried it: Isaiah Joe had 23, and Paul Reed and Ronald Holland II 16 each (AP). Orlando led 29–18 after one quarter, Detroit won the second 34–23 to tie it 52–52 at the half, and Orlando led 81–75 after three (AP; VAVEL; Hoops Nightly). Ausar Thompson's free throw cut it to 101–99 with 1:46 left, Bane's two free throws made it a two-possession game, and Wagner's two with 16.5 seconds left made it a six-point lead (AP). It was the second night of a back-to-back for Orlando, a day after its 116–91 win at Washington, and five days after a 104–86 home loss to Detroit (AP; the site's results). Next: Orlando visits Dallas on Wednesday and Detroit hosts Denver on Monday (AP; Hoops Nightly).",
+  "The play of the game is an original illustration of Franz Wagner's two free throws with 16.5 seconds left: the AP has Thompson's free throw for 101–99 with 1:46 left, Bane's two free throws for a two-possession game, then Wagner's two with 16.5 seconds left for a six-point lead; CBS Sports' play-by-play has Bane's free throws at 1:25 (103–99) and Wagner's at 0:16 (105–99), and VAVEL has the Pistons' timeout right after. So the board's Magic +4 to +6 is 103–99 to 105–99. Wagner made two more with 14 seconds left (Hoops Nightly). The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Franz Wagner's listed 6-foot-10 and 220 pounds with No. 22 (RealGM), with arms scaled to a reported 7-foot wingspan (CraftedNBA), in Orlando's road blue. He has no approved look on file yet, so he is drawn in the kit with the default figure. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Magic at Pistons (Nov 29, 2026)",
+   "https://hoopsnightly.com/games/2026-11-29-orl-at-det",
+   "Player box, team stats, biggest leads, quarter scores, last plays, next games"
+  ],
+  [
+   "CBS Sports: Magic vs. Pistons box score (Nov 29, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261129_ORL@DET/",
+   "Second box, fourth-quarter play-by-play (1:25 and 0:16 free throws)"
+  ],
+  [
+   "AP via ABC News: Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
+   "https://abcnews.com/Sports/wireStory/franz-wagners-31-points-desmond-banes-27-lead-138522928",
+   "Rebounds, bench, after three, the finish (1:46 and 16.5 seconds), next games"
+  ],
+  [
+   "VAVEL: Orlando Magic 108-101 Detroit Pistons, Franz Wagner seals win at foul line",
+   "https://www.vavel.com/en-us/nba/2026/11/29/1281449-magic-vs-pistons-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+   "Quarter scores, halftime, shooting totals, late free throws"
+  ],
+  [
+   "NerdSports: Magic Beat Pistons 108-101 Behind Franz Wagner's 31 Points",
+   "https://nerdsports.com/2026/11/29/magic-pistons-recap-franz-wagner-31-points/",
+   "Quarter scores, player lines cross-check, offensive rebounds, fast-break points"
+  ],
+  [
+   "Hoops Nightly: Wagner's 31 and a 62-39 rebounding edge push Magic past Pistons",
+   "https://hoopsnightly.com/games/2026-11-29-orl-at-det/story",
+   "Biggest leads, lead changes"
+  ],
+  [
+   "RealGM: Franz Wagner",
+   "https://basketball.realgm.com/player/Franz-Wagner/NBA/108861",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}
