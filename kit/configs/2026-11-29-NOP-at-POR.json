@@ -1,0 +1,226 @@
+{
+ "team": "POR",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 112, them: 109, record: '14–6', usName: 'Blazers', themName: 'Pelicans',\n    quarters: [[25, 23], [25, 31], [25, 28], [37, 27]],\n    leadUs: 8, leadThem: 15,\n    star: {name: 'Ja Morant', stats: [['Points', 24, 25], ['Rebounds', 3, 5], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Ja Morant', pts: 24, note: '10 assists · 9 of 17'},\n      {name: 'Jrue Holiday', pts: 20, note: 'off the bench · 4 steals'},\n      {name: 'Scoot Henderson', pts: 20, note: 'off the bench · 4 assists'},\n      {name: 'Sidy Cissoko', pts: 18, note: '6 of 6 FT · 3 blocks'},\n      {name: 'Donovan Clingan', pts: 11, note: '13 rebounds · 5 blocks'},\n    ],\n    edges: [\n      {label: 'Blocks', us: 13, them: 4},\n      {label: 'Points in the paint', us: 46, them: 38},\n      {label: 'Fourth-quarter points', us: 37, them: 27},\n      {label: 'Assists', us: 20, them: 18},\n    ],\n    gaps: [\n      {label: 'Steals', us: 7, them: 17},\n      {label: 'Bench points', us: 46, them: 58},\n    ],\n    next: {opp: 'vs. Timberwolves', when: 'Tue, Dec 1', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jrue Holiday's 2-foot driving floater off Ja Morant's pass with 22 seconds left that broke a 108–108 tie, out of a Portland timeout. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Holiday’s floater",
+  "subP": "Holiday on the drive, 22 seconds left",
+  "subL": "Jrue Holiday on the drive, 22 seconds left, tied 108–108",
+  "m0": "Tied",
+  "m1": "Blazers +2",
+  "num": "5",
+  "cap1": "Holiday’s floater. Blazers by 2.",
+  "cap2": "110–108, off Ja Morant’s pass.",
+  "clock": [
+   25.0,
+   22.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pelicans at Trail Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Blazers 112, Pelicans 109 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pelicans at', 'Trail Blazers'] : ['Pelicans at Trail Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 15, then Holiday’s', 'floater won it.'] : ['Portland came back from 15 down, and Jrue Holiday’s floater with 22 seconds left won it.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Blazers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 4 straight'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Blazers down 7 after three,', 'won the fourth 37–27'] : ['Blazers down 7 after three, then won the fourth quarter 37–27']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Blazers ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Blazers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Morant: 24 points,', '10 assists'] : ['Ja Morant: 24 points and 10 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['His first game back:', '9 of 17 in 28 minutes.'] : ['In his first game back, 9 of 17 from the floor in 28 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Morant, Holiday, Henderson:', '64 of the 112'] : ['Ja Morant, Jrue Holiday and Scoot Henderson combined for 64 of 112']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and with 13 blocks'] : ['Won it in the paint and with 13 blocks']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. Portland', 'blocked 13 shots to New Orleans’ 4.'] : ['Pelicans in gray. Portland blocked 13 shots to New Orleans’ 4.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Timberwolves’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Holiday scored 7 straight Portland', 'points in the last 1:48.'] : ['Jrue Holiday scored 7 straight Portland points in the last 1:48.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Blazers 112 · Pelicans 109 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Holiday’s floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Morant'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Trail Blazers' 112 to 109 win over New Orleans: Jrue Holiday's driving floater with 22 seconds left that broke a 108 to 108 tie, quarter-by-quarter scoring, Ja Morant's 24 points and 10 assists, the top scorers, how the Blazers won, and the next game.",
+ "figure": {
+  "player": "Jrue Holiday",
+  "home": true,
+  "label": "Jrue Holiday, listed 6-4, 220 lb, No. 5 (Wikipedia); no sourced wingspan",
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 1.0248
+ },
+ "loser_top": [
+  [
+   "Trey Murphy III",
+   30,
+   "9 of 16 · 8 of 8 FT"
+  ],
+  [
+   "Jordan Poole",
+   23,
+   "off the bench · 10 of 11 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker and Covers.com for Portland's 112–109 home win over New Orleans on Nov 29, 2026; every player line matches between the two. All 112 Portland points and all 109 New Orleans points add up from the player lines, as do the shooting totals (36 of 86, 12 of 45 from three, 28 of 34 FT for Portland; 32 of 91, 10 of 32, 35 of 41 for New Orleans), assists (20–18), steals (7–17) and blocks (13–4). Points in the paint (46–38) and the biggest leads (Portland 8, New Orleans 15) are from Covers.com. Bench points (46–58) are the sums of the bench players' lines (SI's Pelicans site also gives New Orleans 58). The quarter scores (25–25–25–37 to 23–31–28–27) are on CBS Sports and Covers.com; New Orleans led 54–50 at the half and 82–75 after three. Records and ranks are from the site's standings after Sunday's games.",
+  "Ja Morant scored 24 with 10 assists in his return (AP: \"Morant returns with 24 points in Portland's 112-109 victory over New Orleans\"); Jrue Holiday and Scoot Henderson scored 20 each off the bench. New Orleans scored the first eight points of the fourth quarter to lead 90–75 (The Fan 107.5; AP). Holiday's layup cut it to 106–105 at 1:48, his three made it 108–106 with 40 seconds left, Derik Queen's free throws tied it, and Holiday's floater won it (AP; The Fan 107.5; play-by-play). Portland has won four straight (AP; The Fan 107.5). Trey Murphy III scored 30 for New Orleans (AP). Next: Portland hosts Minnesota on Tuesday; New Orleans plays at Sacramento on Monday (AP).",
+  "The play of the game is an original illustration of Jrue Holiday's floater with 22 seconds left: the play-by-play (digestsports) has \"Jrue Holiday makes 2-foot driving floating jump shot (Ja Morant assists)\" at 0:22.0, from 108–108 to 110–108, right after a Portland timeout at 0:31.8, and CBS Sports' game summary lists the same floater at 0:22. The Fan 107.5: \"Jrue Holiday drove for the go-ahead basket with 22 seconds remaining.\" The set out of the timeout is not described, so it is drawn as the template's drive and floater.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Portland Trail Blazers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Holiday's listed 6-foot-4 and 220 pounds (Wikipedia), in Portland's home kit with No. 5 (Wikipedia). No measured wingspan is reported in a source we use, so his arms are standard length. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Pelicans vs. Trail Blazers gametracker box score",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261129_NO@POR/",
+   "Final, line score, player box, team totals, late-game summary"
+  ],
+  [
+   "Covers.com: Pelicans vs Trail Blazers Game Overview, Match Player Stats (Nov 29, 2026)",
+   "https://www.covers.com/sport/basketball/nba/matchup/388795",
+   "Minutes and player box cross-check, points in the paint, biggest leads"
+  ],
+  [
+   "digestsports: Pelicans vs Trail Blazers box score and play-by-play, Nov 29, 2026",
+   "https://digestsports.com/nba/games/pelicans-vs-trail-blazers-2026-11-29/",
+   "Play-by-play (0:22, 108–108 to 110–108; 1:48; 0:40), starters"
+  ],
+  [
+   "AP via FOX Sports: Morant returns with 24 points in Portland's 112-109 victory over New Orleans",
+   "https://www.foxsports.com/articles/nba/morant-returns-with-24-points-in-portlands-112109-victory-over-new-orleans",
+   "Morant's return, 90–75 lead, late sequence, four straight wins, next games"
+  ],
+  [
+   "The Fan 107.5: Blazers rally past Pelicans in Ja Morant's return",
+   "https://www.thefan1075.com/2026/11/29/blazers-rally-past-pelicans-in-ja-morants-return/",
+   "Holiday's go-ahead drive, first 8 points of the 4th, halftime 54–50"
+  ],
+  [
+   "SI Pelicans On SI: 3 Good, 3 Bad Box Score Surprises for Pelicans in Loss to Trail Blazers",
+   "https://www.si.com/nba/pelicans/onsi/3-good-3-bad-box-score-surprises-for-pelicans-in-loss-to-trail-blazers",
+   "New Orleans bench points"
+  ],
+  [
+   "Wikipedia: Jrue Holiday",
+   "https://en.wikipedia.org/wiki/Jrue_Holiday",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

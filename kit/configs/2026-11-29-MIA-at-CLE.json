@@ -1,0 +1,246 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 124, them: 119, record: '12–7', usName: 'Heat', themName: 'Cavaliers',\n    quarters: [[36, 29], [20, 29], [32, 20], [36, 41]],\n    leadUs: 13, leadThem: 6,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 36, 40], ['Rebounds', 9, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 36, note: 'off the bench · 10 of 11 FT'},\n      {name: 'Bam Adebayo', pts: 19, note: '9 rebounds'},\n      {name: 'Klay Thompson', pts: 17, note: '3 threes · 6 of 7 FT'},\n      {name: 'Davion Mitchell', pts: 14, note: '9 assists · 6 of 8'},\n      {name: 'Pelle Larsson', pts: 12, note: '5 assists'},\n    ],\n    edges: [\n      {label: 'Third-quarter points', us: 32, them: 20},\n      {label: 'Free throws made', us: 26, them: 21},\n      {label: 'Threes made', us: 14, them: 12},\n      {label: 'Blocks', us: 4, them: 2},\n    ],\n    gaps: [\n      {label: 'Assists', us: 27, them: 30},\n      {label: 'Steals', us: 7, them: 12},\n    ],\n    next: {opp: 'vs. Hawks', when: 'Tue, Dec 1', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Davion Mitchell's corner three with 37.2 seconds left that broke a 118–118 tie, after he grabbed the offensive rebound of Klay Thompson's late-clock miss. It was first waved off for a loose-ball foul and counted after a review. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Mitchell’s corner three",
+  "subP": "Mitchell from the corner, 37 seconds left",
+  "subL": "Davion Mitchell from the corner, 37 seconds left, tied 118–118",
+  "m0": "Tied",
+  "m1": "Heat +3",
+  "num": "2",
+  "cap1": "Mitchell’s three. Heat by 3.",
+  "cap2": "121–118, and it stood after a review.",
+  "clock": [
+   40.2,
+   37.2
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Cavaliers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 124, Cavaliers 119 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Cavaliers'] : ['Heat at Cavaliers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Giannis off the bench: 36,', 'a Heat bench record.'] : ['Giannis Antetokounmpo scored 36 off the bench, the most by a reserve in Heat history.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 2 straight'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat down 2 at the half,', 'won the third 32–20'] : ['Heat down 2 at the half, then won the third quarter 32–20']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}, Cavaliers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 36 points', 'off the bench'] : ['Giannis Antetokounmpo: 36 points off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 of 23, 10 of 11 at the line,', 'his first bench game since 2015.'] : ['13 of 23, 10 of 11 at the line, in his first game off the bench since 2015.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis, Bam, Klay:', '72 of the 124'] : ['Giannis Antetokounmpo, Bam Adebayo and Klay Thompson combined for 72 of 124']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the third quarter', 'and at the line'] : ['Won the third quarter and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gray. Miami made', '26 free throws to Cleveland’s 21.'] : ['Cavaliers in gray. Miami made 26 free throws to Cleveland’s 21.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami beat Cleveland for the', 'second time this season.'] : ['Miami beat Cleveland for the second time this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 124 · Cavaliers 119 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Mitchell’s corner three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 124 to 119 win at Cleveland: Davion Mitchell's corner three with 37 seconds left that broke a 118 to 118 tie, quarter-by-quarter scoring, Giannis Antetokounmpo's 36 points off the bench, the top scorers, how the Heat won, and the next game.",
+ "figure": {
+  "player": "Davion Mitchell",
+  "home": false,
+  "label": "Davion Mitchell, listed 6-0, 202 lb (RealGM; Wikipedia), No. 2 (Basketball-Reference; Wikipedia); no sourced wingspan",
+  "tall": 0.9231,
+  "ape": 1.0,
+  "mass": 1.0089
+ },
+ "loser_top": [
+  [
+   "Donovan Mitchell",
+   27,
+   "9 assists · 5 steals"
+  ],
+  [
+   "Jarrett Allen",
+   21,
+   "8 of 10 · 11 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from SI.com's final box score for Miami's 124–119 win at Cleveland on Nov 29, 2026. All 124 Miami points and all 119 Cleveland points add up from the player lines, as do the shooting totals (42 of 81, 14 of 31 from three, 26 of 30 FT for Miami; 43 of 87, 12 of 31, 21 of 28 for Cleveland), assists (27–30), steals (7–12) and blocks (4–2). The quarter scores (36–20–32–36 to 29–29–20–41) are on SI.com; Cleveland led 58–56 at the half and Miami 88–78 after three (Sun Sentinel). The biggest leads (Miami 13, Cleveland 6) are from Roundtable Sports and the Sun Sentinel (13) and Plain Text Sports' game notes (6). Third-quarter points come from the line score. Records and ranks are from the site's standings after Sunday's games.",
+  "Giannis Antetokounmpo was taken out of the starting lineup just before tip-off with Achilles soreness and scored 36 off the bench, \"the most in Heat history, surpassing Tyler Herro and Dwyane Wade's 35 points\" (Hot Hot Hoops); \"The previous time Antetokounmpo played as a reserve was Dec. 16, 2015\" (Sun Sentinel). Cleveland opened the fourth on a run and led 111–105 with 4:02 left (Miami Herald; Plain Text Sports play-by-play); Klay Thompson's three free throws and Pelle Larsson's three tied it at 111 with 3:05 left (Roundtable Sports). James Harden's layup tied it 118–118 (Roundtable Sports; Tribune Chronicle). Miami beat Cleveland for the second time this season (Sun Sentinel) and has won two straight (the site's results: a loss at Philadelphia on Nov 25, then wins at New York on Nov 27 and here). Next: both teams are home on Tuesday, Miami against Atlanta and Cleveland against Indiana (Tribune Chronicle; Roundtable Sports).",
+  "The play of the game is an original illustration of Davion Mitchell's three with 37.2 seconds left: \"Davion Mitchell hits a big clutch 3 to put the Heat up 3, with 37.2 seconds remaining in regulation\" and \"Mitchell collected the offensive rebound for Miami\" (Cavaliers Nation); \"producing a 121-118 Heat lead with 37.2 seconds to play\" (Sun Sentinel); \"A review concluded that Davion Mitchell's shot occurred before the foul making it 121-118 for Miami\" (Field Level Media); \"The shot was initially waved off because of a loose ball foul on Antetokounmpo\" (Tribune Chronicle). The Miami Herald and Tribune Chronicle place it in the corner. A final play-by-play with the shot distance could not be read, so it is drawn as the template's catch-and-shoot three from the corner area.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Mitchell's listed 6-foot-0 and 202 pounds (RealGM; Wikipedia; Basketball-Reference lists 200), in Miami's away kit with No. 2 (Basketball-Reference's 2026-27 Heat roster; Wikipedia). No measured wingspan is reported in a source we use, so his arms are standard length. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "SI.com: Miami Heat vs Cleveland Cavaliers Final Score & Box Score, November 29, 2026",
+   "https://www.si.com/nba/scoreboard/heat-vs-cavaliers-11-29-2026-1780",
+   "Final, line score, full player box"
+  ],
+  [
+   "South Florida Sun Sentinel via Yahoo: Heat step up late behind rare Giannis reserve role to down Cavaliers",
+   "https://sports.yahoo.com/nba/articles/heat-step-behind-rare-giannis-010100609.html",
+   "Halftime and after-three scores, Mitchell's three at 37.2, Giannis off the bench since 2015, season series"
+  ],
+  [
+   "Roundtable Sports via Yahoo: Cavaliers Lose Late Lead In 124-119 Loss To Heat",
+   "https://sports.yahoo.com/nba/articles/cavaliers-lose-lead-124-119-042716253.html",
+   "Late scoring sequence, biggest lead 13, Cleveland's next game"
+  ],
+  [
+   "Miami Herald via Yahoo: Heat survives another fourth-quarter scare",
+   "https://sports.yahoo.com/nba/articles/heat-survives-another-fourth-quarter-232120086.html",
+   "How Mitchell's three happened, 111–105 at 4:02"
+  ],
+  [
+   "Field Level Media via Yardbarker: Giannis Antetokounmpo doesn't start, then leads Heat past Cavaliers",
+   "https://www.yardbarker.com/nba/articles/giannis_antetokounmpo_doesnt_start_then_leads_heat_past_cavaliers/s1_17045_44638490",
+   "Review of Mitchell's three, final 37 seconds"
+  ],
+  [
+   "Cavaliers Nation: Why Giannis' 6th foul was overturned and called on James Harden",
+   "https://cavaliersnation.com/2026/11/29/why-giannis-antetokounmpos-sixth-foul-was-overturned-and-called-on-james-harden/",
+   "Mitchell's offensive rebound and three, clock and score"
+  ],
+  [
+   "Tribune Chronicle: Heat hold off Cavaliers",
+   "https://www.tribtoday.com/sports/local-sports/2026/11/heat-hold-off-cavaliers",
+   "Waved-off shot and review, Harden's tying layup, next games"
+  ],
+  [
+   "Hot Hot Hoops: 3 key numbers from Heat's 124-119 win over Cavaliers",
+   "https://hothothoops.com/2026/11/30/miami-heat-3-key-numbers-124-119-win-cavaliers/",
+   "Heat bench-scoring record, Achilles soreness"
+  ],
+  [
+   "Plain Text Sports: Heat vs. Cavaliers, November 29, 2026 (copy through 3:04 of the 4th)",
+   "https://plaintextsports.com/nba/2026-11-29/mia-cle",
+   "Play-by-play to 3:04 of the 4th, Cleveland's biggest lead"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Miami Heat roster",
+   "https://www.basketball-reference.com/teams/MIA/2027.html",
+   "Mitchell's number, height"
+  ],
+  [
+   "Wikipedia: Davion Mitchell",
+   "https://en.wikipedia.org/wiki/Davion_Mitchell",
+   "Number, height, weight for the figure"
+  ]
+ ]
+}

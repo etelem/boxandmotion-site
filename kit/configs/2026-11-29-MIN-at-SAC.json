@@ -1,0 +1,221 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Sun, Nov 29, 2026',\n    us: 116, them: 98, record: '15–6', usName: 'Timberwolves', themName: 'Kings',\n    quarters: [[25, 27], [36, 20], [26, 23], [29, 28]],\n    leadUs: 24, leadThem: 6,\n    star: {name: 'Ayo Dosunmu', stats: [['Points', 34, 35], ['Rebounds', 6, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Ayo Dosunmu', pts: 34, note: '14 of 20 · 6 assists'},\n      {name: 'Rudy Gobert', pts: 15, note: '11 rebounds'},\n      {name: 'Bones Hyland', pts: 15, note: 'off the bench · 3 threes'},\n      {name: 'Jonathan Kuminga', pts: 14, note: '5 rebounds'},\n      {name: 'Terrence Shannon Jr.', pts: 12, note: '4 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 62, them: 38},\n      {label: 'Fast-break points', us: 21, them: 8},\n      {label: 'Assists', us: 28, them: 14},\n      {label: 'Second-quarter points', us: 36, them: 20},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 13, them: 25},\n      {label: 'Offensive rebounds', us: 9, them: 21},\n    ],\n    next: {opp: 'at Trail Blazers', when: 'Tue, Dec 1', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ayo Dosunmu's driving floater off Terrence Shannon Jr.'s pass with 10:39 left in the second quarter that tied it 29–29 and started Minnesota's 19–4 run. An original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Dosunmu’s floater",
+  "subP": "Dosunmu on the drive, 10:39 in the 2nd",
+  "subL": "Ayo Dosunmu on the drive, 10:39 in the 2nd, down 29–27",
+  "m0": "Kings +2",
+  "m1": "Tied",
+  "num": "13",
+  "cap1": "Dosunmu’s floater. Tied at 29.",
+  "cap2": "The start of a 19–4 Minnesota run.",
+  "clock": [
+   642,
+   639
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 116, Kings 98 · Nov 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Kings'] : ['Timberwolves at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Dosunmu: a season-high 34.', 'Wolves won the paint 62–38.'] : ['Ayo Dosunmu scored a season-high 34, and Minnesota won the paint 62–38.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Bounced back from Friday’s loss'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves up 14 at the half,', 'won the second 36–20'] : ['Timberwolves up 14 at the half after winning the second quarter 36–20']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Dosunmu: 34 points', 'on 14 of 20'] : ['Ayo Dosunmu: 34 points on 14 of 20']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['21 in the first half,', 'a season high by the end.'] : ['21 in the first half, and a season high by the end.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Dosunmu, Gobert, Hyland:', '64 of the 116'] : ['Ayo Dosunmu, Rudy Gobert and Bones Hyland combined for 64 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the break'] : ['Won it in the paint and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Minnesota scored', '62 in the paint to Sacramento’s 38.'] : ['Kings in gray. Minnesota scored 62 points in the paint to Sacramento’s 38.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Trail Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['A 19–4 run in the second', 'quarter broke it open.'] : ['A 19–4 run in the second quarter broke it open.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 116 · Kings 98 · Nov 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Dosunmu’s floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Dosunmu'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 116 to 98 win at Sacramento: Ayo Dosunmu's driving floater in the second quarter that tied it 29 to 29 and started a 19 to 4 run, quarter-by-quarter scoring, Dosunmu's 34 points, the top scorers, how the Timberwolves won, and the next game.",
+ "figure": {
+  "player": "Ayo Dosunmu",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0682,
+  "mass": 0.957,
+  "label": "Ayo Dosunmu, 6-5 in shoes, 194 lb, 6-10¼ wingspan (2021 draft combine, nbadraft.net)"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   31,
+   "11 of 25 · 7 of 7 FT"
+  ],
+  [
+   "Domantas Sabonis",
+   14,
+   "19 rebounds, 10 on offense"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com and boxscore.email for Minnesota's 116–98 win at Sacramento on Nov 29, 2026; every player line matches between the two. All 116 Minnesota points and all 98 Sacramento points add up from the player lines, as do the shooting totals (46 of 90, 11 of 33 from three, 13 of 21 FT for Minnesota; 32 of 94, 9 of 27, 25 of 29 for Sacramento), rebounds (49–49, offensive 9–21), assists (28–14), steals (8–9) and blocks (7–2). Points in the paint (62–38, also in AP's story) and fast-break points (21–8) are from FOX Sports' game stats. The quarter scores (25–36–26–29 to 27–20–23–28) are on FOX Sports and Covers.com; Minnesota led 61–47 at the half and 87–70 after three. Minnesota's biggest lead, 24, came at 99–75 with 7:42 left (AP; FOX play-by-play); Sacramento's, 6, is from FOX Sports' play-by-play (13–7 in the first quarter). Records and ranks are from the site's standings after Sunday's games.",
+  "Ayo Dosunmu \"scored a season-high 34 points\" (AP) with 21 in the first half (Minnesota News Network). \"The Timberwolves completed a 19-4 scoring run over 5:01\" in the second quarter (FOX Sports), from 27–29 to 46–33 (FOX play-by-play; AP calls it a 23–6 run, which the play-by-play does not show, so the site uses 19–4). Darius Acuff Jr. scored 31 for Sacramento and Domantas Sabonis had 14 points and 19 rebounds (box score). Minnesota lost at home to Memphis on Friday (the site's results). Next: Minnesota plays at Portland on Tuesday and Sacramento hosts New Orleans on Monday (AP).",
+  "The play of the game is an original illustration of Ayo Dosunmu's floater with 10:39 left in the second quarter: FOX Sports' play-by-play has \"Ayo Dosunmu makes two point driving floating jump shot (Terrence Shannon Jr assists)\" at 10:39, from 27–29 to 29–29, the first basket of the 19–4 run. In a game Minnesota led by 12 or more for the last 13 minutes, this is the play that turned it. The drive itself is not described, so it is drawn as the template's drive and floater.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Dosunmu's measurements at the 2021 draft combine (6-foot-5 in shoes, 194 pounds, 6-foot-10¼ wingspan; nbadraft.net), as in our Nov 25 recap, in Minnesota's away kit with No. 13 (Basketball-Reference's 2026-27 roster). He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "FOX Sports: Dosunmu drops 34 with 6 assists as Timberwolves beat Kings (box score, game stats, play-by-play)",
+   "https://www.foxsports.com/nba/minnesota-timberwolves-vs-sacramento-kings-nov-29-2026-game-boxscore-106827?tab=playbyplay",
+   "Line score, 19–4 run, play-by-play (10:39 of the 2nd, 27–29 to 29–29), paint and fast-break points"
+  ],
+  [
+   "Covers.com: Timberwolves vs Kings Game Overview, Match Player Stats",
+   "https://www.covers.com/sport/basketball/nba/matchup/388797",
+   "Final, player box with minutes, team totals"
+  ],
+  [
+   "boxscore.email: Minnesota Timberwolves box scores",
+   "https://boxscore.email/nba/min",
+   "Second box score, every player line cross-checked"
+  ],
+  [
+   "AP via KFGO: Dosunmu scores season-high 34 points as Timberwolves handle Kings 116-98",
+   "https://kfgo.com/2026/11/30/dosunmu-scores-season-high-34-points-as-timberwolves-handle-kings-116-98/",
+   "Season high, 24-point lead at 7:42, 62–38 paint, next games"
+  ],
+  [
+   "Minnesota News Network: Wolves down Kings behind Dosunmu's 34 points on Sunday",
+   "https://minnesotanewsnetwork.com/wolves-down-kings-behind-dosunmus-34-points-on-sunday/",
+   "21 first-half points, record"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Minnesota Timberwolves roster",
+   "https://www.basketball-reference.com/teams/MIN/2027.html",
+   "Dosunmu's number"
+  ]
+ ]
+}
