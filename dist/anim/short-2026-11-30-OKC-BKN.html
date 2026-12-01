@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SGA’s 11-footer after being down 20 · Box &amp; Motion Hoops</title>
+<title>Shai Gilgeous-Alexander after being down 20 · Box &amp; Motion Hoops</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>
 :root{
@@ -39,7 +39,7 @@ svg{display:block;width:100%;height:auto}
 <script>
 if (/[?&]short=1/.test(location.search)) document.documentElement.classList.add('short');
 (() => {
-  const C = {"out": "short-2026-11-30-OKC-BKN.html", "team": "OKC", "home": false, "number": "2", "player": "Shai Gilgeous-Alexander", "play_type": "jumper", "three": false, "build": {"skin": "#7a5038", "hair": "crop", "hairColor": "#121010", "beard": false, "tall": 1.0, "ape": 1.0641, "mass": 0.9523}, "build_note": "Listed 6-6, 195 lb, 6-11 wingspan (Wikipedia, Basketball-Reference), No. 2", "kicker": "THUNDER 109 · NETS 101 · NOV 30", "hook": ["SGA’s 11-footer", "after being down 20"], "clock": "Q4 · 5:00", "us": "OKC", "them": "BKN", "score_before": [98, 97], "score_make": [100, 97], "stamp": "11-FOOTER", "beat": ["Down 20 in the first half.", "Thunder close on a 13–4 run."], "final": {"label": "FINAL", "us": "Thunder", "them": "Nets", "us_pts": 109, "them_pts": 101}, "star": {"name": "Shai Gilgeous-Alexander", "big": 31, "big_label": "points, 23 after halftime", "lines": ["Ninth straight 30-point game", "Snapped a four-game skid"]}, "story": "Shai Gilgeous-Alexander scored 23 of his 31 after halftime as Oklahoma City came back from 20 down to win in Brooklyn.", "aria": "Animated Short: Shai Gilgeous-Alexander's 11-foot baseline jumper with 5 minutes left that made it 100–97, on the way to the Thunder's 109–101 comeback win at Brooklyn. An original illustration, not traced from footage, not to scale.", "kit": {"jersey": "#007AC1", "number": "#FFFFFF"}, "accent": "#EF3B24"};
+  const C = {"out": "short-2026-11-30-OKC-BKN.html", "team": "OKC", "home": false, "number": "2", "player": "Shai Gilgeous-Alexander", "play_type": "jumper", "three": false, "build": {"skin": "#7a5038", "hair": "crop", "hairColor": "#121010", "beard": false, "tall": 1.0, "ape": 1.0641, "mass": 0.9523}, "build_note": "Listed 6-6, 195 lb, 6-11 wingspan (Wikipedia, Basketball-Reference), No. 2", "kicker": "THUNDER 109 · NETS 101 · NOV 30", "hook": ["Shai Gilgeous-Alexander", "after being down 20"], "clock": "Q4 · 5:00", "us": "OKC", "them": "BKN", "score_before": [98, 97], "score_make": [100, 97], "stamp": "11-FOOTER", "beat": ["Down 20 in the first half.", "Thunder close on a 13–4 run."], "final": {"label": "FINAL", "us": "Thunder", "them": "Nets", "us_pts": 109, "them_pts": 101}, "star": {"name": "Shai Gilgeous-Alexander", "big": 31, "big_label": "points, 23 after halftime", "lines": ["Ninth straight 30-point game", "Snapped a four-game skid"]}, "story": "Shai Gilgeous-Alexander scored 23 of his 31 after halftime as Oklahoma City came back from 20 down to win in Brooklyn.", "aria": "Animated Short: Shai Gilgeous-Alexander's 11-foot baseline jumper with 5 minutes left that made it 100–97, on the way to the Thunder's 109–101 comeback win at Brooklyn. An original illustration, not traced from footage, not to scale.", "kit": {"jersey": "#007AC1", "number": "#FFFFFF"}, "accent": "#EF3B24"};
   const NS = 'http://www.w3.org/2000/svg';
   const clamp = (v) => Math.max(0, Math.min(1, v));
   const ease = (v) => 1 - Math.pow(1 - v, 3);
@@ -274,6 +274,8 @@ if (/[?&]short=1/.test(location.search)) document.documentElement.classList.add(
   const play = S('g', {}, svg);
   T(play, M, 92, C.kicker, 'k', 26);
   const hook1 = T(play, M, 170, C.hook[0], 'd', 74), hook2 = T(play, M, 250, C.hook[1], 'd', 74);
+  // a long name shrinks to fit the width (e.g. Shai Gilgeous-Alexander)
+  [hook1, hook2].forEach((n) => { const w = n.getComputedTextLength(); if (w > W - 2 * M) n.style.fontSize = (74 * (W - 2 * M) / w).toFixed(1) + 'px'; });
   // scoreboard + clock
   const sb = S('g', {}, play);
   S('rect', {x: M, y: 296, width: W - 2 * M, height: 88, rx: 16, fill: 'rgba(0,0,0,.28)'}, sb);
