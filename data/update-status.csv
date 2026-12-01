@@ -30,3 +30,4 @@ games_date,check,result,reason
 2026-11-29,recap-run-1,done,FOX standings current 08:00 (Pelicans + Bulls team pages); MIA-CLE SI+Sun Sentinel; LAL-MEM ATL-NYK BOS-SAS Covers+AP/SI; PHX-UTA NOP-POR CBS+Covers; MIN-SAC FOX+Covers; DEN-TOR LAC-GSW Covers team page+AP; ORL-DET CBS/AP+theScore
 2026-11-30,06:40,failed,no sports feed; WebFetch permission not answered (unattended) for PTS FOX CBS; search gives titles only; 7 scores unconfirmed, nothing saved
 2026-11-30,07:15,failed,no sports feed; WebFetch permission not answered (unattended) for PTS FOX CBS; search gives titles only; 7 scores unconfirmed, nothing saved
+2026-11-30,recap-run-1,done,FOX standings stale at 07:47 (NOP-SAC missing) so Yahoo standings (current 07:26; CBS and PTS unreadable); scores: WAS-CHA CBS+StatMuse+AP; LAL-HOU StatMuse+FOX+AP; NOP-SAC StatMuse+Covers+AP; DEN-DET OKC-BKN SAS-MIL PTS+Covers; BOS-DAL PTS+AP

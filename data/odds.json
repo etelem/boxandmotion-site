@@ -3,40 +3,40 @@
   "top6": 85,
   "top10": 100,
   "wins": 50,
-  "chg": 12,
+  "chg": 0,
   "rec_before": [
-   11,
+   13,
    6
   ]
  },
  "BKN": {
   "top6": 0,
   "top10": 1,
-  "wins": 20,
+  "wins": 19,
   "chg": 0,
   "rec_before": [
-   3,
-   12
+   5,
+   14
   ]
  },
  "BOS": {
-  "top6": 90,
+  "top6": 93,
   "top10": 100,
-  "wins": 51,
-  "chg": -3,
+  "wins": 52,
+  "chg": 3,
   "rec_before": [
-   11,
-   6
+   12,
+   8
   ]
  },
  "CHA": {
   "top6": 1,
-  "top10": 22,
-  "wins": 28,
-  "chg": -1,
+  "top10": 29,
+  "wins": 30,
+  "chg": 0,
   "rec_before": [
    4,
-   11
+   14
   ]
  },
  "CHI": {
@@ -45,78 +45,78 @@
   "wins": 28,
   "chg": 0,
   "rec_before": [
-   4,
+   7,
    12
   ]
  },
  "CLE": {
-  "top6": 36,
+  "top6": 34,
   "top10": 95,
   "wins": 42,
-  "chg": -23,
+  "chg": -2,
   "rec_before": [
    9,
-   8
+   11
   ]
  },
  "DET": {
-  "top6": 93,
+  "top6": 95,
   "top10": 100,
-  "wins": 53,
+  "wins": 54,
   "chg": 2,
   "rec_before": [
-   10,
-   6
+   12,
+   7
   ]
  },
  "IND": {
   "top6": 1,
-  "top10": 38,
+  "top10": 39,
   "wins": 31,
-  "chg": -1,
+  "chg": 0,
   "rec_before": [
-   5,
-   12
+   6,
+   14
   ]
  },
  "MIA": {
-  "top6": 69,
+  "top6": 68,
   "top10": 99,
   "wins": 47,
-  "chg": 9,
+  "chg": -1,
   "rec_before": [
-   10,
-   6
+   12,
+   7
   ]
  },
  "MIL": {
   "top6": 0,
-  "top10": 0,
-  "wins": 17,
+  "top10": 1,
+  "wins": 19,
   "chg": 0,
   "rec_before": [
-   1,
-   16
+   3,
+   18
   ]
  },
  "NYK": {
-  "top6": 72,
+  "top6": 71,
   "top10": 99,
   "wins": 47,
-  "chg": -6,
+  "chg": -1,
   "rec_before": [
-   11,
-   6
+   12,
+   8
   ]
  },
  "ORL": {
   "top6": 25,
   "top10": 91,
   "wins": 40,
-  "chg": 6,
+  "chg": 0,
   "rec_before": [
-   7,
-   9
+   9,
+   10
   ]
  },
  "PHI": {
@@ -125,67 +125,67 @@
   "wins": 59,
   "chg": 0,
   "rec_before": [
-   14,
-   3
+   16,
+   5
   ]
  },
  "TOR": {
-  "top6": 26,
+  "top6": 25,
   "top10": 91,
   "wins": 40,
-  "chg": 6,
+  "chg": -1,
   "rec_before": [
-   6,
-   10
-  ]
- },
- "WAS": {
-  "top6": 2,
-  "top10": 45,
-  "wins": 32,
-  "chg": -2,
-  "rec_before": [
-   7,
+   8,
    11
   ]
  },
- "DAL": {
-  "top6": 21,
-  "top10": 90,
-  "wins": 46,
-  "chg": 6,
+ "WAS": {
+  "top6": 1,
+  "top10": 38,
+  "wins": 31,
+  "chg": -1,
   "rec_before": [
-   10,
+   7,
+   13
+  ]
+ },
+ "DAL": {
+  "top6": 16,
+  "top10": 87,
+  "wins": 45,
+  "chg": -5,
+  "rec_before": [
+   12,
    7
   ]
  },
  "DEN": {
-  "top6": 45,
-  "top10": 97,
-  "wins": 50,
-  "chg": -16,
+  "top6": 37,
+  "top10": 96,
+  "wins": 48,
+  "chg": -8,
   "rec_before": [
-   10,
-   5
+   11,
+   7
   ]
  },
  "GSW": {
-  "top6": 9,
-  "top10": 79,
+  "top6": 10,
+  "top10": 80,
   "wins": 43,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
-   9,
-   8
+   11,
+   9
   ]
  },
  "HOU": {
-  "top6": 88,
+  "top6": 92,
   "top10": 100,
-  "wins": 57,
-  "chg": 8,
+  "wins": 58,
+  "chg": 4,
   "rec_before": [
-   12,
+   15,
    5
   ]
  },
@@ -196,97 +196,97 @@
   "chg": 0,
   "rec_before": [
    4,
-   11
+   15
   ]
  },
  "LAL": {
-  "top6": 90,
+  "top6": 86,
   "top10": 100,
-  "wins": 58,
-  "chg": 0,
+  "wins": 56,
+  "chg": -4,
   "rec_before": [
-   14,
-   3
+   16,
+   4
   ]
  },
  "MEM": {
-  "top6": 54,
+  "top6": 56,
   "top10": 98,
   "wins": 51,
-  "chg": 8,
+  "chg": 2,
   "rec_before": [
-   12,
-   5
+   15,
+   6
   ]
  },
  "MIN": {
-  "top6": 79,
+  "top6": 80,
   "top10": 100,
   "wins": 55,
-  "chg": 4,
+  "chg": 1,
   "rec_before": [
-   12,
-   5
+   15,
+   6
   ]
  },
  "NOP": {
   "top6": 0,
   "top10": 1,
-  "wins": 24,
+  "wins": 26,
   "chg": 0,
   "rec_before": [
-   5,
-   13
+   6,
+   15
   ]
  },
  "OKC": {
-  "top6": 54,
-  "top10": 98,
-  "wins": 51,
-  "chg": -30,
+  "top6": 62,
+  "top10": 99,
+  "wins": 52,
+  "chg": 8,
   "rec_before": [
    10,
-   7
+   10
   ]
  },
  "PHX": {
   "top6": 2,
-  "top10": 38,
+  "top10": 40,
   "wins": 38,
-  "chg": -3,
+  "chg": 0,
   "rec_before": [
-   8,
-   7
+   9,
+   10
   ]
  },
  "POR": {
-  "top6": 60,
+  "top6": 62,
   "top10": 99,
   "wins": 52,
-  "chg": 23,
+  "chg": 2,
   "rec_before": [
-   10,
+   14,
    6
   ]
  },
  "SAC": {
   "top6": 0,
   "top10": 0,
-  "wins": 13,
+  "wins": 12,
   "chg": 0,
   "rec_before": [
    2,
-   14
+   17
   ]
  },
  "SAS": {
-  "top6": 98,
+  "top6": 97,
   "top10": 100,
-  "wins": 62,
-  "chg": 0,
+  "wins": 61,
+  "chg": -1,
   "rec_before": [
-   14,
-   3
+   17,
+   4
   ]
  },
  "UTA": {
@@ -295,8 +295,8 @@
   "wins": 23,
   "chg": 0,
   "rec_before": [
-   3,
-   15
+   4,
+   17
   ]
  }
 }
