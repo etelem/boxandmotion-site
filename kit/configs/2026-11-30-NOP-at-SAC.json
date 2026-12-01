@@ -1,0 +1,222 @@
+{
+ "team": "NOP",
+ "D": "  const D = {\n    date: 'Mon, Nov 30, 2026',\n    us: 113, them: 105, record: '7–15', usName: 'Pelicans', themName: 'Kings',\n    quarters: [[30, 22], [22, 21], [27, 28], [34, 34]],\n    leadUs: 18, leadThem: 2,\n    star: {name: 'Zion Williamson', stats: [['Points', 34, 35], ['Rebounds', 12, 15], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Zion Williamson', pts: 34, note: '14 of 19 · 12 rebounds'},\n      {name: 'Jeremiah Fears', pts: 21, note: '9 of 12 FT · 6 assists'},\n      {name: 'Bryce McGowens', pts: 18, note: '4 of 7 from three'},\n      {name: 'Saddiq Bey', pts: 12, note: 'off the bench · 2 of 7 from three'},\n      {name: 'Jordan Poole', pts: 10, note: 'off the bench · 3 of 8'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 27, them: 17},\n      {label: 'Rebounds', us: 46, them: 39},\n      {label: 'Threes made', us: 12, them: 8},\n      {label: 'Assists', us: 22, them: 19},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 48, them: 58},\n    ],\n    next: {opp: 'vs Lakers', when: 'Wed, Dec 2, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Saddiq Bey's 26-foot 3-pointer off Jeremiah Fears' pass with 1:00 left that made it 109–102, right after Sacramento had cut an 18-point lead to three. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Bey’s big three",
+  "subP": "Bey from deep, 1:00 left",
+  "subL": "Saddiq Bey from 26 feet, 1:00 left, up 106–102",
+  "m0": "Pelicans +4",
+  "m1": "Pelicans +7",
+  "num": "41",
+  "cap1": "Bey’s three. Pelicans by 7.",
+  "cap2": "109–102, after Sacramento got within 3.",
+  "clock": [
+   63,
+   60
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pelicans at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pelicans 113, Kings 105 · Nov 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pelicans at', 'Kings'] : ['Pelicans at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Zion scored 34,', 'his season high.'] : ['Zion Williamson scored a season-high 34 with 12 rebounds.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pelicans improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Went 2–1 on the road trip'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pelicans up 9 at the half,', 'then held off a late Kings push'] : ['Pelicans up 9 at the half, led by 18, then held on when Sacramento got within 3']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pelicans ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pelicans’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Zion: 34 points', 'on 14 of 19'] : ['Zion Williamson: 34 points on 14 of 19']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 rebounds, and 11', 'points in the fourth.'] : ['12 rebounds, and 11 of his points in the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Zion and Fears:', '55 of the 113'] : ['Zion Williamson and Jeremiah Fears combined for 55 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the glass'] : ['Won it at the line and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in navy, Kings in gray.', '27 free throws made to 17.'] : ['Pelicans in navy, Kings in gray. New Orleans made 27 free throws to Sacramento’s 17.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'12th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Lakers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–5';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of a back-to-back,', 'without Trey Murphy III.'] : ['Second night of a back-to-back, without Trey Murphy III.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pelicans 113 · Kings 105 · Nov 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bey’s big three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Zion'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 372 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pelicans' 113 to 105 win at Sacramento: Saddiq Bey's 3-pointer with 1 minute left that made it 109 to 102, quarter-by-quarter scoring, Zion Williamson's 34 points and 12 rebounds, the top scorers, how the Pelicans won, and the next game.",
+ "figure": {
+  "player": "Saddiq Bey",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 0.9874,
+  "label": "Saddiq Bey, listed 6-8, 215 lb (Wikipedia), No. 41; reported 6-11 wingspan (pre-draft, Def Pen; Fanspo)"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   32,
+   "14 of 25 · 7 assists"
+  ],
+  [
+   "Keegan Murray",
+   14,
+   "7 rebounds · 5 of 12"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's game page and the Covers matchup page for New Orleans' 113–105 win at Sacramento on Nov 30, 2026; the two agree on every number except one Kings assist (Leaky Black). All 113 New Orleans points and all 105 Sacramento points add up from the player lines, as do the shooting totals (37 of 80, 12 of 32 from three, 27 of 37 FT for New Orleans; 40 of 87, 8 of 30, 17 of 24 for Sacramento) and rebounds (46–39). Points in the paint (48–58) and fast-break points (11–19) are on both; assists (22–19) from StatMuse. The quarter scores (30–22–27–34 to 22–21–28–34) and biggest leads (New Orleans 18, Sacramento 2) are on both; New Orleans led 52–43 at the half (AP). Records and ranks are from the site's standings after Monday's games.",
+  "Zion Williamson scored a season-high 34 with 12 rebounds in his first 30-point game of the season (AP; 95.3 The Score), 11 of them in the fourth quarter (SI). Jeremiah Fears had 21 and went 9 of 12 at the line (box score). New Orleans played the second night of a back-to-back without Trey Murphy III, Herb Jones and Yves Missi (SI; Yahoo/Roundtable) and finished its three-game West Coast trip 2–1 (AP). Sacramento got within three late, at 105–102 with 1:53 left, but never closer (95.3 The Score; StatMuse). Rookie Darius Acuff Jr. had 32 for the Kings, who are 2–18 and have lost four straight (AP; box score). Next: New Orleans hosts the Lakers on Wednesday and Sacramento visits Phoenix on Wednesday (AP).",
+  "The play of the game is an original illustration of Saddiq Bey's 26-foot 3-pointer with 1:00 left: StatMuse's scoring plays have \"S. Bey makes 26' three Assisted by J. Fears\" at 1:00 of the fourth for 109–102, after Jeremiah Fears' free throw at 1:37 made it 106–102 and Darius Acuff Jr.'s floater at 1:53 had cut it to 105–102. So the board's Pelicans +4 to Pelicans +7 is 106–102 to 109–102. Vavel's live account also has Bey's three off Fears' pass. The defender isn't described, so the shot is drawn with the template's plain jumper from about 26 feet. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New Orleans Pelicans or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Bey's listed 6-foot-8 and 215 pounds (Wikipedia) with No. 41, arms scaled to a reported 6-foot-11 pre-draft wingspan (Def Pen; Fanspo), in the Pelicans' road kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Pelicans 113-105 Kings (Nov 30, 2026)",
+   "https://www.statmuse.com/nba/game/11-30-2026-nop-at-sac-78879",
+   "Player box, team stats, biggest leads, scoring plays (1:00, 106–102 to 109–102)"
+  ],
+  [
+   "Covers: Pelicans vs. Kings matchup (Nov 30, 2026)",
+   "https://www.covers.com/sport/basketball/nba/matchup/388804",
+   "Final, quarter scores, box score cross-check"
+  ],
+  [
+   "AP via CBS Sacramento: Pelicans down Kings 113-105",
+   "https://www.cbsnews.com/sacramento/news/pelicans-down-kings-113-105/",
+   "Halftime 52–43, first 30-point game, 2–1 trip, Kings' four straight losses, next games"
+  ],
+  [
+   "95.3 The Score: Zion Williamson, Pelicans finish strong to fend off Kings",
+   "https://www.953thescore.com/2026/11/30/zion-williamson-pelicans-finish-strong-to-fend-off-kings/",
+   "Season-best 34, within three late"
+  ],
+  [
+   "SI Pelicans Scoop: 3 good, 3 bad box score surprises for Pelicans vs. Kings",
+   "https://www.si.com/nba/pelicans/onsi/3-good-3-bad-box-score-surprises-for-pelicans-vs-kings",
+   "11 in the fourth, absences, Bey's late three"
+  ],
+  [
+   "Vavel: Pelicans vs Kings live score and play-by-play",
+   "https://www.vavel.com/en-us/nba/2026/11/30/1281571-pelicans-vs-kings-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html",
+   "Bey's three off Fears' pass"
+  ],
+  [
+   "Wikipedia: Saddiq Bey",
+   "https://en.wikipedia.org/wiki/Saddiq_Bey",
+   "Listed height, weight and number"
+  ]
+ ]
+}

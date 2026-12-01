@@ -1,0 +1,221 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Mon, Nov 30, 2026',\n    us: 110, them: 105, record: '16–5', usName: 'Rockets', themName: 'Lakers',\n    quarters: [[26, 26], [25, 28], [27, 23], [32, 28]],\n    leadUs: 13, leadThem: 8,\n    star: {name: 'Alperen Şengün', stats: [['Points', 27, 30], ['Assists', 8, 10], ['Rebounds', 3, 5]]},\n    scorers: [\n      {name: 'Alperen Şengün', pts: 27, note: '10 of 14 · 8 assists'},\n      {name: 'Amen Thompson', pts: 22, note: '9 of 13 · 6 rebounds'},\n      {name: 'Jabari Smith Jr.', pts: 18, note: '11 rebounds · 6 of 10'},\n      {name: 'Kevin Durant', pts: 15, note: '5 of 6 from the field'},\n      {name: 'Reed Sheppard', pts: 13, note: 'off the bench · 3 of 6 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 52, them: 40},\n      {label: 'Fast-break points', us: 14, them: 2},\n      {label: 'Assists', us: 30, them: 22},\n      {label: 'Free throws made', us: 18, them: 14},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 35, them: 41},\n    ],\n    next: {opp: 'vs Raptors', when: 'Tue, Dec 1, 8:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Alperen Şengün's driving layup off Fred VanVleet's pass with 54 seconds left that made it 106–99, after the Lakers had cut a 13-point lead to five. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Şengün’s layup",
+  "subP": "Şengün drives, 54 seconds left",
+  "subL": "Alperen Şengün on the drive, 54 seconds left, up 104–99",
+  "m0": "Rockets +5",
+  "m1": "Rockets +7",
+  "num": "28",
+  "cap1": "Şengün’s layup. Rockets by 7.",
+  "cap2": "106–99, after L.A. had cut it to 5.",
+  "clock": [
+   57.0,
+   54.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 110, Lakers 105 · Nov 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Rockets'] : ['Lakers at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Şengün scored 27 as Houston', 'won its fourth straight.'] : ['Alperen Şengün scored 27 as Houston won its fourth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets down 3 at the half,', 'opened the 4th on an 18–6 run'] : ['Rockets down 3 at the half, then opened the fourth on an 18–6 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}, Lakers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Şengün: 27 points', 'on 10 of 14'] : ['Alperen Şengün: 27 points on 10 of 14']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 assists, and the layup', 'that made it 106–99.'] : ['8 assists, and the driving layup that made it 106–99 with 54 seconds left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Şengün and Thompson:', '49 of the 110'] : ['Alperen Şengün and Amen Thompson combined for 49 of 110']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the paint', 'and the fast break'] : ['Won the paint and the fast break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in red, Lakers in gray.', '14 fast-break points to 2.'] : ['Rockets in red, Lakers in gray. Houston scored 14 fast-break points to L.A.’s 2.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Raptors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston is 11–1 at home', 'this season.'] : ['Houston is 11–1 at home this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 110 · Lakers 105 · Nov 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Şengün’s layup'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Şengün'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 110 to 105 home win over the Lakers: Alperen Şengün's driving layup with 54 seconds left that made it 106 to 99, quarter-by-quarter scoring, Şengün's 27 points, the top scorers, how the Rockets won, and the next game.",
+ "figure": {
+  "player": "Alperen Şengün",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0306,
+  "label": "Alperen Şengün, listed 6-11, 243 lb (Basketball-Reference; RealGM), No. 28; no verified wingspan"
+ },
+ "loser_top": [
+  [
+   "Luka Dončić",
+   26,
+   "9 assists · 9 of 26"
+  ],
+  [
+   "Austin Reaves",
+   18,
+   "3 of 10 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's game page for Houston's 110–105 home win over the Lakers on Nov 30, 2026. All 110 Houston points and all 105 Los Angeles points add up from the player lines, as do the shooting totals (40 of 75, 12 of 30 from three, 18 of 23 FT for Houston; 38 of 89, 15 of 41, 14 of 15 for L.A.). FOX Sports has the same shooting totals, rebounds (35–41), offensive rebounds (7–13), turnovers (14 each), points off turnovers (16–21), fast-break points (14–2) and points in the paint (52–40); assists (30–22) and second-chance points (6–14) are from StatMuse. The quarter scores (26–25–27–32 to 26–28–23–28) and biggest leads (Houston 13, L.A. 8) are from StatMuse; the Lakers led 54–51 at the half and Houston 78–77 after three (Lakers Daily; SI). Records and ranks are from the site's standings after Monday's games.",
+  "Alperen Şengün scored 27 on 10 of 14 with 8 assists, and Houston won its fourth straight and improved to 11–1 at home (AP). Houston opened the fourth quarter on an 18–6 run, from 78–77 to 96–83 (Yahoo Sports; StatMuse scoring plays). A 10–4 Lakers spurt, with threes from Austin Reaves and Quentin Grimes, cut it to five (AP); Grimes' three at 1:13 made it 104–99 (StatMuse). Amen Thompson had 22, Jabari Smith Jr. 18 and 11 rebounds, and Kevin Durant 15 on 5 of 6 (box score; Yahoo Sports). Luka Dončić had 26 and 9 assists on 9 of 26 for L.A., the second night of its back-to-back (box score; Yahoo Sports). Next: Houston hosts Toronto on Tuesday and the Lakers visit New Orleans on Wednesday (AP).",
+  "The play of the game is an original illustration of Alperen Şengün's driving layup with 54 seconds left: StatMuse's scoring plays have \"A. Şengün makes driving layup Assisted by F. VanVleet\" at 0:54 of the fourth for 106–99, after Quentin Grimes' three at 1:13 made it 104–99. So the board's Rockets +5 to Rockets +7 is 104–99 to 106–99. The AP has Şengün's basket and then two Jabari Smith Jr. free throws pushing it to 108–99 with 35 seconds left. The defender isn't described, so the drive is drawn with the template's plain drive to the rim. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Şengün's listed 6-foot-11 and 243 pounds (Basketball-Reference; RealGM) with No. 28, in the Rockets' home kit with his look. No wingspan from a reliable source was found, so his arms are drawn at the default length. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Rockets 110-105 Lakers (Nov 30, 2026)",
+   "https://www.statmuse.com/nba/game/11-30-2026-lal-at-hou-78875",
+   "Player box, team stats, quarter scores, biggest leads, scoring plays (0:54, 104–99 to 106–99; 18–6 run)"
+  ],
+  [
+   "FOX Sports: Lakers vs. Rockets box score (Nov 30, 2026)",
+   "https://www.foxsports.com/nba/los-angeles-lakers-vs-houston-rockets-nov-30-2026-game-boxscore-106830?tab=boxscore",
+   "Team stats cross-check"
+  ],
+  [
+   "AP via CBS Los Angeles: Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
+   "https://www.cbsnews.com/losangeles/news/sengun-powers-the-rockets-past-the-lakers-110-105-for-their-4th-straight-win-2/",
+   "Fourth straight win, 11–1 at home, 10–4 Lakers spurt, 108–99 at 0:35, next games"
+  ],
+  [
+   "Yahoo Sports: Rockets pull away from Lakers after shutting Luka Doncic down early",
+   "https://sports.yahoo.com/nba/breaking-news/article/rockets-pull-away-from-lakers-after-shutting-luka-doncic-down-early-to-claim-4th-straight-win-030800237.html",
+   "18–6 run, back-to-back, player lines cross-check"
+  ],
+  [
+   "Lakers Daily: JJ Redick pinpoints where Lakers offense went wrong in Rockets loss",
+   "https://lakersdaily.com/jj-redick-pinpoints-where-lakers-offense-went-wrong-in-rockets-loss/",
+   "Halftime 54–51, 78–77 after three"
+  ],
+  [
+   "Basketball-Reference: Alperen Şengün",
+   "https://www.basketball-reference.com/players/s/sengual01.html",
+   "Listed height, weight and number"
+  ]
+ ]
+}
