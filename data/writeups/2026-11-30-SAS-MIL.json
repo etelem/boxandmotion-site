@@ -1,0 +1,103 @@
+{
+ "headline": "Rollins and Ware lead the Bucks past the Spurs",
+ "dek": "Milwaukee led by 26, then held off San Antonio’s 43-point fourth quarter.",
+ "three": [
+  [
+   "Ryan Rollins: 21 points, 8 assists, 7 rebounds",
+   "5 of 8 from three in 34 minutes."
+  ],
+  [
+   "Bucks up 13 at the half, and up 102–82 after three quarters",
+   "Six Bucks scored 17 or more."
+  ],
+  [
+   "Won the paint 52–34 and the glass 54–42",
+   "Points in the paint 52–34; rebounds 54–42. Milwaukee made a season-high 20 threes."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   52,
+   34
+  ],
+  [
+   "Rebounds",
+   54,
+   42
+  ],
+  [
+   "Assists",
+   38,
+   32
+  ],
+  [
+   "First-quarter points",
+   43,
+   29
+  ]
+ ],
+ "battle_labels": [
+  "MIL",
+  "SAS"
+ ],
+ "top": [
+  [
+   "Ryan Rollins",
+   "MIL",
+   "5 of 8 from three, 8 assists",
+   21
+  ],
+  [
+   "Kel’el Ware",
+   "MIL",
+   "11 rebounds, 7 of 13",
+   20
+  ],
+  [
+   "Tyler Herro",
+   "MIL",
+   "7 of 13, 6 assists",
+   19
+  ],
+  [
+   "Kyle Kuzma",
+   "MIL",
+   "9 rebounds",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   30,
+   23,
+   43
+  ],
+  "home": [
+   43,
+   29,
+   30,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-SAS-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Stephon Castle",
+    "SAS",
+    "11 rebounds · 8 assists · 5 of 13 from three",
+    27
+   ],
+   [
+    "Julian Champagnie",
+    "SAS",
+    "7 of 12 from three",
+    27
+   ]
+  ],
+  "source": "box score"
+ }
+}

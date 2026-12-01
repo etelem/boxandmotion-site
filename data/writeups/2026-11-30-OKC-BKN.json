@@ -1,0 +1,103 @@
+{
+ "headline": "Gilgeous-Alexander brings the Thunder back from 20 down",
+ "dek": "Down 20 in the first half, Oklahoma City won the second half 60–38.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander scored 31, 23 of them after halftime",
+   "His ninth straight game with 30 or more, tying his career best."
+  ],
+  [
+   "Thunder down 14 at the half, then won the third quarter 37–18",
+   "Shai Gilgeous-Alexander and Jared McCain combined for 51 of 109."
+  ],
+  [
+   "Won the third quarter, the paint and the glass",
+   "Third-quarter points 37–18; points in the paint 56–32. Brooklyn turned it over 18 times to 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Third-quarter points",
+   37,
+   18
+  ],
+  [
+   "Points in the paint",
+   56,
+   32
+  ],
+  [
+   "Rebounds",
+   48,
+   37
+  ],
+  [
+   "Steals",
+   11,
+   7
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "13 of 27, 23 in the second half",
+   31
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "off the bench, 9 of 15",
+   20
+  ],
+  [
+   "Alex Caruso",
+   "OKC",
+   "off the bench, 3 of 4 from three, 3 steals",
+   16
+  ],
+  [
+   "Ajay Mitchell",
+   "OKC",
+   "7 assists, 6 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   23,
+   37,
+   23
+  ],
+  "home": [
+   38,
+   25,
+   18,
+   20
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-OKC-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Michael Porter Jr.",
+    "BKN",
+    "6 of 14 from three · 8 rebounds",
+    24
+   ],
+   [
+    "Julius Randle",
+    "BKN",
+    "4 of 9 from three · 6 rebounds",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}
