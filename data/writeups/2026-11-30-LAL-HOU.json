@@ -1,0 +1,103 @@
+{
+ "headline": "Şengün and Houston pull away from the Lakers",
+ "dek": "Alperen Şengün scored 27 as Houston won its fourth straight.",
+ "three": [
+  [
+   "Alperen Şengün: 27 points on 10 of 14",
+   "8 assists, and the driving layup that made it 106–99 with 54 seconds left."
+  ],
+  [
+   "Rockets down 3 at the half, then opened the fourth on an 18–6 run",
+   "Alperen Şengün and Amen Thompson combined for 49 of 110."
+  ],
+  [
+   "Won the paint and the fast break",
+   "Points in the paint 52–40; fast-break points 14–2. Houston scored 14 fast-break points to L.A.’s 2."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   52,
+   40
+  ],
+  [
+   "Fast-break points",
+   14,
+   2
+  ],
+  [
+   "Assists",
+   30,
+   22
+  ],
+  [
+   "Free throws made",
+   18,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "LAL"
+ ],
+ "top": [
+  [
+   "Alperen Şengün",
+   "HOU",
+   "10 of 14, 8 assists",
+   27
+  ],
+  [
+   "Amen Thompson",
+   "HOU",
+   "9 of 13, 6 rebounds",
+   22
+  ],
+  [
+   "Jabari Smith Jr.",
+   "HOU",
+   "11 rebounds, 6 of 10",
+   18
+  ],
+  [
+   "Kevin Durant",
+   "HOU",
+   "5 of 6 from the field",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   28,
+   23,
+   28
+  ],
+  "home": [
+   26,
+   25,
+   27,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-LAL-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Luka Dončić",
+    "LAL",
+    "9 assists · 9 of 26",
+    26
+   ],
+   [
+    "Austin Reaves",
+    "LAL",
+    "3 of 10 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

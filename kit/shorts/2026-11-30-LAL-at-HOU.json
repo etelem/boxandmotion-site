@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-11-30-LAL-HOU.html",
+ "team": "HOU",
+ "home": true,
+ "number": "28",
+ "player": "Alperen Şengün",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0306
+ },
+ "build_note": "Listed 6-11, 243 lb (Basketball-Reference; RealGM); no verified wingspan; No. 28",
+ "kicker": "ROCKETS 110 · LAKERS 105 · NOV 30",
+ "hook": [
+  "Alperen Şengün",
+  "drives on the Lakers"
+ ],
+ "clock": "Q4 · 0:54",
+ "us": "HOU",
+ "them": "LAL",
+ "score_before": [
+  104,
+  99
+ ],
+ "score_make": [
+  106,
+  99
+ ],
+ "stamp": "LAYUP",
+ "beat": [
+  "Rockets by 7, 54 seconds left.",
+  "L.A. had cut a 13-point lead to 5."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Rockets",
+  "them": "Lakers",
+  "us_pts": 110,
+  "them_pts": 105
+ },
+ "star": {
+  "name": "Alperen Şengün",
+  "big": 27,
+  "big_label": "points, 8 assists",
+  "lines": [
+   "10 of 14 from the field",
+   "Amen Thompson: 22"
+  ]
+ },
+ "story": "Houston opened the fourth on an 18–6 run. Its fourth straight win, 11–1 at home.",
+ "aria": "Animated Short: Alperen Şengün's driving layup with 54 seconds left that made it 106 to 99 over the Lakers. Rockets win 110 to 105. An original illustration, not traced from footage, not to scale."
+}

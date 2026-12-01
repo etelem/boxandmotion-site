@@ -1,0 +1,103 @@
+{
+ "headline": "Coby White's seven threes end Charlotte's skid",
+ "dek": "Coby White scored 32 with a season-high seven 3-pointers.",
+ "three": [
+  [
+   "Coby White: 32 points on 11 of 20",
+   "7 of 12 from three, his most threes in a game this season."
+  ],
+  [
+   "Hornets up 16 at the half, then held off a 12–1 Wizards run in the fourth",
+   "Coby White and Brandon Miller combined for 56 of 115."
+  ],
+  [
+   "Won the offensive glass and the three-point line",
+   "Second-chance points 17–7; offensive rebounds 13–6. Charlotte scored 17 second-chance points to Washington’s 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Second-chance points",
+   17,
+   7
+  ],
+  [
+   "Offensive rebounds",
+   13,
+   6
+  ],
+  [
+   "Threes made",
+   16,
+   12
+  ],
+  [
+   "Assists",
+   30,
+   24
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Coby White",
+   "CHA",
+   "11 of 20, 7 threes",
+   32
+  ],
+  [
+   "Brandon Miller",
+   "CHA",
+   "6 assists, 8 of 20",
+   24
+  ],
+  [
+   "Naz Reid",
+   "CHA",
+   "10 rebounds, 6 of 7 FT",
+   16
+  ],
+  [
+   "Grayson Allen",
+   "CHA",
+   "3 of 6 from three",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   22,
+   23,
+   32
+  ],
+  "home": [
+   35,
+   29,
+   27,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-WAS-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Trae Young",
+    "WAS",
+    "5 of 9 from three · 7 assists",
+    26
+   ],
+   [
+    "Anthony Davis",
+    "WAS",
+    "10 rebounds · 7 assists",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

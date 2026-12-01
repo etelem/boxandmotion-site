@@ -1,0 +1,103 @@
+{
+ "headline": "Zion's 34 carries New Orleans past Sacramento",
+ "dek": "Zion Williamson scored a season-high 34 with 12 rebounds.",
+ "three": [
+  [
+   "Zion Williamson: 34 points on 14 of 19",
+   "12 rebounds, and 11 of his points in the fourth quarter."
+  ],
+  [
+   "Pelicans up 9 at the half, led by 18, then held on when Sacramento got within 3",
+   "Zion Williamson and Jeremiah Fears combined for 55 of 113."
+  ],
+  [
+   "Won it at the line and on the glass",
+   "Free throws made 27–17; rebounds 46–39. New Orleans made 27 free throws to Sacramento’s 17."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   27,
+   17
+  ],
+  [
+   "Rebounds",
+   46,
+   39
+  ],
+  [
+   "Threes made",
+   12,
+   8
+  ],
+  [
+   "Assists",
+   22,
+   19
+  ]
+ ],
+ "battle_labels": [
+  "NOP",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Zion Williamson",
+   "NOP",
+   "14 of 19, 12 rebounds",
+   34
+  ],
+  [
+   "Jeremiah Fears",
+   "NOP",
+   "9 of 12 FT, 6 assists",
+   21
+  ],
+  [
+   "Bryce McGowens",
+   "NOP",
+   "4 of 7 from three",
+   18
+  ],
+  [
+   "Saddiq Bey",
+   "NOP",
+   "off the bench, 2 of 7 from three",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   22,
+   27,
+   34
+  ],
+  "home": [
+   22,
+   21,
+   28,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-NOP-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "14 of 25 · 7 assists",
+    32
+   ],
+   [
+    "Keegan Murray",
+    "SAC",
+    "7 rebounds · 5 of 12",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}
