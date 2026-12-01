@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum and a balanced Celtics end Dallas' win streak",
+ "dek": "Jayson Tatum had 22 points and 10 assists, and all five Boston starters scored in double figures.",
+ "three": [
+  [
+   "Jayson Tatum: 22 points and 10 assists",
+   "7 rebounds, and plus-27 in 33 minutes."
+  ],
+  [
+   "Celtics up 10 at the half, then won the third 36–22",
+   "Jayson Tatum and Baylor Scheierman combined for 41 of 125."
+  ],
+  [
+   "Won it with the pass and off turnovers",
+   "Assists 36–21; points off turnovers 38–28. Boston scored 38 points off Dallas’ 24 turnovers."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   36,
+   21
+  ],
+  [
+   "Points off turnovers",
+   38,
+   28
+  ],
+  [
+   "Points in the paint",
+   50,
+   40
+  ],
+  [
+   "Threes made",
+   17,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "DAL"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "10 assists, 7 rebounds",
+   22
+  ],
+  [
+   "Baylor Scheierman",
+   "BOS",
+   "season high, 3 threes",
+   19
+  ],
+  [
+   "Jordan Walsh",
+   "BOS",
+   "7 of 7 from the field",
+   17
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 12 in the fourth",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   33,
+   36,
+   30
+  ],
+  "home": [
+   23,
+   26,
+   22,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-BOS-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Cooper Flagg",
+    "DAL",
+    "7 rebounds · 4 steals",
+    17
+   ],
+   [
+    "Max Christie",
+    "DAL",
+    "5 of 7 from three",
+    17
+   ],
+   [
+    "Santi Aldama",
+    "DAL",
+    "off the bench · 6 of 6 FT",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

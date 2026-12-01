@@ -294,5 +294,13 @@
   "hair": "crop",
   "hairColor": "#4a3322",
   "beard": false
+ },
+ "Baylor Scheierman": {
+  "status": "proposed",
+  "skin": "#f0d2b6",
+  "hair": "swept",
+  "hairColor": "#6b4a2e",
+  "beard": true,
+  "stubble": 0.3
  }
 }

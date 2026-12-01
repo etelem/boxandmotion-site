@@ -1,0 +1,222 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Mon, Nov 30, 2026',\n    us: 112, them: 99, record: '13–7', usName: 'Pistons', themName: 'Nuggets',\n    quarters: [[29, 27], [28, 20], [26, 26], [29, 26]],\n    leadUs: 16, leadThem: 0,\n    star: {name: 'John Collins', stats: [['Points', 33, 35], ['Rebounds', 4, 5], ['Threes', 6, 10]]},\n    scorers: [\n      {name: 'John Collins', pts: 33, note: '12 of 17 · 6 of 9 from three'},\n      {name: 'Isaiah Joe', pts: 18, note: '10 assists · 8 rebounds'},\n      {name: 'Javonte Green', pts: 14, note: 'off the bench · 6 of 13'},\n      {name: 'Chaz Lanier', pts: 11, note: 'off the bench · 3 threes'},\n      {name: 'Ausar Thompson', pts: 10, note: '6 assists · 4 of 4 FT'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 18, them: 9},\n      {label: 'Assists', us: 36, them: 22},\n      {label: 'Steals', us: 14, them: 11},\n      {label: 'Blocks', us: 6, them: 2},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 37, them: 48},\n      {label: 'Free throws made', us: 12, them: 18},\n    ],\n    next: {opp: 'vs Grizzlies', when: 'Wed, Dec 2, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "John Collins' 25-foot 3-pointer from Ausar Thompson with 3:04 left that made it 107–94, his sixth three, right after Denver got within 104–94. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Collins from deep",
+  "subP": "Collins from deep, 3:04 left",
+  "subL": "John Collins from deep, 3:04 left, up 104–94",
+  "m0": "Pistons +10",
+  "m1": "Pistons +13",
+  "num": "20",
+  "cap1": "Collins' sixth three. Pistons by 13.",
+  "cap2": "107–94, after Denver got within 10.",
+  "clock": [
+   184,
+   181
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nuggets at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 112, Nuggets 99 · Nov 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nuggets at', 'Pistons'] : ['Nuggets at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Collins scored a season-high', '33 with six threes.'] : ['John Collins scored a season-high 33 with six 3-pointers, and Isaiah Joe had 18 points and 10 assists.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 3 of their last 4'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 10 at the half,', 'led by 16 in the fourth'] : ['Pistons up 10 at the half, then led by as many as 16 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Collins: 33 points', 'on 12 of 17'] : ['John Collins: 33 points on 12 of 17']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['A season high, with', '6 of 9 from three.'] : ['A season high, with 6 of 9 from three and 17 in the first half.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Collins and Joe:', '51 of the 112'] : ['John Collins and Isaiah Joe combined for 51 of 112']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the pass'] : ['Won it from three and with the pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pistons in blue, Nuggets in gray.', '18 threes to Denver’s 9.'] : ['Pistons in blue, Nuggets in gray. Detroit made 18 threes to Denver’s 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Grizzlies’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Won without Cade Cunningham,', 'out a fourth straight game.'] : ['They won without Cade Cunningham, out a fourth straight game.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 112 · Nuggets 99 · Nov 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Collins from deep'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Collins'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 112 to 99 win over Denver: John Collins' 3-pointer with 3 minutes 4 seconds left that made it 107 to 94, quarter-by-quarter scoring, Collins' season-high 33 points, the top scorers, how the Pistons won, and the next game.",
+ "figure": {
+  "player": "John Collins",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0,
+  "label": "John Collins, No. 20 (Detroit Free Press photo caption); his listed size could not be read this run, so he is drawn at the default build"
+ },
+ "loser_top": [
+  [
+   "Nikola Jokić",
+   28,
+   "18 rebounds · 5 assists"
+  ],
+  [
+   "Cameron Johnson",
+   18,
+   "4 steals · 1 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports' game page for the Pistons' 112–99 win over Denver on Nov 30, 2026. All 112 Detroit points and all 99 Denver points add up from the player lines, as do the team shooting totals (41 of 87, 18 of 45 from three, 12 of 17 FT for Detroit; 36 of 83, 9 of 32, 18 of 24 for Denver), rebounds (37–48), assists (36–22), steals (14–11) and blocks (6–2). NerdSports' recap has the same lines for every player it names (Collins, Joe, Thompson, Holland, Harkless, Lanier, Jokić, Cameron Johnson, Strawther), the same threes (18–9), rebounds and assists; the AP matches Whitmore (10), Green (14) and Smith (10). Digest has Denver with 18 turnovers and NerdSports 19, so turnovers aren't used. The quarter scores (29–28–26–29 to 27–20–26–26) are on Digest; Detroit led 57–47 at the half (Digest, AP, MLive) and 83–73 after three. The biggest lead, 16 at 99–83 with 8:52 left, is from the Detroit Free Press and Digest's play-by-play; Denver's biggest lead isn't stated in any source read, so only Detroit's is shown. Records and ranks are from the site's standings after Monday's games.",
+  "John Collins scored a season-high 33, 17 of them in the first half, and tied his career high with six 3-pointers (AP; KMJ). Isaiah Joe had 18 points, 10 assists and 8 rebounds (NerdSports). Detroit was without Cade Cunningham (knee, a fourth straight game), Jalen Duren, Paul Reed and Kevin Huerter; Denver was without Jamal Murray, Aaron Gordon, Christian Braun, DeMar DeRozan and Spencer Jones (AP). Nikola Jokić had 28 points, 18 rebounds and 5 assists (NerdSports; Digest). Detroit has won three of its last four (KMJ). Next: Detroit hosts Memphis and Denver visits Philadelphia, both on Wednesday (AP; NerdSports).",
+  "The play of the game is an original illustration of John Collins' 3-pointer with 3:04 left: Digest Sports' play-by-play has his 25-foot three, assisted by Ausar Thompson, at 3:04 for 107–94; KMJ and MLive both say Denver pushed to within 104–94, then Collins hit his sixth 3-pointer before Ausar Thompson's running layup made it 109–94. So the board's Pistons +10 to +13 is 104–94 to 107–94. The pass and the defender aren't described, so the shot is drawn with the template's plain pull-up from about 25 feet. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is John Collins, No. 20 (Detroit Free Press photo caption), in Detroit's home white. His listed height, weight and wingspan could not be read from a source this run, so he is drawn at the template's default build rather than a guessed one. He has no approved look yet, so he is drawn in the kit with the default figure. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Nuggets vs Pistons NBA Box Score, Nov 30, 2026",
+   "https://digestsports.com/nba/games/nuggets-vs-pistons-2026-11-30/",
+   "Player box, team totals, quarter scores, play-by-play (Collins three at 3:04, 107–94)"
+  ],
+  [
+   "NerdSports: Pistons Beat Nuggets 112-99 Behind John Collins’ 33 Points",
+   "https://nerdsports.com/2026/11/30/pistons-nuggets-john-collins-game-recap/",
+   "Second check of player lines, records"
+  ],
+  [
+   "AP via ABC News: John Collins scores season-high 33 points and banged-up Pistons beat short-handed Nuggets 112-99",
+   "https://abcnews.com/Sports/wireStory/john-collins-scores-season-high-33-points-banged-138552544",
+   "Collins' first half, injuries, next games"
+  ],
+  [
+   "Detroit Free Press via Yahoo: John Collins erupts, leads Detroit Pistons to romp over Denver Nuggets",
+   "https://sports.yahoo.com/nba/articles/john-collins-erupts-leads-detroit-024340165.html",
+   "99–83 with 8:52 left (biggest lead), No. 20"
+  ],
+  [
+   "MLive via Yahoo: John Collins erupts for season-high as Pistons outlast Nuggets",
+   "https://sports.yahoo.com/nba/articles/john-collins-erupts-season-high-033024432.html",
+   "Halftime 57–47, Collins' sixth three in the closing minutes, 9 in the fourth"
+  ],
+  [
+   "KMJ: John Collins scores 33 as Pistons take down Nuggets",
+   "https://www.kmjnow.com/2026/11/30/john-collins-scores-33-as-pistons-take-down-nuggets/",
+   "Denver's push to 104–94, the sixth three, 109–94, three of four"
+  ],
+  [
+   "Ball Exclusives via Yardbarker: Pistons Beat Nuggets 112-99 as Collins Scores 33",
+   "https://www.yardbarker.com/nba/articles/pistons_beat_nuggets_112_99_as_collins_scores_33/s1_17668_44644453",
+   "Records, next games"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "John Collins' season-high 33 sinks Denver",
+ "dek": "John Collins scored a season-high 33 with six 3-pointers, and Isaiah Joe had 18 points and 10 assists.",
+ "three": [
+  [
+   "John Collins: 33 points on 12 of 17",
+   "A season high, with 6 of 9 from three and 17 in the first half."
+  ],
+  [
+   "Pistons up 10 at the half, then led by as many as 16 in the fourth",
+   "John Collins and Isaiah Joe combined for 51 of 112."
+  ],
+  [
+   "Won it from three and with the pass",
+   "Threes made 18–9; assists 36–22. Detroit made 18 threes to Denver’s 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   9
+  ],
+  [
+   "Assists",
+   36,
+   22
+  ],
+  [
+   "Steals",
+   14,
+   11
+  ],
+  [
+   "Blocks",
+   6,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "DEN"
+ ],
+ "top": [
+  [
+   "John Collins",
+   "DET",
+   "12 of 17, 6 of 9 from three",
+   33
+  ],
+  [
+   "Isaiah Joe",
+   "DET",
+   "10 assists, 8 rebounds",
+   18
+  ],
+  [
+   "Javonte Green",
+   "DET",
+   "off the bench, 6 of 13",
+   14
+  ],
+  [
+   "Chaz Lanier",
+   "DET",
+   "off the bench, 3 threes",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   20,
+   26,
+   26
+  ],
+  "home": [
+   29,
+   28,
+   26,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-11-30-DEN-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Nikola Jokić",
+    "DEN",
+    "18 rebounds · 5 assists",
+    28
+   ],
+   [
+    "Cameron Johnson",
+    "DEN",
+    "4 steals · 1 of 7 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
