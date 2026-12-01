@@ -105,6 +105,8 @@ __FIGURE_REAL__
   const play = S('g', {}, svg);
   T(play, M, 92, C.kicker, 'k', 26);
   const hook1 = T(play, M, 170, C.hook[0], 'd', 74), hook2 = T(play, M, 250, C.hook[1], 'd', 74);
+  // a long name shrinks to fit the width (e.g. Shai Gilgeous-Alexander)
+  [hook1, hook2].forEach((n) => { const w = n.getComputedTextLength(); if (w > W - 2 * M) n.style.fontSize = (74 * (W - 2 * M) / w).toFixed(1) + 'px'; });
   // scoreboard + clock
   const sb = S('g', {}, play);
   S('rect', {x: M, y: 296, width: W - 2 * M, height: 88, rx: 16, fill: 'rgba(0,0,0,.28)'}, sb);
