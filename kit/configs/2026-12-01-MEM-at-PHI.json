@@ -1,0 +1,231 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Tue, Dec 1, 2026',\n    us: 103, them: 97, record: '17–5', usName: '76ers', themName: 'Grizzlies',\n    quarters: [[30, 25], [22, 33], [28, 27], [23, 12]],\n    leadUs: 9, leadThem: 10,\n    star: {name: 'Tyrese Maxey', stats: [['Points', 29, 30], ['Assists', 4, 5], ['Rebounds', 2, 5]]},\n    scorers: [\n      {name: 'Tyrese Maxey', pts: 29, note: '10 of 22 · 7 of 7 FT'},\n      {name: 'LeBron James', pts: 20, note: '9 of 12 · 7 assists'},\n      {name: 'Dominick Barlow', pts: 16, note: '8 of 12 · 8 rebounds'},\n      {name: 'Joel Embiid', pts: 14, note: '11 rebounds · 9 assists'},\n      {name: 'VJ Edgecombe', pts: 11, note: '6 rebounds · 6 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 60, them: 40},\n      {label: 'Free throws made', us: 17, them: 10},\n      {label: 'Blocks', us: 8, them: 5},\n      {label: 'Fourth-quarter points', us: 23, them: 12},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 6, them: 11},\n    ],\n    next: {opp: 'vs Nuggets', when: 'Wed, Dec 2, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tyrese Maxey's running finger-roll layup with 2:16 left, four seconds after he stole the ball from Ty Jerome, that broke a 97–97 tie and put Philadelphia ahead for good. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Maxey’s steal and layup",
+  "subP": "Maxey drives, 2:16 left",
+  "subL": "Tyrese Maxey on the drive, 2:16 left, tied 97–97",
+  "m0": "Tied",
+  "m1": "76ers +2",
+  "num": "0",
+  "cap1": "Maxey’s layup. 76ers by 2.",
+  "cap2": "99–97, after his steal from Ty Jerome.",
+  "clock": [
+   139.0,
+   136.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Grizzlies at 76ers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 103, Grizzlies 97 · Dec 1, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Grizzlies at', '76ers'] : ['Grizzlies at 76ers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Maxey had 29 and the', 'go-ahead steal and layup.'] : ['Tyrese Maxey had 29 points and the go-ahead steal and layup with 2:16 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'8 wins in their last 10'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers down 6 at the half,', 'won the fourth 23–12'] : ['76ers down 6 at the half and 5 after three, then won the fourth quarter 23–12']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "76ers ${D.leadUs}, Grizzlies ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Maxey: 29 points,', '7 of 7 at the line'] : ['Tyrese Maxey: 29 points, 7 of 7 at the line']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Two steals, and the', 'go-ahead layup at 2:16.'] : ['Two steals, and the go-ahead layup with 2:16 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Maxey, LeBron, Barlow:', '65 of the 103'] : ['Tyrese Maxey, LeBron James and Dominick Barlow scored 65 of the 103']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and in the fourth'] : ['Won it in the paint and in the fourth quarter']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in blue, Grizzlies in gray.', '60 in the paint to 40.'] : ['76ers in blue, Grizzlies in gray. Philadelphia scored 60 points in the paint to Memphis’ 40.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Memphis didn’t score', 'in the last 4:06.'] : ['Memphis didn’t score in the last 4:06 and missed its last nine shots.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 103 · Grizzlies 97 · Dec 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Maxey’s steal and layup'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Maxey'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 103 to 97 home win over the Grizzlies: Tyrese Maxey's steal and go-ahead layup with 2 minutes 16 seconds left that made it 99 to 97, quarter-by-quarter scoring, Maxey's 29 points, the top scorers, how the 76ers won, and the next game.",
+ "figure": {
+  "player": "Tyrese Maxey",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.0541,
+  "mass": 0.9902,
+  "label": "Tyrese Maxey, listed 6-2, 200 lb (Wikipedia); 6-6 wingspan at the 2020 draft combine (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Cedric Coward",
+   24,
+   "4 of 7 from three"
+  ],
+  [
+   "Cam Spencer",
+   21,
+   "off the bench · 7 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker for Philadelphia's 103–97 home win over Memphis on Dec 1, 2026, checked against Covers.com and Digest Sports: every player's points match in all three. All 103 Philadelphia points and all 97 Memphis points add up from the player lines, as do the shooting totals on CBS Sports (40 of 86, 6 of 26 from three, 17 of 22 FT for Philadelphia; 38 of 87, 11 of 35, 10 of 12 for Memphis), steals (8–7) and blocks (8–5). Joel Embiid's 9 assists are on CBS Sports and Covers.com (Roundtable: one assist short of a triple-double); Dominick Barlow's 8 rebounds are on CBS Sports, Digest Sports and Ball Exclusives. Points in the paint (60–40) and the biggest leads (Philadelphia 9, Memphis 10) are from Covers.com; Ball Exclusives also has the 76ers down as many as 10. The quarter scores (30–22–28–23 to 25–33–27–12) match on CBS Sports, Covers.com and Digest Sports; Memphis led 58–52 at the half and 85–80 after three. Records and ranks are from the site's standings after Tuesday's games.",
+  "Tyrese Maxey scored 29 with 7 of 7 free throws, LeBron James had 20 on 9 of 12 with 7 assists, Dominick Barlow 16 and Joel Embiid 14 points and 11 rebounds (box score; AP). Cedric Coward's pull-up three made it 95–88 Memphis with 6:33 left (Roundtable; CBS Sports play-by-play); Philadelphia closed on a 15–2 run (AP; Roundtable). Memphis' last basket was Isaiah Stewart's layup at 4:06 for 97–97, and it missed its final nine shots (Roundtable; play-by-play). The 76ers have won eight of their last 10 (AP). Coward scored 24 and Cam Spencer 21 off the bench for Memphis (box score). Next: Philadelphia hosts Denver on Wednesday (site schedule); Memphis plays at Detroit on Wednesday and hosts Portland in the NBA Cup West quarterfinal on Saturday (Roundtable).",
+  "The play of the game is an original illustration of Tyrese Maxey's go-ahead layup with 2:16 left: CBS Sports' play-by-play has \"Ty Jerome turnover (lost ball) (Tyrese Maxey steals)\" at 2:20 and \"Tyrese Maxey makes two point running finger roll layup\" at 2:16, from 97–97 to 99–97; the AP has the same sequence (\"Maxey stole the ball from Ty Jerome and scored a layup for a 99-97 lead\"). Philadelphia never trailed again; LeBron James' turnaround jumper at 0:58 made it 101–97 and Maxey's two free throws at 0:22 made it 103–97. The steal itself and the defender on the drive aren't described, so the scene draws the template's plain drive to the rim.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Maxey's listed 6-foot-2 and 200 pounds (Wikipedia), with arms scaled to the 6-foot-6 wingspan measured at the 2020 draft combine (Sportskeeda), in the 76ers' home white with No. 0 (Wikipedia) and his proposed look from kit/looks.json. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Grizzlies vs. 76ers gametracker (Dec 1, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_MEM@PHI/",
+   "Player box, team stats, quarter scores, records, play-by-play (Maxey's steal at 2:20 and layup at 2:16, 97–97 to 99–97)"
+  ],
+  [
+   "Covers: Grizzlies vs 76ers game overview (Dec 1, 2026)",
+   "https://www.covers.com/sport/basketball/nba/matchup/388806",
+   "Box score cross-check, points in the paint, biggest leads, quarter scores"
+  ],
+  [
+   "Digest Sports: Grizzlies vs 76ers NBA box score, Dec 1, 2026",
+   "https://digestsports.com/nba/games/grizzlies-vs-76ers-2026-12-01/",
+   "Box score and quarter scores cross-check"
+  ],
+  [
+   "AP via Yahoo Sports: Maxey scores 29 as the 76ers rally past the Grizzlies 103-97",
+   "https://sports.yahoo.com/nba/articles/maxey-scores-29-76ers-rally-051016148.html",
+   "Maxey's steal and go-ahead layup, 15–2 finish, eight of the last 10"
+  ],
+  [
+   "Roundtable via Yahoo Sports: Grizzlies Go Scoreless Over Final 4:06 in 103-97 Loss to 76ers",
+   "https://sports.yahoo.com/nba/articles/grizzlies-scoreless-over-final-4-045625600.html",
+   "Late sequence, 95–88 at 6:33, last nine misses, Embiid's assists, Memphis' next games"
+  ],
+  [
+   "Ball Exclusives: 76ers win 103-97 as Maxey scores 29",
+   "https://ballexclusives.com/76ers-beat-grizzlies-103-97-as-maxey-scores-29/",
+   "Down as many as 10, 85–80 after three, Barlow's rebounds"
+  ],
+  [
+   "Wikipedia: Tyrese Maxey",
+   "https://en.wikipedia.org/wiki/Tyrese_Maxey",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Sportskeeda: What are Tyrese Maxey's Combine Measurements?",
+   "https://www.sportskeeda.com/basketball/tyrese-maxey-combine-measurements",
+   "Wingspan for the figure"
+  ]
+ ]
+}

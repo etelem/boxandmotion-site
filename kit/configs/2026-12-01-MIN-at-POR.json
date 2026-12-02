@@ -1,0 +1,216 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Tue, Dec 1, 2026',\n    us: 113, them: 104, record: '16–6', usName: 'Timberwolves', themName: 'Trail Blazers',\n    quarters: [[21, 29], [38, 30], [28, 27], [26, 18]],\n    leadUs: 13, leadThem: 10,\n    star: {name: 'Jonathan Kuminga', stats: [['Points', 20, 25], ['Rebounds', 7, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Jonathan Kuminga', pts: 20, note: '7 rebounds · 3 steals'},\n      {name: 'Jaden McDaniels', pts: 17, note: '7 of 15 · 3 of 5 from three'},\n      {name: 'Terrence Shannon Jr.', pts: 17, note: '3 of 5 from three'},\n      {name: 'Bones Hyland', pts: 16, note: 'off the bench · 8 assists'},\n      {name: 'Rudy Gobert', pts: 13, note: '12 rebounds'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 15, them: 8},\n      {label: 'Offensive rebounds', us: 21, them: 13},\n      {label: 'Bench points', us: 40, them: 25},\n      {label: 'Fourth-quarter points', us: 26, them: 18},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 12, them: 18},\n      {label: 'Blocks', us: 4, them: 8},\n    ],\n    next: {opp: 'at Clippers', when: 'Wed, Dec 2, 10:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Terrence Shannon Jr.'s driving floater with 49 seconds left in the third quarter that broke an 82–82 tie and put Minnesota ahead for good. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Shannon ahead for good",
+  "subP": "Shannon on the drive, 49 seconds left in the 3rd",
+  "subL": "Terrence Shannon Jr. on the drive, 49 seconds left in the 3rd, tied 82–82",
+  "m0": "Tied",
+  "m1": "Wolves +2",
+  "num": "",
+  "cap1": "Shannon’s floater. Wolves by 2.",
+  "cap2": "84–82, and they never trailed again.",
+  "clock": [
+   52.0,
+   49.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Trail Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 113, Trail Blazers 104 · Dec 1, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Trail Blazers'] : ['Timberwolves at Trail Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Kuminga 20, and Minnesota', 'made 15 threes to Portland’s 8.'] : ['Jonathan Kuminga scored 20, and Minnesota made 15 threes to Portland’s 8.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five wins in their last six'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves tied at the half,', 'opened the 4th on a 9–0 run'] : ['Timberwolves tied at the half, then opened the fourth quarter on a 9–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs}, Trail Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Kuminga: 20 points,', '7 rebounds, 3 steals'] : ['Jonathan Kuminga: 20 points, 7 rebounds, 3 steals']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['15 in the first half,', '7 of 15 from the field.'] : ['15 in the first half, 7 of 15 from the field.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Kuminga, McDaniels, Shannon:', '54 of the 113'] : ['Jonathan Kuminga, Jaden McDaniels and Terrence Shannon Jr. scored 54 of the 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the glass'] : ['Won it from three and on the offensive glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Minnesota made', '15 of 33 threes, Portland 8 of 38.'] : ['Blazers in gray. Minnesota made 15 of 33 threes, Portland 8 of 38.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['3–0 against Portland', 'this season.'] : ['Minnesota is 3–0 against Portland this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 113 · Trail Blazers 104 · Dec 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Shannon ahead for good'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Kuminga'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 113 to 104 win at Portland: Terrence Shannon Jr.'s driving floater with 49 seconds left in the third quarter that broke an 82 to 82 tie for good, quarter-by-quarter scoring, Jonathan Kuminga's 20 points, the top scorers, how the Timberwolves won, and the next game.",
+ "figure": {
+  "player": "Terrence Shannon Jr.",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0256,
+  "mass": 1.0,
+  "label": "Terrence Shannon Jr., listed 6-6, 215 lb (RealGM); 6-8 wingspan at the draft combine (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Toumani Camara",
+   26,
+   "6 of 10 from three"
+  ],
+  [
+   "Deni Avdija",
+   20,
+   "15 rebounds · 7 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker for Minnesota's 113–104 win at Portland on Dec 1, 2026. All 113 Minnesota points and all 104 Portland points add up from the player lines, as do the shooting totals (43 of 100, 15 of 33 from three, 12 of 23 FT for Minnesota; 39 of 92, 8 of 38, 18 of 24 for Portland), offensive rebounds (21–13), blocks (4–8) and bench points (40–25). The player points, threes (15 of 33 to 8 of 38) and halftime lines also match the AP and Field Level Media stories and NerdSports. The quarter scores (21–38–28–26 to 29–30–27–18) are on CBS Sports and NerdSports; it was 59–59 at the half and 87–86 Minnesota after three. Biggest leads from CBS Sports' play-by-play: Minnesota 13 at 105–92 with 5:07 left, Portland 10 at 33–23 with 10:01 left in the second. Records and ranks are from the site's standings after Tuesday's games.",
+  "Jonathan Kuminga scored 20 with 7 rebounds and 3 steals, 15 of them in the first half; Jaden McDaniels and Terrence Shannon Jr. had 17 each, Bones Hyland 16 and 8 assists off the bench, and Rudy Gobert 13 points and 12 rebounds (box score; AP; Field Level Media). Minnesota opened the fourth with nine straight points, five from Trey Lyles, to lead 96–86 (Field Level Media; CBS Sports play-by-play). Minnesota has won five of its last six (AP) and is 3–0 against Portland this season, and Portland's four-game winning streak ended (Field Level Media). Toumani Camara scored 26 with six threes and Deni Avdija had 20 points, 15 rebounds and 7 assists for Portland (box score). LaMelo Ball missed his third straight game for Minnesota and Damian Lillard his third straight for Portland (Field Level Media). Next: Minnesota plays at the Clippers on Wednesday and Portland hosts Utah on Thursday (AP).",
+  "The play of the game is an original illustration of Terrence Shannon Jr.'s floater with 49 seconds left in the third quarter: CBS Sports' play-by-play has \"Terrence Shannon Jr makes two point driving floating jump shot\" at 0:49, from 82–82 to 84–82, right after Scoot Henderson's dunk tied it at 1:09. The AP has \"Terrence Shannon Jr.'s jumper with 49 seconds left in the third quarter put the Timberwolves ahead for good at 84-82.\" The drive itself is not described, so it is drawn as the template's drive and floater.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Shannon's listed 6-foot-6 and 215 pounds (RealGM), with arms scaled to the 6-foot-8 wingspan reported from the draft combine (Sportskeeda), in Minnesota's away kit. Sources have disagreed on his number (No. 1 or No. 00), so no number is drawn. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Timberwolves vs. Trail Blazers gametracker (Dec 1, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_MIN@POR/",
+   "Player box, team stats, quarter scores, records, play-by-play (Shannon at 0:49 of the third, 82–82 to 84–82; 9–0 start of the fourth; biggest leads), AP story (ahead for good, five of six, next games)"
+  ],
+  [
+   "Field Level Media/Reuters via GMA News: Timberwolves stay hot with resilient win over Trail Blazers",
+   "https://www.gmanetwork.com/news/sports/basketball/1011433/nba-timberwolves-stay-hot-with-resilient-win-over-trail-blazers/story/",
+   "Third- and fourth-quarter runs, 3–0 season series, Portland's streak, injuries"
+  ],
+  [
+   "NerdSports: Kuminga Leads Timberwolves Past Trail Blazers 113-104",
+   "https://nerdsports.com/2026/12/01/kuminga-timberwolves-trail-blazers-game-recap/",
+   "Quarter scores and player lines cross-check, next games"
+  ],
+  [
+   "RealGM: Terrence Shannon Jr.",
+   "https://basketball.realgm.com/player/Terrence-Shannon-Jr/Summary/134233",
+   "Height and weight for the figure"
+  ],
+  [
+   "Sportskeeda: What is Terrence Shannon Jr.'s wingspan?",
+   "https://www.sportskeeda.com/basketball/what-is-terrence-shannon-jr-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}

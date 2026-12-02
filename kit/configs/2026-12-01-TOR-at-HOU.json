@@ -1,0 +1,221 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Tue, Dec 1, 2026',\n    us: 119, them: 114, record: '17–5', usName: 'Rockets', themName: 'Raptors',\n    quarters: [[32, 33], [26, 27], [32, 23], [29, 31]],\n    leadUs: 11, leadThem: 10,\n    star: {name: 'Kevin Durant', stats: [['Points', 23, 25], ['Assists', 9, 10], ['Rebounds', 6, 10]]},\n    scorers: [\n      {name: 'Kevin Durant', pts: 23, note: '9 assists · 7 of 10'},\n      {name: 'Alperen Şengün', pts: 19, note: '10 rebounds · 7 assists'},\n      {name: 'Amen Thompson', pts: 18, note: '7 of 11'},\n      {name: 'Jabari Smith Jr.', pts: 14, note: '4 of 7 · 4 of 4 FT'},\n      {name: 'Tari Eason', pts: 13, note: 'off the bench · 11 rebounds'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 29, them: 9},\n      {label: 'Bench points', us: 34, them: 25},\n      {label: 'Third-quarter points', us: 32, them: 23},\n    ],\n    gaps: [\n      {label: 'Steals', us: 8, them: 13},\n      {label: 'Offensive rebounds', us: 9, them: 16},\n    ],\n    next: {opp: 'vs Suns', when: 'Sun, Dec 6, 3:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tari Eason's cutting layup off Alperen Şengün's pass with 36.7 seconds left, and the free throw after it, that made it 118–112 after Scottie Barnes had cut Houston's lead to three. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Eason’s and-one",
+  "subP": "Eason cuts for the layup, 36.7 left",
+  "subL": "Tari Eason on the cut, 36.7 seconds left, up 115–112",
+  "m0": "Rockets +3",
+  "m1": "Rockets +5",
+  "num": "17",
+  "cap1": "Eason’s and-one. Rockets by 6.",
+  "cap2": "118–112 with the free throw, after Barnes cut it to 3.",
+  "clock": [
+   39.7,
+   36.7
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 119, Raptors 114 · Dec 1, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Rockets'] : ['Raptors at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Durant had 23 and 9 assists.', 'Barnes scored 39 for Toronto.'] : ['Kevin Durant had 23 points and 9 assists, and Houston held off Scottie Barnes’ 39.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets down 2 at the half,', 'won the third 32–23'] : ['Rockets down 2 at the half, then won the third quarter 32–23 with a 12–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}, Raptors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Durant: 23 points,', '9 assists'] : ['Kevin Durant: 23 points, 9 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 of 10 from the field,', '6 of 8 at the line.'] : ['7 of 10 from the field and 6 of 8 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Durant, Şengün, Thompson:', '60 of the 119'] : ['Kevin Durant, Alperen Şengün and Amen Thompson scored 60 of the 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and off the bench'] : ['Won it at the line and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in red, Raptors in gray.', '29 free throws made to 9.'] : ['Rockets in red, Raptors in gray. Houston made 29 free throws to Toronto’s 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Suns’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston is 12–1 at home', 'this season.'] : ['Houston is 12–1 at home this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 119 · Raptors 114 · Dec 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Eason’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Durant'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 119 to 114 home win over the Raptors: Tari Eason's three-point play with 36.7 seconds left that made it 118 to 112, quarter-by-quarter scoring, Kevin Durant's 23 points and 9 assists, the top scorers, how the Rockets won, and the next game.",
+ "figure": {
+  "player": "Tari Eason",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.075,
+  "mass": 0.9874,
+  "label": "Tari Eason, listed 6-8, 215 lb (Wikipedia); 7-2 wingspan (Sportskeeda), No. 17"
+ },
+ "loser_top": [
+  [
+   "Scottie Barnes",
+   39,
+   "17 of 32 · 9 assists"
+  ],
+  [
+   "Immanuel Quickley",
+   15,
+   "9 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for Houston's 119–114 home win over Toronto on Dec 1, 2026, checked against CBS Sports' gametracker: points, field goals, threes and free throws match. All 119 Houston points and all 114 Toronto points add up from the player lines, as do the shooting totals (40 of 68, 10 of 23 from three, 29 of 39 FT for Houston; 47 of 94, 11 of 26, 9 of 14 for Toronto), steals (8–13), offensive rebounds (9–16) and turnovers (23–16). Bench points (34–25) are the sum of the bench players' lines. Total rebounds and assists differ between the two box scores, so they are left out. The quarter scores (32–26–32–29 to 33–27–23–31) match on both; Toronto led 60–58 at the half and Houston 90–83 after three. Biggest leads: Houston 11 at 84–73 after a 12–0 third-quarter run, Toronto 10 at 24–14 in the first (Vavel; KTIK). Records and ranks are from the site's standings after Tuesday's games.",
+  "Kevin Durant had 23 points and 9 assists, Alperen Şengün 19 points, 10 rebounds and 7 assists, Amen Thompson 18, and Tari Eason 13 points and 11 rebounds off the bench (box score; AP; KTIK). Houston has won five straight and is 12–1 at home (AP). Scottie Barnes scored 39 for Toronto, 12 of them in the fourth quarter (AP; CBS Sports play-by-play), after he appeared to hurt his right knee early in the fourth and missed about three minutes (AP). Toronto scored 29 points off Houston's 23 turnovers (KTIK). RJ Barrett was out for Toronto and Fred VanVleet for Houston, on the second night of a back-to-back (SB Nation). Next: Toronto plays at San Antonio on Wednesday (SB Nation; site schedule) and Houston hosts Phoenix on Sunday, Dec. 6 (NerdSports; Arizona Sports).",
+  "The play of the game is an original illustration of Tari Eason's three-point play with 36.7 seconds left: CBS Sports' play-by-play has \"Tari Eason makes two point cutting layup (Alperen Sengun assists)\" and \"Tari Eason makes regular free throw 1 of 1\" at 0:36, from 115–112 to 117–112 and 118–112, right after Scottie Barnes' driving bank shot at 0:58 cut it to 115–112. The AP has \"Tari Eason's three-point play with 36.7 seconds left restored a six-point lead.\" Reed Sheppard's three at 2:21, off Eason's pass, had made it 112–104 before Barnes scored 8 straight Toronto points (AP; play-by-play). The defender isn't described, so the cut is drawn as the template's plain drive to the rim.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Eason's listed 6-foot-8 and 215 pounds (Wikipedia), with arms scaled to his reported 7-foot-2 wingspan (Sportskeeda), in the Rockets' home white with No. 17 (Wikipedia). He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Raptors vs Rockets NBA box score, Dec 1, 2026",
+   "https://digestsports.com/nba/games/raptors-vs-rockets-2026-12-01/",
+   "Player box, team totals, quarter scores, records"
+  ],
+  [
+   "CBS Sports: Raptors vs. Rockets gametracker (Dec 1, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_TOR@HOU/",
+   "Box score cross-check, records, play-by-play (Eason at 0:36, 115–112 to 118–112; Sheppard at 2:21; Barnes' 12 in the fourth)"
+  ],
+  [
+   "AP via Yahoo Sports (Tuesday's games): Rockets 119, Raptors 114",
+   "https://sports.yahoo.com/nba/articles/maxey-scores-29-76ers-rally-051016148.html",
+   "Eason's three-point play at 36.7, Sheppard's three at 2:21, Barnes' knee and 12 in the fourth, five straight, 12–1 at home"
+  ],
+  [
+   "KTIK: Kevin Durant leads Rockets past Raptors for 5th straight win",
+   "https://www.ktik.com/2026/12/01/kevin-durant-leads-rockets-past-raptors-for-5th-straight-win/",
+   "Halftime 60–58, 12–0 run to 84–73, 24–14, 29 points off turnovers, Eason's double-double"
+  ],
+  [
+   "Vavel: Houston Rockets 119-114 Toronto Raptors",
+   "https://www.vavel.com/en-us/nba/2026/12/01/1281613-rockets-vs-raptors-live-score-nba.html",
+   "Biggest leads, halftime score"
+  ],
+  [
+   "NerdSports: Rockets Top Raptors 119-114 Despite Scottie Barnes’ 39",
+   "https://nerdsports.com/2026/12/01/rockets-raptors-durant-barnes-nba-recap/",
+   "Quarter scores and stat lines cross-check, Houston's next game (Phoenix, Dec. 6)"
+  ],
+  [
+   "Arizona Sports: Suns’ December schedule finalized after NBA Cup elimination",
+   "https://arizonasports.com/nba/phoenix-suns/schedule-nba-cup-elimination",
+   "Suns at Rockets, Sunday, Dec. 6, 1:30 p.m. MST"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Raptors' fight isn't enough to overcome Rockets",
+   "https://sports.yahoo.com/nba/articles/raptors-fight-isn-t-enough-042346265.html",
+   "Barrett and VanVleet out, back-to-back, Toronto's next game"
+  ],
+  [
+   "Wikipedia: Tari Eason",
+   "https://en.wikipedia.org/wiki/Tari_Eason",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Sportskeeda: Tari Eason Wingspan",
+   "https://www.sportskeeda.com/basketball/tari-eason-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}
