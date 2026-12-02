@@ -1,0 +1,103 @@
+{
+ "headline": "Garland's 28 gives the Clippers their first road win",
+ "dek": "Darius Garland scored 28, including eight straight after a 90–90 tie.",
+ "three": [
+  [
+   "Darius Garland: 28 points, 5 of 8 from three",
+   "7 assists, and the Clippers’ next 8 points after Phoenix tied it at 90."
+  ],
+  [
+   "Clippers up 11 at the half, then closed on a 12–2 run from 92–92",
+   "Darius Garland and Brandon Ingram combined for 46 of 104."
+  ],
+  [
+   "Won it from three and with 10 steals to 5",
+   "3-pointers made 16–9; assists 26–20. The Clippers made 16 threes to Phoenix’s 9."
+  ]
+ ],
+ "battle": [
+  [
+   "3-pointers made",
+   16,
+   9
+  ],
+  [
+   "Assists",
+   26,
+   20
+  ],
+  [
+   "Steals",
+   10,
+   5
+  ],
+  [
+   "First-quarter points",
+   33,
+   22
+  ]
+ ],
+ "battle_labels": [
+  "LAC",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Darius Garland",
+   "LAC",
+   "5 of 8 from three, 7 assists",
+   28
+  ],
+  [
+   "Brandon Ingram",
+   "LAC",
+   "9 assists, 4 steals",
+   18
+  ],
+  [
+   "Rui Hachimura",
+   "LAC",
+   "7 of 12",
+   17
+  ],
+  [
+   "Derrick Jones Jr.",
+   "LAC",
+   "4 of 6, 2 blocks",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   22,
+   28,
+   21
+  ],
+  "home": [
+   22,
+   22,
+   28,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-LAC-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Dillon Brooks",
+    "PHX",
+    "10 of 14",
+    25
+   ],
+   [
+    "Miles Bridges",
+    "PHX",
+    "6 rebounds · 8 of 14",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

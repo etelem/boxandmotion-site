@@ -1,0 +1,103 @@
+{
+ "headline": "Giannis breaks the tie late, Heat end the Hawks' streak",
+ "dek": "Giannis Antetokounmpo broke a 100–100 tie late; Klay Thompson hit seven threes.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 27 points on 11 of 15",
+   "9 rebounds, 5 assists and the go-ahead finger roll with 53 seconds left."
+  ],
+  [
+   "Heat up 12 early, tied 55–55 at the half, won it in the last minute",
+   "Giannis Antetokounmpo and Klay Thompson combined for 54 of 105."
+  ],
+  [
+   "Won it from three and in the first quarter",
+   "3-pointers made 14–10; first-quarter points 31–21. Miami made 14 threes to Atlanta’s 10."
+  ]
+ ],
+ "battle": [
+  [
+   "3-pointers made",
+   14,
+   10
+  ],
+  [
+   "First-quarter points",
+   31,
+   21
+  ],
+  [
+   "Assists",
+   27,
+   24
+  ],
+  [
+   "Rebounds",
+   43,
+   47
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "11 of 15, 9 rebounds",
+   27
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "7 of 16 from three",
+   27
+  ],
+  [
+   "Davion Mitchell",
+   "MIA",
+   "9 assists",
+   16
+  ],
+  [
+   "Pelle Larsson",
+   "MIA",
+   "4 of 8, 4 of 4 FT",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   34,
+   21,
+   24
+  ],
+  "home": [
+   31,
+   24,
+   25,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-ATL-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Johnson",
+    "ATL",
+    "9 rebounds · 7 assists · 11 of 19",
+    29
+   ],
+   [
+    "Luguentz Dort",
+    "ATL",
+    "6 of 13 · 3 steals",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

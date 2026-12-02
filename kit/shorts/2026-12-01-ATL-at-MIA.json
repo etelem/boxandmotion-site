@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-01-ATL-MIA.html",
+ "team": "MIA",
+ "home": true,
+ "number": "7",
+ "player": "Giannis Antetokounmpo",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0454
+ },
+ "build_note": "Listed 6-11, 250 lb (StatMuse); No. 7 with the Heat (Eurohoops); no wingspan from a named source",
+ "kicker": "HEAT 105 · HAWKS 100 · DEC 1",
+ "hook": [
+  "Giannis Antetokounmpo",
+  "breaks the tie late"
+ ],
+ "clock": "Q4 · 0:53",
+ "us": "MIA",
+ "them": "ATL",
+ "score_before": [
+  100,
+  100
+ ],
+ "score_make": [
+  102,
+  100
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Heat by 2, 53 seconds left.",
+  "Atlanta had tied it 100–100."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Heat",
+  "them": "Hawks",
+  "us_pts": 105,
+  "them_pts": 100
+ },
+ "star": {
+  "name": "Giannis Antetokounmpo",
+  "big": 27,
+  "big_label": "points, 9 rebounds, 5 assists",
+  "lines": [
+   "11 of 15 from the field",
+   "Klay Thompson: 27, seven threes"
+  ]
+ },
+ "story": "Miami ended Atlanta's six-game winning streak. Its third straight win.",
+ "aria": "Animated Short: Giannis Antetokounmpo's driving finger roll with 53 seconds left that broke a 100 to 100 tie with Atlanta. Heat win 105 to 100. An original illustration, not traced from footage, not to scale."
+}
