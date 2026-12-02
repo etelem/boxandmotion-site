@@ -1,0 +1,57 @@
+{
+ "out": "short-2026-12-01-TOR-HOU.html",
+ "team": "HOU",
+ "home": true,
+ "number": "17",
+ "player": "Tari Eason",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.075,
+  "mass": 0.9874
+ },
+ "build_note": "Listed 6-8, 215 lb (Wikipedia); 7-2 wingspan (Sportskeeda); No. 17 (Wikipedia)",
+ "kicker": "ROCKETS 119 · RAPTORS 114 · DEC 1",
+ "hook": [
+  "Tari Eason’s and-one",
+  "holds off Barnes’ 39"
+ ],
+ "clock": "Q4 · 0:36.7",
+ "us": "HOU",
+ "them": "TOR",
+ "score_before": [
+  115,
+  112
+ ],
+ "score_make": [
+  117,
+  112
+ ],
+ "score_ft": [
+  118,
+  112
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "+1 at the line.",
+  "Rockets by 6, 36.7 left."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Rockets",
+  "them": "Raptors",
+  "us_pts": 119,
+  "them_pts": 114
+ },
+ "star": {
+  "name": "Kevin Durant",
+  "big": 23,
+  "big_label": "points, 9 assists",
+  "lines": [
+   "7 of 10 from the field",
+   "Scottie Barnes had 39 for Toronto"
+  ]
+ },
+ "story": "Barnes scored 12 in the fourth and cut it to 3. Houston's fifth straight win, 12–1 at home.",
+ "aria": "Animated Short: Tari Eason cuts for a layup off Alperen Şengün's pass with 36.7 seconds left, Rockets up 115 to 112, then makes the free throw for a 118 to 112 lead. Rockets win 119 to 114 despite Scottie Barnes' 39. An original illustration, not traced from footage, not to scale."
+}

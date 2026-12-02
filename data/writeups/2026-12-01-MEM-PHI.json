@@ -1,0 +1,103 @@
+{
+ "headline": "Maxey’s late steal and layup lift the 76ers past Memphis",
+ "dek": "Tyrese Maxey had 29 points and the go-ahead steal and layup with 2:16 left.",
+ "three": [
+  [
+   "Tyrese Maxey: 29 points, 7 of 7 at the line",
+   "Two steals, and the go-ahead layup with 2:16 left."
+  ],
+  [
+   "76ers down 6 at the half and 5 after three, then won the fourth quarter 23–12",
+   "Tyrese Maxey, LeBron James and Dominick Barlow scored 65 of the 103."
+  ],
+  [
+   "Won it in the paint and in the fourth quarter",
+   "Points in the paint 60–40; free throws made 17–10. Philadelphia scored 60 points in the paint to Memphis’ 40."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   40
+  ],
+  [
+   "Free throws made",
+   17,
+   10
+  ],
+  [
+   "Blocks",
+   8,
+   5
+  ],
+  [
+   "Fourth-quarter points",
+   23,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Tyrese Maxey",
+   "PHI",
+   "10 of 22, 7 of 7 FT",
+   29
+  ],
+  [
+   "LeBron James",
+   "PHI",
+   "9 of 12, 7 assists",
+   20
+  ],
+  [
+   "Dominick Barlow",
+   "PHI",
+   "8 of 12, 8 rebounds",
+   16
+  ],
+  [
+   "Joel Embiid",
+   "PHI",
+   "11 rebounds, 9 assists",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   33,
+   27,
+   12
+  ],
+  "home": [
+   30,
+   22,
+   28,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-MEM-at-PHI.json",
+ "loser": {
+  "top": [
+   [
+    "Cedric Coward",
+    "MEM",
+    "4 of 7 from three",
+    24
+   ],
+   [
+    "Cam Spencer",
+    "MEM",
+    "off the bench · 7 assists",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "Kuminga and 15 threes carry Minnesota past Portland",
+ "dek": "Jonathan Kuminga scored 20, and Minnesota made 15 threes to Portland’s 8.",
+ "three": [
+  [
+   "Jonathan Kuminga: 20 points, 7 rebounds, 3 steals",
+   "15 in the first half, 7 of 15 from the field."
+  ],
+  [
+   "Timberwolves tied at the half, then opened the fourth quarter on a 9–0 run",
+   "Jonathan Kuminga, Jaden McDaniels and Terrence Shannon Jr. scored 54 of the 113."
+  ],
+  [
+   "Won it from three and on the offensive glass",
+   "Threes made 15–8; offensive rebounds 21–13. Minnesota made 15 of 33 threes, Portland 8 of 38."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   15,
+   8
+  ],
+  [
+   "Offensive rebounds",
+   21,
+   13
+  ],
+  [
+   "Bench points",
+   40,
+   25
+  ],
+  [
+   "Fourth-quarter points",
+   26,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "POR"
+ ],
+ "top": [
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "7 rebounds, 3 steals",
+   20
+  ],
+  [
+   "Jaden McDaniels",
+   "MIN",
+   "7 of 15, 3 of 5 from three",
+   17
+  ],
+  [
+   "Terrence Shannon Jr.",
+   "MIN",
+   "3 of 5 from three",
+   17
+  ],
+  [
+   "Bones Hyland",
+   "MIN",
+   "off the bench, 8 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   38,
+   28,
+   26
+  ],
+  "home": [
+   29,
+   30,
+   27,
+   18
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-MIN-at-POR.json",
+ "loser": {
+  "top": [
+   [
+    "Toumani Camara",
+    "POR",
+    "6 of 10 from three",
+    26
+   ],
+   [
+    "Deni Avdija",
+    "POR",
+    "15 rebounds · 7 assists",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}
