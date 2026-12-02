@@ -64,3 +64,6 @@ games_date,check_time_et,source,status
 2026-11-30,08:00,Yahoo,current
 2026-12-01,07:05,FOX,stale
 2026-12-01,07:05,CBS,stale
+2026-12-01,07:25,FOX,stale
+2026-12-01,07:25,CBS,stale
+2026-12-01,07:25,FOX team page,current
