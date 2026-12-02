@@ -1,0 +1,103 @@
+{
+ "headline": "The Jazz come back from 21 down to beat the Warriors",
+ "dek": "Utah came back from 21 down as Ace Bailey scored a season-high 26.",
+ "three": [
+  [
+   "Ace Bailey: 26 points on 9 of 15",
+   "A season high, with 6 rebounds and 3 steals."
+  ],
+  [
+   "Jazz down 13 at the half, then won the third 27–14 and the fourth 40–36",
+   "Ace Bailey and Darryn Peterson combined for 45 of 114."
+  ],
+  [
+   "Won the passing game and the defensive glass",
+   "Defensive rebounds 36–27; assists 31–25. Utah had 31 assists to Golden State’s 25."
+  ]
+ ],
+ "battle": [
+  [
+   "Defensive rebounds",
+   36,
+   27
+  ],
+  [
+   "Assists",
+   31,
+   25
+  ],
+  [
+   "Field goals made",
+   39,
+   37
+  ],
+  [
+   "Threes made",
+   15,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "UTA",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Ace Bailey",
+   "UTA",
+   "9 of 15, 3 steals",
+   26
+  ],
+  [
+   "Darryn Peterson",
+   "UTA",
+   "4 assists, 7 of 9 FT",
+   19
+  ],
+  [
+   "Keyonte George",
+   "UTA",
+   "4 steals, 5 assists",
+   18
+  ],
+  [
+   "Brice Sensabaugh",
+   "UTA",
+   "off the bench, 4 threes",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   18,
+   29,
+   27,
+   40
+  ],
+  "home": [
+   34,
+   26,
+   14,
+   36
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-UTA-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Yaxel Lendeborg",
+    "GSW",
+    "8 rebounds · 4 of 9 from three",
+    22
+   ],
+   [
+    "Brandin Podziemski",
+    "GSW",
+    "5 assists · 7 of 14",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

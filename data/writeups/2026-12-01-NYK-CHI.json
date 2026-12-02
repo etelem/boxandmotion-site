@@ -1,0 +1,109 @@
+{
+ "headline": "Buzelis and Smith score 26 each as the Bulls win their fourth straight",
+ "dek": "Matas Buzelis and Jalen Smith scored 26 each as Chicago won its fourth straight.",
+ "three": [
+  [
+   "Matas Buzelis: 26 points on 9 of 15",
+   "And the step-back three that made it 117–113 with 1:06 left."
+  ],
+  [
+   "Bulls down 17 early in the third, then won the fourth 37–27",
+   "Matas Buzelis and Jalen Smith combined for 52 of 123."
+  ],
+  [
+   "Won the bench and the three-point line",
+   "Bench points 57–21; threes made 20–11. Chicago’s bench outscored New York’s 57–21."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   57,
+   21
+  ],
+  [
+   "Threes made",
+   20,
+   11
+  ],
+  [
+   "Free throws made",
+   21,
+   8
+  ],
+  [
+   "Assists",
+   35,
+   32
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Matas Buzelis",
+   "CHI",
+   "9 of 15, 5 of 5 FT",
+   26
+  ],
+  [
+   "Jalen Smith",
+   "CHI",
+   "6 of 10 from three",
+   26
+  ],
+  [
+   "Jordan Hawkins",
+   "CHI",
+   "off the bench, 5 threes",
+   18
+  ],
+  [
+   "Tre Jones",
+   "CHI",
+   "off the bench, 10 of 10 FT",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   37,
+   22,
+   27
+  ],
+  "home": [
+   36,
+   26,
+   24,
+   37
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-NYK-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "13 of 30",
+    27
+   ],
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "13 rebounds · 7 assists",
+    23
+   ],
+   [
+    "Mikal Bridges",
+    "NYK",
+    "10 of 14 · season high",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}

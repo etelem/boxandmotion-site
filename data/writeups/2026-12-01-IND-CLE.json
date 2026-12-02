@@ -1,0 +1,103 @@
+{
+ "headline": "Siakam’s season-high 38 carries the Pacers in Haliburton’s return",
+ "dek": "Pascal Siakam scored a season-high 38 in Tyrese Haliburton’s return.",
+ "three": [
+  [
+   "Pascal Siakam: 38 points on 17 of 23",
+   "A season high, with 19 of them by halftime."
+  ],
+  [
+   "Pacers down 13 in the first half, then won the fourth 31–16",
+   "Pascal Siakam and Kelly Oubre Jr. combined for 55 of 124."
+  ],
+  [
+   "Won the bench and the shooting",
+   "Bench points 58–24; field goals made 49–41. Indiana’s bench outscored Cleveland’s 58–24."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   58,
+   24
+  ],
+  [
+   "Field goals made",
+   49,
+   41
+  ],
+  [
+   "Free throws made",
+   15,
+   11
+  ],
+  [
+   "Steals",
+   9,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Pascal Siakam",
+   "IND",
+   "17 of 23, season high",
+   38
+  ],
+  [
+   "Kelly Oubre Jr.",
+   "IND",
+   "off the bench, 3 of 7 from three",
+   17
+  ],
+  [
+   "T.J. McConnell",
+   "IND",
+   "off the bench, 6 assists",
+   14
+  ],
+  [
+   "Tyrese Haliburton",
+   "IND",
+   "6 assists in 15 minutes",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   20,
+   35,
+   38,
+   31
+  ],
+  "home": [
+   31,
+   32,
+   28,
+   16
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-01-IND-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "11 of 25",
+    27
+   ],
+   [
+    "Sam Merrill",
+    "CLE",
+    "6 of 10 from three · season high",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

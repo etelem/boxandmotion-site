@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-01-NYK-CHI.html",
+ "team": "CHI",
+ "home": true,
+ "number": "14",
+ "player": "Matas Buzelis",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 0.9428
+ },
+ "build_note": "Listed 6-8, 196 lb (RealGM, as in our Nov 13 and Nov 28 recaps); no reported wingspan; No. 14",
+ "kicker": "BULLS 123 · KNICKS 117 · DEC 1",
+ "hook": [
+  "Matas Buzelis",
+  "as the shot clock dies"
+ ],
+ "clock": "Q4 · 1:06",
+ "us": "CHI",
+ "them": "NYK",
+ "score_before": [
+  114,
+  113
+ ],
+ "score_make": [
+  117,
+  113
+ ],
+ "stamp": "STEP-BACK 3",
+ "beat": [
+  "Bulls by 4, 1:06 left.",
+  "Down 17 in the third. Fourth straight win."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Bulls",
+  "them": "Knicks",
+  "us_pts": 123,
+  "them_pts": 117
+ },
+ "star": {
+  "name": "Matas Buzelis",
+  "big": 26,
+  "big_label": "points on 9 of 15",
+  "lines": [
+   "Jalen Smith: 26 too",
+   "Bench: 57 points to 21"
+  ]
+ },
+ "story": "Chicago came back from 17 down to beat New York. Its fourth straight win.",
+ "aria": "Animated Short: Matas Buzelis' step-back 3-pointer with 1 minute 6 seconds left, as the shot clock ran out, that put the Bulls up 117 to 113 over the Knicks. Bulls win 123 to 117. An original illustration, not traced from footage, not to scale."
+}
