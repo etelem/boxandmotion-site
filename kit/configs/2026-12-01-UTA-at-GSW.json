@@ -1,0 +1,222 @@
+{
+ "team": "UTA",
+ "D": "  const D = {\n    date: 'Tue, Dec 1, 2026',\n    us: 114, them: 110, record: '5–17', usName: 'Jazz', themName: 'Warriors',\n    quarters: [[18, 34], [29, 26], [27, 14], [40, 36]],\n    leadUs: 14, leadThem: 21,\n    star: {name: 'Ace Bailey', stats: [['Points', 26, 30], ['Rebounds', 6, 10], ['Assists', 0, 5]]},\n    scorers: [\n      {name: 'Ace Bailey', pts: 26, note: '9 of 15 · 3 steals'},\n      {name: 'Darryn Peterson', pts: 19, note: '4 assists · 7 of 9 FT'},\n      {name: 'Keyonte George', pts: 18, note: '4 steals · 5 assists'},\n      {name: 'Brice Sensabaugh', pts: 18, note: 'off the bench · 4 threes'},\n      {name: 'Jusuf Nurkic', pts: 9, note: '9 assists · 7 rebounds'},\n    ],\n    edges: [\n      {label: 'Defensive rebounds', us: 36, them: 27},\n      {label: 'Assists', us: 31, them: 25},\n      {label: 'Field goals made', us: 39, them: 37},\n      {label: 'Threes made', us: 15, them: 13},\n    ],\n    gaps: [\n      {label: 'Steals', us: 11, them: 16},\n      {label: 'Offensive rebounds', us: 8, them: 11},\n    ],\n    next: {opp: 'at Trail Blazers', when: 'Thu, Dec 3, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Darryn Peterson's running 3-pointer off Jusuf Nurkic's pass with 8:43 left, plus the free throw, that made it 88–78. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Peterson’s four-point play",
+  "subP": "Peterson lets it fly, 8:43 left",
+  "subL": "Darryn Peterson on the run, Jazz up 84–78 with 8:43 left",
+  "m0": "Jazz +6",
+  "m1": "Jazz +10",
+  "num": "22",
+  "cap1": "Peterson’s four-point play. Jazz by 10.",
+  "cap2": "88–78, after trailing by 21 in the first half.",
+  "clock": [
+   526,
+   523
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Jazz at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Jazz 114, Warriors 110 · Dec 1, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Jazz at', 'Warriors'] : ['Jazz at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 21, the Jazz came back.', 'Ace Bailey scored 26.'] : ['Utah came back from 21 down as Ace Bailey scored a season-high 26.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Jazz improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended an 11-game skid at Chase Center'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Jazz down 13 at the half,', 'won the third 27–14'] : ['Jazz down 13 at the half, then won the third 27–14 and the fourth 40–36']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Jazz ${D.leadUs}, Warriors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Utah’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Bailey: 26 points', 'on 9 of 15'] : ['Ace Bailey: 26 points on 9 of 15']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['A season high, with', '6 rebounds and 3 steals.'] : ['A season high, with 6 rebounds and 3 steals.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Bailey and Peterson:', '45 of the 114'] : ['Ace Bailey and Darryn Peterson combined for 45 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the passing game', 'and the defensive glass'] : ['Won the passing game and the defensive glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gold, Warriors in gray.', '31 assists to 25.'] : ['Jazz in gold, Warriors in gray. Utah had 31 assists to Golden State’s 25.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'14th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Trail Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Snapped Golden State’s', '9-game home win streak.'] : ['Snapped Golden State’s nine-game home winning streak.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Jazz 114 · Warriors 110 · Dec 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Peterson’s four-point play'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Bailey'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+4', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Jazz's 114 to 110 road win over Golden State: Darryn Peterson's four-point play with 8 minutes 43 seconds left that made it 88 to 78, quarter-by-quarter scoring, Ace Bailey's season-high 26 points, the top scorers, how the Jazz won, and the next game.",
+ "figure": {
+  "player": "Darryn Peterson",
+  "home": false,
+  "tall": 0.9808,
+  "ape": 1.0686,
+  "mass": 0.9714,
+  "label": "Darryn Peterson, 6-4.5 barefoot, 199 lb, 6-9.75 wingspan (2026 draft combine, via Bleacher Report and Yardbarker), No. 22"
+ },
+ "loser_top": [
+  [
+   "Yaxel Lendeborg",
+   22,
+   "8 rebounds · 4 of 9 from three"
+  ],
+  [
+   "Brandin Podziemski",
+   21,
+   "5 assists · 7 of 14"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker for Utah's 114–110 win at Golden State on Dec 1, 2026. All 114 Utah points and all 110 Golden State points add up from the player lines, as do the shooting totals (39 of 78, 15 of 38 from three, 21 of 26 FT for Utah; 37 of 88, 13 of 51, 23 of 31 for Golden State); NerdSports has the same field-goal and three-point totals. Offensive and defensive rebounds (8–11, 36–27), assists (31–25), steals (11–16) and Utah's biggest lead (14, at 104–90) are from CBS; total rebounds are left out (CBS counts team rebounds). Quarter scores (18–29–27–40 to 34–26–14–36) are on CBS and NerdSports; Golden State led 60–47 at the half and it was 74–74 after three (AP). Golden State's biggest lead was 21, 52–31 with 5:17 left in the second quarter (AP; Yahoo Sports). Records and ranks are from the site's standings after Tuesday's games.",
+  "Ace Bailey scored a season-high 26, Darryn Peterson 19 and Keyonte George and Brice Sensabaugh 18 each, and Jusuf Nurkic had 9 points and 9 assists (AP). Utah came back from 21 down with a 15–3 spurt and a 27–14 third quarter, went ahead on Nurkic's basket with 11:24 left and went on an 11–2 run to take control; Peterson's four-point play with 8:43 left put Utah up 10 (AP; CBS play-by-play). The win ended Utah's 11-game losing streak at Chase Center and snapped Golden State's nine-game home winning streak (AP). Stephen Curry missed his ninth straight game with a right oblique injury (AP). Yaxel Lendeborg had 22 points and 8 rebounds and Brandin Podziemski 21 for Golden State (box score). Next: Utah visits Portland on Thursday and Golden State visits New Orleans on Monday (AP).",
+  "The play of the game is an original illustration of Darryn Peterson's four-point play with 8:43 left: CBS Sports' play-by-play has \"Darryn Peterson makes three point running jump shot (Jusuf Nurkic assists)\" at 8:43 of the fourth for 87–78, the shooting foul on Brandin Podziemski, and Peterson's free throw for 88–78, right after Nurkic's floater at 9:00 made it 84–78. So the board's Jazz +6 to Jazz +10 is 84–78 to 88–78. The AP has Peterson's four-point play with 8:43 remaining putting Utah ahead by 10. The shot's distance isn't given, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Utah Jazz or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Peterson's 2026 draft combine measurements: 6-foot-4½ barefoot, 199 pounds and a 6-foot-9¾ wingspan (Bleacher Report; Yardbarker), with No. 22 (Deseret News), in the Jazz's road kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Jazz vs. Warriors gametracker (Dec 1, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_UTA@GS/",
+   "Player box, team stats, quarter scores, biggest lead, play-by-play (Peterson's four-point play at 8:43, 84–78 to 88–78)"
+  ],
+  [
+   "AP via Yahoo Sports: Ace Bailey scores season-best 26 points as Jazz rally from 21 down to beat Warriors 114-110",
+   "https://sports.yahoo.com/nba/articles/ace-bailey-scores-season-best-060201052.html",
+   "21-point deficit, 60–47 half, 15–3 spurt, go-ahead basket at 11:24, the four-point play at 8:43, streaks, Curry, next games"
+  ],
+  [
+   "Yahoo Sports: Yaxel Lendeborg, Warriors collapse in 114-110 loss to Jazz",
+   "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-collapse-114-062204906.html",
+   "Golden State's 21-point lead (52–31 at 5:17 of the second)"
+  ],
+  [
+   "NerdSports: Jazz Rally Past Warriors 114-110 Behind Ace Bailey's 26",
+   "https://nerdsports.com/2026/12/01/jazz-warriors-recap-ace-bailey-comeback/",
+   "Quarter scores, shooting totals, records, next games"
+  ],
+  [
+   "Bleacher Report: Darryn Peterson NBA combine 2026 measurements",
+   "https://bleacherreport.com/articles/25427231-darryn-peterson-nba-combine-2026-measurements-highlights-results-latest-mock-draft-landing-spots",
+   "Height and wingspan for the figure"
+  ],
+  [
+   "Yardbarker: How Kansas basketball representatives measured at the NBA draft combine",
+   "https://www.yardbarker.com/nba/articles/how_kansas_basketball_representatives_measured_at_the_nba_draft_combine/s1_16991_43834484",
+   "Weight (199 lb) for the figure"
+  ],
+  [
+   "Deseret News: Darryn Peterson gets his first Jazz assist from Kyle Filipowski, who gave up jersey No. 22",
+   "https://www.deseret.com/sports/2026/06/27/darryn-peterson-gets-his-first-jazz-assist-from-kyle-filipowski-who-gave-up-jersey-no-22/",
+   "Number 22"
+  ]
+ ]
+}

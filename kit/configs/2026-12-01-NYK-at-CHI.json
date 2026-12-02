@@ -1,0 +1,207 @@
+{
+ "team": "CHI",
+ "D": "  const D = {\n    date: 'Tue, Dec 1, 2026',\n    us: 123, them: 117, record: '8–12', usName: 'Bulls', themName: 'Knicks',\n    quarters: [[36, 31], [26, 37], [24, 22], [37, 27]],\n    leadUs: 12, leadThem: 17,\n    star: {name: 'Matas Buzelis', stats: [['Points', 26, 30], ['Rebounds', 5, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Matas Buzelis', pts: 26, note: '9 of 15 · 5 of 5 FT'},\n      {name: 'Jalen Smith', pts: 26, note: '6 of 10 from three'},\n      {name: 'Jordan Hawkins', pts: 18, note: 'off the bench · 5 threes'},\n      {name: 'Tre Jones', pts: 16, note: 'off the bench · 10 of 10 FT'},\n      {name: 'Noa Essengue', pts: 11, note: 'off the bench · 4 of 7'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 57, them: 21},\n      {label: 'Threes made', us: 20, them: 11},\n      {label: 'Free throws made', us: 21, them: 8},\n      {label: 'Assists', us: 35, them: 32},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 41, them: 49},\n    ],\n    next: {opp: 'vs Cavaliers', when: 'Thu, Dec 3, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Matas Buzelis' step-back 3-pointer off Josh Giddey's pass with 1:06 left, as the shot clock ran out, that made it 117–113. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Buzelis’ step-back",
+  "subP": "Buzelis steps back, 1:06 left",
+  "subL": "Matas Buzelis steps back, Bulls up 114–113 with 1:06 left",
+  "m0": "Bulls +1",
+  "m1": "Bulls +4",
+  "num": "14",
+  "cap1": "Buzelis’ step-back three. Bulls by 4.",
+  "cap2": "117–113 as the shot clock ran out.",
+  "clock": [
+   69,
+   66
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Bulls Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Bulls 123, Knicks 117 · Dec 1, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Bulls'] : ['Knicks at Bulls']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Buzelis and Smith had 26 each.', 'Chicago’s fourth straight win.'] : ['Matas Buzelis and Jalen Smith scored 26 each as Chicago won its fourth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Bulls improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Bulls down 17 in the third,', 'won the fourth 37–27'] : ['Bulls down 17 early in the third, then won the fourth 37–27']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bulls ${D.leadUs}, Knicks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Bulls’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Buzelis: 26 points', 'on 9 of 15'] : ['Matas Buzelis: 26 points on 9 of 15']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['And the step-back three', 'that made it 117–113.'] : ['And the step-back three that made it 117–113 with 1:06 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Buzelis and Smith:', '52 of the 123'] : ['Matas Buzelis and Jalen Smith combined for 52 of 123']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the bench', 'and the three-point line'] : ['Won the bench and the three-point line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bulls in red, Knicks in gray.', '57 bench points to 21.'] : ['Bulls in red, Knicks in gray. Chicago’s bench outscored New York’s 57–21.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Cavaliers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Seven wins in 10 games', 'after a 1–9 start.'] : ['Seven wins in 10 games after a 1–9 start.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Bulls 123 · Knicks 117 · Dec 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Buzelis’ step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Buzelis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Bulls' 123 to 117 home win over the Knicks: Matas Buzelis' step-back 3-pointer with 1 minute 6 seconds left that made it 117 to 113, quarter-by-quarter scoring, Buzelis' 26 points, the top scorers, how the Bulls won, and the next game.",
+ "figure": {
+  "player": "Matas Buzelis",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 0.9428,
+  "label": "Matas Buzelis, listed 6-8, 196 lb (RealGM, as in our Nov 13 and Nov 28 recaps), No. 14; no reported wingspan"
+ },
+ "loser_top": [
+  [
+   "Jalen Brunson",
+   27,
+   "13 of 30"
+  ],
+  [
+   "Karl-Anthony Towns",
+   23,
+   "13 rebounds · 7 assists"
+  ],
+  [
+   "Mikal Bridges",
+   22,
+   "10 of 14 · season high"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker for Chicago's 123–117 home win over New York on Dec 1, 2026. All 123 Chicago points and all 117 New York points add up from the player lines, as do the shooting totals (41 of 92, 20 of 48 from three, 21 of 23 FT for Chicago; 49 of 87, 11 of 28, 8 of 9 for New York). Assists (35–32), offensive rebounds (9–3) and bench points (57–21) are from CBS; bench points are also in Field Level Media's story. Total rebounds are left out (CBS counts team rebounds). Quarter scores (36–26–24–37 to 31–37–22–27) are from CBS; New York led 68–62 at the half. Biggest leads: New York 17 (88–71 early in the third) and Chicago 12 (early in the second quarter), both from the AP. Records and ranks are from the site's standings after Tuesday's games.",
+  "Matas Buzelis and Jalen Smith scored 26 each, Smith tying his career high, and Chicago won its fourth straight and its seventh in 10 games after a 1–9 start (AP). Chicago came back from 17 down with an 18–2 run that Buzelis capped with three free throws early in the fourth, 90–89 at 11:09 (AP; CBS play-by-play), took the lead for good with about six minutes left and made 7 of 11 threes in the fourth (AP). Jordan Hawkins had 18 with five threes, Tre Jones 16 on 10 of 10 free throws, Noa Essengue a career-high 11 and Josh Giddey 12 assists (box score; AP). Jalen Brunson had 27 on 13 of 30, Karl-Anthony Towns 23 points, 13 rebounds and 7 assists for his 20th straight double-double to start the season, and Mikal Bridges a season-high 22; New York didn't attempt a free throw in the second half and has lost three straight (AP). Next: New York visits Milwaukee on Wednesday and Chicago hosts Cleveland on Thursday (AP).",
+  "The play of the game is an original illustration of Matas Buzelis' step-back 3-pointer with 1:06 left: CBS Sports' play-by-play has \"Matas Buzelis makes three point stepback jump shot (Josh Giddey assists)\" at 1:06 of the fourth for 117–113, after Mikal Bridges' three at 2:47 had cut it to 114–113. So the board's Bulls +1 to Bulls +4 is 114–113 to 117–113. The AP has Buzelis hitting a 3-pointer with 1:06 to play as the shot clock expired to put it away. The defender isn't described, so the shot is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Chicago Bulls or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Buzelis' listed 6-foot-8 and 196 pounds (RealGM, as in our earlier Bulls recaps) with No. 14, in the Bulls' home kit with his proposed look. No wingspan from a reliable source was found, so his arms are drawn at the default length. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Knicks vs. Bulls gametracker (Dec 1, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261201_NY@CHI/",
+   "Player box, team totals, quarter scores, bench points, play-by-play (Buzelis' step-back three at 1:06, 114–113 to 117–113)"
+  ],
+  [
+   "AP via FOX Sports: Matas Buzelis, Jalen Smith each score 26 as Bulls beat Knicks 123-117 for 4th straight win",
+   "https://www.foxsports.com/articles/nba/matas-buzelis-jalen-smith-each-score-26-as-bulls-beat-knicks-123117-for-4th-straight-win",
+   "17-point deficit (88–71), 12-point Bulls lead, 18–2 run, lead for good, the 1:06 three, Towns' streak, next games"
+  ],
+  [
+   "Field Level Media via World of Sports: Bulls rally past Knicks 123-117 for fourth straight win",
+   "https://worldofsports.io/a/nba/bulls-erase-17-point-deficit-to-beat-knicks-for-fourth-straight-win-2974-16313-1796206264",
+   "Bench points 57–21, 7 of 11 threes in the fourth, seven of 10"
+  ]
+ ]
+}
