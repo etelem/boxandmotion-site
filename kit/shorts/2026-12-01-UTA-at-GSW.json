@@ -1,0 +1,58 @@
+{
+ "out": "short-2026-12-01-UTA-GSW.html",
+ "team": "UTA",
+ "home": false,
+ "number": "22",
+ "player": "Darryn Peterson",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9808,
+  "ape": 1.0686,
+  "mass": 0.9714
+ },
+ "build_note": "2026 draft combine: 6-4.5 barefoot, 199 lb, 6-9.75 wingspan (Bleacher Report, Yardbarker); No. 22 (Deseret News)",
+ "kicker": "JAZZ 114 · WARRIORS 110 · DEC 1",
+ "hook": [
+  "Darryn Peterson",
+  "after being down 21"
+ ],
+ "clock": "Q4 · 8:43",
+ "us": "UTA",
+ "them": "GSW",
+ "score_before": [
+  84,
+  78
+ ],
+ "score_make": [
+  87,
+  78
+ ],
+ "score_ft": [
+  88,
+  78
+ ],
+ "stamp": "AND-ONE THREE",
+ "ft_line": [
+  "The free throw: Jazz by 10.",
+  "Utah won the fourth 40–36."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Jazz",
+  "them": "Warriors",
+  "us_pts": 114,
+  "them_pts": 110
+ },
+ "star": {
+  "name": "Ace Bailey",
+  "big": 26,
+  "big_label": "points, a season high",
+  "lines": [
+   "Darryn Peterson: 19",
+   "Down 21 in the first half"
+  ]
+ },
+ "story": "Utah came back from 21 down and snapped Golden State's nine-game home winning streak.",
+ "aria": "Animated Short: Darryn Peterson's 3-pointer and free throw with 8 minutes 43 seconds left, a four-point play that put the Jazz up 88 to 78 at Golden State. Jazz win 114 to 110. An original illustration, not traced from footage, not to scale."
+}
