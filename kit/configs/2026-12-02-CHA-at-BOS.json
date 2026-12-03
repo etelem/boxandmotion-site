@@ -1,0 +1,221 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 105, them: 99, record: '14–8', usName: 'Celtics', themName: 'Hornets',\n    quarters: [[23, 25], [28, 21], [27, 26], [27, 27]],\n    leadUs: 11, leadThem: 5,\n    star: {name: 'Jayson Tatum', stats: [['Points', 17, 20], ['Rebounds', 11, 15], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Paul George', pts: 21, note: '8 of 18 · 3 threes'},\n      {name: 'Derrick White', pts: 18, note: '4 of 8 from three'},\n      {name: 'Jayson Tatum', pts: 17, note: '11 rebounds · 7 assists'},\n      {name: 'Payton Pritchard', pts: 16, note: 'off the bench · 6 of 9'},\n      {name: 'Neemias Queta', pts: 12, note: '5 of 7'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 15, them: 12},\n      {label: 'Threes made', us: 14, them: 13},\n      {label: 'Assists', us: 26, them: 22},\n      {label: 'Bench points', us: 35, them: 33},\n    ],\n    gaps: [\n      {label: 'Second-chance points', us: 7, them: 25},\n      {label: 'Points in the paint', us: 38, them: 44},\n    ],\n    next: {opp: 'at Pistons', when: 'Sat, Dec 5', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's 10-foot fadeaway jumper with 32.4 seconds left that made it 99–94, after Charlotte had cut an 11-point lead to three. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Tatum’s fadeaway",
+  "subP": "Tatum fades away, 32 seconds left",
+  "subL": "Jayson Tatum fades away, Celtics up 97–94 with 32 seconds left",
+  "m0": "Celtics +3",
+  "m1": "Celtics +5",
+  "num": "0",
+  "cap1": "Tatum’s fadeaway. Celtics by 5.",
+  "cap2": "99–94. Charlotte got no closer than 4.",
+  "clock": [
+   36.0,
+   32.4
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hornets at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 105, Hornets 99 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hornets at', 'Celtics'] : ['Hornets at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['George scored 21. Tatum’s', 'fadeaway sealed it.'] : ['Paul George scored 21 and Jayson Tatum’s late fadeaway sealed it.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'2 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 11 late,', 'then held off an 8–0 push'] : ['Celtics up 11 late in the fourth, then held off an 8–0 Charlotte push']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 17, 11', 'and 7'] : ['Jayson Tatum: 17 points, 11 rebounds, 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 of 7 at the line, and the', 'fadeaway that made it 99–94.'] : ['7 of 7 at the line, and the fadeaway that made it 99–94 with 32 seconds left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['George and White:', '39 of the 105'] : ['Paul George and Derrick White combined for 39 of 105']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and from three'] : ['Won it at the line and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Celtics in green, Hornets in gray.', 'Boston went 15 of 15 at the line.'] : ['Celtics in green, Hornets in gray. Boston went 15 of 15 at the line.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Boston also won the first meeting,', '119–80 in Charlotte on Nov 6.'] : ['Boston also won the first meeting, 119–80 in Charlotte on Nov 6.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 105 · Hornets 99 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum’s fadeaway'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 230 : 270) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 105 to 99 home win over the Hornets: Jayson Tatum's fadeaway jumper with 32 seconds left that made it 99 to 94, quarter-by-quarter scoring, Tatum's 17 points, 11 rebounds and 7 assists, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 0.9759,
+  "label": "Jayson Tatum, listed 6-8, 210 lb, 6-11 wingspan (2016 Hoop Summit, as in our earlier Celtics recaps), No. 0"
+ },
+ "loser_top": [
+  [
+   "Coby White",
+   25,
+   "4 of 10 from three"
+  ],
+  [
+   "Grant Williams",
+   13,
+   "off the bench · two threes in the last 2:38"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for Boston's 105–99 home win over Charlotte on Dec 2, 2026. All 105 Boston points and all 99 Charlotte points add up from the player lines, as do the shooting totals (38 of 84, 14 of 38 from three, 15 of 15 FT for Boston; 37 of 92, 13 of 51, 12 of 14 for Charlotte), which match The Boston Report and VAVEL. Quarter scores (23–28–27–27 to 25–21–26–27) are from Plain Text Sports and FOX Sports; Boston led 51–46 at the half and 78–72 after three. Assists (26–22), bench points (35–33), points in the paint (38–44), second-chance points (7–25) and biggest leads (Boston 11, Charlotte 5) are from Plain Text Sports; the paint and second-chance numbers are also in Yahoo Sports' story. Total rebounds are left out. Records and ranks are from the site's standings after Wednesday's games.",
+  "Paul George scored 21 in his return after sitting out Monday's win at Dallas, Derrick White 18 with four threes, Jayson Tatum 17 points, 11 rebounds and 7 assists on 5 of 18 shooting (0 of 6 from three, 7 of 7 free throws), Payton Pritchard 16 off the bench and Neemias Queta 12 (box score; The Boston Report). Boston made all 15 free throws and won its second straight game after a 1–6 stretch (The Sports Capitol). Pritchard's step-back three made it 97–86 with 3:31 left; Charlotte answered with eight straight points, Coby White's layup and two Grant Williams threes, the second at 1:29 for 97–94 (Plain Text Sports play-by-play; The Sports Capitol). Coby White led Charlotte with 25, his third straight 25-point game, and Charlotte lost for the 14th time in 16 games, without Kon Knueppel and Dennis Schröder (The Sports Capitol; Plain Text Sports). Next: Boston plays at Detroit on Saturday (The Boston Report).",
+  "The play of the game is an original illustration of Jayson Tatum's fadeaway with 32 seconds left: Plain Text Sports' play-by-play has \"J. Tatum makes 10' fadeaway jump shot\" at 0:32.4 of the fourth for 99–94, unassisted, after Coby White missed a 12-foot fadeaway and Derrick White rebounded. The Boston Report describes the same fadeaway jumper (it gives the time as 31.7 seconds; the board uses the play-by-play's 32.4). So the board's Celtics +3 to Celtics +5 is 97–94 to 99–94. The defender isn't described, so the shot is drawn as the template's plain pull-up from inside the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Tatum's listed 6-foot-8 and 210 pounds with a 6-foot-11 wingspan (2016 Hoop Summit measurements, as in our earlier Celtics recaps), No. 0, in the Celtics' home kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Hornets vs. Celtics (Dec 2, 2026)",
+   "https://plaintextsports.com/nba/2026-12-02/cha-bos",
+   "Player box, team totals, quarter scores, bench/paint/second-chance points, biggest leads, play-by-play (Tatum's fadeaway at 0:32.4, 97–94 to 99–94)"
+  ],
+  [
+   "FOX Sports: Hornets vs. Celtics final score (Dec 2, 2026)",
+   "https://www.foxsports.com/nba/charlotte-hornets-vs-boston-celtics-dec-02-2026-game-boxscore-106845",
+   "Final score and quarter scores (check)"
+  ],
+  [
+   "The Boston Report: Celtics Top Hornets 105-99 on George's 21",
+   "https://thebostonreport.com/2026/12/02/celtics-beat-hornets-105-99-george-pritchard-december-2-2026",
+   "Shooting totals, George's return, Tatum's fadeaway and 7 of 7 FT, next game"
+  ],
+  [
+   "The Sports Capitol: Balanced effort leads Celtics past Hornets for second straight win",
+   "https://www.sportscapitoldc.com/2026/12/02/balanced-effort-leads-celtics-past-hornets-for-second-straight-win/",
+   "Halftime 51–46, 97–86 and 97–94, second straight win after 1–6, Coby White's third straight 25, 14 losses in 16"
+  ],
+  [
+   "Yahoo Sports: Boston Celtics sting Charlotte Hornets, 105-99, in gritty win",
+   "https://sports.yahoo.com/nba/articles/boston-celtics-sting-charlotte-hornets-045809442.html",
+   "Paint points 38–44, second-chance points 7–25"
+  ],
+  [
+   "VAVEL: Charlotte Hornets 99-105 Boston Celtics",
+   "https://www.vavel.com/en-us/nba/2026/12/02/1281775-hornets-vs-celtics-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+   "Team shooting totals and halftime (check)"
+  ]
+ ]
+}

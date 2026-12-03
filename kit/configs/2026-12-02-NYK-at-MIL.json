@@ -1,0 +1,237 @@
+{
+ "team": "MIL",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 114, them: 103, record: '5–18', usName: 'Bucks', themName: 'Knicks',\n    quarters: [[27, 36], [29, 17], [32, 30], [26, 20]],\n    leadUs: 11, leadThem: 12,\n    star: {name: 'Kyle Kuzma', stats: [['Points', 23, 25], ['Rebounds', 8, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Kyle Kuzma', pts: 23, note: '9 of 15 · 3 threes'},\n      {name: 'Tyler Herro', pts: 19, note: '7 assists'},\n      {name: 'Kel’el Ware', pts: 18, note: '13 rebounds · 7 of 9'},\n      {name: 'Ryan Rollins', pts: 13, note: '6 assists'},\n      {name: 'AJ Green', pts: 12, note: 'off the bench · 4 of 7 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 50, them: 26},\n      {label: 'Rebounds', us: 51, them: 37},\n      {label: 'Field goals made', us: 44, them: 36},\n      {label: 'Bench points', us: 37, them: 31},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 17, them: 21},\n    ],\n    next: {opp: 'at Jazz', when: 'Sun, Dec 6', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kyle Kuzma's 27-foot 3-pointer, assisted by Tyler Herro, with 5:20 left that made it 106–95 and capped an 11–0 run from a 95–95 tie. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Kuzma caps the run",
+  "subP": "Kuzma from deep, 5:20 left",
+  "subL": "Kyle Kuzma from deep, Bucks up 103–95 with 5:20 left",
+  "m0": "Bucks +8",
+  "m1": "Bucks +11",
+  "num": "18",
+  "cap1": "Kuzma’s three. Bucks by 11.",
+  "cap2": "106–95, an 11–0 run from a 95–95 tie.",
+  "clock": [
+   323,
+   320
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Bucks 114, Knicks 103 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Bucks'] : ['Knicks at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Kuzma scored 23, Ware had', '18 and 13. Third straight win.'] : ['Kyle Kuzma scored 23 and Kel’el Ware had 18 and 13 for a third straight win.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Bucks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'3 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Bucks down 12 in the first,', 'then an 11–0 run in the fourth'] : ['Bucks down 12 in the first, then an 11–0 run from 95–95 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bucks ${D.leadUs}, Knicks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Bucks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Kuzma: 23 points', 'on 9 of 15'] : ['Kyle Kuzma: 23 points on 9 of 15']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Seven straight in the run,', 'ending with the three.'] : ['The last seven points of the 11–0 run, ending with the three that made it 106–95.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Kuzma and Herro:', '42 of the 114'] : ['Kyle Kuzma and Tyler Herro combined for 42 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the paint', 'and the glass'] : ['Won the paint and the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in cream, Knicks in gray.', 'Ware and Kuzma: 21 rebounds.'] : ['Bucks in cream, Knicks in gray. Kel’el Ware and Kyle Kuzma had 21 rebounds between them.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'15th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Wins over the Thunder, Spurs', 'and Knicks in five days.'] : ['Wins over the Thunder, Spurs and Knicks in five days.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Bucks 114 · Knicks 103 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Kuzma caps the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Kuzma'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Bucks' 114 to 103 home win over the Knicks: Kyle Kuzma's 3-pointer with 5 minutes 20 seconds left that made it 106 to 95 and capped an 11 to 0 run, quarter-by-quarter scoring, Kuzma's 23 points, the top scorers, how the Bucks won, and the next game.",
+ "figure": {
+  "player": "Kyle Kuzma",
+  "home": true,
+  "tall": 1.0385,
+  "ape": 1.037,
+  "mass": 0.9949,
+  "label": "Kyle Kuzma, listed 6-9, 221 lb (RealGM), 7-0 wingspan (Sportskeeda), No. 18 (Land of Basketball)"
+ },
+ "loser_top": [
+  [
+   "OG Anunoby",
+   20,
+   "12 rebounds · 7 assists"
+  ],
+  [
+   "Josh Hart",
+   17,
+   "5 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for Milwaukee's 114–103 home win over New York on Dec 2, 2026. All 114 Milwaukee points and all 103 New York points add up from the player lines, as do the shooting totals (44 of 91, 17 of 50 from three, 9 of 15 FT for Milwaukee; 36 of 90, 21 of 54, 10 of 17 for New York), which match Wire Report; rebounds 51–37 match Yahoo Sports and NerdSports. Quarter scores (27–29–32–26 to 36–17–30–20) are from Plain Text Sports and VAVEL; Milwaukee led 56–53 at the half and 88–83 after three. Points in the paint (50–26, also in NerdSports), bench points (37–31) and biggest leads (New York 12 at 31–19 in the first quarter, Milwaukee 11) are from Plain Text Sports. Records and ranks are from the site's standings after Wednesday's games.",
+  "Kyle Kuzma scored 23 on 9 of 15 with 8 rebounds, Tyler Herro 19 with 7 assists and Kel'el Ware, starting for the injured Myles Turner, 18 points and 13 rebounds with 3 steals and 2 blocks (box score; Yahoo Sports). Milwaukee rallied from a 36–27 first-quarter deficit for its third straight win, after beating Oklahoma City and San Antonio (Yahoo Sports). New York tied it 95–95 on Mohamed Diawara's three with 7:57 left; Ware scored twice and Kuzma had a bank shot, a dunk and the three for an 11–0 run (Plain Text Sports play-by-play; VAVEL). OG Anunoby had 20 points, 12 rebounds and 7 assists, Josh Hart 17 with five threes, and Jalen Brunson 13 on 6 of 18; Karl-Anthony Towns sat out with right Achilles soreness, and New York has lost four straight (box score; Wire Report; Digest Sports). Next: Milwaukee visits Utah on Sunday (Digest Sports; NerdSports).",
+  "The play of the game is an original illustration of Kyle Kuzma's 3-pointer with 5:20 left: Plain Text Sports' play-by-play has \"K. Kuzma makes 27' 3pt jump shot (T. Herro assists)\" at 5:20 of the fourth for 106–95, after his bank shot at 6:13 and dunk at 5:48. VAVEL's live updates have the same fourth-quarter three. So the board's Bucks +8 to Bucks +11 is 103–95 to 106–95. The defender isn't described, so the shot is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Milwaukee Bucks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Kuzma's listed 6-foot-9 and 221 pounds (RealGM) with a 7-foot wingspan (Sportskeeda), No. 18 (Land of Basketball), in the Bucks' home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Knicks vs. Bucks (Dec 2, 2026)",
+   "https://plaintextsports.com/nba/2026-12-02/nyk-mil",
+   "Player box, team totals, quarter scores, paint/bench points, biggest leads, play-by-play (11–0 run, Kuzma's three at 5:20, 103–95 to 106–95)"
+  ],
+  [
+   "Yahoo Sports: Formerly 2-win Bucks top Knicks for third straight victory after beating Spurs, Thunder",
+   "https://sports.yahoo.com/nba/article/formerly-2-win-bucks-top-knicks-for-third-straight-after-beating-spurs-thunder-041006619.html",
+   "Third straight win, 36–27 first quarter, rebounds 51–37, Ware starting for Turner, Brunson and Anunoby lines"
+  ],
+  [
+   "VAVEL: New York Knicks 103-114 Milwaukee Bucks, Kuzma and Ware power fourth-quarter surge",
+   "https://www.vavel.com/en-us/nba/2026/12/02/1281779-knicks-vs-bucks-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html",
+   "Quarter scores, halftime, fourth-quarter sequence"
+  ],
+  [
+   "NerdSports: Bucks 114, Knicks 103: Kyle Kuzma leads Milwaukee comeback",
+   "https://nerdsports.com/2026/12/02/bucks-knicks-recap-kyle-kuzma-comeback/",
+   "Paint points 50–26, Towns out, next games"
+  ],
+  [
+   "Wire Report: Kuzma, Ware Power Short-Handed Bucks Past Knicks 114-103",
+   "https://wire.report/article/kuzma-ware-power-short-handed-bucks-past-knicks-2026-12-02",
+   "Shooting totals, injuries"
+  ],
+  [
+   "Digest Sports: Milwaukee Bucks schedule",
+   "https://digestsports.com/nba/teams/milwaukee-bucks/",
+   "Next game at Utah"
+  ],
+  [
+   "Digest Sports: New York Knicks schedule",
+   "https://digestsports.com/nba/teams/new-york-knicks/",
+   "Knicks' four straight losses"
+  ],
+  [
+   "RealGM: Kyle Kuzma",
+   "https://basketball.realgm.com/player/wd/Summary/81004",
+   "Listed height and weight"
+  ],
+  [
+   "Sportskeeda: What is Kyle Kuzma's Wingspan?",
+   "https://www.sportskeeda.com/basketball/kyle-kuzma-wingspan",
+   "Wingspan"
+  ],
+  [
+   "Land of Basketball: Kyle Kuzma",
+   "https://www.landofbasketball.com/nba_players/kyle_kuzma.htm",
+   "Bucks jersey No. 18"
+  ]
+ ]
+}
