@@ -1,0 +1,109 @@
+{
+ "headline": "Luka's 45-point triple-double wins it",
+ "dek": "Down 6 after three, the Lakers won the fourth 37–25 behind Luka Dončić’s 45-point triple-double.",
+ "three": [
+  [
+   "Luka Dončić: 45 points, 12 rebounds, 11 assists",
+   "7 threes, 5 steals, and 16 points in the last 9:22."
+  ],
+  [
+   "Lakers down 6 at the half and after three, then won the fourth 37–25",
+   "Luka Dončić and Ziaire Williams combined for 65 of 129."
+  ],
+  [
+   "Won it from three and on the break",
+   "Threes made 17–10; fast-break points 28–13. L.A. made 17 threes to New Orleans’ 10."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   10
+  ],
+  [
+   "Fast-break points",
+   28,
+   13
+  ],
+  [
+   "Steals",
+   12,
+   9
+  ],
+  [
+   "Free throws made",
+   22,
+   21
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "13 of 25, 7 threes, 5 steals",
+   45
+  ],
+  [
+   "Ziaire Williams",
+   "LAL",
+   "off the bench, 5 of 8 from three",
+   20
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "4 assists, 4 rebounds",
+   19
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "5 of 10, 4 assists",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   33,
+   29,
+   37
+  ],
+  "home": [
+   35,
+   34,
+   29,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-LAL-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Bryce McGowens",
+    "NOP",
+    "9 of 14 · in a spot start",
+    22
+   ],
+   [
+    "Trey Murphy III",
+    "NOP",
+    "6 rebounds · 6 of 8 FT",
+    21
+   ],
+   [
+    "Jeremiah Fears",
+    "NOP",
+    "10 assists · 7 rebounds",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

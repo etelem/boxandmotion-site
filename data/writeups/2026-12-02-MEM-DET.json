@@ -1,0 +1,109 @@
+{
+ "headline": "Jenkins' fourth quarter carries the Pistons",
+ "dek": "Daniss Jenkins scored 24, with 17 in the fourth quarter, as Detroit won the second half 59–45.",
+ "three": [
+  [
+   "Daniss Jenkins: 24 points, 17 in the fourth",
+   "1 of 10 through three quarters, then 5 of 8 in the fourth and 10 of 11 at the line."
+  ],
+  [
+   "Pistons down 6 at the half, then won the second half 59–45",
+   "Daniss Jenkins and Isaiah Joe combined for 39 of 97."
+  ],
+  [
+   "Won it at the line and on turnovers",
+   "Free throws made 27–16; turnovers forced 23–13. Detroit made 27 free throws to Memphis’ 16."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   27,
+   16
+  ],
+  [
+   "Turnovers forced",
+   23,
+   13
+  ],
+  [
+   "Points in the paint",
+   40,
+   36
+  ],
+  [
+   "Assists",
+   23,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Daniss Jenkins",
+   "DET",
+   "17 in the fourth, 10 of 11 FT",
+   24
+  ],
+  [
+   "Isaiah Joe",
+   "DET",
+   "4 threes, 4 steals",
+   15
+  ],
+  [
+   "Duncan Robinson",
+   "DET",
+   "5 of 5 FT",
+   12
+  ],
+  [
+   "Ausar Thompson",
+   "DET",
+   "6 assists, 2 blocks",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   21,
+   21,
+   24
+  ],
+  "home": [
+   23,
+   15,
+   29,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-MEM-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Ty Jerome",
+    "MEM",
+    "7 of 14 · 4 assists",
+    17
+   ],
+   [
+    "Cedric Coward",
+    "MEM",
+    "10 rebounds · 3 assists",
+    12
+   ],
+   [
+    "Taylor Hendricks",
+    "MEM",
+    "off the bench · 4 of 8",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

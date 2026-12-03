@@ -1,0 +1,48 @@
+{
+ "out": "short-2026-12-02-LAL-NOP.html",
+ "team": "LAL",
+ "home": false,
+ "number": "77",
+ "player": "Luka Dončić",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0213
+ },
+ "build_note": "Listed 6-8, 230 lb, reported 6-11 wingspan (as in our earlier Luka recaps); No. 77",
+ "kicker": "LAKERS 129 · PELICANS 123 · DEC 2",
+ "hook": [
+  "Luka Dončić",
+  "steps back for 40"
+ ],
+ "clock": "Q4 · 4:28",
+ "us": "LAL",
+ "them": "NOP",
+ "score_before": [112, 110],
+ "score_make": [115, 110],
+ "stamp": "STEP-BACK 3",
+ "beat": [
+  "Lakers by 5, 4:28 left.",
+  "New Orleans led by 13 in the third."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Lakers",
+  "them": "Pelicans",
+  "us_pts": 129,
+  "them_pts": 123
+ },
+ "star": {
+  "name": "Luka Dončić",
+  "big": 45,
+  "big_label": "points on 13 of 25",
+  "lines": [
+   "12 rebounds, 11 assists, 5 steals",
+   "His first triple-double this season"
+  ]
+ },
+ "story": "Luka's 45-point triple-double. The Lakers came back from 13 down.",
+ "aria": "Animated Short: Luka Dončić's step-back 3-pointer with 4 minutes 28 seconds left that put the Lakers up 115 to 110 at New Orleans and gave him 40 points. Lakers win 129 to 123; he finished with 45 points, 12 rebounds and 11 assists. An original illustration, not traced from footage, not to scale."
+}

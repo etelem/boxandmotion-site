@@ -1,0 +1,109 @@
+{
+ "headline": "Siakam's 24 leads the Pacers past Atlanta",
+ "dek": "Pascal Siakam scored 24 as Indiana swept a back-to-back.",
+ "three": [
+  [
+   "Pascal Siakam: 24 points on 10 of 18",
+   "13 of them in the third quarter, with 8 rebounds."
+  ],
+  [
+   "Pacers up 4 at the half, then won the third 36–29",
+   "Pascal Siakam and Aaron Nesmith combined for 40 of 127."
+  ],
+  [
+   "Won the passing game and the three-point line",
+   "Assists 40–25; threes made 15–10. Indiana had 40 assists to Atlanta’s 25."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   40,
+   25
+  ],
+  [
+   "Threes made",
+   15,
+   10
+  ],
+  [
+   "Free throws made",
+   22,
+   17
+  ],
+  [
+   "Bench points",
+   57,
+   46
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Pascal Siakam",
+   "IND",
+   "10 of 18, 13 in the third",
+   24
+  ],
+  [
+   "Aaron Nesmith",
+   "IND",
+   "5 of 10, 4 of 4 FT",
+   16
+  ],
+  [
+   "Kelly Oubre Jr.",
+   "IND",
+   "off the bench, 3 steals",
+   14
+  ],
+  [
+   "Quenton Jackson",
+   "IND",
+   "off the bench, 4 of 5",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   31,
+   36,
+   24
+  ],
+  "home": [
+   35,
+   28,
+   29,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-IND-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Johnson",
+    "ATL",
+    "8 rebounds · 12 of 19",
+    26
+   ],
+   [
+    "Dyson Daniels",
+    "ATL",
+    "7 rebounds · 6 assists · 3 steals",
+    16
+   ],
+   [
+    "Corey Kispert",
+    "ATL",
+    "off the bench · 4 of 4 from three",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

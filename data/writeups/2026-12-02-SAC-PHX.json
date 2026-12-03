@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 31 ends the Suns' skid",
+ "dek": "Devin Booker scored 31 as Phoenix ended a four-game losing streak.",
+ "three": [
+  [
+   "Devin Booker: 31 points on 10 of 20",
+   "13 by halftime and 12 more in the third, with 8 of 10 at the line."
+  ],
+  [
+   "Suns up 17 at the half after winning the second quarter 39–24",
+   "Devin Booker and Dillon Brooks combined for 51 of 116."
+  ],
+  [
+   "Won the glass and the second quarter",
+   "Rebounds 52–37; second-quarter points 39–24. Phoenix outrebounded Sacramento 52 to 37."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   52,
+   37
+  ],
+  [
+   "Second-quarter points",
+   39,
+   24
+  ],
+  [
+   "Field goals made",
+   45,
+   38
+  ],
+  [
+   "Assists",
+   25,
+   22
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "10 of 20, 8 of 10 FT",
+   31
+  ],
+  [
+   "Dillon Brooks",
+   "PHX",
+   "9 of 14",
+   20
+  ],
+  [
+   "Collin Gillespie",
+   "PHX",
+   "8 rebounds, 3 threes",
+   17
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "5 of 8, 4 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   24,
+   30,
+   24
+  ],
+  "home": [
+   25,
+   39,
+   30,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-SAC-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "4 of 11 from three · 4 assists",
+    23
+   ],
+   [
+    "Domantas Sabonis",
+    "SAC",
+    "11 rebounds · 6 assists",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
