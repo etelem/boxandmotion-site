@@ -34,3 +34,4 @@ games_date,check,result,reason
 2026-12-01,06:40,waiting,8 scores verified (Covers+PTS/CBS; MIN-POR PTS+CBS) and saved; FOX missing MIN-POR UTA-GSW, CBS missing all
 2026-12-01,07:25,done,8 games from 6:40 pending; FOX main + CBS stale (MIN-POR UTA-GSW), FOX Timberwolves team page current 12:08Z
 2026-12-02,06:40,waiting,11 scores verified (Covers+PTS) and saved; FOX stale on MIN-LAC only, CBS stale on all
+2026-12-02,07:15,done,11 games from 6:40 pending; FOX main + CBS stale (MIN-LAC); FOX team page current 08:39Z
