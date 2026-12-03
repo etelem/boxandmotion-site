@@ -1,0 +1,103 @@
+{
+ "headline": "Kuzma and Ware lift the Bucks to a third straight win",
+ "dek": "Kyle Kuzma scored 23 and Kel’el Ware had 18 and 13 for a third straight win.",
+ "three": [
+  [
+   "Kyle Kuzma: 23 points on 9 of 15",
+   "The last seven points of the 11–0 run, ending with the three that made it 106–95."
+  ],
+  [
+   "Bucks down 12 in the first, then an 11–0 run from 95–95 in the fourth",
+   "Kyle Kuzma and Tyler Herro combined for 42 of 114."
+  ],
+  [
+   "Won the paint and the glass",
+   "Points in the paint 50–26; rebounds 51–37. Kel’el Ware and Kyle Kuzma had 21 rebounds between them."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   50,
+   26
+  ],
+  [
+   "Rebounds",
+   51,
+   37
+  ],
+  [
+   "Field goals made",
+   44,
+   36
+  ],
+  [
+   "Bench points",
+   37,
+   31
+  ]
+ ],
+ "battle_labels": [
+  "MIL",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Kyle Kuzma",
+   "MIL",
+   "9 of 15, 3 threes",
+   23
+  ],
+  [
+   "Tyler Herro",
+   "MIL",
+   "7 assists",
+   19
+  ],
+  [
+   "Kel’el Ware",
+   "MIL",
+   "13 rebounds, 7 of 9",
+   18
+  ],
+  [
+   "Ryan Rollins",
+   "MIL",
+   "6 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   17,
+   30,
+   20
+  ],
+  "home": [
+   27,
+   29,
+   32,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-NYK-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "OG Anunoby",
+    "NYK",
+    "12 rebounds · 7 assists",
+    20
+   ],
+   [
+    "Josh Hart",
+    "NYK",
+    "5 of 7 from three",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

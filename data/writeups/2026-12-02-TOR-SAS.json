@@ -1,0 +1,103 @@
+{
+ "headline": "Wembanyama and Harper combine for 65 as the Spurs rally",
+ "dek": "Victor Wembanyama scored 34 and Dylan Harper 31 after the Spurs trailed by 7 in the third.",
+ "three": [
+  [
+   "Victor Wembanyama: 34 points, 11 rebounds",
+   "16 in the third quarter, with the three and the dunk that flipped it to 84–82."
+  ],
+  [
+   "Spurs down 7 in the third, then closed the quarter on a 13–2 run",
+   "Victor Wembanyama and Dylan Harper combined for 65 of 120."
+  ],
+  [
+   "Won it at the line and in the paint",
+   "Free throws made 30–21; points in the paint 56–50. San Antonio made 30 of 34 free throws, Toronto 21 of 31."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   30,
+   21
+  ],
+  [
+   "Points in the paint",
+   56,
+   50
+  ],
+  [
+   "Fast-break points",
+   15,
+   10
+  ],
+  [
+   "Field goals made",
+   41,
+   40
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "11 of 19, 11 rebounds",
+   34
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "13 of 19, 16 in the fourth",
+   31
+  ],
+  [
+   "De’Aaron Fox",
+   "SAS",
+   "7 of 11, 5 assists",
+   19
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "7 of 10",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   26,
+   33,
+   27
+  ],
+  "home": [
+   29,
+   24,
+   33,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-TOR-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Allen Graves",
+    "TOR",
+    "9 of 17 · 8 rebounds",
+    25
+   ],
+   [
+    "Jamal Shead",
+    "TOR",
+    "9 assists",
+    23
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "George and Tatum hold off Charlotte",
+ "dek": "Paul George scored 21 and Jayson Tatum’s late fadeaway sealed it.",
+ "three": [
+  [
+   "Jayson Tatum: 17 points, 11 rebounds, 7 assists",
+   "7 of 7 at the line, and the fadeaway that made it 99–94 with 32 seconds left."
+  ],
+  [
+   "Celtics up 11 late in the fourth, then held off an 8–0 Charlotte push",
+   "Paul George and Derrick White combined for 39 of 105."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 15–12; threes made 14–13. Boston went 15 of 15 at the line."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   15,
+   12
+  ],
+  [
+   "Threes made",
+   14,
+   13
+  ],
+  [
+   "Assists",
+   26,
+   22
+  ],
+  [
+   "Bench points",
+   35,
+   33
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Paul George",
+   "BOS",
+   "8 of 18, 3 threes",
+   21
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "4 of 8 from three",
+   18
+  ],
+  [
+   "Jayson Tatum",
+   "BOS",
+   "11 rebounds, 7 assists",
+   17
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 6 of 9",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   21,
+   26,
+   27
+  ],
+  "home": [
+   23,
+   28,
+   27,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-CHA-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Coby White",
+    "CHA",
+    "4 of 10 from three",
+    25
+   ],
+   [
+    "Grant Williams",
+    "CHA",
+    "off the bench · two threes in the last 2:38",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

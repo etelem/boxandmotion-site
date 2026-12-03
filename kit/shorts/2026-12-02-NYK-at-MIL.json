@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-02-NYK-MIL.html",
+ "team": "MIL",
+ "home": true,
+ "number": "18",
+ "player": "Kyle Kuzma",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0385,
+  "ape": 1.037,
+  "mass": 0.9949
+ },
+ "build_note": "Listed 6-9, 221 lb (RealGM); 7-0 wingspan (Sportskeeda); No. 18 (Land of Basketball)",
+ "kicker": "BUCKS 114 · KNICKS 103 · DEC 2",
+ "hook": [
+  "Kyle Kuzma",
+  "caps an 11–0 run"
+ ],
+ "clock": "Q4 · 5:20",
+ "us": "MIL",
+ "them": "NYK",
+ "score_before": [
+  103,
+  95
+ ],
+ "score_make": [
+  106,
+  95
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Bucks by 11, 5:20 left.",
+  "From 95–95 to 106–95."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Bucks",
+  "them": "Knicks",
+  "us_pts": 114,
+  "them_pts": 103
+ },
+ "star": {
+  "name": "Kyle Kuzma",
+  "big": 23,
+  "big_label": "points on 9 of 15",
+  "lines": [
+   "Kel’el Ware: 18 and 13",
+   "Paint: 50 points to 26"
+  ]
+ },
+ "story": "Milwaukee came back from 12 down to beat New York. Its third straight win.",
+ "aria": "Animated Short: Kyle Kuzma's 3-pointer with 5 minutes 20 seconds left that capped an 11 to 0 run and put the Bucks up 106 to 95 over the Knicks. Bucks win 114 to 103. An original illustration, not traced from footage, not to scale."
+}
