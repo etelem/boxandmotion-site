@@ -1,0 +1,241 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 127, them: 119, record: '8–14', usName: 'Pacers', themName: 'Hawks',\n    quarters: [[36, 35], [31, 28], [36, 29], [24, 27]],\n    leadUs: 16, leadThem: 5,\n    star: {name: 'Pascal Siakam', stats: [['Points', 24, 25], ['Rebounds', 8, 10], ['Assists', 2, 5]]},\n    scorers: [\n      {name: 'Pascal Siakam', pts: 24, note: '10 of 18 · 13 in the third'},\n      {name: 'Aaron Nesmith', pts: 16, note: '5 of 10 · 4 of 4 FT'},\n      {name: 'Kelly Oubre Jr.', pts: 14, note: 'off the bench · 3 steals'},\n      {name: 'Quenton Jackson', pts: 13, note: 'off the bench · 4 of 5'},\n      {name: 'Andrew Nembhard', pts: 10, note: '12 assists · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Assists', us: 40, them: 25},\n      {label: 'Threes made', us: 15, them: 10},\n      {label: 'Free throws made', us: 22, them: 17},\n      {label: 'Bench points', us: 57, them: 46},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 45, them: 46},\n    ],\n    next: {opp: 'vs Heat', when: 'Mon, Dec 7, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Braden Smith's banked-in 3-pointer off Aaron Nesmith's pass with 8:37 left in the third quarter that made it 81–69 and capped Indiana's 14–2 run out of a 67–67 tie. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Smith banks it in",
+  "subP": "Smith from three, 8:37 left in the third",
+  "subL": "Braden Smith from three, Pacers up 78–69 with 8:37 left in the third",
+  "m0": "Pacers +9",
+  "m1": "Pacers +12",
+  "num": "3",
+  "cap1": "Smith banks in a three. Pacers by 12.",
+  "cap2": "81–69, capping a 14–2 run from a 67–67 tie.",
+  "clock": [
+   520.0,
+   517.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 127, Hawks 119 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Hawks'] : ['Pacers at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Siakam scored 24 as Indiana', 'swept a back-to-back.'] : ['Pascal Siakam scored 24 as Indiana swept a back-to-back.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'40 assists on 45 baskets'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers up 4 at the half,', 'won the third 36–29'] : ['Pacers up 4 at the half, then won the third 36–29']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pacers ${D.leadUs}, Hawks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Siakam: 24 points', 'on 10 of 18'] : ['Pascal Siakam: 24 points on 10 of 18']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 in the third quarter,', 'with 8 rebounds.'] : ['13 of them in the third quarter, with 8 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Siakam and Nesmith:', '40 of the 127'] : ['Pascal Siakam and Aaron Nesmith combined for 40 of 127']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the passing game', 'and the three-point line'] : ['Won the passing game and the three-point line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pacers in gold, Hawks in gray.', '40 assists to 25.'] : ['Pacers in gold, Hawks in gray. Indiana had 40 assists to Atlanta’s 25.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Swept a back-to-back, with', 'Haliburton rested on night two.'] : ['Swept the back-to-back, with Tyrese Haliburton rested on the second night.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 127 · Hawks 119 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Smith banks it in'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Siakam'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 127 to 119 road win over Atlanta: Braden Smith's banked-in three with 8 minutes 37 seconds left in the third quarter that made it 81 to 69, quarter-by-quarter scoring, Pascal Siakam's 24 points, the top scorers, how the Pacers won, and the next game.",
+ "figure": {
+  "player": "Braden Smith",
+  "home": false,
+  "tall": 0.9006,
+  "ape": 1.0712,
+  "mass": 0.9276,
+  "label": "Braden Smith, 5-10.25, 166.6 lb, 6-3.25 wingspan (2026 draft combine, via Sports Illustrated), No. 3"
+ },
+ "loser_top": [
+  [
+   "Jalen Johnson",
+   26,
+   "8 rebounds · 12 of 19"
+  ],
+  [
+   "Dyson Daniels",
+   16,
+   "7 rebounds · 6 assists · 3 steals"
+  ],
+  [
+   "Corey Kispert",
+   16,
+   "off the bench · 4 of 4 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports' game page for Indiana's 127–119 win at Atlanta on Dec 2, 2026. All 127 Indiana points and all 119 Atlanta points add up from the player lines, as do the shooting totals (45 of 81, 15 of 37 from three, 22 of 27 FT for Indiana; 46 of 89, 10 of 35, 17 of 24 for Atlanta), assists (40–25) and steals (10–8). The Indianapolis Star has the same 45 baskets, 40 assists and 15 threes; the AP has 40 assists on 45 baskets and Atlanta's 10 of 35 from three. Bench points (57–46) are summed from Digest's bench lines; the Star's bench shooting (20 of 28) matches. Quarter scores (36–31–36–24 to 35–28–29–27) are on Digest Sports and VAVEL, with 36–35 after one, 67–63 at the half and 103–92 after three (AP). Indiana's biggest lead was 16 in the third (AP; Field Level Media); Atlanta's biggest lead (5) is from Digest Sports. Records and ranks are from the site's standings after Wednesday's games.",
+  "Pascal Siakam scored 24 with 8 rebounds, 13 of them in the third quarter, a night after his season-high 38 at Cleveland; Aaron Nesmith had 16, Kelly Oubre Jr. 14, Andrew Nembhard 10 with 12 assists and Braden Smith 11 assists, and seven Pacers scored in double figures (AP). Indiana had a season-high 40 assists on 45 baskets (AP; Indianapolis Star). It was 67–67 at 11:15 of the third before Indiana's 14–2 run (Field Level Media), with four straight made threes taking the lead to 81–69 (Atlanta Journal-Constitution); Indiana went 7 of 11 from three in the third (AP). Tyrese Haliburton sat out the second game of the back-to-back (AP; Field Level Media). Jalen Johnson had 26 points and 8 rebounds for Atlanta, and Dyson Daniels 16 with 7 rebounds, 6 assists and 3 steals (box score; Field Level Media). Next: Indiana hosts Miami on Monday (AP; 7:00 PM ET per SportsBettingDime) and Atlanta hosts Philadelphia in the NBA Cup quarterfinals on Friday (AP).",
+  "The play of the game is an original illustration of Braden Smith's three with 8:37 left in the third quarter: Digest Sports' play-by-play has Smith's 24-foot jump bank shot (Aaron Nesmith assists) at 8:37 for 81–69, right after Nesmith's step-back three at 9:23 made it 78–69. So the board's Pacers +9 to Pacers +12 is 78–69 to 81–69. The Atlanta Journal-Constitution has the run of four straight threes, Smith's among them, taking the lead to 81–69, and the Indianapolis Star mentions Smith's banked-in three in the third quarter. The shot's exact form isn't described beyond the bank, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Smith's 2026 draft combine measurements: 5-foot-10¼, 166.6 pounds and a 6-foot-3¼ wingspan (Sports Illustrated), with No. 3 (Wikipedia), in the Pacers' road kit. He has a proposed look (not yet approved); it is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Pacers vs Hawks NBA Box Score, Dec 2, 2026",
+   "https://digestsports.com/nba/games/pacers-vs-hawks-2026-12-03/",
+   "Player box, team totals, quarter scores, biggest leads, play-by-play (Smith's bank-shot three at 8:37 Q3, 78–69 to 81–69)"
+  ],
+  [
+   "AP via WRAL: Pascal Siakam scores 24 points as the Pacers beat the Hawks 127-119 to sweep a back-to-back",
+   "https://www.wral.com/news/ap/6348d-pascal-siakam-scores-24-points-as-the-pacers-beat-the-hawks-127-119-to-sweep-a-back-to-back/",
+   "Score at each break, 16-point lead, 7 of 11 threes in the third, 40 assists, Haliburton, next games"
+  ],
+  [
+   "Field Level Media via Yardbarker: Shorthanded Pacers pull away from Hawks in second half",
+   "https://www.yardbarker.com/nba/articles/shorthanded_pacers_pull_away_from_hawks_in_second_half/s1_17045_44656054",
+   "67–67 at 11:15 of the third, 14–2 run, lead of 16, stat lines"
+  ],
+  [
+   "Atlanta Journal-Constitution: Hawks can't cool Pacers' hot shooting in third quarter",
+   "https://www.ajc.com/sports/2026/12/hawks-cant-cool-pacers-hot-shooting-in-third-quarter-drop-second-straight-game/",
+   "Four straight threes, Smith's among them, to 81–69"
+  ],
+  [
+   "Indianapolis Star via Yahoo Sports: 3 takeaways from one of Pacers biggest wins of season vs Hawks",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-one-pacers-biggest-035345066.html",
+   "Siakam's third quarter, 40 assists on 45 baskets, 15 threes, Smith's banked-in three, record 8–14"
+  ],
+  [
+   "VAVEL USA: Indiana Pacers 127-119 Atlanta Hawks",
+   "https://www.vavel.com/en-us/nba/2026/12/02/1281781-pacers-vs-hawks-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+   "Quarter scores"
+  ],
+  [
+   "SportsBettingDime: Heat vs Pacers, Monday, December 7, 2026",
+   "https://www.sportsbettingdime.com/nba/odds/matchup/heat-vs-pacers/",
+   "Next game time (7:00 PM ET)"
+  ],
+  [
+   "Sports Illustrated: What Were Braden Smith's Official Measurements at the NBA Scouting Combine?",
+   "https://www.si.com/college/purdue/basketball/what-were-braden-smith-official-measurements-nba-scouting-combine-purdue-basketball",
+   "Height, weight and wingspan for the figure"
+  ],
+  [
+   "Wikipedia: Braden Smith (basketball)",
+   "https://en.wikipedia.org/wiki/Braden_Smith_(basketball)",
+   "Number 3"
+  ]
+ ]
+}

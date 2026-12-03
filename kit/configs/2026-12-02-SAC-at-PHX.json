@@ -1,0 +1,231 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 116, them: 101, record: '10–11', usName: 'Suns', themName: 'Kings',\n    quarters: [[25, 23], [39, 24], [30, 30], [22, 24]],\n    leadUs: 22, leadThem: 1,\n    star: {name: 'Devin Booker', stats: [['Points', 31, 35], ['Rebounds', 5, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 31, note: '10 of 20 · 8 of 10 FT'},\n      {name: 'Dillon Brooks', pts: 20, note: '9 of 14'},\n      {name: 'Collin Gillespie', pts: 17, note: '8 rebounds · 3 threes'},\n      {name: 'Miles Bridges', pts: 13, note: '5 of 8 · 4 assists'},\n      {name: 'Khaman Maluach', pts: 11, note: '11 rebounds · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 52, them: 37},\n      {label: 'Second-quarter points', us: 39, them: 24},\n      {label: 'Field goals made', us: 45, them: 38},\n      {label: 'Assists', us: 25, them: 22},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 36, them: 48},\n      {label: 'Steals', us: 7, them: 12},\n    ],\n    next: {opp: 'at Rockets', when: 'Sun, Dec 6, 3:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Devin Booker's driving bank floater off Luke Kennard's pass with 2:41 left in the third quarter, plus the free throw, that made it 85–72 after Sacramento had cut a 22-point lead to nine. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Booker’s and-one",
+  "subP": "Booker drives, 2:41 left in the 3rd",
+  "subL": "Devin Booker on the drive, Suns up 82–72, 2:41 left in the third",
+  "m0": "Suns +10",
+  "m1": "Suns +12",
+  "num": "15",
+  "cap1": "Booker’s and-one. Suns by 13.",
+  "cap2": "85–72 with the free throw. Never within 10 again.",
+  "clock": [
+   164,
+   161
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Kings at Suns Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 116, Kings 101 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Kings at', 'Suns'] : ['Kings at Suns']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker scored 31 as Phoenix', 'ended a four-game skid.'] : ['Devin Booker scored 31 as Phoenix ended a four-game losing streak.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended a four-game losing streak'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns up 17 at the half,', 'won the second 39–24'] : ['Suns up 17 at the half after winning the second quarter 39–24']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 31 points', 'on 10 of 20'] : ['Devin Booker: 31 points on 10 of 20']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 by halftime,', '12 more in the third.'] : ['13 by halftime and 12 more in the third, with 8 of 10 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Brooks:', '51 of the 116'] : ['Devin Booker and Dillon Brooks combined for 51 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the glass', 'and the second quarter'] : ['Won the glass and the second quarter']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Suns in orange, Kings in gray.', '52 rebounds to 37.'] : ['Suns in orange, Kings in gray. Phoenix outrebounded Sacramento 52 to 37.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Rockets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–5';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Sixth straight win', 'over Sacramento.'] : ['Sixth straight win over Sacramento.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 116 · Kings 101 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Booker’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 116 to 101 home win over the Kings: Devin Booker's three-point play with 2 minutes 41 seconds left in the third quarter that made it 85 to 72, quarter-by-quarter scoring, Booker's 31 points, the top scorers, how the Suns won, and the next game.",
+ "figure": {
+  "player": "Devin Booker",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0422,
+  "mass": 0.9852,
+  "label": "Devin Booker, listed 6-5, 206 lb, 6-8¼ wingspan (2015 combine), No. 15"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   23,
+   "4 of 11 from three · 4 assists"
+  ],
+  [
+   "Domantas Sabonis",
+   21,
+   "11 rebounds · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for Phoenix's 116–101 win over Sacramento on Dec 2, 2026 (the CBS Sports gametracker still showed the preview when checked). All 116 Phoenix points and all 101 Sacramento points add up from the player lines, as do the rebounds (52–37, offensive 16–11), assists (25–22), steals (7–12) and shooting (45 of 91, 13 of 35 from three, 13 of 16 FT for Phoenix; 38 of 87, 11 of 37, 14 of 20 for Sacramento); NerdSports has the same shooting and rebound totals. Quarter scores (25–39–30–22 to 23–24–30–24) are on Plain Text Sports and NerdSports; Phoenix led 64–47 at the half (SB Nation via Yahoo Sports; Field Level Media). Biggest leads, 22 for Phoenix and 1 for Sacramento, are from Plain Text Sports; SB Nation has the 22 at 103–81. Points in the paint (Kings 48–36) are on NerdSports and Hoops Nightly. Turnovers are left out (sources differ). Records and ranks are from the site's standings after Wednesday's games.",
+  "Devin Booker scored 31 on 10 of 20 with 8 of 10 free throws, Dillon Brooks had 20, Collin Gillespie 17 with 8 rebounds in his first start of the season, Miles Bridges 13, Khaman Maluach 11 and 11 rebounds for his first double-double of the season, and Ryan Dunn 10: six Suns in double figures (Field Level Media; box score). Phoenix closed the second quarter on a 26–11 run for a 64–47 halftime lead; Sacramento cut it to 79–70 on Maxime Raynaud's alley-oop late in the third but never got closer (Field Level Media), and Booker's 10-point burst late in the third, a jumper and a three-point play, pushed it back out (VAVEL). Booker had 13 by halftime and 12 in the third (play-by-play). The win ended a four-game losing streak and was Phoenix's sixth straight over Sacramento; Jalen Green missed the game ill, and Dunn left late in the third with a back injury (Field Level Media). Darius Acuff Jr. had 23 and Domantas Sabonis 21 with 11 rebounds and 6 assists for the Kings, who are 2-19 (box score; Field Level Media). Next: Phoenix visits Houston and Sacramento visits Denver, both on Sunday (Plain Text Sports schedule; SB Nation; Sactown Sports).",
+  "The play of the game is an original illustration of Devin Booker's three-point play with 2:41 left in the third quarter: Plain Text Sports' play-by-play has Booker's 13-foot driving floating bank jump shot, assisted by Luke Kennard, with the foul on Maxime Raynaud and the free throw, for 84–72 and then 85–72, right after Raynaud's floater made it 82–72. So the board's Suns +10 to Suns +12 is 82–72 to 84–72, and the free throw made it 13. VAVEL's live report has Booker's three-point play in a 10-point Suns burst late in the third. After it, the Kings never got within 10 again (play-by-play). The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Devin Booker's listed 6-foot-5 and 206 pounds (Basketball-Reference; Wikipedia) with No. 15, the number he switched to for 2026-27 (Cronkite News), and his arms are scaled to a 6-foot-8¼ wingspan measured at the 2015 draft combine (Tankathon). He is drawn in Phoenix's home white with his proposed look from the site's look sheet (not yet approved). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Kings vs. Suns (Dec 2, 2026)",
+   "https://plaintextsports.com/nba/2026-12-02/sac-phx",
+   "Player box, team totals, quarter scores, biggest leads, play-by-play (Booker's three-point play at 2:41 of the third, 82–72 to 85–72)"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Next games: Suns at Rockets and Kings at Nuggets, Sun Dec 6"
+  ],
+  [
+   "Field Level Media (via The Ticket): Suns snap 4-game skid with sixth straight defeat of Kings",
+   "https://www.theticket.com/2026/12/02/suns-snap-4-game-skid-with-sixth-straight-defeat-of-kings/",
+   "26–11 run to end the half, 79–70 low point, streaks, first start and double-double, Green and Dunn"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Game Recap: Suns get back on track with new starters, beat Kings, 116-101",
+   "https://sports.yahoo.com/nba/articles/game-recap-suns-back-track-043504045.html",
+   "64–47 half, 39–24 second quarter, 22-point lead at 103–81, next game at Houston"
+  ],
+  [
+   "NerdSports: Suns vs. Kings Recap: Booker Scores 31 in Phoenix's 116-101 Win",
+   "https://nerdsports.com/2026/12/02/suns-kings-recap-devin-booker-31-points/",
+   "Quarter scores, shooting and rebound totals, paint points, records"
+  ],
+  [
+   "VAVEL USA: Sacramento Kings 101-116 Phoenix Suns, Dillon Brooks scores 20 beside Devin Booker",
+   "https://www.vavel.com/en-us/nba/2026/12/02/1281785-kings-vs-suns-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+   "Booker's 10-point burst with a three-point play late in the third"
+  ],
+  [
+   "Hoops Nightly: Suns pull away with a 39-point second quarter and beat the Kings",
+   "https://hoopsnightly.com/games/2026-12-02-sac-at-phx/story",
+   "Paint points cross-check, 22-point lead"
+  ],
+  [
+   "Sactown Sports: Kings lose in familiar fashion, fall to 2-19 on the season",
+   "https://sactownsports.com/nba/sacramento-kings/kings-lose-in-familiar-fashion-fall-to-2-19-on-the-season",
+   "Kings' 10–0 third-quarter run, Kings' next game at Denver"
+  ],
+  [
+   "Basketball-Reference - Devin Booker",
+   "https://www.basketball-reference.com/players/b/bookede01.html",
+   "Height and weight"
+  ],
+  [
+   "Wikipedia - Devin Booker",
+   "https://en.wikipedia.org/wiki/Devin_Booker",
+   "Height and weight, No. 15"
+  ],
+  [
+   "Cronkite News - Phoenix Suns' Devin Booker acknowledges father with switch to No. 15",
+   "https://cronkitenews.azpbs.org/2026/06/22/phoenix-suns-devin-booker-jersey-number/",
+   "Jersey No. 15 for 2026-27"
+  ],
+  [
+   "Tankathon - Devin Booker 2015 NBA Draft profile",
+   "https://www.tankathon.com/players/devin-booker",
+   "Wingspan 6'8.25\" (2015 combine)"
+  ]
+ ]
+}

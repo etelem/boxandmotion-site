@@ -1,0 +1,242 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 97, them: 89, record: '14–7', usName: 'Pistons', themName: 'Grizzlies',\n    quarters: [[23, 23], [15, 21], [29, 21], [30, 24]],\n    leadUs: 12, leadThem: 10,\n    star: {name: 'Daniss Jenkins', stats: [['Points', 24, 25], ['Rebounds', 3, 5], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Daniss Jenkins', pts: 24, note: '17 in the fourth · 10 of 11 FT'},\n      {name: 'Isaiah Joe', pts: 15, note: '4 threes · 4 steals'},\n      {name: 'Duncan Robinson', pts: 12, note: '5 of 5 FT'},\n      {name: 'Ausar Thompson', pts: 11, note: '6 assists · 2 blocks'},\n      {name: 'Paul Reed', pts: 9, note: 'off the bench · 7 rebounds · 4 steals'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 27, them: 16},\n      {label: 'Turnovers forced', us: 23, them: 13},\n      {label: 'Points in the paint', us: 40, them: 36},\n      {label: 'Assists', us: 23, them: 18},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 7, them: 15},\n      {label: 'Defensive rebounds', us: 26, them: 37},\n    ],\n    next: {opp: 'vs Celtics', when: 'Sat, Dec 5, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Daniss Jenkins' 23-foot 3-pointer from Ronald Holland II with 8:44 left that made it 76–72, the first of his 17 fourth-quarter points. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Jenkins from deep",
+  "subP": "Jenkins from 23 feet, 8:44 left",
+  "subL": "Daniss Jenkins from 23 feet, Pistons up 73–72 with 8:44 left",
+  "m0": "Pistons +1",
+  "m1": "Pistons +4",
+  "num": "24",
+  "cap1": "Jenkins from deep. Pistons by 4.",
+  "cap2": "76–72, the start of his 17-point fourth quarter.",
+  "clock": [
+   527,
+   524
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Grizzlies at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 97, Grizzlies 89 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Grizzlies at', 'Pistons'] : ['Grizzlies at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jenkins scored 24,', '17 in the fourth.'] : ['Daniss Jenkins scored 24, with 17 in the fourth quarter, as Detroit won the second half 59–45.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 4 of their last 5'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons down 6 at the half,', 'won the second half 59–45'] : ['Pistons down 6 at the half, then won the second half 59–45']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, Grizzlies ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jenkins: 24 points,', '17 in the fourth'] : ['Daniss Jenkins: 24 points, 17 in the fourth']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['1 of 10 through three,', 'then 5 of 8 in the fourth.'] : ['1 of 10 through three quarters, then 5 of 8 in the fourth and 10 of 11 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Jenkins and Joe:', '39 of the 97'] : ['Daniss Jenkins and Isaiah Joe combined for 39 of 97']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on turnovers'] : ['Won it at the line and on turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pistons in blue, Grizzlies in gray.', '27 free throws to 16.'] : ['Pistons in blue, Grizzlies in gray. Detroit made 27 free throws to Memphis’ 16.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Celtics’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Won without Cade Cunningham', 'and Jalen Duren.'] : ['They won without Cade Cunningham and Jalen Duren.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 97 · Grizzlies 89 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Jenkins from deep'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jenkins'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 45;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 97 to 89 home win over Memphis: Daniss Jenkins' 3-pointer with 8 minutes 44 seconds left that made it 76 to 72, quarter-by-quarter scoring, Jenkins' 24 points with 17 in the fourth quarter, the top scorers, how the Pistons won, and the next game.",
+ "figure": {
+  "player": "Daniss Jenkins",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.8875,
+  "label": "Daniss Jenkins, listed 6-4, 165 lb (Basketball-Reference; Wikipedia); no wingspan reported, No. 24"
+ },
+ "loser_top": [
+  [
+   "Ty Jerome",
+   17,
+   "7 of 14 · 4 assists"
+  ],
+  [
+   "Cedric Coward",
+   12,
+   "10 rebounds · 3 assists"
+  ],
+  [
+   "Taylor Hendricks",
+   12,
+   "off the bench · 4 of 8"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com for Detroit's 97–89 home win over Memphis on Dec 2, 2026. All 97 Detroit points and all 89 Memphis points add up from the player lines, as do the quarter scores (23–15–29–30 to 23–21–21–24), the shooting totals (31 of 75, 8 of 36 from three, 27 of 34 FT for Detroit; 31 of 77, 11 of 35, 16 of 23 for Memphis), offensive and defensive rebounds (7–15, 26–37) and turnovers (13 for Detroit, 23 for Memphis). Assists (23–18), points in the paint (40–36) and the biggest leads (Detroit 12, Memphis 10) are from Covers; Plain Text Sports has the same line score and final. The Ticket also has Detroit forcing 23 turnovers. Memphis led 44–38 at the half (The Ticket; NerdSports). Records are from the site's standings after Wednesday's games.",
+  "Daniss Jenkins scored 24, 21 after halftime and 17 in the fourth quarter (Roundtable Sports via Yahoo; The Ticket); he was 1 of 10 from the floor through three quarters and 5 of 8 in the fourth with two threes and 5 of 6 free throws (SB Nation via Yahoo). Isaiah Joe had 15 with four 3-pointers, Duncan Robinson 12 and Ausar Thompson 11 with 6 assists (box score; The Ticket). Memphis' 14–0 second-quarter run made it 39–29, its biggest lead; Detroit's 9–0 third-quarter run and Isaiah Joe's step-back three with 6:05 left put the Pistons ahead 55–52, and they led 67–65 after three (The Ticket). In the fourth, Kevin Huerter's jumper at 9:22 put Detroit ahead for good at 73–72; Jenkins then scored Detroit's 10 straight points from 6:34 to 3:30 (77–78 to 77–88), and Detroit led by 12 at 89–77 (Plain Text Sports play-by-play; The Ticket). Memphis outrebounded Detroit 52–33 (box score; SB Nation). Zach Edey was ejected with 45.3 seconds left after a double technical with Ausar Thompson (Plain Text Sports play-by-play; SB Nation). Detroit played without Cade Cunningham and Jalen Duren (Roundtable Sports via Yahoo; Wire Report). Detroit has won 4 of its last 5 (The Ticket; the site's results) and Memphis has lost three straight (The Ticket). Ty Jerome had 17 and Cedric Coward 12 points and 10 rebounds for Memphis (box score). Next: Detroit hosts Boston on Saturday, Dec 5 at 7:30 PM ET (CBS Sports schedule; Roundtable Sports via Yahoo).",
+  "The play of the game is an original illustration of Daniss Jenkins' 3-pointer with 8:44 left: the Plain Text Sports play-by-play has \"D. Jenkins makes 23' 3pt (R. Holland II assists)\" at 8:44 of the fourth for 76–72 (shown there as 72–76, Memphis first), right after Kevin Huerter's jumper at 9:22 made it 73–72. The Ticket has Huerter's jumper and Jenkins' three giving Detroit a 76–72 lead with 8:44 left. So the board's Pistons +1 to Pistons +4 is 73–72 to 76–72. The move before the shot isn't described, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Jenkins' listed 6-foot-4 and 165 pounds (Basketball-Reference; Wikipedia), in the Pistons' home white with No. 24 (Wikipedia). No wingspan is reported, so his arms are at the default length. He has no approved look on file yet, so he is drawn in the kit with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers.com: Grizzlies vs Pistons Game Overview (Dec 2, 2026)",
+   "https://www.covers.com/sport/basketball/nba/matchup/388814",
+   "Player box, team totals, quarter scores, paint points, biggest leads"
+  ],
+  [
+   "Plain Text Sports: Grizzlies at Pistons (Dec 2, 2026)",
+   "https://plaintextsports.com/nba/2026-12-02/mem-det",
+   "Line score, fourth-quarter play-by-play (Jenkins' three at 8:44, 73–72 to 76–72; Jenkins' 10 straight; Edey's ejection)"
+  ],
+  [
+   "The Ticket: Pistons grind out win over Grizzlies, keep hot stretch going",
+   "https://www.theticket.com/2026/12/02/pistons-grind-out-win-over-grizzlies-keep-hot-stretch-going/",
+   "Runs, halftime and third-quarter scores, the 76–72 lead at 8:44, 23 turnovers forced, streaks"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Detroit Pistons Stifle Grizzlies In 97-89 Win Behind Daniss Jenkins' Second-Half Surge",
+   "https://sports.yahoo.com/nba/articles/detroit-pistons-stifle-grizzlies-97-032504106.html",
+   "Jenkins' 21 after halftime and 17 in the fourth, Cunningham and Duren out, record, next game"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Pistons vs. Grizzlies final score: Detroit outduels Memphis in sloppy slugfest",
+   "https://sports.yahoo.com/nba/articles/pistons-vs-grizzlies-final-score-032254350.html",
+   "Jenkins 1 of 10 through three quarters and 5 of 8 in the fourth, rebounding, Edey's technicals"
+  ],
+  [
+   "NerdSports: Pistons Beat Grizzlies 97-89 Behind Daniss Jenkins' 24 Points",
+   "https://nerdsports.com/2026/12/02/pistons-grizzlies-recap-daniss-jenkins/",
+   "Halftime score, records"
+  ],
+  [
+   "Wire Report: Daniss Jenkins Scores 24 as Short-Handed Pistons Hold Off Grizzlies 97-89",
+   "https://wire.report/article/daniss-jenkins-scores-24-as-short-handed-pistons-2026-12-02",
+   "Absences"
+  ],
+  [
+   "CBS Sports: Detroit Pistons schedule 2026-27",
+   "https://www.cbssports.com/nba/teams/det/detroit-pistons/schedule/",
+   "Next game (vs Boston, Dec 5, 7:30 PM)"
+  ],
+  [
+   "Basketball-Reference: Daniss Jenkins",
+   "https://www.basketball-reference.com/players/j/jenkida01.html",
+   "Height and weight for the figure"
+  ],
+  [
+   "Wikipedia: Daniss Jenkins",
+   "https://en.wikipedia.org/wiki/Daniss_Jenkins",
+   "Number, height and weight for the figure"
+  ]
+ ]
+}

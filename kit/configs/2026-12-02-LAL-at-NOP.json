@@ -1,0 +1,237 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 129, them: 123, record: '17–5', usName: 'Lakers', themName: 'Pelicans',\n    quarters: [[30, 35], [33, 34], [29, 29], [37, 25]],\n    leadUs: 9, leadThem: 13,\n    star: {name: 'Luka Dončić', stats: [['Points', 45, 50], ['Rebounds', 12, 15], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 45, note: '13 of 25 · 7 threes · 5 steals'},\n      {name: 'Ziaire Williams', pts: 20, note: 'off the bench · 5 of 8 from three'},\n      {name: 'Austin Reaves', pts: 19, note: '4 assists · 4 rebounds'},\n      {name: 'Quentin Grimes', pts: 14, note: '5 of 10 · 4 assists'},\n      {name: 'Walker Kessler', pts: 11, note: '10 rebounds · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 17, them: 10},\n      {label: 'Fast-break points', us: 28, them: 13},\n      {label: 'Steals', us: 12, them: 9},\n      {label: 'Free throws made', us: 22, them: 21},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 52, them: 66},\n      {label: 'Offensive rebounds', us: 15, them: 19},\n    ],\n    next: {opp: 'at Thunder', when: 'Sun, Dec 6, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Luka Dončić's 27-foot step-back 3-pointer with 4:28 left that made it 115–110; he scored 16 in the last 9:22. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Luka’s step-back",
+  "subP": "Luka steps back, 4:28 left",
+  "subL": "Luka Dončić steps back, Lakers up 112–110 with 4:28 left",
+  "m0": "Lakers +2",
+  "m1": "Lakers +5",
+  "num": "77",
+  "cap1": "Luka’s step-back three. Lakers by 5.",
+  "cap2": "115–110. That gave him 40; he finished with 45.",
+  "clock": [
+   271,
+   268
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 129, Pelicans 123 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Pelicans'] : ['Lakers at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 6 after three, the', 'Lakers won the 4th 37–25.'] : ['Down 6 after three, the Lakers won the fourth 37–25 behind Luka Dončić’s 45-point triple-double.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Avoided their first losing streak'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers down 6 at the half,', 'then won the fourth 37–25'] : ['Lakers down 6 at the half and after three, then won the fourth 37–25']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Utah’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Luka: 45, 12', 'and 11'] : ['Luka Dončić: 45 points, 12 rebounds, 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 threes, 5 steals, and 16', 'in the last 9:22.'] : ['7 threes, 5 steals, and 16 points in the last 9:22.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Luka and Williams:', '65 of the 129'] : ['Luka Dončić and Ziaire Williams combined for 65 of 129']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 50;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the break'] : ['Won it from three and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Lakers in gold, Pelicans in gray.', '17 threes to New Orleans’ 10.'] : ['Lakers in gold, Pelicans in gray. L.A. made 17 threes to New Orleans’ 10.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Thunder’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Luka: first ever with two', '45-10-10-5 games.'] : ['Dončić: the first player with two career games of 45 points, 10 rebounds, 10 assists and 5 steals.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 129 · Pelicans 123 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Luka’s step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Luka'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 129 to 123 road win over New Orleans: Luka Dončić's step-back 3-pointer with 4 minutes 28 seconds left that made it 115 to 110, quarter-by-quarter scoring, Dončić's 45-point triple-double, the top scorers, how the Lakers won, and the next game.",
+ "figure": {
+  "player": "Luka Dončić",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0213,
+  "label": "Luka Dončić, listed 6-8, 230 lb, reported 6-11 wingspan"
+ },
+ "loser_top": [
+  [
+   "Bryce McGowens",
+   22,
+   "9 of 14 · in a spot start"
+  ],
+  [
+   "Trey Murphy III",
+   21,
+   "6 rebounds · 6 of 8 FT"
+  ],
+  [
+   "Jeremiah Fears",
+   20,
+   "10 assists · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Lakers' 129–123 win at New Orleans on Dec 2, 2026. All 129 Los Angeles points and all 123 New Orleans points add up from the player lines, as do the shooting totals (45 of 93, 17 of 46 from three, 22 of 31 FT for L.A.; 46 of 99, 10 of 31, 21 of 29 for New Orleans). Offensive rebounds (15–19), assists (25–29), steals (12–9), the biggest leads (Lakers 9, Pelicans 13) and the quarter scores (30–33–29–37 to 35–34–29–25) are from Plain Text Sports; NerdSports and Hoops Nightly have the same quarter scores, threes and steals. Fast-break points (28–13) are from NerdSports and Hoops Nightly, and points in the paint (52–66) from the AP and NerdSports. New Orleans' 13-point lead came early in the third quarter (Plain Text Sports; The Sporting Tribune; Hoops Nightly). Records and ranks are from the site's standings after Wednesday's games.",
+  "Luka Dončić had 45 points, 12 rebounds, 11 assists and 5 steals, his first triple-double of the season and the 91st of his career, with seven 3-pointers (AP). New Orleans led 69–63 at the half and 98–92 after three, and led 101–97 when Dončić came back for the final 9:22; he scored 16 from there, and the Lakers won the fourth quarter 37–25 (AP; Plain Text Sports). He became the first player with more than one career game of at least 45 points, 10 rebounds, 10 assists and 5 steals (AP). The win kept the Lakers from their first losing streak of the season (Yahoo Sports). Ziaire Williams scored 20 off the bench with five 3-pointers, Austin Reaves 19 and Walker Kessler 11 with 10 rebounds (AP; NerdSports). Bryce McGowens scored 22 in a spot start, Trey Murphy III 21 and Jeremiah Fears 20 with 10 assists for New Orleans (AP; box score). Matisse Thybulle left in the third quarter with a right rib injury (The Sporting Tribune). Next: the Lakers visit Oklahoma City on Sunday (AP; CBS Sports and Sports Media Watch for the 7:00 PM ET tip) and New Orleans hosts Golden State on Monday (AP).",
+  "The play of the game is an original illustration of Luka Dončić's step-back 3-pointer with 4:28 left: Plain Text Sports' play-by-play has \"L. Dončić step-back 3PT\" at 4:28 of the fourth for 115–110, right after Collin Sexton's layup at 5:42 made it 112–110. The AP describes it as a 27-footer that gave the Lakers a 115–110 lead with 4:28 left, and Yahoo Sports as a step-back 3-pointer over Bryce McGowens that took him to 40 points. So the board's Lakers +2 to Lakers +5 is 112–110 to 115–110. The reel's play scene draws the template's pull-up from beyond the arc rather than the step-back itself. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Dončić's listed 6-foot-8 and 230 pounds with No. 77, arms scaled to a reported 6-foot-11 wingspan (the same figure as earlier recaps), in the Lakers' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Lakers at Pelicans (Dec 2, 2026)",
+   "https://plaintextsports.com/nba/2026-12-02/lal-nop",
+   "Player box, team totals, quarter scores, biggest leads, play-by-play (Dončić's step-back three at 4:28, 112–110 to 115–110)"
+  ],
+  [
+   "AP via WPXI: Luka Doncic has 45 points and his first triple-double of the season as Lakers beat Pelicans 129-123",
+   "https://www.wpxi.com/sports/luka-doncic-has-45/OGWFP6FM5E3BDPLOJQMNMYXVTU/",
+   "Halftime, 101–97 when Dončić returned, the 27-footer at 4:28, 66–52 in the paint, stat lines, next games"
+  ],
+  [
+   "AP via Yahoo Sports: Luka Doncic achieves an NBA first with his 45-point triple-double as the Lakers beat the Pelicans",
+   "https://sports.yahoo.com/nba/articles/luka-doncic-achieves-nba-first-053935653.html",
+   "16 points in the final 9:22, the 45-10-10-5 first, 91st triple-double"
+  ],
+  [
+   "Yahoo Sports: Luka Dončić drops first triple-double of the season to lead Lakers past Pelicans, avoid losing skid",
+   "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-drops-first-triple-double-of-the-season-to-lead-lakers-past-pelicans-avoid-losing-skid-033116609.html",
+   "Step-back over McGowens to 40 points, no losing streak yet"
+  ],
+  [
+   "NerdSports: Lakers Beat Pelicans 129-123 Behind Doncic's 45-Point Triple-Double",
+   "https://nerdsports.com/2026/12/02/lakers-pelicans-doncic-triple-double-recap/",
+   "Quarter scores, fast-break points, paint points, records"
+  ],
+  [
+   "Hoops Nightly: Doncic triple-double and a 37-point fourth quarter lift Lakers past Pelicans",
+   "https://hoopsnightly.com/games/2026-12-02-lal-at-nop/story",
+   "Quarter scores, 13-point Pelicans lead, fast-break points, steals"
+  ],
+  [
+   "The Sporting Tribune via Yahoo Sports: Dončić delivers MVP outing in Lakers' road win over Pelicans",
+   "https://sports.yahoo.com/nba/articles/luka-don-delivers-mvp-performance-054838570.html",
+   "13-point deficit in the third, 7:47 and 4:28 threes, Thybulle's injury"
+  ],
+  [
+   "CBS Sports: Lakers vs. Thunder gametracker (Dec 6, 2026)",
+   "https://www.cbssports.com/nba/gametracker/live/NBA_20261206_LAL@OKC/",
+   "Next game date and tip time"
+  ],
+  [
+   "Sports Media Watch: Lakers TV schedule 2026-27",
+   "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/los-angeles-lakers/",
+   "Next game at 7:00 PM ET"
+  ]
+ ]
+}
