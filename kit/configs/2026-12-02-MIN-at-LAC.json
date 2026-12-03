@@ -1,0 +1,231 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Wed, Dec 2, 2026',\n    us: 124, them: 122, record: '17–6', usName: 'Timberwolves', themName: 'Clippers',\n    quarters: [[19, 36], [31, 37], [42, 26], [32, 23]],\n    leadUs: 4, leadThem: 24,\n    star: {name: 'Bones Hyland', stats: [['Points', 32, 35], ['Threes', 8, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Bones Hyland', pts: 32, note: 'off the bench · 8 of 11 from three'},\n      {name: 'Joan Beringer', pts: 21, note: '12 rebounds · 7 of 10'},\n      {name: 'Terrence Shannon Jr.', pts: 21, note: '6 of 7 · 3 of 3 from three'},\n      {name: 'Jonathan Kuminga', pts: 16, note: '9 rebounds · 4 assists'},\n      {name: 'Jaden McDaniels', pts: 11, note: '12 rebounds · 7 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 48, them: 42},\n      {label: 'Points off turnovers', us: 20, them: 15},\n      {label: 'Field goals made', us: 42, them: 39},\n      {label: 'Offensive rebounds', us: 12, them: 11},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 25, them: 28},\n      {label: 'Assists', us: 24, them: 28},\n    ],\n    next: {opp: 'vs Clippers', when: 'Sun, Dec 6', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Bones Hyland's fallaway jumper with 0.6 seconds left that broke a 122–122 tie. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Hyland’s winner",
+  "subP": "Bones Hyland, tied 122–122",
+  "subL": "Bones Hyland with the ball, tied 122–122 in the final seconds",
+  "m0": "Tied",
+  "m1": "Wolves +2",
+  "num": "8",
+  "cap1": "Hyland’s fallaway. Wolves win.",
+  "cap2": "124–122 with 0.6 seconds left.",
+  "clock": [
+   4,
+   0.6
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Clippers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 124, Clippers 122 · Dec 2, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Clippers'] : ['Timberwolves at Clippers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 23 at the half,', 'Hyland won it at 0.6.'] : ['Down 23 at the half, Minnesota won on Bones Hyland’s jumper with 0.6 seconds left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 13 of 16'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves down 23 at', 'the half, won the third 42–26'] : ['Timberwolves down 23 at the half, then won the third 42–26 and the fourth 32–23']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Hyland: 32 points,', 'with 8 threes'] : ['Bones Hyland: 32 points, with 8 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Off the bench, with 11', 'in the fourth quarter.'] : ['Off the bench, with 11 in the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Hyland, Beringer, Shannon:', '74 of the 124'] : ['Bones Hyland, Joan Beringer and Terrence Shannon Jr. combined for 74 of 124']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the paint', 'and off turnovers'] : ['Won the paint and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in blue, Clippers in gray.', '48 paint points to 42.'] : ['Timberwolves in blue, Clippers in gray. Minnesota scored 48 in the paint to 42.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The biggest blown halftime', 'lead in Clippers history.'] : ['The biggest blown halftime lead in Clippers history.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 124 · Clippers 122 · Dec 2'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Hyland’s winner'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Hyland'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 59.95 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 124 to 122 road win over the Clippers: Bones Hyland's winning jumper with 0.6 seconds left after a 23-point halftime deficit, quarter-by-quarter scoring, Hyland's 32 points and 8 threes, the top scorers, how the Timberwolves won, and the next game.",
+ "notes": [
+  "Box score from StatMuse's game page for Minnesota's 124–122 win at the Clippers on Dec 2, 2026. All 124 Minnesota points and all 122 Clippers points add up from the player lines, as do the shooting totals (42 of 89, 15 of 32 from three, 25 of 31 FT for Minnesota; 39 of 86, 16 of 33, 28 of 30 for the Clippers); Field Level Media has the same three-point totals. Quarter scores (19–31–42–32 to 36–37–26–23) are on StatMuse and NerdSports. Assists (24–28) and offensive rebounds (12–11) are from StatMuse; points in the paint (48–42) and points off turnovers (20–15) are from NerdSports. The Clippers' biggest lead was 24 in the second quarter (Field Level Media; SportBusy play-by-play, 46–22); Minnesota's was 4, 107–103 with 7:41 left (SportBusy play-by-play). Records and ranks are from the site's standings after Wednesday's games.",
+  "Bones Hyland scored a season-high 32 off the bench with a career-best eight threes and 11 points in the fourth quarter (AP). The Clippers led 73–50 at the half, the biggest blown halftime lead in Clippers history, and Minnesota opened the third on an 18–5 run (AP). Los Angeles led 117–111 with 2:58 left; Hyland hit three 3-pointers in 93 seconds, two to tie it at 117 with 1:38 left and one to put Minnesota ahead 120–117 with 48.9 seconds left; Brook Lopez's 3-pointer tied it at 122 with 19.7 seconds left (AP; Field Level Media). Minnesota has won 13 of 16 and is 17–6 (Field Level Media; NerdSports). Keaton Wagler had a career-high 29 and Derrick Jones Jr. a season-high 27 for the Clippers (box score; Field Level Media). Next: the teams meet again in Minnesota on Sunday (AP).",
+  "The play of the game is an original illustration of Bones Hyland's winning jumper: AP and CBS Sports have his \"fallaway jumper\" with 0.6 seconds left, Field Level Media calls it a baseline jumper, and it broke a 122–122 tie for the 124–122 final; the SportBusy play-by-play has the Timberwolves' two-pointer for 124–122 after the 122–122 tie. So the board's Tied to Wolves +2 is 122–122 to 124–122. The shot's distance isn't given, so it is drawn with the template's plain pull-up from mid-range, not the exact fallaway. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Hyland's listed 6-foot-2 and 169 pounds (Basketball-Reference) and the 6-foot-9¼ wingspan he measured at the 2021 draft combine (NBADraft.net), with No. 8, in the Timberwolves' road kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Timberwolves at Clippers, Dec 2, 2026",
+   "https://www.statmuse.com/nba/game/12-2-2026-min-at-lac-78896",
+   "Player box, quarter scores"
+  ],
+  [
+   "AP via Yahoo Sports: Hyland hits winning jumper as Timberwolves rally past Clippers 124-122 after trailing by 23 at half",
+   "https://sports.yahoo.com/nba/articles/hyland-hits-winning-jumper-timberwolves-063208113.html",
+   "The winner with 0.6 seconds left, the late threes, the comeback, next game"
+  ],
+  [
+   "Field Level Media: Bones Hyland (32 points) hits game-winner as Wolves edge Clippers",
+   "https://fieldlevelmedia.com/nba/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/",
+   "117–111 at 2:58, the tie at 122, 24-point lead, streaks"
+  ],
+  [
+   "CBS Sports: Bones Hyland caps Timberwolves' 23-point comeback to stun Clippers",
+   "https://www.cbssports.com/nba/news/bones-hyland-caps-timberwolves-23-point-comeback-to-stun-clippers/",
+   "Late clocks, the fallaway jumper"
+  ],
+  [
+   "SportBusy: Minnesota Timberwolves at Los Angeles Clippers, 2026-12-02",
+   "https://www.sportbusy.com/games/nba/14330353-minnesota-timberwolves-at-los-angeles-clippers-2026-12-02/",
+   "Scoring play-by-play: biggest leads, 122–122 to 124–122"
+  ],
+  [
+   "NerdSports: Timberwolves–Clippers recap",
+   "https://nerdsports.com/2026/12/02/timberwolves-clippers-recap-bones-hyland-comeback/",
+   "Line score check, paint points, points off turnovers, records"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Minnesota Timberwolves roster",
+   "https://www.basketball-reference.com/teams/MIN/2027.html",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "NBADraft.net: Nah'Shon Hyland",
+   "https://www.nbadraft.net/players/nahshon-hyland/",
+   "Wingspan for the figure"
+  ]
+ ],
+ "figure": {
+  "player": "Bones Hyland",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.098,
+  "mass": 0.9102,
+  "label": "Bones Hyland, listed 6-2, 169 lb (Basketball-Reference), 6-9.25 wingspan at the 2021 draft combine (NBADraft.net), No. 8"
+ },
+ "loser_top": [
+  [
+   "Keaton Wagler",
+   29,
+   "off the bench · career high · 9 of 9 FT"
+  ],
+  [
+   "Derrick Jones Jr.",
+   27,
+   "9 of 12 · 4 of 6 from three"
+  ]
+ ]
+}
