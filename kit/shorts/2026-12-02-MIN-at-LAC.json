@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-02-MIN-LAC.html",
+ "team": "MIN",
+ "home": false,
+ "number": "8",
+ "player": "Bones Hyland",
+ "play_type": "jumper",
+ "three": false,
+ "build": {
+  "tall": 0.9487,
+  "ape": 1.098,
+  "mass": 0.9102
+ },
+ "build_note": "Listed 6-2, 169 lb (Basketball-Reference), 6-9.25 wingspan at the 2021 draft combine (NBADraft.net), No. 8",
+ "kicker": "TIMBERWOLVES 124 · CLIPPERS 122 · DEC 2",
+ "hook": [
+  "Bones Hyland",
+  "wins it at 0.6"
+ ],
+ "clock": "Q4 · 0.6",
+ "us": "MIN",
+ "them": "LAC",
+ "score_before": [
+  122,
+  122
+ ],
+ "score_make": [
+  124,
+  122
+ ],
+ "stamp": "GAME-WINNER",
+ "beat": [
+  "Wolves by 2, 0.6 seconds left.",
+  "They trailed by 23 at the half."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Wolves",
+  "them": "Clippers",
+  "us_pts": 124,
+  "them_pts": 122
+ },
+ "star": {
+  "name": "Bones Hyland",
+  "big": 32,
+  "big_label": "points off the bench",
+  "lines": [
+   "8 of 11 from three",
+   "11 in the fourth quarter"
+  ]
+ },
+ "story": "Down 73–50 at the half, the biggest blown halftime lead in Clippers history. Minnesota won 124–122.",
+ "aria": "Animated Short: Bones Hyland's fallaway jumper with 0.6 seconds left that broke a 122 to 122 tie with the Clippers. Timberwolves win 124 to 122 after trailing by 23 at the half. An original illustration, not traced from footage, not to scale."
+}

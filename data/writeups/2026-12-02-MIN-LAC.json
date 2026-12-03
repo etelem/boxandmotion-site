@@ -1,0 +1,103 @@
+{
+ "headline": "Hyland's jumper caps a 23-point comeback",
+ "dek": "Down 23 at the half, Minnesota won on Bones Hyland’s jumper with 0.6 seconds left.",
+ "three": [
+  [
+   "Bones Hyland: 32 points, with 8 threes",
+   "Off the bench, with 11 in the fourth quarter."
+  ],
+  [
+   "Timberwolves down 23 at the half, then won the third 42–26 and the fourth 32–23",
+   "Bones Hyland, Joan Beringer and Terrence Shannon Jr. combined for 74 of 124."
+  ],
+  [
+   "Won the paint and off turnovers",
+   "Points in the paint 48–42; points off turnovers 20–15. Minnesota scored 48 in the paint to 42."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   48,
+   42
+  ],
+  [
+   "Points off turnovers",
+   20,
+   15
+  ],
+  [
+   "Field goals made",
+   42,
+   39
+  ],
+  [
+   "Offensive rebounds",
+   12,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Bones Hyland",
+   "MIN",
+   "off the bench, 8 of 11 from three",
+   32
+  ],
+  [
+   "Joan Beringer",
+   "MIN",
+   "12 rebounds, 7 of 10",
+   21
+  ],
+  [
+   "Terrence Shannon Jr.",
+   "MIN",
+   "6 of 7, 3 of 3 from three",
+   21
+  ],
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "9 rebounds, 4 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   19,
+   31,
+   42,
+   32
+  ],
+  "home": [
+   36,
+   37,
+   26,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-MIN-at-LAC.json",
+ "loser": {
+  "top": [
+   [
+    "Keaton Wagler",
+    "LAC",
+    "off the bench · career high · 9 of 9 FT",
+    29
+   ],
+   [
+    "Derrick Jones Jr.",
+    "LAC",
+    "9 of 12 · 4 of 6 from three",
+    27
+   ]
+  ],
+  "source": "box score"
+ }
+}

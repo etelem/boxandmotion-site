@@ -1,0 +1,103 @@
+{
+ "headline": "Maxey and Edgecombe carry the short-handed 76ers",
+ "dek": "Without James, Embiid and Brown, the 76ers won by 16.",
+ "three": [
+  [
+   "Tyrese Maxey: 26 points, 11 rebounds, 7 assists",
+   "11 of 11 at the line, with 4 steals."
+  ],
+  [
+   "76ers up 22 at the half, then led by as many as 29",
+   "Tyrese Maxey and VJ Edgecombe combined for 52 of 119."
+  ],
+  [
+   "Won the glass and the open floor",
+   "Offensive rebounds 19–5; second-chance points 25–12. Philadelphia had 19 offensive rebounds to Denver’s 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Offensive rebounds",
+   19,
+   5
+  ],
+  [
+   "Second-chance points",
+   25,
+   12
+  ],
+  [
+   "Fast-break points",
+   32,
+   11
+  ],
+  [
+   "Steals",
+   12,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "DEN"
+ ],
+ "top": [
+  [
+   "Tyrese Maxey",
+   "PHI",
+   "11 rebounds, 11 of 11 FT",
+   26
+  ],
+  [
+   "VJ Edgecombe",
+   "PHI",
+   "10 of 19, 5 of 8 from three",
+   26
+  ],
+  [
+   "Adem Bona",
+   "PHI",
+   "15 rebounds, 8 offensive",
+   14
+  ],
+  [
+   "Justin Edwards",
+   "PHI",
+   "off the bench, 3 threes",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   21,
+   27,
+   28
+  ],
+  "home": [
+   36,
+   34,
+   31,
+   18
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-DEN-at-PHI.json",
+ "loser": {
+  "top": [
+   [
+    "Jamal Murray",
+    "DEN",
+    "14 of 23 · 7 of 9 from three",
+    39
+   ],
+   [
+    "Nikola Jokić",
+    "DEN",
+    "triple-double · 13 rebounds, 11 assists",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

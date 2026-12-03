@@ -1,0 +1,103 @@
+{
+ "headline": "Porter's 35 leads the Nets past the Thunder",
+ "dek": "Michael Porter Jr. scored 35 and Brooklyn hit 18 threes in Oklahoma City.",
+ "three": [
+  [
+   "Michael Porter Jr.: 35 points, with 6 threes",
+   "16 in the fourth quarter, 12 of 23 from the field."
+  ],
+  [
+   "Nets up 6 at the half, then won the fourth 35–26",
+   "Michael Porter Jr. and Mikel Brown Jr. combined for 59 of 119."
+  ],
+  [
+   "Won it from three and with the pass",
+   "Threes made 18–10; assists 32–26. Brooklyn made 18 threes to Oklahoma City’s 10."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   10
+  ],
+  [
+   "Assists",
+   32,
+   26
+  ],
+  [
+   "Field goals made",
+   42,
+   37
+  ],
+  [
+   "Free throws made",
+   17,
+   27
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "OKC"
+ ],
+ "top": [
+  [
+   "Michael Porter Jr.",
+   "BKN",
+   "12 of 23, 6 threes",
+   35
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "5 of 7 from three",
+   24
+  ],
+  [
+   "Julius Randle",
+   "BKN",
+   "7 assists, 6 of 6 FT",
+   18
+  ],
+  [
+   "Noah Clowney",
+   "BKN",
+   "6 rebounds",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   36,
+   23,
+   35
+  ],
+  "home": [
+   30,
+   25,
+   30,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-02-BKN-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "8 assists · 13 of 13 FT",
+    33
+   ],
+   [
+    "Alex Caruso",
+    "OKC",
+    "7 of 9 from the field",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
