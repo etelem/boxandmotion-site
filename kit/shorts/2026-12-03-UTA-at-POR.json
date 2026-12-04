@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-03-UTA-POR.html",
+ "team": "POR",
+ "home": true,
+ "number": "00",
+ "player": "Scoot Henderson",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9615,
+  "ape": 1.08,
+  "mass": 1.0007
+ },
+ "build_note": "Listed 6-3, 207 lb, No. 00 (Basketball-Reference); 6-9 wingspan (Sportskeeda)",
+ "kicker": "BLAZERS 118 · JAZZ 109 · DEC 3",
+ "hook": [
+  "Scoot Henderson",
+  "answers from deep"
+ ],
+ "clock": "Q4 · 6:49",
+ "us": "POR",
+ "them": "UTA",
+ "score_before": [
+  98,
+  92
+ ],
+ "score_make": [
+  101,
+  92
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Utah had cut it to one.",
+  "Back-to-back threes made it 104–92."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Blazers",
+  "them": "Jazz",
+  "us_pts": 118,
+  "them_pts": 109
+ },
+ "star": {
+  "name": "Scoot Henderson",
+  "big": 26,
+  "big_label": "points off the bench",
+  "lines": [
+   "Deni Avdija: 27 and 10 assists",
+   "Down 18 in the second"
+  ]
+ },
+ "story": "Portland came back from 18 down to beat Utah. Five wins in six games.",
+ "aria": "Animated Short: Scoot Henderson's 3-pointer with 6 minutes 49 seconds left that put the Blazers up 101 to 92 over the Jazz after Utah had cut the lead to one. Blazers win 118 to 109. An original illustration, not traced from footage, not to scale."
+}

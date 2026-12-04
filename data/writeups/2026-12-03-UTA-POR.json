@@ -1,0 +1,109 @@
+{
+ "headline": "Avdija and Henderson rally Portland from 18 down",
+ "dek": "Portland came back from 18 down behind Deni Avdija’s 27 and Scoot Henderson’s 26 off the bench.",
+ "three": [
+  [
+   "Deni Avdija: 27 points and 10 assists",
+   "12 of 14 at the line and 3 of 6 from three, with 8 rebounds."
+  ],
+  [
+   "Blazers down 18 in the second, then led 53–52 at the half",
+   "Deni Avdija and Scoot Henderson combined for 53 of 118."
+  ],
+  [
+   "Won it from three and on the break",
+   "Threes made 16–8; fast-break points 19–3. Portland made 16 threes to Utah’s 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   16,
+   8
+  ],
+  [
+   "Fast-break points",
+   19,
+   3
+  ],
+  [
+   "Offensive rebounds",
+   19,
+   7
+  ],
+  [
+   "Bench points",
+   44,
+   38
+  ]
+ ],
+ "battle_labels": [
+  "POR",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Deni Avdija",
+   "POR",
+   "10 assists, 12 of 14 FT",
+   27
+  ],
+  [
+   "Scoot Henderson",
+   "POR",
+   "off the bench, 13 in the second",
+   26
+  ],
+  [
+   "Toumani Camara",
+   "POR",
+   "4 threes, 4 steals",
+   18
+  ],
+  [
+   "Ja Morant",
+   "POR",
+   "4 assists",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   29,
+   24,
+   33
+  ],
+  "home": [
+   13,
+   40,
+   33,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-03-UTA-at-POR.json",
+ "loser": {
+  "top": [
+   [
+    "Darryn Peterson",
+    "UTA",
+    "6 blocks · 7 of 9 FT",
+    22
+   ],
+   [
+    "Keyonte George",
+    "UTA",
+    "8 of 8 FT",
+    19
+   ],
+   [
+    "Cam Thomas",
+    "UTA",
+    "in 19 minutes off the bench",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}
