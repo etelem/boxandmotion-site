@@ -1,0 +1,237 @@
+{
+ "team": "CLE",
+ "D": "  const D = {\n    date: 'Thu, Dec 3, 2026',\n    us: 116, them: 104, record: '10–12', usName: 'Cavaliers', themName: 'Bulls',\n    quarters: [[26, 23], [32, 31], [27, 24], [31, 26]],\n    leadUs: 22, leadThem: 7,\n    star: {name: 'Jarrett Allen', stats: [['Points', 22, 25], ['Rebounds', 12, 15], ['Assists', 1, 5]]},\n    scorers: [\n      {name: 'Jarrett Allen', pts: 22, note: '12 rebounds · 7 of 9'},\n      {name: 'Donovan Mitchell', pts: 22, note: '6 rebounds · 3 steals'},\n      {name: 'James Harden', pts: 19, note: '9 assists · 4 threes'},\n      {name: 'Peyton Watson', pts: 18, note: '7 of 15 shooting'},\n      {name: 'Sam Merrill', pts: 14, note: 'off the bench · 2 threes'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 54, them: 30},\n      {label: 'Second-chance points', us: 29, them: 21},\n      {label: 'Turnovers forced', us: 20, them: 12},\n      {label: 'Field goals made', us: 40, them: 34},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 12, them: 16},\n      {label: 'Bench points', us: 31, them: 41},\n    ],\n    next: {opp: 'vs Magic', when: 'Sun, Dec 6', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "James Harden's step-back 3-pointer with 7:37 left that made it 100–84, his second three in 65 seconds and the end of a 12–1 Cleveland run. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Harden from deep, again",
+  "subP": "Harden steps back, 7:37 left",
+  "subL": "James Harden steps back, Cavaliers up 97–84 with 7:37 left",
+  "m0": "Cavaliers +13",
+  "m1": "Cavaliers +16",
+  "num": "1",
+  "cap1": "Harden again. Cavaliers by 16.",
+  "cap2": "100–84, the end of a 12–1 run.",
+  "clock": [
+   460,
+   457
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Cavaliers at Bulls Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Cavaliers 116, Bulls 104 · Dec 3, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Cavaliers at', 'Bulls'] : ['Cavaliers at Bulls']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Allen and Mitchell 22 each.', 'A four-game skid is over.'] : ['Jarrett Allen and Donovan Mitchell scored 22 each, and a four-game losing streak is over.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Cavaliers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a 4-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Cavaliers up 4 at the half,', 'then a 12–1 run in the fourth'] : ['Cavaliers up 4 at the half, then a 12–1 run early in the fourth put it away']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Cavaliers ${D.leadUs}, Bulls ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Cavaliers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Allen: 22 and 12', 'on 7 of 9'] : ['Jarrett Allen: 22 points and 12 rebounds on 7 of 9']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 12 at the line,', 'and two blocks.'] : ['8 of 12 at the line, and two blocks.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Allen, Mitchell, Harden:', '63 of the 116'] : ['Jarrett Allen, Donovan Mitchell and James Harden combined for 63 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the paint', 'and the turnovers'] : ['Won the paint and the turnover battle']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gold, Bulls in gray.', 'Chicago: 20 turnovers to 12.'] : ['Cavaliers in gold, Bulls in gray. Chicago turned it over 20 times to Cleveland’s 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Magic’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Harden passed 9,000', 'career assists.'] : ['James Harden passed 9,000 career assists on the night.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Cavaliers 116 · Bulls 104 · Dec 3'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Harden from deep, again'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Allen'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 200, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 232, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Cavaliers' 116 to 104 win at Chicago: James Harden's step-back 3-pointer with 7 minutes 37 seconds left that made it 100 to 84 and ended a 12 to 1 run, quarter-by-quarter scoring, Jarrett Allen's 22 points and 12 rebounds, the top scorers, how the Cavaliers won, and the next game.",
+ "figure": {
+  "player": "James Harden",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 1.0181,
+  "label": "James Harden, listed 6-5, 220 lb (RealGM, Land of Basketball); no sourced wingspan; No. 1"
+ },
+ "loser_top": [
+  [
+   "Buddy Hield",
+   17,
+   "5 of 6 from three · 8 rebounds"
+  ],
+  [
+   "Matas Buzelis",
+   16,
+   "7 of 7 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for Cleveland's 116–104 win at Chicago on Dec 3, 2026, checked line by line against the CBS Sports gametracker box score. All 116 Cleveland points and all 104 Chicago points add up from the player lines, as do the shooting totals (40 of 94, 12 of 37 from three, 24 of 30 FT for Cleveland; 34 of 85, 16 of 43, 20 of 26 for Chicago) and turnovers (Chicago 20, Cleveland 12; the AP also has 20). Quarter scores (26–32–27–31 to 23–31–24–26) match Digest Sports, CBS Sports, FOX Sports and SI; Cleveland led 58–54 at the half (AP; Yahoo Sports) and 85–78 after three (AP). Points in the paint 54–30 and points off turnovers 27 are from Yahoo Sports (cleveland.com), On Tap Sports Net and Hoops Nightly; second-chance points 29–21 from On Tap Sports Net (Yahoo Sports also has 29). Bench points (31–41) are summed from the box score. Biggest leads: Cleveland 22 at 116–94 with 1:52 left (Digest Sports; SI; Yahoo Sports) and Chicago 7 at 9–2 in the first quarter (SI play-by-play; On Tap Sports Net). Records and ranks are from the site's standings after Thursday's games.",
+  "Jarrett Allen had 22 points and 12 rebounds on 7 of 9, 8 of 12 at the line, Donovan Mitchell 22 with 3 steals, James Harden 19 with 9 assists in his return from an illness, Peyton Watson 18 and Sam Merrill 14 off the bench (box score; AP via CBS Chicago). Harden passed 9,000 career assists (AP; Yahoo Sports; On Tap Sports Net). Cleveland snapped a four-game losing streak and ended Chicago's four-game winning streak (AP; Yahoo Sports). Chicago committed nine turnovers in the third quarter, when Cleveland twice led by 17; the Bulls closed the quarter on a 14–4 run, and Jalen Smith's three made it 88–83 with 10:56 left, the closest they got (AP; On Tap Sports Net). Buddy Hield had 17 points on 5 of 6 from three and Matas Buzelis 16 on 4 of 15, 7 of 7 at the line; Chicago played without Norman Powell and Caleb Wilson, Cleveland without Evan Mobley (box score; AP; On Tap Sports Net). Next: Cleveland hosts Orlando on Sunday (AP; Yahoo Sports).",
+  "The play of the game is an original illustration of James Harden's 3-pointer with 7:37 left. SI's play-by-play has \"James Harden three-point stepback jump shot\" at 7:37 of the fourth for 100–84, after his three from Jarrett Allen at 8:42 for 97–84; Digest Sports' play-by-play has the same two threes at 8:42 (27 feet) and 7:37 (26 feet). On Tap Sports Net describes the 12–1 run, from 88–83 to 100–84, with Harden's two threes in it. So the board's Cavaliers +13 to Cavaliers +16 is 97–84 to 100–84. The step-back isn't described further and the defender isn't named, so the shot is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Cleveland Cavaliers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to James Harden's listed 6-foot-5 and 220 pounds with No. 1 (RealGM; Land of Basketball); no wingspan from a sourced measurement was found, so his arms use the standard proportion. He is drawn in Cleveland's road kit with the default figure (no look on the look sheet yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Cavaliers vs Bulls NBA Box Score, Dec 3, 2026",
+   "https://digestsports.com/nba/games/cavaliers-vs-bulls-2026-12-03/",
+   "Player box, team totals, quarter scores, biggest lead, play-by-play (12–1 run, Harden's threes at 8:42 and 7:37)"
+  ],
+  [
+   "CBS Sports: Cavaliers vs. Bulls gametracker box score",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261203_CLE@CHI/",
+   "Player box and totals (check), quarter scores"
+  ],
+  [
+   "SI: Cleveland Cavaliers vs Chicago Bulls Final Score & Box Score",
+   "https://www.si.com/nba/scoreboard/cavaliers-vs-bulls-12-3-2026-1813",
+   "Play-by-play (Harden's step-back three at 7:37, 97–84 to 100–84), Chicago's biggest lead, player lines"
+  ],
+  [
+   "AP via CBS Chicago: Allen and Mitchell each score 22 as Cavaliers beat Bulls 116-104, ending Chicago's 4-game win streak",
+   "https://www.cbsnews.com/chicago/news/cavaliers-vs-bulls-game-recap-dec-3-2026/",
+   "Halftime and third-quarter scores, turnovers, streaks, injuries, Harden's assists milestone, next games"
+  ],
+  [
+   "Yahoo Sports (cleveland.com): Cavs snap four-game losing streak with 116-104 win over Chicago Bulls",
+   "https://sports.yahoo.com/nba/articles/cavs-snap-four-game-losing-050416137.html",
+   "Paint points 54–30, points off turnovers, second-chance points, biggest lead, next game"
+  ],
+  [
+   "On Tap Sports Net: Bulls' 21 Turnovers, Jarrett Allen's 22 Points End Four-Game Win Streak in 116-104 Loss to Cavaliers",
+   "https://ontapsportsnet.com/nba/chicago-bulls/bulls-cavaliers-recap-december-3-2026/",
+   "12–1 run with Harden's two threes, third-quarter runs, second-chance points 29–21, Chicago's early 7-point lead, player notes"
+  ],
+  [
+   "Hoops Nightly: Cavaliers Win the Paint and the Turnover Battle to Beat Bulls in Chicago",
+   "https://hoopsnightly.com/games/2026-12-03-cle-at-chi/story",
+   "Paint points, points off turnovers (check)"
+  ],
+  [
+   "FOX Sports: Cavaliers vs. Bulls box score",
+   "https://www.foxsports.com/nba/cleveland-cavaliers-vs-chicago-bulls-dec-03-2026-game-boxscore-106854",
+   "Final and quarter scores (check)"
+  ],
+  [
+   "RealGM: James Harden FAQ",
+   "https://basketball.realgm.com/player/James-Harden/FAQ/1598",
+   "Listed height, weight and number for the figure"
+  ],
+  [
+   "Land of Basketball: James Harden",
+   "https://www.landofbasketball.com/nba_players/h/james_harden.htm",
+   "Listed height, weight and number (check)"
+  ]
+ ]
+}
