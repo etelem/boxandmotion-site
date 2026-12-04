@@ -1,0 +1,242 @@
+{
+ "team": "POR",
+ "D": "  const D = {\n    date: 'Thu, Dec 3, 2026',\n    us: 118, them: 109, record: '15–7', usName: 'Blazers', themName: 'Jazz',\n    quarters: [[13, 23], [40, 29], [33, 24], [32, 33]],\n    leadUs: 13, leadThem: 18,\n    star: {name: 'Deni Avdija', stats: [['Points', 27, 30], ['Rebounds', 8, 10], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Deni Avdija', pts: 27, note: '10 assists · 12 of 14 FT'},\n      {name: 'Scoot Henderson', pts: 26, note: 'off the bench · 13 in the second'},\n      {name: 'Toumani Camara', pts: 18, note: '4 threes · 4 steals'},\n      {name: 'Ja Morant', pts: 14, note: '4 assists'},\n      {name: 'Donovan Clingan', pts: 13, note: '14 rebounds'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 16, them: 8},\n      {label: 'Fast-break points', us: 19, them: 3},\n      {label: 'Offensive rebounds', us: 19, them: 7},\n      {label: 'Bench points', us: 44, them: 38},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 22, them: 31},\n      {label: 'Steals', us: 6, them: 14},\n    ],\n    next: {opp: 'vs. Grizzlies', when: 'Sat, Dec 5', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Scoot Henderson's 3-pointer, assisted by Micah Potter, with 6:49 left that made it 101–92, the first of back-to-back threes with Toumani Camara after Utah had cut the lead to one. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Henderson answers",
+  "subP": "Henderson from deep, 6:49 left",
+  "subL": "Scoot Henderson from deep, Blazers up 98–92 with 6:49 left",
+  "m0": "Blazers +6",
+  "m1": "Blazers +9",
+  "num": "00",
+  "cap1": "Henderson’s three. Blazers by 9.",
+  "cap2": "101–92. Camara’s three next made it 12.",
+  "clock": [
+   412,
+   409
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Jazz at Trail Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Blazers 118, Jazz 109 · Dec 3, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Jazz at', 'Trail Blazers'] : ['Jazz at Trail Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 18, then Avdija’s 27', 'and Henderson’s 26.'] : ['Portland came back from 18 down behind Deni Avdija’s 27 and Scoot Henderson’s 26 off the bench.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Blazers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'5 wins in 6 games'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Blazers down 18 in the second,', 'led 53–52 at the half'] : ['Blazers down 18 in the second, then led 53–52 at the half']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Blazers ${D.leadUs}, Jazz ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Blazers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Avdija: 27 points', 'and 10 assists'] : ['Deni Avdija: 27 points and 10 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 14 at the line,', '3 of 6 from three.'] : ['12 of 14 at the line and 3 of 6 from three, with 8 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Avdija and Henderson:', '53 of the 118'] : ['Deni Avdija and Scoot Henderson combined for 53 of 118']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the break'] : ['Won it from three and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gray. Portland made', '16 threes to Utah’s 8.'] : ['Jazz in gray. Portland made 16 threes to Utah’s 8.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Grizzlies’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Five wins in six games,', 'six straight over Utah.'] : ['Five wins in six games and six straight over Utah.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Blazers 118 · Jazz 109 · Dec 3'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Henderson answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Avdija'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Trail Blazers' 118 to 109 home win over the Jazz: Scoot Henderson's 3-pointer with 6 minutes 49 seconds left that made it 101 to 92 after Utah had cut the lead to one, quarter-by-quarter scoring, Deni Avdija's 27 points and 10 assists, the top scorers, how the Blazers won, and the next game.",
+ "figure": {
+  "player": "Scoot Henderson",
+  "home": true,
+  "tall": 0.9615,
+  "ape": 1.08,
+  "mass": 1.0007,
+  "label": "Scoot Henderson, listed 6-3, 207 lb, No. 00 (Basketball-Reference), 6-9 wingspan (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Darryn Peterson",
+   22,
+   "6 blocks · 7 of 9 FT"
+  ],
+  [
+   "Keyonte George",
+   19,
+   "8 of 8 FT"
+  ],
+  [
+   "Cam Thomas",
+   17,
+   "in 19 minutes off the bench"
+  ]
+ ],
+ "notes": [
+  "Box score from SI's scoreboard for Portland's 118–109 home win over Utah on Dec 3, 2026. All 118 Portland points and all 109 Utah points add up from the player lines, as do the shooting totals (40 of 90, 16 of 42 from three, 22 of 25 FT for Portland; 35 of 81, 8 of 29, 31 of 37 for Utah); 16 of 42 and 8 of 29 match AP (via KATU) and Yahoo Sports. Quarter scores (13–40–33–32 to 23–29–24–33) are from SI and Hoops Nightly and match CBS Sports' final line; Utah led 23–13 after one, Portland 53–52 at the half and 86–76 after three (AP via KATU). Fast-break points (19–3), offensive rebounds (19–7), bench points (44–38, which also add up from the box score) and biggest leads (Utah 18, Portland 13) are from Hoops Nightly; Utah led 33–15 in the second (Field Level Media via Yardbarker), Portland's 13 came at 105–92 with 5:12 left (SI play-by-play). Records and ranks are from the site's standings after Thursday's games.",
+  "Deni Avdija had 27 points, 10 assists and 8 rebounds, Scoot Henderson 26 off the bench with 13 in the second quarter on 5 of 5, Toumani Camara 18 with 4 steals and Donovan Clingan 13 and 14 rebounds before fouling out (box score; AP via KATU; Field Level Media via Yardbarker). Portland missed 21 of 24 shots and all 13 threes in the first quarter, then made 8 of 12 threes in the second (AP via KATU; Blazers On SI). Damian Lillard missed his fourth straight game with a right calf injury. Utah opened the fourth on a 13–4 run to cut it to 90–89 (KSL Sports; SI play-by-play), and Portland answered with a 14–3 run, including Henderson's and Camara's back-to-back threes, to lead 104–92 (SI play-by-play; AP via KATU). Portland has won five of six and six straight over Utah (AP via KATU). Darryn Peterson had 22 points and 6 blocks, tying the NBA rookie record for blocks by a guard (KSL Sports). Next: Portland hosts Memphis on Saturday in the NBA Cup quarterfinals; Utah hosts Milwaukee on Sunday (AP via KATU; Hoops Nightly).",
+  "The play of the game is an original illustration of Scoot Henderson's 3-pointer with 6:49 left: SI's play-by-play has a Henderson 3-pointer, assisted by Micah Potter, at 6:49 of the fourth for 101–92, followed by Toumani Camara's three at 6:10 for 104–92, and AP (via KATU) says consecutive threes by Henderson and Camara pushed the lead back to 12 after Utah had cut it to one. So the board's Blazers +6 to Blazers +9 is 98–92 to 101–92. The shot's distance and the defender aren't described, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Portland Trail Blazers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Henderson's listed 6-foot-3 and 207 pounds with No. 00 (Basketball-Reference) and a 6-foot-9 wingspan (Sportskeeda), in the Trail Blazers' home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "SI: Utah Jazz vs Portland Trail Blazers Final Score & Box Score, December 3, 2026",
+   "https://www.si.com/nba/scoreboard/jazz-vs-trail-blazers-12-3-2026-1815",
+   "Player box, team totals, quarter scores, play-by-play (13–4 and 14–3 runs; Henderson's three at 6:49, 98–92 to 101–92; Camara's three at 6:10)"
+  ],
+  [
+   "Hoops Nightly: Jazz at Trail Blazers, Dec 3, 2026",
+   "https://hoopsnightly.com/games/2026-12-03-uta-at-por",
+   "Quarter scores (check), fast-break, bench and offensive-rebound totals, biggest leads, records, next games"
+  ],
+  [
+   "CBS Sports: Jazz vs. Trail Blazers gametracker (Dec 3, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261203_UTA@POR/",
+   "Final and quarter scores (check)"
+  ],
+  [
+   "AP via KATU: Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+   "https://katu.com/sports/trail-blazers/avdija-and-henderson-lead-the-trail-blazers-to-a-118-109-victory-over-the-jazz",
+   "Scores at the breaks, first-quarter shooting, Henderson's second quarter, the back-to-back threes, Lillard, streaks, next games"
+  ],
+  [
+   "Field Level Media via Yardbarker: Blazers rally from 18-point deficit to upend Jazz",
+   "https://www.yardbarker.com/nba/articles/blazers_rally_from_18_point_deficit_to_upend_jazz/s1_17045_44661620",
+   "33–15 in the second, stat lines, Clingan fouled out, Utah's 18th loss in 23"
+  ],
+  [
+   "Blazers On SI: Winners and Losers From the Blazers Comeback Win vs the Jazz",
+   "https://www.si.com/nba/trailblazers/onsi/winners-and-losers-from-the-blazers-comeback-win-vs-the-jazz",
+   "8 of 12 threes in the second quarter, record 15–7"
+  ],
+  [
+   "KSL Sports: Darryn Peterson ties NBA record as Jazz drop in Portland",
+   "https://sports.ksl.com/nba/utah-jazz/darryn-peterson-record-jazz-portland/579373",
+   "Peterson's six blocks and the record, Utah's 13–4 start to the fourth, record 5–18, next game"
+  ],
+  [
+   "Yahoo Sports: Jazz Squander Early Lead in Road Loss to Trail Blazers",
+   "https://sports.yahoo.com/nba/articles/jazz-squander-early-lead-road-075222554.html",
+   "Utah's 18-point first-half lead, Thomas and Hayes lines"
+  ],
+  [
+   "Basketball-Reference: Scoot Henderson",
+   "https://www.basketball-reference.com/players/h/hendesc01.html",
+   "Height, weight, No. 00 for the figure"
+  ],
+  [
+   "Sportskeeda: What is Scoot Henderson's Wingspan?",
+   "https://www.sportskeeda.com/basketball/scoot-henderson-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}
