@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-03-CLE-CHI.html",
+ "team": "CLE",
+ "home": false,
+ "number": "1",
+ "player": "James Harden",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 1.0181
+ },
+ "build_note": "Listed 6-5, 220 lb (RealGM, Land of Basketball); no sourced wingspan; No. 1",
+ "kicker": "CAVALIERS 116 · BULLS 104 · DEC 3",
+ "hook": [
+  "James Harden",
+  "back-to-back threes"
+ ],
+ "clock": "Q4 · 7:37",
+ "us": "CLE",
+ "them": "CHI",
+ "score_before": [
+  97,
+  84
+ ],
+ "score_make": [
+  100,
+  84
+ ],
+ "stamp": "STEP-BACK 3",
+ "beat": [
+  "Cavaliers by 16, 7:37 left.",
+  "The end of a 12–1 run."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Cavaliers",
+  "them": "Bulls",
+  "us_pts": 116,
+  "them_pts": 104
+ },
+ "star": {
+  "name": "Jarrett Allen",
+  "big": 22,
+  "big_label": "points on 7 of 9",
+  "lines": [
+   "12 rebounds, 8 of 12 at the line",
+   "Paint: 54 points to 30"
+  ]
+ },
+ "story": "Cleveland forced 20 turnovers and snapped a four-game skid.",
+ "aria": "Animated Short: James Harden's step-back 3-pointer with 7 minutes 37 seconds left, his second three in a row, that put the Cavaliers up 100 to 84 at Chicago and ended a 12 to 1 run. Cavaliers win 116 to 104; Jarrett Allen had 22 points and 12 rebounds. An original illustration, not traced from footage, not to scale."
+}

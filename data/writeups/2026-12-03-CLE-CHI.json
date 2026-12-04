@@ -1,0 +1,103 @@
+{
+ "headline": "Allen and Mitchell end the Cavaliers' skid in Chicago",
+ "dek": "Jarrett Allen and Donovan Mitchell scored 22 each, and a four-game losing streak is over.",
+ "three": [
+  [
+   "Jarrett Allen: 22 points and 12 rebounds on 7 of 9",
+   "8 of 12 at the line, and two blocks."
+  ],
+  [
+   "Cavaliers up 4 at the half, then a 12–1 run early in the fourth put it away",
+   "Jarrett Allen, Donovan Mitchell and James Harden combined for 63 of 116."
+  ],
+  [
+   "Won the paint and the turnover battle",
+   "Points in the paint 54–30; second-chance points 29–21. Chicago turned it over 20 times to Cleveland’s 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   30
+  ],
+  [
+   "Second-chance points",
+   29,
+   21
+  ],
+  [
+   "Turnovers forced",
+   20,
+   12
+  ],
+  [
+   "Field goals made",
+   40,
+   34
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Jarrett Allen",
+   "CLE",
+   "12 rebounds, 7 of 9",
+   22
+  ],
+  [
+   "Donovan Mitchell",
+   "CLE",
+   "6 rebounds, 3 steals",
+   22
+  ],
+  [
+   "James Harden",
+   "CLE",
+   "9 assists, 4 threes",
+   19
+  ],
+  [
+   "Peyton Watson",
+   "CLE",
+   "7 of 15 shooting",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   32,
+   27,
+   31
+  ],
+  "home": [
+   23,
+   31,
+   24,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-03-CLE-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Buddy Hield",
+    "CHI",
+    "5 of 6 from three · 8 rebounds",
+    17
+   ],
+   [
+    "Matas Buzelis",
+    "CHI",
+    "7 of 7 at the line",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}
