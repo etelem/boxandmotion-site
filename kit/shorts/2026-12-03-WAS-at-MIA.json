@@ -1,0 +1,48 @@
+{
+ "out": "short-2026-12-03-WAS-MIA.html",
+ "team": "MIA",
+ "home": true,
+ "number": "2",
+ "player": "Davion Mitchell",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9231,
+  "ape": 1.0,
+  "mass": 1.0089
+ },
+ "build_note": "Listed 6-0, 202 lb (Wikipedia; RealGM), no wingspan reported; No. 2 (CBS Sports roster; Wikipedia)",
+ "kicker": "HEAT 125 · WIZARDS 121 · DEC 3",
+ "hook": [
+  "Davion Mitchell",
+  "breaks the tie"
+ ],
+ "clock": "Q4 · 3:09",
+ "us": "MIA",
+ "them": "WAS",
+ "score_before": [107, 107],
+ "score_make": [110, 107],
+ "stamp": "STEP-BACK 3",
+ "beat": [
+  "Heat by 3, 3:09 left.",
+  "Washington led by 16 in the third."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Heat",
+  "them": "Wizards",
+  "us_pts": 125,
+  "them_pts": 121
+ },
+ "star": {
+  "name": "Davion Mitchell",
+  "big": 12,
+  "big_label": "assists, with 16 points",
+  "lines": [
+   "7 of 9 from the field",
+   "Two threes in the last 3:09"
+  ]
+ },
+ "story": "Davion Mitchell's step-back three gave Miami its first lead since the second quarter. The Heat came back from 16 down.",
+ "aria": "Animated Short: Davion Mitchell's step-back 3-pointer with 3 minutes 9 seconds left that broke a 107 to 107 tie and gave Miami its first lead since the second quarter. Heat win 125 to 121 over Washington after trailing by 16; Mitchell had 16 points and 12 assists. An original illustration, not traced from footage, not to scale."
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Heat rally from 16 down to beat the Wizards",
+ "dek": "Down 16 early in the third, the Heat won the fourth 42–33.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 29 points, 13 rebounds",
+   "13 of 20 from the field, with 2 blocks."
+  ],
+  [
+   "Heat down 11 at the half and 16 early in the third, then won the fourth 42–33",
+   "Giannis Antetokounmpo and Bam Adebayo combined for 52 of 125."
+  ],
+  [
+   "Won it at the line and in the fourth",
+   "Free throws made 19–8; steals 9–4. Miami made 19 free throws to Washington’s 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   19,
+   8
+  ],
+  [
+   "Steals",
+   9,
+   4
+  ],
+  [
+   "Blocks",
+   7,
+   4
+  ],
+  [
+   "Assists",
+   34,
+   32
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "13 of 20, 13 rebounds",
+   29
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "13 rebounds, 9 assists",
+   23
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "3 threes, passed Ray Allen",
+   18
+  ],
+  [
+   "Davion Mitchell",
+   "MIA",
+   "12 assists, 7 of 9",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   37,
+   26,
+   33
+  ],
+  "home": [
+   28,
+   23,
+   32,
+   42
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-03-WAS-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Kyshawn George",
+    "WAS",
+    "5 of 10 from three · 7 assists",
+    28
+   ],
+   [
+    "AJ Dybantsa",
+    "WAS",
+    "14 rebounds · 12 of 20",
+    25
+   ],
+   [
+    "Tre Johnson",
+    "WAS",
+    "6 of 13 from three",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}
