@@ -1,0 +1,242 @@
+{
+ "team": "ATL",
+ "D": "  const D = {\n    date: 'Fri, Dec 4, 2026',\n    us: 107, them: 98, record: '14–8', usName: 'Hawks', themName: '76ers',\n    quarters: [[28, 28], [23, 31], [26, 23], [30, 16]],\n    leadUs: 9, leadThem: 13,\n    star: {name: 'Aaron Wiggins', stats: [['Points', 18, 20], ['Rebounds', 7, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Jalen Johnson', pts: 23, note: '9 rebounds · 6 assists'},\n      {name: 'Nickeil Alexander-Walker', pts: 21, note: '7 of 11 · 3 threes'},\n      {name: 'Aaron Wiggins', pts: 18, note: 'off the bench · all in the fourth'},\n      {name: 'Dyson Daniels', pts: 17, note: '10 rebounds · 8 of 10'},\n      {name: 'Onyeka Okongwu', pts: 10, note: '4 of 10 · 4 rebounds'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 58, them: 40},\n      {label: 'Rebounds', us: 49, them: 32},\n      {label: 'Defensive rebounds', us: 39, them: 25},\n      {label: 'Fourth-quarter points', us: 30, them: 16},\n    ],\n    gaps: [\n      {label: 'Fast-break points', us: 12, them: 17},\n      {label: 'Free throws made', us: 15, them: 22},\n    ],\n    next: {opp: 'Pistons or Celtics', when: 'Tue, Dec 8 · NBA Cup semifinal', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Aaron Wiggins' 26-foot 3-pointer at the shot-clock buzzer with 5:22 left that made it 95–86, Atlanta's biggest lead and the end of an 18–4 run to open the fourth. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Beat the clock",
+  "subP": "Wiggins from deep, 5:22 left",
+  "subL": "Aaron Wiggins from 26 feet, Hawks up 92–86 with 5:22 left",
+  "m0": "Hawks +6",
+  "m1": "Hawks +9",
+  "num": "2",
+  "cap1": "Wiggins’ three. Hawks by 9.",
+  "cap2": "95–86 at the shot-clock buzzer. Their biggest lead.",
+  "clock": [
+   325,
+   322
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hawks 107, 76ers 98 · Dec 4, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Hawks'] : ['76ers at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 13, then Wiggins', 'scored 18 in the fourth.'] : ['Atlanta came back from 13 down as Aaron Wiggins scored all 18 of his points in the fourth.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hawks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Into the NBA Cup semifinals'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hawks down 8 at the half,', 'won the fourth 30–16'] : ['Hawks down 8 at the half, then won the fourth 30–16']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hawks ${D.leadUs}, 76ers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hawks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wiggins: 18 points,', 'all in the fourth'] : ['Aaron Wiggins: 18 points, all in the fourth']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['0 of 5 through three quarters,', '7 of 11 in the fourth.'] : ['0 of 5 through three quarters, then 7 of 11 in the fourth, with 7 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Five Hawks in', 'double figures'] : ['Five Hawks scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in gray. Atlanta shot', '51.9% to Philly’s 38.8%.'] : ['76ers in gray. Atlanta shot 51.9% to Philadelphia’s 38.8%.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record (Celtics: 14–8)'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Snapped a two-game skid.', 'Philly shot 6 of 22 in the fourth.'] : ['Snapped a two-game skid. Philadelphia shot 6 of 22 in the fourth.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hawks 107 · 76ers 98 · Dec 4'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Beat the clock'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wiggins'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Hawks' 107 to 98 home win over the 76ers in the NBA Cup quarterfinals: Aaron Wiggins' 26-foot 3-pointer at the shot-clock buzzer with 5 minutes 22 seconds left that made it 95 to 86, quarter-by-quarter scoring, Wiggins' 18 points all in the fourth quarter, the top scorers, how the Hawks won, and the next game.",
+ "figure": {
+  "player": "Aaron Wiggins",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0617,
+  "mass": 0.9461,
+  "label": "Aaron Wiggins, listed 6-5, 190 lb, No. 2 (FOX Sports roster; 6-5, 190 also RealGM), 6-9.75 wingspan (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "LeBron James",
+   28,
+   "5 of 7 from three"
+  ],
+  [
+   "Joel Embiid",
+   24,
+   "9 assists · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse for Atlanta's 107–98 home win over Philadelphia in the NBA Cup quarterfinals on Dec 4, 2026. All 107 Atlanta points and all 98 Philadelphia points add up from the player lines, as do the shooting totals (42 of 81, 8 of 29 from three, 15 of 19 FT for Atlanta; 33 of 85, 10 of 33, 22 of 25 for Philadelphia) and rebounds (49–32). Quarter scores (28–23–26–30 to 28–31–23–16) are from StatMuse and match Knup's recap, which also has the 49–32 rebounds and Atlanta's 51.9% to 38.8% shooting. Points in the paint (58–40) are from the AP story (via Yahoo Sports) and Fastbreak Journal (via Yardbarker), which also has defensive rebounds (39–25), fast-break points (17–12 Philadelphia), Philadelphia's 6 of 22 in the fourth and Atlanta's biggest lead (9, at 95–86); Philadelphia's biggest lead of 13 is in AP, ClutchPoints and Fastbreak Journal (75–62 at 5:48 of the third). Records and ranks are from the site's standings after Friday's games.",
+  "Aaron Wiggins scored all 18 of his points in the fourth quarter, 7 of 11 in the quarter after going 0 of 5 through three (AP via Yahoo Sports; Fastbreak Journal via Yardbarker; The Fan 107.5). Jalen Johnson had 23 points, 9 rebounds and 6 assists, Nickeil Alexander-Walker 21 and Dyson Daniels 17 and 10 rebounds (box score; AP; ClutchPoints via Yahoo Sports). Philadelphia led 59–51 at the half (SB Nation via Yahoo Sports; Fastbreak Journal) and 82–77 after three; Atlanta opened the fourth on an 18–4 run and took its first lead since the first quarter on Wiggins' fast-break layup at 8:54, 83–82 (Fastbreak Journal; The Fan 107.5). LeBron James had a season-high 28 with 5 of 7 from three and Joel Embiid 24 with 9 assists (AP; The Fan 107.5). Atlanta came in off two straight losses (ClutchPoints; SI's preview). Next: the NBA Cup semifinal on Tuesday, Dec 8, against the Pistons–Celtics winner (ClutchPoints; The Fan 107.5).",
+  "The play of the game is an original illustration of Aaron Wiggins' 3-pointer with 5:22 left: Fastbreak Journal (via Yardbarker, citing the NBA gamebook) has Wiggins' 26-foot 3-pointer at 5:22 for 95–86, Atlanta's largest lead and the end of the 18–4 run, and The Fan 107.5 says Wiggins beat the shot-clock buzzer with a 3-pointer to make it 95–86. So the board's Hawks +6 to Hawks +9 is 92–86 to 95–86. The defender isn't described, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Atlanta Hawks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Wiggins' listed 6-foot-5 and 190 pounds with No. 2 (FOX Sports roster; RealGM has the same height and weight) and a 6-foot-9.75 wingspan (Sportskeeda), in the Hawks' home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: 76ers 98-107 Hawks (Dec 4, 2026)",
+   "https://www.statmuse.com/nba/game/12-4-2026-phi-at-atl-79762",
+   "Player box, team totals, quarter scores"
+  ],
+  [
+   "Knup: Hawks 107 - 76ers 98 (12/4/2026)",
+   "https://knup.com/sports/nba/game-recaps/philadelphia-76ers-vs-atlanta-hawks-recap-12-4-2026-25091/",
+   "Quarter scores, rebounds and shooting percentages (check)"
+  ],
+  [
+   "Fastbreak Journal via Yardbarker: Hawks Beat 76ers As Aaron Wiggins Goes From 0 To 18 In Fourth",
+   "https://www.yardbarker.com/nba/articles/hawks_beat_76ers_as_aaron_wiggins_goes_from_0_to_18_in_fourth/s1_17908_44666456",
+   "Fourth-quarter plays with clock and score (Wiggins' three at 5:22, 95–86), biggest leads, paint, defensive rebounds, fast-break points, fourth-quarter shooting"
+  ],
+  [
+   "Yahoo Sports: Hawks beat 76ers 107-98 to reach NBA Cup semis",
+   "https://sports.yahoo.com/nba/articles/hawks-beat-76ers-107-98-061106506.html",
+   "Wiggins' fourth quarter, 13-point deficit, 18–4 run, paint and rebounds, LeBron's season high"
+  ],
+  [
+   "The Fan 107.5: Aaron Wiggins’ huge 4th quarter pushes Hawks past 76ers in NBA Cup",
+   "https://www.thefan1075.com/2026/12/04/aaron-wiggins-huge-4th-quarter-pushes-hawks-past-76ers-in-nba-cup/",
+   "Shot-clock-buzzer three for 95–86, 83–82 at 8:54, halftime score, next game"
+  ],
+  [
+   "ClutchPoints via Yahoo Sports: Hawks upset 76ers to advance in NBA Cup despite huge LeBron James game",
+   "https://sports.yahoo.com/nba/articles/hawks-upset-76ers-advance-nba-035510635.html",
+   "Two-game skid, 13-point lead, 18–4 run, stat lines, semifinal date"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
+   "https://sports.yahoo.com/nba/articles/hawks-advance-nba-cup-semifinals-025905280.html",
+   "Quarter-by-quarter story, halftime and end-of-third scores"
+  ],
+  [
+   "SI: 76ers vs. Hawks preview, NBA Cup quarterfinals",
+   "https://si.com/nba/game/1947805/box-score",
+   "Hawks' two straight losses before the game, semifinal opponent"
+  ],
+  [
+   "FOX Sports: Atlanta Hawks roster",
+   "https://www.foxsports.com/nba/atlanta-hawks-team-roster",
+   "Wiggins' number, height and weight for the figure"
+  ],
+  [
+   "RealGM: Aaron Wiggins",
+   "https://basketball.realgm.com/player/Aaron-Wiggins/FAQ/120275",
+   "Height and weight (check)"
+  ],
+  [
+   "Sportskeeda: What is Aaron Wiggins' wingspan?",
+   "https://sportskeeda.com/basketball/aaron-wiggins-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}
