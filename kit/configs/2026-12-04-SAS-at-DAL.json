@@ -1,0 +1,242 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Fri, Dec 4, 2026',\n    us: 129, them: 122, record: '19–5', usName: 'Spurs', themName: 'Mavericks',\n    quarters: [[34, 33], [29, 15], [37, 38], [29, 36]],\n    leadUs: 17, leadThem: 3,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 40, 45], ['Rebounds', 6, 10], ['Assists', 2, 5]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 40, note: '13 of 21 · 11 of 13 FT'},\n      {name: 'Dylan Harper', pts: 31, note: '13 of 22 from the field'},\n      {name: 'De’Aaron Fox', pts: 19, note: '13 assists · 10 rebounds'},\n      {name: 'Stephon Castle', pts: 14, note: '9 rebounds · 3 of 4 from three'},\n      {name: 'Keldon Johnson', pts: 8, note: 'off the bench · 4 of 5'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 23, them: 19},\n      {label: 'Steals', us: 8, them: 4},\n      {label: 'Blocks', us: 7, them: 2},\n      {label: 'Bench points', us: 18, them: 12},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 7, them: 15},\n      {label: 'Points in the paint', us: 54, them: 60},\n    ],\n    next: {opp: 'at Blazers or Grizzlies', when: 'Tue, Dec 8 · NBA Cup semifinal', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Dylan Harper's 3-pointer with 3:13 left that made it 117–110, the second of back-to-back threes with Stephon Castle after Dallas had tied it at 108. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Harper’s three",
+  "subP": "Harper from deep, 3:13 left",
+  "subL": "Dylan Harper from deep, Spurs up 114–110 with 3:13 left",
+  "m0": "Spurs +4",
+  "m1": "Spurs +7",
+  "num": "2",
+  "cap1": "Harper’s three. Spurs by 7.",
+  "cap2": "117–110 with 3:13 left, after Dallas had tied it at 108.",
+  "clock": [
+   196,
+   193
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Mavericks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 129, Mavericks 122 · Dec 4, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Mavericks'] : ['Spurs at Mavericks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama 40, Harper 31.', 'Into the Cup semifinals.'] : ['Victor Wembanyama scored 40 and Dylan Harper 31 to send the Spurs into the NBA Cup semifinals.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Into the NBA Cup semifinals'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 15 at the half,', 'answered the tie with 14–2'] : ['Spurs up 15 at the half, then answered Dallas’ tie with a 14–2 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Mavericks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 40', 'in 36 minutes'] : ['Victor Wembanyama: 40 points in 36 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 of 21, 3 of 7 from three,', '11 of 13 at the line.'] : ['13 of 21 from the field, 3 of 7 from three and 11 of 13 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Harper:', '71 of the 129'] : ['Victor Wembanyama and Dylan Harper combined for 71 of 129']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on defense'] : ['Won it at the line and on defense']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in gray. San Antonio had', '8 steals and 7 blocks, to 4 and 2.'] : ['Mavericks in gray. San Antonio had 8 steals and 7 blocks, Dallas 4 and 2.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'straight wins over Dallas'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Fox: 19 points, 10 rebounds', 'and 13 assists, no turnovers.'] : ['De’Aaron Fox had a triple-double: 19 points, 10 rebounds, 13 assists and no turnovers.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 129 · Mavericks 122 · Dec 4'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Harper’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 129 to 122 road win over the Mavericks in the NBA Cup quarterfinals: Dylan Harper's 3-pointer with 3 minutes 13 seconds left that made it 117 to 110, quarter-by-quarter scoring, Victor Wembanyama's 40 points, the top scorers, how the Spurs won, and the next game.",
+ "figure": {
+  "player": "Dylan Harper",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0714,
+  "mass": 1.0065,
+  "label": "Dylan Harper, listed 6-5, 215 lb (RealGM), 6-10½ wingspan (2025 NBA draft combine via Sportskeeda), No. 2"
+ },
+ "loser_top": [
+  [
+   "Cooper Flagg",
+   38,
+   "10 of 10 FT · 8 assists"
+  ],
+  [
+   "Daniel Gafford",
+   32,
+   "11 rebounds · 12 of 17"
+  ],
+  [
+   "P.J. Washington",
+   18,
+   "4 of 9 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for San Antonio's 129–122 win at Dallas in the NBA Cup quarterfinals on Dec 4, 2026. All 129 San Antonio points and all 122 Dallas points add up from the player lines, as do the shooting totals (47 of 88, 12 of 35 from three, 23 of 30 FT for San Antonio; 45 of 97, 13 of 43, 19 of 22 for Dallas), which match The Sports Encounter's team totals. Quarter scores (34–29–37–29 to 33–15–38–36) are from Hoops Nightly and The Sports Encounter; San Antonio led 63–48 at the half and 100–86 after three (Bleacher Report; SB Nation via Yahoo Sports). Steals (8–4), blocks (7–2), offensive rebounds (7–15) and bench points (18–12) add up from the box score; points in the paint (54–60) are from Hoops Nightly and The Sports Encounter. Biggest leads: San Antonio 17 (Hoops Nightly; Reuters via GSM News; San Antonio Express-News via Yahoo Sports), Dallas 3 (Hoops Nightly). Total rebounds are left out (sources count them differently). Records and ranks are from the site's standings after Friday's games.",
+  "Victor Wembanyama scored 40 on 13-of-21 shooting with 11 of 13 free throws, his fourth 40-point game in six games, and Dylan Harper matched his career high of 31 for the second straight game (San Antonio Express-News via Yahoo Sports; box score). De'Aaron Fox had 19 points, 10 rebounds and 13 assists with no turnovers, his second career triple-double (Express-News; Reuters via GSM News). San Antonio led by 17 in the first half; Dallas came back with a 14–2 run in the fourth to tie it at 108 on P.J. Washington's three, and the Spurs answered with a 14–2 run of their own, starting with back-to-back threes by Stephon Castle and Harper (Yahoo Sports; Bleacher Report; Express-News). Cooper Flagg had 38 points, 8 assists and 7 rebounds and Daniel Gafford a season-high 32 with 11 rebounds (Express-News). It was San Antonio's eighth straight win over Dallas (Express-News). Next: San Antonio plays the NBA Cup semifinal on the road on Tuesday against the winner of Saturday's Grizzlies–Trail Blazers game (Express-News; Yahoo Sports).",
+  "The play of the game is an original illustration of Dylan Harper's 3-pointer with 3:13 left: the Express-News (via Yahoo Sports) says Castle and Harper hit back-to-back threes to put the Spurs up 117–110 with 3:13 left, after Dallas had tied it at 108; Hoops Nightly's run log has an 11–0 San Antonio run from 111–110 at 3:59 to 122–110 at 2:39 and a Dallas timeout at 3:13 after a 6–0 Spurs run. So the board's Spurs +4 to Spurs +7 is 114–110 to 117–110. The shot's distance and the defender aren't described, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Harper's listed 6-foot-5 and 215 pounds (RealGM) with a 6-foot-10½ wingspan (2025 NBA draft combine, via Sportskeeda), No. 2, in the Spurs' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Spurs at Mavericks, Dec 4, 2026",
+   "https://hoopsnightly.com/games/2026-12-04-sas-at-dal",
+   "Player box, quarter scores, team stats, biggest leads, run log (11–0 from 111–110; Dallas timeout at 3:13), final seconds"
+  ],
+  [
+   "Hoops Nightly: Spurs Win the Second Quarter 29-15 and Hold Off Mavericks 129-122",
+   "https://hoopsnightly.com/games/2026-12-04-sas-at-dal/story",
+   "Quarter scores, records (check)"
+  ],
+  [
+   "The Sports Encounter: Spurs Overcome Dallas' Rebounding Edge as Wembanyama and Flagg Combine for 78",
+   "https://thesportsencounter.com/2026/12/05/spurs-wembanyama-flagg-mavericks-nba-cup-quarterfinal/",
+   "Line score, team shooting totals, points in the paint (check)"
+  ],
+  [
+   "San Antonio Express-News via Yahoo Sports: 3 takeaways as Wembanyama, Harper combine for 71 points to lead Spurs past Mavs",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-wembanyama-harper-combine-084202762.html",
+   "Play of the game (117–110 with 3:13 left), tie at 108, Wembanyama, Harper, Fox and Flagg notes, eighth straight win over Dallas, next game"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+   "https://sports.yahoo.com/nba/articles/spurs-advance-nba-cup-semifinals-063808853.html",
+   "Halftime and end-of-third scores, fourth-quarter sequence, semifinal"
+  ],
+  [
+   "Yahoo Sports: NBA Cup: Spurs hold off Mavericks behind 40 points from Victor Wembanyama in quarterfinal win",
+   "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-spurs-hold-off-mavericks-behind-40-points-from-victor-wembanyama-in-quarterfinal-win-052104420.html",
+   "14–2 runs each way, road semifinal Tuesday"
+  ],
+  [
+   "Bleacher Report: Wemby, Spurs Eliminate Flagg, Mavs in NBA Cup",
+   "https://bleacherreport.com/articles/25541500-wemby-spurs-eliminate-flagg-mavs-nba-cup-box-score-stats-highlights-kyrie-top-players",
+   "Stat lines (check), halftime score, Washington's tying three"
+  ],
+  [
+   "Reuters via GSM News: Wembanyama Scores 40 as Spurs Beat Mavericks 129-122 to Reach NBA Cup Semifinals",
+   "https://gsmglobalnews.com/article/d20261205-nbacup-spurs1.html",
+   "17-point lead, Fox triple-double (check)"
+  ],
+  [
+   "RealGM: Dylan Harper",
+   "https://basketball.realgm.com/player/Dylan-Harper/Bio/183006",
+   "Listed height, weight, No. 2"
+  ],
+  [
+   "Sportskeeda: Dylan Harper's official measurements at the NBA draft combine",
+   "https://www.sportskeeda.com/college-basketball/news-big-guard-like-dad-was-college-hoops-fans-react-rutgers-dylan-harper-s-official-measurements-nba-draft-combine",
+   "Wingspan"
+  ]
+ ]
+}

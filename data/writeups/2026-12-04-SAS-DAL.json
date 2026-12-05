@@ -1,0 +1,109 @@
+{
+ "headline": "Wembanyama's 40 sends the Spurs to the Cup semis",
+ "dek": "Victor Wembanyama scored 40 and Dylan Harper 31 to send the Spurs into the NBA Cup semifinals.",
+ "three": [
+  [
+   "Victor Wembanyama: 40 points in 36 minutes",
+   "13 of 21 from the field, 3 of 7 from three and 11 of 13 at the line."
+  ],
+  [
+   "Spurs up 15 at the half, then answered Dallas’ tie with a 14–2 run",
+   "Victor Wembanyama and Dylan Harper combined for 71 of 129."
+  ],
+  [
+   "Won it at the line and on defense",
+   "Free throws made 23–19; steals 8–4. San Antonio had 8 steals and 7 blocks, Dallas 4 and 2."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   23,
+   19
+  ],
+  [
+   "Steals",
+   8,
+   4
+  ],
+  [
+   "Blocks",
+   7,
+   2
+  ],
+  [
+   "Bench points",
+   18,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "DAL"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "13 of 21, 11 of 13 FT",
+   40
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "13 of 22 from the field",
+   31
+  ],
+  [
+   "De’Aaron Fox",
+   "SAS",
+   "13 assists, 10 rebounds",
+   19
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "9 rebounds, 3 of 4 from three",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   29,
+   37,
+   29
+  ],
+  "home": [
+   33,
+   15,
+   38,
+   36
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-04-SAS-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Cooper Flagg",
+    "DAL",
+    "10 of 10 FT · 8 assists",
+    38
+   ],
+   [
+    "Daniel Gafford",
+    "DAL",
+    "11 rebounds · 12 of 17",
+    32
+   ],
+   [
+    "P.J. Washington",
+    "DAL",
+    "4 of 9 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-04-SAS-DAL.html",
+ "team": "SAS",
+ "home": false,
+ "number": "2",
+ "player": "Dylan Harper",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0714,
+  "mass": 1.0065
+ },
+ "build_note": "Listed 6-5, 215 lb, No. 2 (RealGM); 6-10½ wingspan (2025 draft combine via Sportskeeda)",
+ "kicker": "SPURS 129 · MAVERICKS 122 · DEC 4",
+ "hook": [
+  "Dylan Harper",
+  "answers the Dallas comeback"
+ ],
+ "clock": "Q4 · 3:13",
+ "us": "SAS",
+ "them": "DAL",
+ "score_before": [
+  114,
+  110
+ ],
+ "score_make": [
+  117,
+  110
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Dallas had tied it at 108.",
+  "A 14–2 run sent San Antonio through."
+ ],
+ "final": {
+  "label": "FINAL · NBA CUP QUARTERFINAL",
+  "us": "Spurs",
+  "them": "Mavericks",
+  "us_pts": 129,
+  "them_pts": 122
+ },
+ "star": {
+  "name": "Dylan Harper",
+  "big": 31,
+  "big_label": "points, matching his career high",
+  "lines": [
+   "Victor Wembanyama: 40",
+   "Into the NBA Cup semifinals"
+  ]
+ },
+ "story": "San Antonio held off Dallas to reach the NBA Cup semifinals. Eight straight wins over the Mavericks.",
+ "aria": "Animated Short: Dylan Harper's 3-pointer with 3 minutes 13 seconds left that put the Spurs up 117 to 110 over the Mavericks after Dallas had tied it at 108. Spurs win 129 to 122 in the NBA Cup quarterfinals. An original illustration, not traced from footage, not to scale."
+}
