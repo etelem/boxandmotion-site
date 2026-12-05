@@ -37,3 +37,4 @@ games_date,check,result,reason
 2026-12-02,07:15,done,11 games from 6:40 pending; FOX main + CBS stale (MIN-LAC); FOX team page current 08:39Z
 2026-12-03,06:40,waiting,3 scores verified (CLE-CHI Covers+AP; WAS-MIA UTA-POR CBS+AP, Covers not yet updated) and saved; FOX stale on UTA-POR only, CBS stale on all, FOX team page old
 2026-12-03,07:15,done,3 games from 6:40 pending; FOX main stale (UTA-POR); FOX team page current 11:45Z
+2026-12-04,06:40,done,2 games (fallback: Covers+AP; PTS game pages old); FOX main current 05:58Z; no highlight ids verified

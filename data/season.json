@@ -1,10 +1,10 @@
 {
- "updated": "after Thu, Dec 3 games",
- "updated_short": "Thu, Dec 3",
+ "updated": "after Fri, Dec 4 games",
+ "updated_short": "Fri, Dec 4",
  "standings": {
   "PHI": [
    18,
-   5
+   6
   ],
   "MIA": [
    14,
@@ -19,7 +19,7 @@
    8
   ],
   "ATL": [
-   13,
+   14,
    8
   ],
   "NYK": [
@@ -63,7 +63,7 @@
    18
   ],
   "SAS": [
-   18,
+   19,
    5
   ],
   "HOU": [
@@ -88,7 +88,7 @@
   ],
   "DAL": [
    12,
-   9
+   10
   ],
   "DEN": [
    11,
@@ -2011,23 +2011,25 @@
    "MIA",
    125,
    ""
+  ],
+  [
+   "2026-12-04",
+   "PHI",
+   98,
+   "ATL",
+   107,
+   ""
+  ],
+  [
+   "2026-12-04",
+   "SAS",
+   129,
+   "DAL",
+   122,
+   ""
   ]
  ],
  "upcoming": [
-  [
-   "Fri, Dec 4",
-   "7:00 PM",
-   "PHI",
-   "ATL",
-   "Prime Video"
-  ],
-  [
-   "Fri, Dec 4",
-   "9:30 PM",
-   "SAS",
-   "DAL",
-   "Prime Video"
-  ],
   [
    "Sat, Dec 5",
    "7:30 PM",
@@ -2041,6 +2043,48 @@
    "MEM",
    "POR",
    "Prime Video"
+  ],
+  [
+   "Sun, Dec 6",
+   "3:30 PM",
+   "PHX",
+   "HOU"
+  ],
+  [
+   "Sun, Dec 6",
+   "5:00 PM",
+   "MIL",
+   "UTA"
+  ],
+  [
+   "Sun, Dec 6",
+   "6:00 PM",
+   "ORL",
+   "CLE"
+  ],
+  [
+   "Sun, Dec 6",
+   "6:00 PM",
+   "WAS",
+   "NYK"
+  ],
+  [
+   "Sun, Dec 6",
+   "7:00 PM",
+   "LAC",
+   "MIN"
+  ],
+  [
+   "Sun, Dec 6",
+   "7:00 PM",
+   "LAL",
+   "OKC"
+  ],
+  [
+   "Sun, Dec 6",
+   "9:00 PM",
+   "SAC",
+   "DEN"
   ]
  ],
  "linescores": {
