@@ -1,0 +1,139 @@
+{
+ "slug": "scottie-barnes",
+ "name": "Scottie Barnes",
+ "team": "TOR",
+ "published": "2026-12-05",
+ "week": "Week of Nov 28",
+ "lede": "Two games, 40.0 points a night: 41 and 10 rebounds to beat Denver, tying his career high, then 39 on 17-of-32 shooting at Houston, after he came back from a scare with his right knee.",
+ "dek": "40.0 a night this week, and the mid-range pull-up he takes more than almost anyone.",
+ "bio": "No. 4 · Raptors · 6-8 · 6th NBA season",
+ "card": "40.0 points a game this week",
+ "stats": [
+  [
+   "40.0",
+   "points per game"
+  ],
+  [
+   "2",
+   "games"
+  ],
+  [
+   "41",
+   "week high, ties his career high"
+  ],
+  [
+   "54.1%",
+   "from the field (33 of 61)"
+  ]
+ ],
+ "move": {
+  "kicker": "His go-to",
+  "title": "The mid-range pull-up",
+  "text": "The mid-range is his “instrument of choice,” Raptors Republic wrote on Nov 30. Earlier in his career it was turnarounds, Barnes told Sportsnet; now it's the dribble pull-up, and only Shai Gilgeous-Alexander, Jalen Brunson and Luka Dončić take more mid-range pull-ups (Raptors Republic, Nov 21). He doesn't have to get past his man to get there: he picks up the dribble at the elbow and, at 6-8 with a 7-2¾ wingspan, shoots it over the contest. Raptors On SI had him at 48.5 percent on 4.9 mid-range tries a game (Dec 3).",
+  "anim": "scottie-barnes-midrange.html",
+  "steps": [
+   [
+    "The drive",
+    "Into the middle, to the elbow, with his man still in front of him."
+   ],
+   [
+    "The pickup",
+    "He picks up the dribble. No separation needed."
+   ],
+   [
+    "Over the top",
+    "Up over the contest. The release is out of reach."
+   ]
+  ]
+ },
+ "log": [
+  [
+   "Dec 1",
+   "at Rockets",
+   "L 114–119",
+   39,
+   4,
+   9,
+   "17–32",
+   "2–6"
+  ],
+  [
+   "Nov 29",
+   "vs. Nuggets",
+   "W 118–105",
+   41,
+   10,
+   4,
+   "16–29",
+   "2–5"
+  ]
+ ],
+ "note": "Toronto played three times this week; he sat the Dec 2 game at San Antonio. He was listed questionable with right knee soreness after landing awkwardly late in the Houston game, and Raptors Republic reported he was ruled out with an elbow contusion. Dec 1 rebounds and assists are CBS Sports' box score, matched by Athlon Sports; another box score has them differently.",
+ "sources": [
+  [
+   "CBS Sports: Nuggets at Raptors gametracker, Nov 29, 2026",
+   "https://www.cbssports.com/nba/gametracker/NBA_20261129_DEN@TOR/",
+   "Nov 29 line: 41 pts, 10 reb, 4 ast, 16–29 FG, 2–5 3PT, 7–8 FT"
+  ],
+  [
+   "Heavy: Raptors' Scottie Barnes delivers career-first performance against Nuggets",
+   "https://heavy.com/sports/raptors-scottie-barnes-delivers-career-first-performance-against-nuggets/",
+   "Nov 29 line check (41, 10, 4, 16 of 29, via StatMuse)"
+  ],
+  [
+   "AP via TSN: Barnes matches career high 41 points as undermanned Raptors stun Nuggets",
+   "https://www.tsn.ca/nba/article/barnes-matches-career-high-41-points-as-undermanned-raptors-stun-nuggets/",
+   "41 points ties his career high, 10 rebounds, 118–105"
+  ],
+  [
+   "CBS Sports: Raptors at Rockets gametracker, Dec 1, 2026",
+   "https://www.cbssports.com/nba/gametracker/NBA_20261201_TOR@HOU/",
+   "Dec 1 line: 39 pts, 4 reb, 9 ast, 17–32 FG, 2–6 3PT, 3–3 FT; 119–114"
+  ],
+  [
+   "Athlon Sports via Yahoo Sports: Raptors make call on Scottie Barnes' injury status before Spurs game",
+   "https://sports.yahoo.com/nba/articles/raptors-call-scottie-barnes-injury-215331952.html",
+   "Dec 1 check (39, 4, 9); right knee soreness, ruled out Dec 2"
+  ],
+  [
+   "Raptors Republic: Raptors' Barnes, Quickley, Murray-Boyles ruled out vs. Spurs",
+   "https://raptorsrepublic.com/2026/12/02/raptors-barnes-questionable-quickley-murray-boyles-ruled-out-vs-spurs/",
+   "Landed awkwardly late vs Houston, returned; ruled out Dec 2 (elbow contusion)"
+  ],
+  [
+   "RealGM: Scottie Barnes bio",
+   "https://basketball.realgm.com/player/Scottie-Barnes/Bio/119506",
+   "Listed 6-8, 237 lb, No. 4, 2021 draft"
+  ],
+  [
+   "Bleacher Report: Scottie Barnes NBA combine 2021 measurements",
+   "https://bleacherreport.com/articles/10006463-scottie-barnes-nba-combine-2021-measurements-analysis-and-impressions",
+   "7-2¾ wingspan for the figure"
+  ],
+  [
+   "Topend Sports: 2021 NBA draft combine results",
+   "https://www.topendsports.com/sport/basketball/testing-draft-results-2021.htm",
+   "Wingspan check (7-2.75)"
+  ],
+  [
+   "Raptors Republic: After Pistons masterclass, how to judge Barnes' 2026-27 season (Nov 21)",
+   "https://raptorsrepublic.com/2026/11/21/after-pistons-masterclass-how-to-judge-barnes-2026-27-season-for-raptors/",
+   "Mid-range pull-ups; only SGA, Brunson and Dončić take more; reaches the mid-range without getting past his man"
+  ],
+  [
+   "Raptors Republic: Scottie Barnes is scoring the ball like never before (Nov 30)",
+   "https://raptorsrepublic.com/2026/11/30/scottie-barnes-is-scoring-the-ball-like-never-before/",
+   "Mid-range as his “instrument of choice”; third straight 30-point game"
+  ],
+  [
+   "Toronto Raptors On SI via Yahoo Sports: The biggest change for Raptors' Scottie Barnes is paying off (Dec 3)",
+   "https://sports.yahoo.com/nba/articles/biggest-change-raptors-scottie-barnes-140006614.html",
+   "Turnarounds then, dribble pull-ups now (Sportsnet interview); 48.5% on 4.9 mid-range attempts"
+  ],
+  [
+   "Box & Motion results feed (data/season.json)",
+   "https://boxandmotion.com/",
+   "Toronto's games and scores Nov 28–Dec 4"
+  ]
+ ]
+}
