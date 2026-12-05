@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-04-PHI-ATL.html",
+ "team": "ATL",
+ "home": true,
+ "number": "2",
+ "player": "Aaron Wiggins",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0617,
+  "mass": 0.9461
+ },
+ "build_note": "Listed 6-5, 190 lb, No. 2 (FOX Sports roster; RealGM); 6-9.75 wingspan (Sportskeeda)",
+ "kicker": "HAWKS 107 · 76ERS 98 · DEC 4",
+ "hook": [
+  "Aaron Wiggins",
+  "beats the shot clock"
+ ],
+ "clock": "Q4 · 5:22",
+ "us": "ATL",
+ "them": "PHI",
+ "score_before": [
+  92,
+  86
+ ],
+ "score_make": [
+  95,
+  86
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Scoreless through three.",
+  "18 in the fourth."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hawks",
+  "them": "76ers",
+  "us_pts": 107,
+  "them_pts": 98
+ },
+ "star": {
+  "name": "Aaron Wiggins",
+  "big": 18,
+  "big_label": "points, all in the fourth",
+  "lines": [
+   "Jalen Johnson: 23, 9 rebounds",
+   "Down 13 in the third"
+  ]
+ },
+ "story": "Atlanta came back from 13 down to beat Philadelphia and reach the NBA Cup semifinals.",
+ "aria": "Animated Short: Aaron Wiggins' 3-pointer at the shot-clock buzzer with 5 minutes 22 seconds left that put the Hawks up 95 to 86 over the 76ers. Hawks win 107 to 98 in the NBA Cup quarterfinals. An original illustration, not traced from footage, not to scale."
+}

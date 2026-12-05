@@ -1,0 +1,103 @@
+{
+ "headline": "Wiggins' 18 in the fourth sends Atlanta to the Cup semis",
+ "dek": "Atlanta came back from 13 down as Aaron Wiggins scored all 18 of his points in the fourth.",
+ "three": [
+  [
+   "Aaron Wiggins: 18 points, all in the fourth",
+   "0 of 5 through three quarters, then 7 of 11 in the fourth, with 7 rebounds."
+  ],
+  [
+   "Hawks down 8 at the half, then won the fourth 30–16",
+   "Five Hawks scored in double figures."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 58–40; rebounds 49–32. Atlanta shot 51.9% to Philadelphia’s 38.8%."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   58,
+   40
+  ],
+  [
+   "Rebounds",
+   49,
+   32
+  ],
+  [
+   "Defensive rebounds",
+   39,
+   25
+  ],
+  [
+   "Fourth-quarter points",
+   30,
+   16
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Jalen Johnson",
+   "ATL",
+   "9 rebounds, 6 assists",
+   23
+  ],
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "7 of 11, 3 threes",
+   21
+  ],
+  [
+   "Aaron Wiggins",
+   "ATL",
+   "off the bench, all in the fourth",
+   18
+  ],
+  [
+   "Dyson Daniels",
+   "ATL",
+   "10 rebounds, 8 of 10",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   31,
+   23,
+   16
+  ],
+  "home": [
+   28,
+   23,
+   26,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-04-PHI-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "LeBron James",
+    "PHI",
+    "5 of 7 from three",
+    28
+   ],
+   [
+    "Joel Embiid",
+    "PHI",
+    "9 assists · 7 rebounds",
+    24
+   ]
+  ],
+  "source": "box score"
+ }
+}
