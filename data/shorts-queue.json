@@ -1,4 +1,18 @@
 {
  "_about": "Deep-dive Shorts waiting for a YouTube slot. The owner (Nov 29): two Shorts a morning; a waiting deep dive takes the second slot. Recap run 1 posts the first entry and removes it here. See kit/PROCEDURE.md 'The morning's two Shorts'.",
- "queue": []
+ "queue": [
+  {
+   "kind": "scouting report",
+   "added": "2026-12-06",
+   "mp4": "https://boxandmotion.com/anim/scottie-barnes-midrange.mp4",
+   "mp4_path": "src/anim/scottie-barnes-midrange.mp4",
+   "page": "boxandmotion.com/players/scottie-barnes/",
+   "id_file": "data/players/scottie-barnes.json",
+   "id_field": "move.youtube",
+   "title": "Scottie Barnes' mid-range pull-up, explained | Box & Motion scouting report",
+   "description": "Scottie Barnes scored 40.0 points a game from Nov 28 to Dec 4, and his go-to is the mid-range pull-up: he picks up the dribble at the elbow and, at 6-8 with a 7-2¾ wingspan, shoots it over the contest.",
+   "x_text": "Scottie Barnes averaged 40.0 points from Nov 28 to Dec 4. His go-to: the mid-range pull-up, shot right over the contest, in motion.",
+   "hashtags": "#NBA #Shorts #Raptors #ScottieBarnes"
+  }
+ ]
 }
