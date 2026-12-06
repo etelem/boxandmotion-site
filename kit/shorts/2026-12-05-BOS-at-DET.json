@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-05-BOS-DET.html",
+ "team": "BOS",
+ "home": false,
+ "number": "11",
+ "player": "Payton Pritchard",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9359,
+  "ape": 1.0411,
+  "mass": 0.9844
+ },
+ "build_note": "Listed 6-1, 195 lb, No. 11 (RealGM); 6-4 wingspan (Sportskeeda)",
+ "kicker": "CELTICS 117 · PISTONS 103 · DEC 5",
+ "hook": [
+  "Payton Pritchard",
+  "beats the buzzer"
+ ],
+ "clock": "Q3 · 0:00.0",
+ "us": "BOS",
+ "them": "DET",
+ "score_before": [
+  87,
+  82
+ ],
+ "score_make": [
+  89,
+  82
+ ],
+ "stamp": "BUZZER-BEATER",
+ "beat": [
+  "Celtics by 7 after three.",
+  "Boston won the 3rd 38–23."
+ ],
+ "final": {
+  "label": "FINAL · NBA CUP QUARTERFINAL",
+  "us": "Celtics",
+  "them": "Pistons",
+  "us_pts": 117,
+  "them_pts": 103
+ },
+ "star": {
+  "name": "Payton Pritchard",
+  "big": 23,
+  "big_label": "points off the bench",
+  "lines": [
+   "11 of 18 from the field",
+   "Jayson Tatum: 27 points"
+  ]
+ },
+ "story": "Boston was down 10 in the first half. Into the NBA Cup semifinals.",
+ "aria": "Animated Short: Payton Pritchard's floater at the third-quarter buzzer that made it 89 to 82 at Detroit. Celtics win 117 to 103 in the NBA Cup quarterfinals. An original illustration, not traced from footage, not to scale."
+}

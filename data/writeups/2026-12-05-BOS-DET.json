@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum and Pritchard send Boston to the Cup semifinals",
+ "dek": "Jayson Tatum scored 27 and Payton Pritchard 23 to send the Celtics into the NBA Cup semifinals.",
+ "three": [
+  [
+   "Jayson Tatum: 27 points and 3 blocks",
+   "10 of 20 from the field, 4 of 6 from three, 6 rebounds and 6 assists."
+  ],
+  [
+   "Celtics down 8 at the half, then won the third 38–23",
+   "Jayson Tatum and Payton Pritchard combined for 50 of 117."
+  ],
+  [
+   "Won it on the glass and off the bench",
+   "Field goals made 45–40; defensive rebounds 35–23. Boston’s bench outscored Detroit’s 35–18."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   45,
+   40
+  ],
+  [
+   "Defensive rebounds",
+   35,
+   23
+  ],
+  [
+   "Free throws made",
+   16,
+   10
+  ],
+  [
+   "Bench points",
+   35,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "DET"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "10 of 20, 4 of 6 from three",
+   27
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 11 of 18",
+   23
+  ],
+  [
+   "Jordan Walsh",
+   "BOS",
+   "7 of 9, 3 of 3 from three",
+   17
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "10 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   26,
+   38,
+   28
+  ],
+  "home": [
+   28,
+   31,
+   23,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-05-BOS-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Daniss Jenkins",
+    "DET",
+    "8 of 12 · 4 threes",
+    22
+   ],
+   [
+    "Isaiah Joe",
+    "DET",
+    "5 of 9 from three",
+    21
+   ],
+   [
+    "Ausar Thompson",
+    "DET",
+    "13 rebounds · 10 assists",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
