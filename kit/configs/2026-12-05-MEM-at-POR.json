@@ -1,0 +1,248 @@
+{
+ "team": "MEM",
+ "D": "  const D = {\n    date: 'Sat, Dec 5, 2026',\n    us: 102, them: 88, record: '16–8', usName: 'Grizzlies', themName: 'Blazers',\n    quarters: [[19, 23], [32, 19], [23, 18], [28, 28]],\n    leadUs: 19, leadThem: 8,\n    star: {name: 'Cam Spencer', stats: [['Points', 24, 25], ['Threes', 5, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Cam Spencer', pts: 24, note: 'off the bench · 5 of 8 from three'},\n      {name: 'Ty Jerome', pts: 15, note: '7 of 17 from the field'},\n      {name: 'Isaiah Stewart', pts: 13, note: 'off the bench · 3 blocks'},\n      {name: 'Cedric Coward', pts: 9, note: '8 rebounds'},\n      {name: 'Kris Murray', pts: 9, note: '7 rebounds · 4 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 59, them: 44},\n      {label: 'Bench points', us: 51, them: 20},\n      {label: 'Free throws made', us: 13, them: 5},\n      {label: 'Blocks', us: 5, them: 2},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 15},\n    ],\n    next: {opp: 'vs Spurs', when: 'Tue, Dec 8 · NBA Cup semifinal', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cam Spencer's 25-foot 3-pointer with 7:27 left that made it 86–70; Cedric Coward's three 28 seconds later made it 89–70, Memphis' biggest lead. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Spencer’s three",
+  "subP": "Spencer from deep, 7:27 left",
+  "subL": "Cam Spencer from deep, Grizzlies up 83–70 with 7:27 left",
+  "m0": "Grizzlies +13",
+  "m1": "Grizzlies +16",
+  "num": "24",
+  "cap1": "Spencer’s three. Grizzlies by 16.",
+  "cap2": "86–70 with 7:27 left. Coward’s three made it 19.",
+  "clock": [
+   450,
+   447
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Grizzlies at Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Grizzlies 102, Blazers 88 · Dec 5, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Grizzlies at', 'Blazers'] : ['Grizzlies at Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Spencer 24, five threes.', 'Into the Cup semifinals.'] : ['Cam Spencer scored 24 with five threes to send the Grizzlies into the NBA Cup semifinals.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Grizzlies improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Into the NBA Cup semifinals'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Grizzlies up 9 at the half', 'after a 17–0 run'] : ['Grizzlies up 9 at the half after a 17–0 run in the second']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Grizzlies ${D.leadUs}, Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Grizzlies’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Spencer: 24', 'off the bench'] : ['Cam Spencer: 24 points off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 16, 5 of 8 from three,', 'and 7 assists.'] : ['8 of 16 from the field, 5 of 8 from three, and 7 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Memphis’ bench', 'scored 51'] : ['Memphis’ bench scored 51, Portland’s 20']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and off the bench'] : ['Won it on the glass and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Portland shot', '36% and made 5 of 14 free throws.'] : ['Blazers in gray. Portland shot 36% and made 5 of 14 free throws.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Spurs’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '19–5';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Home semifinal Tuesday; the final', 'is Friday in Indianapolis.'] : ['Memphis hosts the semifinal Tuesday; the NBA Cup final is Friday in Indianapolis.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Grizzlies 102 · Blazers 88 · Dec 5'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Spencer’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Spencer'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 275, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 307, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Grizzlies' 102 to 88 NBA Cup quarterfinal win at Portland: Cam Spencer's 3-pointer with 7 minutes 27 seconds left that made it 86 to 70, quarter-by-quarter scoring, Spencer's 24 points and five threes off the bench, the top scorers, how the Grizzlies won, and the semifinal against the Spurs.",
+ "figure": {
+  "player": "Cam Spencer",
+  "home": false,
+  "tall": 0.9615,
+  "ape": 1.0267,
+  "mass": 0.9958,
+  "label": "Cam Spencer, listed 6-3, 205 lb, No. 24 (RealGM); 6-5 wingspan (2024 draft combine via Sportskeeda)",
+  "skin": "#f0d2b6"
+ },
+ "loser_top": [
+  [
+   "Ja Morant",
+   26,
+   "10 of 21 · 4 of 8 from three"
+  ],
+  [
+   "Deni Avdija",
+   23,
+   "9 rebounds · 5 assists"
+  ],
+  [
+   "Scoot Henderson",
+   15,
+   "off the bench · 3 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports (Grizzlies vs Trail Blazers, Dec 5, 2026): all 102 Memphis points and all 88 Portland points add up from the player lines, as do the shooting totals (39 of 86, 11 of 30 from three, 13 of 16 FT for Memphis; 34 of 94, 15 of 47, 5 of 14 for Portland), rebounds (59–44 from the player lines; AP and Roundtable give 59–48, which likely counts team rebounds, so the reel uses the player totals, which NerdSports also gives), assists (21–19) and blocks (5–2). Bench points (51–20) are added up from the same box score; Scoot Henderson came off the bench (Roundtable Sports). The final and the quarter scores (19–32–23–28 to 23–19–18–28) match the CBS Sports box score, GSM News and NerdSports; 51–42 at the half and 74–60 after three follow from them. Avdija's 23 is in AP, NerdSports and the box score (GSM News says 21). Records from AP; the conference rank from the site's standings after Saturday's games.",
+  "The 17–0 second-quarter run is in The Commercial Appeal (Memphis never trailed again) and Field Level Media/Reuters (from down 28–20 to up 37–28), which also has Memphis' biggest lead, 19 at 89–70 with 6:59 left, and Avdija's three with 0.8 seconds left in the half. Portland's 88 is the fewest by any team in an NBA Cup quarterfinal (Basketnews). Damian Lillard and Jrue Holiday were out for Portland; Cam Boozer and Jerami Grant for Memphis (The Commercial Appeal). Next: Memphis hosts San Antonio in the semifinals on Tuesday, Dec 8, and the final is Friday in Indianapolis (AP; The Commercial Appeal). Portland's Cup makeup game hasn't been scheduled (AP).",
+  "The play of the game is an original illustration of Cam Spencer's 3-pointer with 7:27 left that made it 86–70: Roundtable Sports has Spencer hitting a 25-foot three at 7:27 of the fourth for 86–70, then assisting Cedric Coward's three, and Field Level Media/Reuters has Spencer's and Coward's threes coming within 28 seconds to make it 89–70 at 6:59 (after Kris Murray's three made it 83–68 at 9:10). So the board's Grizzlies +13 to +16 is 83–70 to 86–70. The move and the defender aren't described, so it is drawn as the template's plain pull-up from deep. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Memphis Grizzlies, the Portland Trail Blazers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Spencer's listed 6-foot-3 and 205 pounds (RealGM) with a 6-foot-5 wingspan (2024 draft combine via Sportskeeda), in the Grizzlies' road kit with No. 24 (RealGM) and a lighter skin tone; his look is still proposed, not approved. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Grizzlies vs Trail Blazers box score (Dec 5, 2026)",
+   "https://digestsports.com/nba/games/grizzlies-vs-trail-blazers-2026-12-05/",
+   "Player box, team totals, quarter scores, bench points"
+  ],
+  [
+   "CBS Sports: Grizzlies vs. Trail Blazers gametracker box score (Dec 5, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261205_MEM@POR/",
+   "Final, quarter scores, AP recap"
+  ],
+  [
+   "AP via ABC News: Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs",
+   "https://abcnews.com/Sports/wireStory/grizzlies-beat-trail-blazers-102-88-nba-cup-138699342",
+   "Story, records, next games"
+  ],
+  [
+   "Field Level Media/Reuters via GMA News: Cam Spencer, Grizzlies surge past Trail Blazers to reach NBA Cup semis",
+   "https://www.gmanetwork.com/news/sports/basketball/1011820/nba-cam-spencer-grizzlies-surge-past-trail-blazers-to-reach-nba-cup-semis/story/",
+   "17–0 run, biggest lead (89–70 at 6:59), play of the game"
+  ],
+  [
+   "Roundtable Sports: Cam Spencer on quieting Portland's crowd in Grizzlies' NBA Cup win",
+   "https://roundtable.io/sports/nba/grizzlies/news/cam-spencer-on-quieting-portland-s-crowd-in-grizzlies-nba-cup-win",
+   "Play of the game (7:27, 86–70), Spencer's shots"
+  ],
+  [
+   "The Commercial Appeal via Yahoo Sports: Memphis Grizzlies keep finding ways to win as NBA Cup run continues",
+   "https://sports.yahoo.com/nba/articles/memphis-grizzlies-keep-finding-ways-110228405.html",
+   "17–0 run, never trailed again, semifinal at FedExForum"
+  ],
+  [
+   "NerdSports: Grizzlies beat Trail Blazers 102-88 in NBA Cup quarterfinal",
+   "https://nerdsports.com/2026/12/05/grizzlies-trail-blazers-nba-cup-recap/",
+   "Quarter scores, team stats check"
+  ],
+  [
+   "GSM News: Grizzlies beat Trail Blazers 102-88 to reach first NBA Cup semifinal against Spurs",
+   "https://gsmglobalnews.com/article/d20261205-gap2112-grizzlies1.html",
+   "Quarter scores check"
+  ],
+  [
+   "Roundtable Sports via Yahoo: Trail Blazers' offense stalls in NBA Cup loss to Grizzlies",
+   "https://sports.yahoo.com/nba/articles/trail-blazers-offense-stalls-nba-061631067.html",
+   "Henderson off the bench, Portland's side"
+  ],
+  [
+   "Basketnews: Ja Morant, Trail Blazers make unwanted NBA Cup history against Grizzlies",
+   "https://basketnews.com/news-260780-ja-morant-trail-blazers-make-unwanted-nba-cup-history-against-grizzlies.html",
+   "Fewest points in a Cup quarterfinal"
+  ],
+  [
+   "RealGM: Cam Spencer bio",
+   "https://basketball.realgm.com/player/Cam-Spencer/Bio/134471",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}
