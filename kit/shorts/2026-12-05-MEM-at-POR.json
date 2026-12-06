@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-05-MEM-POR.html",
+ "team": "MEM",
+ "home": false,
+ "number": "24",
+ "player": "Cam Spencer",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9615,
+  "ape": 1.0267,
+  "mass": 0.9958
+ },
+ "build_note": "Listed 6-3, 205 lb, No. 24 (RealGM); 6-5 wingspan (2024 draft combine via Sportskeeda)",
+ "kicker": "GRIZZLIES 102 · BLAZERS 88 · DEC 5",
+ "hook": [
+  "Cam Spencer",
+  "quiets Portland from 25 feet"
+ ],
+ "clock": "Q4 · 7:27",
+ "us": "MEM",
+ "them": "POR",
+ "score_before": [
+  83,
+  70
+ ],
+ "score_make": [
+  86,
+  70
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Coward hit the next one.",
+  "Memphis up 19, its biggest lead."
+ ],
+ "final": {
+  "label": "FINAL · NBA CUP QUARTERFINAL",
+  "us": "Grizzlies",
+  "them": "Blazers",
+  "us_pts": 102,
+  "them_pts": 88
+ },
+ "star": {
+  "name": "Cam Spencer",
+  "big": 24,
+  "big_label": "points off the bench",
+  "lines": [
+   "5 of 8 from three, 7 assists",
+   "Into the NBA Cup semifinals"
+  ]
+ },
+ "story": "Memphis ran off 17 straight in the second quarter and never trailed again. Next: the Spurs in the semifinals.",
+ "aria": "Animated Short: Cam Spencer's 25-foot 3-pointer with 7 minutes 27 seconds left that put the Grizzlies up 86 to 70 at Portland. Grizzlies win 102 to 88 in the NBA Cup quarterfinals. An original illustration, not traced from footage, not to scale."
+}

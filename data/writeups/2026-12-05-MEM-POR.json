@@ -1,0 +1,109 @@
+{
+ "headline": "Spencer's five threes send Memphis to the Cup semifinals",
+ "dek": "Cam Spencer scored 24 with five threes to send the Grizzlies into the NBA Cup semifinals.",
+ "three": [
+  [
+   "Cam Spencer: 24 points off the bench",
+   "8 of 16 from the field, 5 of 8 from three, and 7 assists."
+  ],
+  [
+   "Grizzlies up 9 at the half after a 17–0 run in the second",
+   "Memphis’ bench scored 51, Portland’s 20."
+  ],
+  [
+   "Won it on the glass and off the bench",
+   "Rebounds 59–44; bench points 51–20. Portland shot 36% and made 5 of 14 free throws."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   59,
+   44
+  ],
+  [
+   "Bench points",
+   51,
+   20
+  ],
+  [
+   "Free throws made",
+   13,
+   5
+  ],
+  [
+   "Blocks",
+   5,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "POR"
+ ],
+ "top": [
+  [
+   "Cam Spencer",
+   "MEM",
+   "off the bench, 5 of 8 from three",
+   24
+  ],
+  [
+   "Ty Jerome",
+   "MEM",
+   "7 of 17 from the field",
+   15
+  ],
+  [
+   "Isaiah Stewart",
+   "MEM",
+   "off the bench, 3 blocks",
+   13
+  ],
+  [
+   "Cedric Coward",
+   "MEM",
+   "8 rebounds",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   19,
+   32,
+   23,
+   28
+  ],
+  "home": [
+   23,
+   19,
+   18,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-05-MEM-at-POR.json",
+ "loser": {
+  "top": [
+   [
+    "Ja Morant",
+    "POR",
+    "10 of 21 · 4 of 8 from three",
+    26
+   ],
+   [
+    "Deni Avdija",
+    "POR",
+    "9 rebounds · 5 assists",
+    23
+   ],
+   [
+    "Scoot Henderson",
+    "POR",
+    "off the bench · 3 of 7 from three",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
