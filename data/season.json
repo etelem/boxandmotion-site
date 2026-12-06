@@ -1,6 +1,6 @@
 {
- "updated": "after Fri, Dec 4 games",
- "updated_short": "Fri, Dec 4",
+ "updated": "after Sat, Dec 5 games",
+ "updated_short": "Sat, Dec 5",
  "standings": {
   "PHI": [
    18,
@@ -12,14 +12,14 @@
   ],
   "DET": [
    14,
-   7
-  ],
-  "BOS": [
-   14,
    8
   ],
   "ATL": [
    14,
+   8
+  ],
+  "BOS": [
+   15,
    8
   ],
   "NYK": [
@@ -80,19 +80,19 @@
   ],
   "POR": [
    15,
-   7
-  ],
-  "MEM": [
-   15,
    8
   ],
-  "DAL": [
-   12,
-   10
+  "MEM": [
+   16,
+   8
   ],
   "DEN": [
    11,
    9
+  ],
+  "DAL": [
+   12,
+   10
   ],
   "GSW": [
    11,
@@ -127,8 +127,8 @@
   "PHI": 1,
   "MIA": 2,
   "DET": 3,
-  "BOS": 4,
-  "ATL": 5,
+  "ATL": 4,
+  "BOS": 5,
   "NYK": 6,
   "ORL": 7,
   "CLE": 8,
@@ -145,8 +145,8 @@
   "MIN": 4,
   "POR": 5,
   "MEM": 6,
-  "DAL": 7,
-  "DEN": 8,
+  "DEN": 7,
+  "DAL": 8,
   "GSW": 9,
   "OKC": 10,
   "PHX": 11,
@@ -2027,23 +2027,25 @@
    "DAL",
    122,
    ""
+  ],
+  [
+   "2026-12-05",
+   "BOS",
+   117,
+   "DET",
+   103,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "MEM",
+   102,
+   "POR",
+   88,
+   ""
   ]
  ],
  "upcoming": [
-  [
-   "Sat, Dec 5",
-   "7:30 PM",
-   "BOS",
-   "DET",
-   "Prime Video"
-  ],
-  [
-   "Sat, Dec 5",
-   "10:00 PM",
-   "MEM",
-   "POR",
-   "Prime Video"
-  ],
   [
    "Sun, Dec 6",
    "3:30 PM",
@@ -2085,6 +2087,30 @@
    "9:00 PM",
    "SAC",
    "DEN"
+  ],
+  [
+   "Mon, Dec 7",
+   "7:00 PM",
+   "MIA",
+   "IND"
+  ],
+  [
+   "Mon, Dec 7",
+   "7:30 PM",
+   "CHA",
+   "TOR"
+  ],
+  [
+   "Mon, Dec 7",
+   "8:00 PM",
+   "BKN",
+   "CHI"
+  ],
+  [
+   "Mon, Dec 7",
+   "8:00 PM",
+   "GSW",
+   "NOP"
   ]
  ],
  "linescores": {

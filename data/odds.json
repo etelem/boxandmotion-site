@@ -20,10 +20,10 @@
   ]
  },
  "BOS": {
-  "top6": 95,
+  "top6": 96,
   "top10": 100,
-  "wins": 53,
-  "chg": 5,
+  "wins": 54,
+  "chg": 6,
   "rec_before": [
    12,
    8
@@ -31,7 +31,7 @@
  },
  "CHA": {
   "top6": 1,
-  "top10": 23,
+  "top10": 22,
   "wins": 29,
   "chg": 0,
   "rec_before": [
@@ -42,7 +42,7 @@
  "CHI": {
   "top6": 0,
   "top10": 20,
-  "wins": 28,
+  "wins": 29,
   "chg": 0,
   "rec_before": [
    7,
@@ -51,7 +51,7 @@
  },
  "CLE": {
   "top6": 35,
-  "top10": 94,
+  "top10": 95,
   "wins": 42,
   "chg": -1,
   "rec_before": [
@@ -60,10 +60,10 @@
   ]
  },
  "DET": {
-  "top6": 97,
+  "top6": 95,
   "top10": 100,
-  "wins": 54,
-  "chg": 4,
+  "wins": 53,
+  "chg": 2,
   "rec_before": [
    12,
    7
@@ -80,10 +80,10 @@
   ]
  },
  "MIA": {
-  "top6": 81,
+  "top6": 82,
   "top10": 100,
   "wins": 49,
-  "chg": 12,
+  "chg": 13,
   "rec_before": [
    12,
    7
@@ -100,10 +100,10 @@
   ]
  },
  "NYK": {
-  "top6": 57,
+  "top6": 58,
   "top10": 98,
   "wins": 45,
-  "chg": -15,
+  "chg": -14,
   "rec_before": [
    12,
    8
@@ -112,7 +112,7 @@
  "ORL": {
   "top6": 33,
   "top10": 93,
-  "wins": 41,
+  "wins": 42,
   "chg": 8,
   "rec_before": [
    9,
@@ -130,10 +130,10 @@
   ]
  },
  "TOR": {
-  "top6": 16,
-  "top10": 84,
+  "top6": 15,
+  "top10": 83,
   "wins": 38,
-  "chg": -10,
+  "chg": -11,
   "rec_before": [
    8,
    11
@@ -150,20 +150,20 @@
   ]
  },
  "DAL": {
-  "top6": 10,
+  "top6": 11,
   "top10": 82,
   "wins": 42,
-  "chg": -11,
+  "chg": -10,
   "rec_before": [
    12,
    7
   ]
  },
  "DEN": {
-  "top6": 33,
+  "top6": 34,
   "top10": 95,
   "wins": 47,
-  "chg": -12,
+  "chg": -11,
   "rec_before": [
    11,
    7
@@ -210,20 +210,20 @@
   ]
  },
  "MEM": {
-  "top6": 44,
-  "top10": 97,
+  "top6": 52,
+  "top10": 98,
   "wins": 49,
-  "chg": -10,
+  "chg": -2,
   "rec_before": [
    15,
    6
   ]
  },
  "MIN": {
-  "top6": 90,
+  "top6": 91,
   "top10": 100,
   "wins": 56,
-  "chg": 11,
+  "chg": 12,
   "rec_before": [
    15,
    6
@@ -241,7 +241,7 @@
  },
  "OKC": {
   "top6": 59,
-  "top10": 99,
+  "top10": 98,
   "wins": 50,
   "chg": 5,
   "rec_before": [
@@ -260,10 +260,10 @@
   ]
  },
  "POR": {
-  "top6": 66,
+  "top6": 57,
   "top10": 99,
-  "wins": 51,
-  "chg": 6,
+  "wins": 50,
+  "chg": -3,
   "rec_before": [
    14,
    6
