@@ -1,0 +1,40 @@
+{
+  "out": "scottie-barnes-midrange.html",
+  "team": "TOR",
+  "number": "4",
+  "name": "Scottie Barnes",
+  "title": "The mid-range pull-up",
+  "sub": "40.0 points a game, Nov 28–Dec 4",
+  "reach_label": "7-2¾ wingspan",
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0844,
+    "mass": 1.0367,
+    "skin": "#6b4430",
+    "hairColor": "#121010"
+  },
+  "build_note": "Listed 6-8, 237 lb, No. 4 (RealGM); 7-2¾ wingspan measured at the 2021 draft combine (Bleacher Report; Topend Sports). He has no look in kit/looks.json, so he is drawn with the house default skin tone and dark hair until the owner approves one.",
+  "kit": {
+    "jersey": "#CE1141",
+    "number": "#FFFFFF"
+  },
+  "steps": [
+    [
+      "1",
+      "The drive",
+      "To the elbow, his man still in front."
+    ],
+    [
+      "2",
+      "The pickup",
+      "Picks up the dribble. No separation."
+    ],
+    [
+      "3",
+      "Over the top",
+      "Up over the contest. Out of reach."
+    ]
+  ],
+  "aria": "Animated illustration of Scottie Barnes' mid-range pull-up: he drives into the mid-range with his defender backpedaling a step ahead of him, picks up his dribble at the elbow without getting past him, and rises for a pull-up jumper over the defender's contest. Two dashed lines mark the top of the contest and his higher release point, tagged with his 7-2¾ wingspan. An original drawing, not traced from footage, not to scale.",
+  "kicker": "Scouting report · Scottie Barnes"
+}
