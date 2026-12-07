@@ -1,0 +1,227 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Sun, Dec 6, 2026',\n    us: 117, them: 113, record: '18–5', usName: 'Lakers', themName: 'Thunder',\n    quarters: [[34, 38], [27, 20], [23, 28], [33, 27]],\n    leadUs: 5, leadThem: 7,\n    star: {name: 'Luka Dončić', stats: [['Points', 27, 30], ['Rebounds', 10, 15], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 27, note: '10 rebounds · 8 assists'},\n      {name: 'Austin Reaves', pts: 26, note: '9 of 17 · 6 assists'},\n      {name: 'Ziaire Williams', pts: 17, note: 'off the bench · 5 of 7 from three'},\n      {name: 'Quentin Grimes', pts: 14, note: 'off the bench · 5 of 7'},\n      {name: 'Jake LaRavia', pts: 11, note: '2 threes'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 17, them: 14},\n      {label: 'Bench points', us: 44, them: 35},\n      {label: 'Free throws made', us: 18, them: 15},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 10, them: 14},\n      {label: 'Steals', us: 8, them: 11},\n    ],\n    next: {opp: 'vs Jazz', when: 'Thu, Dec 10, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Luka Dončić's 25-foot step-back 3-pointer with 4:10 left that turned a 107–106 deficit into a 109–107 lead; the Lakers never trailed again. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Luka’s step-back",
+  "subP": "Luka steps back, 4:10 left",
+  "subL": "Luka Dončić steps back, Lakers down 107–106 with 4:10 left",
+  "m0": "Thunder +1",
+  "m1": "Lakers +2",
+  "num": "77",
+  "cap1": "Luka’s step-back three. Lakers by 2.",
+  "cap2": "109–107. L.A. never trailed again.",
+  "clock": [
+   253,
+   250
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Thunder Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 117, Thunder 113 · Dec 6, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Thunder'] : ['Lakers at Thunder']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Luka 27, Reaves 26.', 'Nine straight losses to OKC end.'] : ['Luka Dončić scored 27 and Austin Reaves 26 as the Lakers ended nine straight losses to Oklahoma City.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'First win over OKC since April 2025'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers up 3 at the half,', 'won the fourth 33–27'] : ['Lakers up 3 at the half, down 2 after three, then won the fourth 33–27']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Thunder ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Luka: 27, 10', 'and 8'] : ['Luka Dončić: 27 points, 10 rebounds, 8 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 10 at the line,', '3 threes in 37 minutes.'] : ['8 of 10 at the line and 3 threes in 37 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Luka and Reaves:', '53 of the 117'] : ['Luka Dončić and Austin Reaves combined for 53 of 117']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off the bench'] : ['Won it from three and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Lakers in gold, Thunder in gray.', 'Bench points 44 to 35.'] : ['Lakers in gold, Thunder in gray. The L.A. bench outscored Oklahoma City’s 44–35.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '6–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['24 lead changes, 16 ties. Kessler’s', 'layup with 29.4 left broke the last tie.'] : ['24 lead changes and 16 ties; Walker Kessler’s layup with 29.4 seconds left broke the last one.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 117 · Thunder 113 · Dec 6'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Luka’s step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Luka'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 117 to 113 road win over Oklahoma City: Luka Dončić's step-back 3-pointer with 4 minutes 10 seconds left that made it 109 to 107, quarter-by-quarter scoring, Dončić's 27 points, 10 rebounds and 8 assists, the top scorers, how the Lakers won, and the next game.",
+ "figure": {
+  "player": "Luka Dončić",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0213,
+  "label": "Luka Dončić, listed 6-8, 230 lb, reported 6-11 wingspan"
+ },
+ "loser_top": [
+  [
+   "Shai Gilgeous-Alexander",
+   23,
+   "13 assists · fouled out"
+  ],
+  [
+   "Jared McCain",
+   21,
+   "4 of 7 from three"
+  ],
+  [
+   "Ajay Mitchell",
+   17,
+   "6 assists · 3 steals"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Lakers' 117–113 win at Oklahoma City on Dec 6, 2026. All 117 Los Angeles points and all 113 Oklahoma City points add up from the player lines, as do the quarter scores (34–27–23–33 to 38–20–28–27). Shooting (41 of 84, 17 of 44 from three, 18 of 22 FT for L.A.; 42 of 93, 14 of 32, 15 of 18 for Oklahoma City), offensive rebounds (10–14) and steals (8–11) are from Digest Sports; Bleacher Report has the same stat lines and Fastbreak Journal the same L.A. shooting. Bench points (44–35) are the sum of the bench players' lines; The Sporting Tribune also has L.A.'s 44. The biggest leads (Lakers 5, early in the first; Thunder 7, at 94–87 with 9:46 left) are from Digest Sports' play-by-play, with SB Nation and Fastbreak Journal for the Thunder's seven. Records and ranks are from the site's standings after Sunday's games.",
+  "Luka Dončić had 27 points, 10 rebounds and 8 assists, and Austin Reaves 26, 12 of them in the fourth quarter on 5 of 7 shooting (Fastbreak Journal; box score). Oklahoma City led 38–34 after one, the Lakers 61–58 at the half on Walker Kessler's buzzer layup, and the Thunder 86–84 after three (The Sporting Tribune; Fastbreak Journal). The Thunder's 8-0 run early in the fourth made it 94–87 before a 9–2 Lakers run tied it at 96 (Fastbreak Journal; SB Nation). The game had 24 lead changes and 16 ties (Fastbreak Journal; The Sporting Tribune). Shai Gilgeous-Alexander tied it at 113 with 40.1 seconds left; Kessler's cutting layup off Reaves' pass made it 115–113 with 29.4 left, and Quentin Grimes' dunk with 5.0 left sealed it (Fastbreak Journal; The Sporting Tribune; Bleacher Report). It ended the Lakers' nine straight losses to Oklahoma City, their first win over the Thunder since April 6, 2025 (Yahoo Sports; The Sporting Tribune). Dončić left for the locker room in the third quarter with right calf discomfort and returned (The Sporting Tribune; Bleacher Report). Gilgeous-Alexander had 23 points and 13 assists before fouling out; Oklahoma City was without Jalen Williams, Chet Holmgren and Cason Wallace (Fastbreak Journal; Bleacher Report). Next: the Lakers host Utah on Thursday (The Sporting Tribune; FOX Sports schedule for the 10:00 PM ET tip).",
+  "The play of the game is an original illustration of Luka Dončić's step-back 3-pointer with 4:10 left: Digest Sports' play-by-play has his 25-foot step-back three at 4:10 of the fourth for 109–107, right after Aday Mara's basket at 4:42 made it 107–106 Oklahoma City, and The Sporting Tribune and SB Nation both describe a step-back three with 4:10 left that put the Lakers up two. From there the Lakers never trailed: 111–107, 111–111, 113–111, 113–113, 115–113, 117–113 (Digest Sports play-by-play). So the board's Thunder +1 to Lakers +2 is 106–107 to 109–107. The reel's play scene draws the template's pull-up from beyond the arc rather than the step-back itself. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Dončić's listed 6-foot-8 and 230 pounds with No. 77, arms scaled to a reported 6-foot-11 wingspan (the same figure as earlier recaps), in the Lakers' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Lakers vs Thunder NBA Box Score, Dec 6, 2026",
+   "https://digestsports.com/nba/games/lakers-vs-thunder-2026-12-06/",
+   "Player box, quarter scores, team totals, play-by-play (Dončić's step-back three at 4:10, 106–107 to 109–107; biggest leads)"
+  ],
+  [
+   "Fastbreak Journal via Yardbarker: Lakers Beat Thunder As Austin Reaves Sets Up Go-Ahead Layup",
+   "https://www.yardbarker.com/nba/articles/lakers_beat_thunder_as_austin_reaves_sets_up_go_ahead_layup/s1_17908_44675895",
+   "Final-minute clock times, 94–87, 9–2 run, Reaves' 12 in the fourth, 24 lead changes and 16 ties"
+  ],
+  [
+   "The Sporting Tribune: Lakers close out road trip with gritty win over Thunder",
+   "https://www.thesportingtribune.com/2026/12/06/lakers-close-out-road-trip-with-gritty-win-over-thunder",
+   "Step-back three at 4:10, halftime and quarter scores, bench points, first win over OKC since April 2025, Dončić's calf, next game"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Lakers close out Thunder late to pick up road win",
+   "https://sports.yahoo.com/nba/articles/lakers-close-thunder-pick-road-023025826.html",
+   "Luka's triple with 4:10 left (check), Kessler layup off Reaves, Thunder's largest lead, early five-point Lakers lead"
+  ],
+  [
+   "Yahoo Sports: Lakers survive late chaos to finally snap Thunder curse",
+   "https://sports.yahoo.com/nba/articles/lakers-survive-chaos-finally-snap-025245070.html",
+   "Nine straight losses to OKC since April 6, 2025; Dončić putback to 113–111"
+  ],
+  [
+   "Bleacher Report: Lakers Beat Thunder, Box Score Stats, Highlights",
+   "https://bleacherreport.com/articles/25542318-lakers-beat-thunder-box-score-stats-highlights-luka-sga-reaves-caruso-top-players",
+   "Stat lines (check), 18–5 record, final-minute sequence, Thunder injuries"
+  ],
+  [
+   "FOX Sports: Los Angeles Lakers schedule",
+   "https://www.foxsports.com/nba/los-angeles-lakers-team-schedule",
+   "Next game (vs Jazz, Dec 10) and tip time"
+  ]
+ ]
+}

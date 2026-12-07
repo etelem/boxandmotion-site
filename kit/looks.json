@@ -184,6 +184,13 @@
   "beard": true,
   "stubble": 0.55
  },
+ "Franz Wagner": {
+  "status": "proposed",
+  "skin": "#f0d2b6",
+  "hair": "crop",
+  "hairColor": "#6b4a2e",
+  "beard": false
+ },
  "Paolo Banchero": {
   "status": "proposed",
   "skin": "#b07a55",

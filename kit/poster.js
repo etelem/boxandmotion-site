@@ -17,11 +17,13 @@ const {chromium} = pw;
     if (!light) return;
     stage.style.background = '#f3f3f1'; stage.querySelectorAll('svg').forEach((s) => { s.style.background = 'transparent'; });
     const lum = (c) => { const m = c.match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)/); return m ? 0.299 * m[1] + 0.587 * m[2] + 0.114 * m[3] : -1; };
+    // only near-neutral whites/greys get re-skinned; light skin tones from kit/looks.json (e.g. #e9c3a2, #f0d2b6) keep their colour
+    const neutral = (c) => { const m = c.match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)/); return !!m && Math.max(+m[1], +m[2], +m[3]) - Math.min(+m[1], +m[2], +m[3]) < 40; };
     all.forEach((e) => { const cs = getComputedStyle(e);
       // full-stage background rects/gradients go away
       const r = e.getBoundingClientRect(); if ((e.tagName === 'rect' || e.tagName === 'path') && r.width > st.width * 0.9 && r.height > st.height * 0.8) { e.style.visibility = 'hidden'; return; }
-      if (lum(cs.stroke) > 200) e.style.stroke = '#2a2c31';
-      if (lum(cs.fill) > 200 && e.tagName !== 'text') e.style.fill = '#2a2c31';
+      if (lum(cs.stroke) > 200 && neutral(cs.stroke)) e.style.stroke = '#2a2c31';
+      if (lum(cs.fill) > 200 && neutral(cs.fill) && e.tagName !== 'text') e.style.fill = '#2a2c31';
       if (e.tagName === 'text') { if (/^\+\d$/.test(e.textContent.trim())) e.style.fill = '#16181d'; else e.style.visibility = 'hidden'; }
       if (cs.filter && cs.filter !== 'none') e.style.filter = 'none'; });
   }, light === '1');
