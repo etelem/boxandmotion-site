@@ -39,3 +39,4 @@ games_date,check,result,reason
 2026-12-03,07:15,done,3 games from 6:40 pending; FOX main stale (UTA-POR); FOX team page current 11:45Z
 2026-12-04,06:40,done,2 games (fallback: Covers+AP; PTS game pages old); FOX main current 05:58Z; no highlight ids verified
 2026-12-05,06:40,done,2 games (fallback: CBS+AP; Covers and PTS game pages old); FOX current 06:05Z; no highlight ids verified
+2026-12-06,06:40,done,7 games (fallback: Covers+PTS; ORL-CLE LAC-MIN PTS+AP, Covers old); FOX main+CBS stale; FOX team page current 11:54Z; no highlight ids verified (YouTube rate-limited)
