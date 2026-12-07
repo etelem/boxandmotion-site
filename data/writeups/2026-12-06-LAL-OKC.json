@@ -1,0 +1,109 @@
+{
+ "headline": "Lakers end nine straight losses to OKC",
+ "dek": "Luka Dončić scored 27 and Austin Reaves 26 as the Lakers ended nine straight losses to Oklahoma City.",
+ "three": [
+  [
+   "Luka Dončić: 27 points, 10 rebounds, 8 assists",
+   "8 of 10 at the line and 3 threes in 37 minutes."
+  ],
+  [
+   "Lakers up 3 at the half, down 2 after three, then won the fourth 33–27",
+   "Luka Dončić and Austin Reaves combined for 53 of 117."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 17–14; bench points 44–35. The L.A. bench outscored Oklahoma City’s 44–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   14
+  ],
+  [
+   "Bench points",
+   44,
+   35
+  ],
+  [
+   "Free throws made",
+   18,
+   15
+  ],
+  [
+   "Offensive rebounds",
+   10,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "OKC"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "10 rebounds, 8 assists",
+   27
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "9 of 17, 6 assists",
+   26
+  ],
+  [
+   "Ziaire Williams",
+   "LAL",
+   "off the bench, 5 of 7 from three",
+   17
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "off the bench, 5 of 7",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   27,
+   23,
+   33
+  ],
+  "home": [
+   38,
+   20,
+   28,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-LAL-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "13 assists · fouled out",
+    23
+   ],
+   [
+    "Jared McCain",
+    "OKC",
+    "4 of 7 from three",
+    21
+   ],
+   [
+    "Ajay Mitchell",
+    "OKC",
+    "6 assists · 3 steals",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

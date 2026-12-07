@@ -1,0 +1,103 @@
+{
+ "headline": "Wagner's 21-point fourth sinks Cleveland",
+ "dek": "Franz Wagner scored 37, 21 of them in the fourth quarter.",
+ "three": [
+  [
+   "Franz Wagner: 37 points, 7 rebounds, 7 assists",
+   "21 in the fourth quarter, on 8 of 9 shooting."
+  ],
+  [
+   "Magic up 4 at the half and 6 after three, then won the fourth 40–33",
+   "Franz Wagner and Desmond Bane combined for 57 of 118."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 48–32; second-chance points 17–10. Orlando out-rebounded Cleveland 48–32."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   48,
+   32
+  ],
+  [
+   "Second-chance points",
+   17,
+   10
+  ],
+  [
+   "Free throws made",
+   27,
+   13
+  ],
+  [
+   "Blocks",
+   9,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Franz Wagner",
+   "ORL",
+   "14 of 21, 21 in the fourth",
+   37
+  ],
+  [
+   "Desmond Bane",
+   "ORL",
+   "3 threes, 5 of 5 FT",
+   20
+  ],
+  [
+   "Tristan da Silva",
+   "ORL",
+   "off the bench, 4 of 8 from three",
+   14
+  ],
+  [
+   "Jalen Suggs",
+   "ORL",
+   "5 of 9, 2 steals",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   18,
+   29,
+   31,
+   40
+  ],
+  "home": [
+   21,
+   22,
+   29,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-ORL-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "8 assists · 4 of 10 from three",
+    31
+   ],
+   [
+    "Peyton Watson",
+    "CLE",
+    "4 of 7 from three · 4 steals",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

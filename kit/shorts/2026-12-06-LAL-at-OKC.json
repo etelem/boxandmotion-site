@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-06-LAL-OKC.html",
+ "team": "LAL",
+ "home": false,
+ "number": "77",
+ "player": "Luka Dončić",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0213
+ },
+ "build_note": "Listed 6-8, 230 lb, reported 6-11 wingspan (as in our earlier Luka recaps); No. 77",
+ "kicker": "LAKERS 117 · THUNDER 113 · DEC 6",
+ "hook": [
+  "Luka Dončić",
+  "steps back for the lead"
+ ],
+ "clock": "Q4 · 4:10",
+ "us": "LAL",
+ "them": "OKC",
+ "score_before": [
+  106,
+  107
+ ],
+ "score_make": [
+  109,
+  107
+ ],
+ "stamp": "GO-AHEAD 3",
+ "beat": [
+  "Lakers by 2, 4:10 left.",
+  "They never trailed again."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Lakers",
+  "them": "Thunder",
+  "us_pts": 117,
+  "them_pts": 113
+ },
+ "star": {
+  "name": "Luka Dončić",
+  "big": 27,
+  "big_label": "points, 8 of 10 at the line",
+  "lines": [
+   "10 rebounds, 8 assists",
+   "Ended 9 straight losses to OKC"
+  ]
+ },
+ "story": "Luka's go-ahead step-back three, and the Lakers' first win over OKC since April 2025.",
+ "aria": "Animated Short: Luka Dončić's step-back 3-pointer with 4 minutes 10 seconds left that turned a 107 to 106 deficit into a 109 to 107 Lakers lead at Oklahoma City; they never trailed again. Lakers win 117 to 113; he finished with 27 points, 10 rebounds and 8 assists. An original illustration, not traced from footage, not to scale."
+}
