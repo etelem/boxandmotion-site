@@ -1,0 +1,103 @@
+{
+ "headline": "Bailey leads a 27-point Jazz rout",
+ "dek": "Ace Bailey scored 23 and five Jazz players scored 18 or more in a 27-point win.",
+ "three": [
+  [
+   "Ace Bailey: 23 points on 10 of 17",
+   "Four baskets in the third quarter, and 2 blocks."
+  ],
+  [
+   "Jazz up 3 at the half, then won the fourth quarter 44–26",
+   "Ace Bailey, Keyonte George and Darryn Peterson combined for 66 of 136."
+  ],
+  [
+   "Won the paint 60–38 and the assists 35–25",
+   "Points in the paint 60–38; assists 35–25. Utah shot 49 of 89, Milwaukee 37 of 95."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   38
+  ],
+  [
+   "Assists",
+   35,
+   25
+  ],
+  [
+   "Field goals made",
+   49,
+   37
+  ],
+  [
+   "Free throws made",
+   26,
+   20
+  ]
+ ],
+ "battle_labels": [
+  "UTA",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Ace Bailey",
+   "UTA",
+   "10 of 17, 2 blocks",
+   23
+  ],
+  [
+   "Keyonte George",
+   "UTA",
+   "13 of 14 FT, 7 assists",
+   22
+  ],
+  [
+   "Darryn Peterson",
+   "UTA",
+   "8 of 13, 6 assists",
+   21
+  ],
+  [
+   "Brice Sensabaugh",
+   "UTA",
+   "8 of 15, 3 threes",
+   19
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   27,
+   24,
+   26
+  ],
+  "home": [
+   30,
+   32,
+   30,
+   44
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-MIL-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Tyler Herro",
+    "MIL",
+    "4 of 7 from three",
+    20
+   ],
+   [
+    "Jaime Jaquez Jr.",
+    "MIL",
+    "8 rebounds · 6 of 8 FT",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

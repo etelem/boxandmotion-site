@@ -1,0 +1,103 @@
+{
+ "headline": "Kuminga’s dunk at 6.4 seconds wins it",
+ "dek": "Jonathan Kuminga’s driving dunk with 6.4 seconds left won it for a short-handed Minnesota.",
+ "three": [
+  [
+   "Jonathan Kuminga: 21 points, and the winning dunk",
+   "11 points by halftime, 3 steals, and the dunk with 6.4 seconds left."
+  ],
+  [
+   "Timberwolves up 6 at the half, down 104–101 late, then scored the last 4 points",
+   "Jonathan Kuminga, Terrence Shannon Jr. and Trey Lyles combined for 56 of 105."
+  ],
+  [
+   "Won off turnovers and on the offensive glass",
+   "Points off turnovers 31–15; offensive rebounds 15–7. Minnesota scored 31 points off 24 Clippers turnovers."
+  ]
+ ],
+ "battle": [
+  [
+   "Points off turnovers",
+   31,
+   15
+  ],
+  [
+   "Offensive rebounds",
+   15,
+   7
+  ],
+  [
+   "Fast-break points",
+   18,
+   10
+  ],
+  [
+   "Threes made",
+   11,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "7 of 17, the winning dunk",
+   21
+  ],
+  [
+   "Terrence Shannon Jr.",
+   "MIN",
+   "5 assists",
+   18
+  ],
+  [
+   "Trey Lyles",
+   "MIN",
+   "10 rebounds",
+   17
+  ],
+  [
+   "Bones Hyland",
+   "MIN",
+   "5 rebounds, 4 assists",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   23,
+   33,
+   27
+  ],
+  "home": [
+   25,
+   25,
+   30,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-LAC-at-MIN.json",
+ "loser": {
+  "top": [
+   [
+    "Brandon Ingram",
+    "LAC",
+    "12 of 21 · 9 of 10 FT",
+    35
+   ],
+   [
+    "Darius Garland",
+    "LAC",
+    "7 assists · 8 turnovers",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-06-MIL-UTA.html",
+ "team": "UTA",
+ "home": true,
+ "number": "19",
+ "player": "Ace Bailey",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9465
+ },
+ "build_note": "Listed 6-9, 200 lb, No. 19 (RealGM; SI also has No. 19); no sourced wingspan",
+ "kicker": "JAZZ 136 · BUCKS 109 · DEC 6",
+ "hook": [
+  "Ace Bailey",
+  "pulls the Jazz away"
+ ],
+ "clock": "Q3 · 8:51",
+ "us": "UTA",
+ "them": "MIL",
+ "score_before": [
+  69,
+  65
+ ],
+ "score_make": [
+  72,
+  65
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Then the alley-oop: Jazz by 9.",
+  "Four baskets in the third."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Jazz",
+  "them": "Bucks",
+  "us_pts": 136,
+  "them_pts": 109
+ },
+ "star": {
+  "name": "Ace Bailey",
+  "big": 23,
+  "big_label": "points on 10 of 17",
+  "lines": [
+   "Five Jazz scored 18 or more",
+   "Utah's biggest win of the season"
+  ]
+ },
+ "story": "Utah pulled away in the third, won the fourth 44–26 and scored its most points of the season.",
+ "aria": "Animated Short: Ace Bailey's 3-pointer with 8 minutes 51 seconds left in the third quarter that put the Jazz up 72 to 65 against Milwaukee. Jazz win 136 to 109. An original illustration, not traced from footage, not to scale."
+}
