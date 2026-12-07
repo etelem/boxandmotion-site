@@ -1,0 +1,236 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Sun, Dec 6, 2026',\n    us: 105, them: 104, record: '18–6', usName: 'Timberwolves', themName: 'Clippers',\n    quarters: [[25, 21], [25, 23], [30, 33], [25, 27]],\n    leadUs: 13, leadThem: 4,\n    star: {name: 'Jonathan Kuminga', stats: [['Points', 21, 25], ['Rebounds', 5, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Jonathan Kuminga', pts: 21, note: '7 of 17 · the winning dunk'},\n      {name: 'Terrence Shannon Jr.', pts: 18, note: '5 assists'},\n      {name: 'Trey Lyles', pts: 17, note: '10 rebounds'},\n      {name: 'Bones Hyland', pts: 17, note: '5 rebounds · 4 assists'},\n      {name: 'Ayo Dosunmu', pts: 10, note: '3 assists'},\n    ],\n    edges: [\n      {label: 'Points off turnovers', us: 31, them: 15},\n      {label: 'Offensive rebounds', us: 15, them: 7},\n      {label: 'Fast-break points', us: 18, them: 10},\n      {label: 'Threes made', us: 11, them: 6},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 18, them: 24},\n      {label: 'Points in the paint', us: 50, them: 54},\n    ],\n    next: {opp: 'at Kings', when: 'Thu, Dec 10', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jonathan Kuminga's driving dunk with 6.4 seconds left, off Rudy Gobert's quick pass, that turned a 104–103 deficit into the 105–104 win. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Kuminga’s winning dunk",
+  "subP": "Kuminga drives, 6.4 seconds left",
+  "subL": "Jonathan Kuminga drives, down 104–103 with 6.4 seconds left",
+  "m0": "Clippers +1",
+  "m1": "Wolves +1",
+  "num": "24",
+  "cap1": "Kuminga’s dunk. Wolves win.",
+  "cap2": "105–104 with 6.4 seconds left.",
+  "clock": [
+   10,
+   6.4
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Timberwolves Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 105, Clippers 104 · Dec 6, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Timberwolves'] : ['Clippers at Timberwolves']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Kuminga’s dunk with 6.4', 'seconds left won it.'] : ['Jonathan Kuminga’s driving dunk with 6.4 seconds left won it for a short-handed Minnesota.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 4 straight'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves down 104–101', 'late, scored the last 4'] : ['Timberwolves up 6 at the half, down 104–101 late, then scored the last 4 points']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Kuminga: 21 points,', 'and the winner'] : ['Jonathan Kuminga: 21 points, and the winning dunk']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 by halftime, 3 steals,', 'the dunk at 6.4.'] : ['11 points by halftime, 3 steals, and the dunk with 6.4 seconds left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Kuminga, Shannon, Lyles:', '56 of the 105'] : ['Jonathan Kuminga, Terrence Shannon Jr. and Trey Lyles combined for 56 of 105']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won off turnovers', 'and on the glass'] : ['Won off turnovers and on the offensive glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in blue, Clippers in gray.', '31 points off 24 Clippers turnovers.'] : ['Timberwolves in blue, Clippers in gray. Minnesota scored 31 points off 24 Clippers turnovers.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '2–20';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['3–0 against the Clippers this season;', 'won 7 of their last 8.'] : ['Minnesota is 3–0 against the Clippers this season and has won 7 of its last 8.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 105 · Clippers 104 · Dec 6'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Kuminga’s winning dunk'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Kuminga'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 59.95 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 105 to 104 home win over the Clippers: Jonathan Kuminga's driving dunk with 6.4 seconds left, quarter-by-quarter scoring, Kuminga's 21 points, the top scorers, how the Timberwolves won, and the next game.",
+ "notes": [
+  "Box score from The Sports Encounter's game report for Minnesota's 105–104 win over the Clippers on Dec 6, 2026. All 105 Minnesota points and all 104 Clippers points add up from the player lines, as do the shooting totals (38 of 83, 11 of 28 from three, 18 of 27 FT for Minnesota; 37 of 72, 6 of 19, 24 of 27 for the Clippers); Field Level Media and Wire Report have the same field-goal and three-point totals and the same lines for Kuminga, Lyles, Ingram and Garland. Quarter scores (25–25–30–25 to 21–23–33–27) are on The Sports Encounter and SportBusy, and CBS Sports' line score matches through three quarters. Points off turnovers (31–15), offensive rebounds (15–7), fast-break points (18–10), points in the paint (50–54) and turnovers (19–24) are from The Sports Encounter. Minnesota's biggest lead was 13 in the second quarter (45–32) and the Clippers' was 4 (86–82 early in the fourth), from The Sports Encounter and the SportBusy play-by-play. Records and ranks are from the site's standings after Sunday's games.",
+  "Minnesota led 50–44 at the half, when Kuminga had 11 points (Field Level Media). The Clippers led 104–101 after two Brandon Ingram free throws; Ingram was called for an offensive foul with 45 seconds left, Rudy Gobert's dunk off Ayo Dosunmu's pass cut it to 104–103, and Ingram stepped out of bounds with 17.1 seconds left, the Clippers' 24th turnover (AP; Field Level Media; SportBusy play-by-play). Brook Lopez missed a 3-pointer at the buzzer (AP). Trey Lyles had his first double-double of the season (Field Level Media). Minnesota played without Anthony Edwards, Donte DiVincenzo, LaMelo Ball and Jaden McDaniels (AP). The Timberwolves have won four straight and seven of their last eight (Field Level Media; AP; the site's results), and are 3–0 against the Clippers this season, after 127–101 in October and 124–122 on Wednesday (The Sports Encounter; VAVEL's pregame page). Ingram scored 35 for the Clippers, 12 in the fourth (AP). Next: Minnesota plays at Sacramento on Thursday (AP).",
+  "The play of the game is an original illustration of Jonathan Kuminga's winning dunk: after a Minnesota timeout, Bones Hyland passed to Rudy Gobert, who quickly found Kuminga before Brook Lopez could recover, and Kuminga dunked with 6.4 seconds left (Field Level Media; AP calls it a driving dunk). It turned 104–103 Clippers into 105–104 Minnesota (AP; SportBusy play-by-play). The template has no dunk, so it is drawn as a plain finish from close range, not the exact dunk. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Kuminga's listed 6-foot-7 and 225 pounds (RealGM) and a reported 6-foot-11 wingspan (Sportskeeda), with No. 24 (365Scores), in the Timberwolves' home kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "The Sports Encounter: Minnesota Timberwolves Edge Clippers 105-104",
+   "https://thesportsencounter.com/2026/12/07/minnesota-timberwolves-clippers-kuminga-possession-battle/",
+   "Player box, team stats, quarter scores, biggest leads, season series"
+  ],
+  [
+   "AP via ABC News: Kuminga's dunk with 6.4 seconds left lifts Timberwolves to 105-104 win over Clippers",
+   "https://abcnews.com/Sports/wireStory/kumingas-dunk-64-seconds-left-lifts-timberwolves-105-138713444",
+   "The winning dunk, the last minute, streak, injuries, next game"
+  ],
+  [
+   "Field Level Media via Yardbarker: Timberwolves score in final seconds, edge Clippers",
+   "https://www.yardbarker.com/nba/articles/timberwolves_score_in_final_seconds_edge_clippers/s1_17045_44675331",
+   "How the dunk was set up, halftime, Lyles' double-double, shooting totals"
+  ],
+  [
+   "Wire Report: Timberwolves Edge Clippers by One Despite Ingram's 35 Points",
+   "https://wire.report/article/timberwolves-edge-clippers-by-one-despite-ingrams-35-2026-12-06",
+   "Stat lines and shooting check"
+  ],
+  [
+   "SportBusy: Los Angeles Clippers at Minnesota Timberwolves, 2026-12-06",
+   "https://www.sportbusy.com/games/nba/14746267-los-angeles-clippers-at-minnesota-timberwolves-2026-12-06/",
+   "Scoring play-by-play: last minutes, lead changes, biggest leads, line score"
+  ],
+  [
+   "CBS Sports: Clippers vs. Timberwolves gametracker, Dec 6, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261206_LAC@MIN/",
+   "Line score check (first three quarters)"
+  ],
+  [
+   "RealGM: Jonathan Kuminga",
+   "https://basketball.realgm.com/player/wd/Bests/127826/NBA",
+   "Height and weight for the figure"
+  ],
+  [
+   "Sportskeeda: Jonathan Kuminga wingspan",
+   "https://www.sportskeeda.com/basketball/jonathan-kuminga-wingspan",
+   "Wingspan for the figure"
+  ],
+  [
+   "365Scores: Jonathan Kuminga",
+   "https://www.365scores.com/basketball/player/jonathan-kuminga-100281",
+   "Jersey number"
+  ]
+ ],
+ "figure": {
+  "player": "Jonathan Kuminga",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0506,
+  "mass": 1.0165,
+  "label": "Jonathan Kuminga, listed 6-7, 225 lb (RealGM), reported 6-11 wingspan (Sportskeeda), No. 24 (365Scores)"
+ },
+ "loser_top": [
+  [
+   "Brandon Ingram",
+   35,
+   "12 of 21 · 9 of 10 FT"
+  ],
+  [
+   "Darius Garland",
+   16,
+   "7 assists · 8 turnovers"
+  ]
+ ]
+}
