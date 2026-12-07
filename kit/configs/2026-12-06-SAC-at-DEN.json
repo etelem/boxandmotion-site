@@ -1,0 +1,242 @@
+{
+ "team": "DEN",
+ "D": "  const D = {\n    date: 'Sun, Dec 6, 2026',\n    us: 115, them: 102, record: '12–9', usName: 'Nuggets', themName: 'Kings',\n    quarters: [[34, 21], [24, 17], [27, 35], [30, 29]],\n    leadUs: 20, leadThem: 0,\n    star: {name: 'Nikola Jokić', stats: [['Points', 30, 35], ['Rebounds', 13, 15], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Nikola Jokić', pts: 30, note: '12 of 23 · 13 rebounds · 10 assists'},\n      {name: 'DeMar DeRozan', pts: 19, note: 'off the bench · 7 of 11'},\n      {name: 'Jamal Murray', pts: 15, note: '6 assists'},\n      {name: 'Ryan Nembhard', pts: 11, note: 'off the bench · 5 of 6'},\n      {name: 'Aaron Gordon', pts: 9, note: '7 rebounds · 3 blocks'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 51, them: 20},\n      {label: 'Field goals made', us: 47, them: 39},\n      {label: 'Assists', us: 31, them: 27},\n      {label: 'Blocks', us: 8, them: 5},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 12},\n    ],\n    next: {opp: 'at Warriors', when: 'Thu, Dec 10', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "DeMar DeRozan's driving reverse layup with 7:10 left that made it 98–82 and capped his run of baskets. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "DeRozan’s reverse",
+  "subP": "DeRozan drives, 7:10 left",
+  "subL": "DeMar DeRozan drives, Nuggets up 96–82 with 7:10 left",
+  "m0": "Nuggets +14",
+  "m1": "Nuggets +16",
+  "num": "10",
+  "cap1": "DeRozan’s reverse layup. Nuggets by 16.",
+  "cap2": "98–82 with 7:10 left. Sacramento called timeout.",
+  "clock": [
+   433,
+   430
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Kings at Nuggets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nuggets 115, Kings 102 · Dec 6, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Kings at', 'Nuggets'] : ['Kings at Nuggets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jokić: 30, 13 and 10.', 'Wire to wire.'] : ['Nikola Jokić had 30 points, 13 rebounds and 10 assists as Denver led from start to finish.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nuggets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a 3-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nuggets up 20 at the half,', 'never trailed'] : ['Nuggets up 20 at the half and never trailed']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nuggets ${D.leadUs}. The Kings never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nuggets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jokić: 30, 13', 'and 10'] : ['Nikola Jokić: 30 points, 13 rebounds, 10 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['His 6th triple-double this', 'season, 204th of his career.'] : ['His sixth triple-double this season and the 204th of his career.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Jokić and DeRozan:', '49 of the 115'] : ['Nikola Jokić and DeMar DeRozan combined for 49 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and by sharing it'] : ['Won it off the bench and by sharing it']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Denver’s bench', 'outscored Sacramento’s 51–20.'] : ['Kings in gray. Denver’s bench outscored Sacramento’s 51–20.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Warriors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Jamal Murray left with a rolled', 'left ankle with 5:40 to play.'] : ['Jamal Murray left after rolling his left ankle with 5:40 to play.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nuggets 115 · Kings 102 · Dec 6'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'DeRozan’s reverse'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jokić'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nuggets' 115 to 102 win over Sacramento: DeMar DeRozan's driving reverse layup with 7 minutes 10 seconds left that made it 98 to 82, quarter-by-quarter scoring, Nikola Jokić's 30-point triple-double, the top scorers, how the Nuggets won, and the next game at Golden State.",
+ "figure": {
+  "player": "DeMar DeRozan",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0385,
+  "mass": 1.0116,
+  "label": "DeMar DeRozan, listed 6-6, 220 lb (Basketball-Reference), No. 10 (Wikipedia); 6-9 wingspan (CraftedNBA)"
+ },
+ "loser_top": [
+  [
+   "De'Andre Hunter",
+   26,
+   "10 rebounds · 3 of 9 from three"
+  ],
+  [
+   "Darius Acuff Jr.",
+   22,
+   "10 of 25 from the field"
+  ]
+ ],
+ "notes": [
+  "Box score from Basket USA for Denver's 115–102 home win over Sacramento on Dec 6, 2026; the team totals match theScore's exactly. All 115 Denver points and all 102 Sacramento points add up from the player lines, as do the shooting totals (47 of 91, 11 of 37 from three, 10 of 13 FT for Denver; 39 of 89, 12 of 30, 12 of 17 for Sacramento). Quarter scores (34–24–27–30 to 21–17–35–29) are from theScore and match the CBS Sports play-by-play; Denver led 58–38 at the half and 85–73 after three. Bench points (51–20), field goals (47–39), assists (31–27), blocks (8–5) and threes (11–12) add up from the box score. Total rebounds are left out (sources count team rebounds differently). Biggest lead: Denver 20 at 58–38 just before halftime (Fastbreak Journal; CBS Sports play-by-play); Sacramento never led (AP; Denver Stiffs). Records and ranks are from the site's standings after Sunday's games.",
+  "Nikola Jokić had 30 points, 13 rebounds and 10 assists, his sixth triple-double of the season and the 204th of his career (AP; Field Level Media), with 20 points by halftime (AP). The win ended Denver's three-game skid; Sacramento has lost six straight, in Mike Woodson's first game as interim coach (AP). DeMar DeRozan scored 19 off the bench against his former team (box score; Denver Gazette). Jamal Murray scored 15 but left after rolling his left ankle with 5:40 remaining (AP). For Sacramento, De'Andre Hunter scored 26 with 10 rebounds and Darius Acuff Jr. 22 (box score). Next: Denver plays at Golden State on Thursday (AP; Denver Gazette).",
+  "The play of the game is an original illustration of DeMar DeRozan's basket with 7:10 left: the CBS Sports play-by-play lists \"DeMar DeRozan makes two point driving reverse layup\" at 7:10 for 98–82, and Field Level Media says \"DeRozan spurred a run that pushed the lead to 98-82 with 7:10 left.\" Sacramento called timeout at 7:04. The defender isn't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Denver Nuggets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The scorer in the play of the game is drawn to DeRozan's listed 6-foot-6 and 220 pounds (Basketball-Reference), No. 10 (Wikipedia), with a 6-foot-9 wingspan as listed by CraftedNBA, in the Nuggets' home kit. He has no approved look yet, so he is drawn with the default darker skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Basket USA: Boxscore Denver - Sacramento, 6 décembre 2026",
+   "https://www.basketusa.com/resultats/boxscore_061226_den-sac/",
+   "Player box"
+  ],
+  [
+   "theScore: Kings vs. Nuggets",
+   "https://www.thescore.com/nba/event/2481925",
+   "Quarter scores, team totals (check)"
+  ],
+  [
+   "CBS Sports: Kings vs. Nuggets gametracker play-by-play, Dec 6, 2026",
+   "https://www.cbssports.com/nba/gametracker/live/NBA_20261206_SAC@DEN/",
+   "Play of the game (driving reverse layup at 7:10, 98–82), biggest lead, starters"
+  ],
+  [
+   "AP via Denver7: Nikola Jokic has a 30-point triple-double to lead Nuggets past Kings, 115-102",
+   "https://www.denver7.com/sports/nuggets/nikola-jokic-has-a-30-point-triple-double-to-lead-nuggets-past-kings-115-102",
+   "Triple-double count, streaks, Murray's ankle, next games"
+  ],
+  [
+   "Field Level Media: Nikola Jokic secures another triple-double as Nuggets dispose of Kings",
+   "https://fieldlevelmedia.com/nba/nikola-jokic-secures-another-triple-double-as-nuggets-dispose-of-kings/",
+   "Game flow, 98–82 with 7:10 left"
+  ],
+  [
+   "Fastbreak Journal via Yardbarker: Nuggets Beat Kings As Nikola Jokić Posts 30-Point Triple-Double",
+   "https://www.yardbarker.com/nba/articles/nuggets_beat_kings_as_nikola_joki_posts_30_point_triple_double/s1_17908_44675864",
+   "Largest lead 58–38"
+  ],
+  [
+   "Denver Stiffs: Denver Nuggets get much need victory in wire to wire 115-102 rout of Sacramento Kings",
+   "https://www.denverstiffs.com/recap-denver-nuggets-get-much-need-victory-in-wire-to-wire-115-102-rout-of-sacramento-kings/",
+   "Wire to wire, Murray injury"
+  ],
+  [
+   "Denver Gazette: Nikola Jokic leads Nuggets past Kings 115-102 in get-right game",
+   "https://www.denvergazette.com/2026/12/06/nikola-jokic-leads-nuggets-past-kings-115-102-in-get-right-game/",
+   "DeRozan, next game"
+  ],
+  [
+   "Basketball-Reference: DeMar DeRozan",
+   "https://www.basketball-reference.com/players/d/derozde01.html",
+   "Listed height and weight"
+  ],
+  [
+   "Wikipedia: DeMar DeRozan",
+   "https://en.wikipedia.org/wiki/DeMar_DeRozan",
+   "No. 10 with Denver"
+  ],
+  [
+   "CraftedNBA: DeMar DeRozan",
+   "https://craftednba.com/players/demar-derozan",
+   "Wingspan"
+  ]
+ ]
+}

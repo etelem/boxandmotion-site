@@ -1,0 +1,103 @@
+{
+ "headline": "Jokić's triple-double ends Denver's skid",
+ "dek": "Nikola Jokić had 30 points, 13 rebounds and 10 assists as Denver led from start to finish.",
+ "three": [
+  [
+   "Nikola Jokić: 30 points, 13 rebounds, 10 assists",
+   "His sixth triple-double this season and the 204th of his career."
+  ],
+  [
+   "Nuggets up 20 at the half and never trailed",
+   "Nikola Jokić and DeMar DeRozan combined for 49 of 115."
+  ],
+  [
+   "Won it off the bench and by sharing it",
+   "Bench points 51–20; field goals made 47–39. Denver’s bench outscored Sacramento’s 51–20."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   51,
+   20
+  ],
+  [
+   "Field goals made",
+   47,
+   39
+  ],
+  [
+   "Assists",
+   31,
+   27
+  ],
+  [
+   "Blocks",
+   8,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Nikola Jokić",
+   "DEN",
+   "12 of 23, 13 rebounds, 10 assists",
+   30
+  ],
+  [
+   "DeMar DeRozan",
+   "DEN",
+   "off the bench, 7 of 11",
+   19
+  ],
+  [
+   "Jamal Murray",
+   "DEN",
+   "6 assists",
+   15
+  ],
+  [
+   "Ryan Nembhard",
+   "DEN",
+   "off the bench, 5 of 6",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   17,
+   35,
+   29
+  ],
+  "home": [
+   34,
+   24,
+   27,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-SAC-at-DEN.json",
+ "loser": {
+  "top": [
+   [
+    "De'Andre Hunter",
+    "SAC",
+    "10 rebounds · 3 of 9 from three",
+    26
+   ],
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "10 of 25 from the field",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}

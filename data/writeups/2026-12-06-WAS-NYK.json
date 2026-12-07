@@ -1,0 +1,103 @@
+{
+ "headline": "Davis' 37 hands the Knicks a fifth straight loss",
+ "dek": "Anthony Davis had 37 points and 16 rebounds as Washington won at Madison Square Garden.",
+ "three": [
+  [
+   "Anthony Davis: 37 points and 16 rebounds",
+   "14 of 23 from the field, 9 of 13 at the line, and 7 offensive rebounds."
+  ],
+  [
+   "Wizards down 1 at the half, then won the third 32–27",
+   "Anthony Davis and AJ Dybantsa combined for 59 of 115."
+  ],
+  [
+   "Won it in the paint and at the line",
+   "Points in the paint 54–42; free throws made 22–15. Jalen Brunson scored 37 on 15-of-26 shooting."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   42
+  ],
+  [
+   "Free throws made",
+   22,
+   15
+  ],
+  [
+   "Steals",
+   7,
+   4
+  ],
+  [
+   "Blocks",
+   5,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "WAS",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Anthony Davis",
+   "WAS",
+   "14 of 23, 16 rebounds",
+   37
+  ],
+  [
+   "AJ Dybantsa",
+   "WAS",
+   "7 of 13, 8 rebounds",
+   22
+  ],
+  [
+   "Kyshawn George",
+   "WAS",
+   "4 of 6 from three",
+   19
+  ],
+  [
+   "Trae Young",
+   "WAS",
+   "12 assists",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   26,
+   32,
+   28
+  ],
+  "home": [
+   25,
+   31,
+   27,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-WAS-at-NYK.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "15 of 26 · 7 assists",
+    37
+   ],
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "13 rebounds",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

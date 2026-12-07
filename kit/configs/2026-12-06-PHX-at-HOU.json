@@ -1,0 +1,232 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Sun, Dec 6, 2026',\n    us: 121, them: 110, record: '18–5', usName: 'Rockets', themName: 'Suns',\n    quarters: [[31, 25], [41, 26], [22, 26], [27, 33]],\n    leadUs: 25, leadThem: 2,\n    star: {name: 'Alperen Sengun', stats: [['Points', 35, 40], ['Rebounds', 12, 15], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'Alperen Sengun', pts: 35, note: '15 of 25 · 12 rebounds · 8 assists'},\n      {name: 'Jabari Smith Jr.', pts: 20, note: '7 of 15 · 6 rebounds'},\n      {name: 'Reed Sheppard', pts: 18, note: 'off the bench · 4 of 6 from three'},\n      {name: 'Kevin Durant', pts: 15, note: '6 of 11 from the field'},\n      {name: 'Amen Thompson', pts: 11, note: '7 rebounds · 4 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 60, them: 46},\n      {label: 'Bench points', us: 31, them: 12},\n      {label: 'Assists', us: 31, them: 24},\n      {label: 'Field goals made', us: 45, them: 40},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 8, them: 10},\n    ],\n    next: {opp: 'at Clippers', when: 'Thu, Dec 10, 10:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Reed Sheppard's fast-break 3-pointer with 8:22 left that made it 108–83, Houston's biggest lead. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Sheppard’s three",
+  "subP": "Sheppard on the break, 8:22 left",
+  "subL": "Reed Sheppard on the break, Rockets up 105–83 with 8:22 left",
+  "m0": "Rockets +22",
+  "m1": "Rockets +25",
+  "num": "15",
+  "cap1": "Sheppard’s three. Rockets by 25.",
+  "cap2": "108–83 with 8:22 left, Houston’s biggest lead.",
+  "clock": [
+   505,
+   502
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Suns at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 121, Suns 110 · Dec 6, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Suns at', 'Rockets'] : ['Suns at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Sengun 35 and 12.', 'Sixth straight win.'] : ['Alperen Sengun had 35 points and 12 rebounds as Houston won its sixth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six straight wins, 13–1 at home'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets up 21 at the half', 'after a 41–26 second'] : ['Rockets up 21 at the half after winning the second quarter 41–26']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}, Suns ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Sengun: 35', 'and 12 rebounds'] : ['Alperen Sengun: 35 points and 12 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['15 of 25 from the field,', '8 assists, 23 by halftime.'] : ['15 of 25 from the field, 8 assists, and 23 points by halftime.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Sengun and Smith:', '55 of the 121'] : ['Alperen Sengun and Jabari Smith Jr. combined for 55 of 121']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off the bench'] : ['Won it in the paint and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Suns in gray. Devin Booker made', '14 of 15 free throws.'] : ['Suns in gray. Devin Booker scored 31 and made 14 of 15 free throws.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston’s sixth straight win;', '13–1 at home, best in the NBA.'] : ['Houston’s sixth straight win; 13–1 at home, the best home record in the NBA.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 121 · Suns 110 · Dec 6'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Sheppard’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Sengun'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 121 to 110 win over Phoenix: Reed Sheppard's fast-break 3-pointer with 8 minutes 22 seconds left that made it 108 to 83, quarter-by-quarter scoring, Alperen Sengun's 35 points and 12 rebounds, the top scorers, how the Rockets won, and the next game at the Clippers.",
+ "figure": {
+  "player": "Reed Sheppard",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.0169,
+  "mass": 0.9524,
+  "label": "Reed Sheppard, listed 6-2, 185 lb, No. 15 (RealGM); 6-3¼ wingspan (2024 draft combine via Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Dillon Brooks",
+   32,
+   "14 of 24 from the field"
+  ],
+  [
+   "Devin Booker",
+   31,
+   "14 of 15 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse for Houston's 121–110 home win over Phoenix on Dec 6, 2026, checked against the CBS Sports play-by-play's final totals. All 121 Houston points and all 110 Phoenix points add up from the player lines, as do the shooting totals (45 of 86, 8 of 26 from three, 23 of 27 FT for Houston; 40 of 85, 10 of 28, 20 of 24 for Phoenix). Quarter scores (31–41–22–27 to 25–26–26–33) are from StatMuse and match CBS; Houston led 72–51 at the half and 94–77 after three. Points in the paint 60–46 (StatMuse; AP), bench points 31–12 (box score; SB Nation), assists 31–24, field goals 45–40 and threes 8–10 add up from the box score. Total rebounds are left out (sources count team rebounds differently); Sengun's 12 rebounds are the box score's (AP and Field Level Media say 13). Biggest leads: Houston 25 at 108–83 (StatMuse; Fastbreak Journal), Phoenix 2 (StatMuse). Records and ranks are from the site's standings after Sunday's games.",
+  "Alperen Sengun scored 35 on 15-of-25 shooting with 12 rebounds and 8 assists, 23 of them by halftime (box score; SB Nation). Houston won the second quarter 41–26 and has won six straight, sweeping a six-game homestand to go 13–1 at home, the best home record in the NBA (AP; Field Level Media). Dillon Brooks scored 32 against his former team and Devin Booker 31, making 14 of 15 free throws (box score; SB Nation). Dejounte Murray, acquired from New Orleans on Dec. 3, did not play (AP). Next: Houston plays at the Clippers on Thursday (AP; ClutchFans).",
+  "The play of the game is an original illustration of Reed Sheppard's 3-pointer with 8:22 left: Fastbreak Journal says he hit \"a fast-break 3-pointer at 8:22 to give Houston its largest lead at 108-83\", and the CBS Sports play-by-play lists it as a running three-point jump shot assisted by Amen Thompson. The shot's spot and the defender aren't described, so the template's pull-up is drawn; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Sheppard's listed 6-foot-2 and 185 pounds, No. 15 (RealGM), with a 6-foot-3¼ wingspan from the 2024 draft combine (Bleacher Report), in the Rockets' home kit. He has no approved look yet; he is added to the look sheet as proposed with a lighter skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Suns 110-121 Rockets (Dec 6, 2026)",
+   "https://www.statmuse.com/nba/game/12-6-2026-phx-at-hou-79766",
+   "Player box, quarter scores, team totals, biggest leads"
+  ],
+  [
+   "CBS Sports: Suns vs. Rockets gametracker play-by-play, Dec 6, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261206_PHO@HOU/",
+   "Play-by-play with clock and score, final totals (check)"
+  ],
+  [
+   "AP via TSN: Rockets beat Suns to sweep 6-game homestand and improve to an NBA-best 13-1 at home",
+   "https://www.tsn.ca/nba/article/rockets-beat-suns-to-sweep-6-game-homestand-and-improve-to-an-nba-best-13-1-at-home/",
+   "Streak, home record, paint points, Murray, next games"
+  ],
+  [
+   "Field Level Media: Rockets dominate Suns behind Alperen Sengun's 35-point double-double",
+   "https://fieldlevelmedia.com/nba/rockets-dominate-suns-behind-alperen-senguns-35-point-double-double/",
+   "Runs and game flow"
+  ],
+  [
+   "Fastbreak Journal via Yardbarker: Houston Rockets Beat Phoenix Suns As Alperen Şengün Scores 35",
+   "https://www.yardbarker.com/nba/articles/houston_rockets_beat_phoenix_suns_as_alperen_engn_scores_35/s1_17908_44675576",
+   "Play of the game (fast-break three at 8:22, 108–83), largest lead"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Game Recap: Suns fall to Rockets 121-110 despite 63 points from Booker and Brooks",
+   "https://sports.yahoo.com/nba/articles/game-recap-suns-fall-rockets-230130510.html",
+   "Sengun's 23 at the half, bench 31–12, Phoenix's side"
+  ],
+  [
+   "ClutchFans: 2026-27 schedule update: Rockets add December games vs. Suns, Clippers",
+   "https://www.clutchfans.net/13895/2026-27-schedule-update-rockets-add-december-games-vs-suns-clippers/",
+   "Next game (check)"
+  ],
+  [
+   "RealGM: Reed Sheppard",
+   "https://basketball.realgm.com/player/Reed-Sheppard/Bio/179670",
+   "Listed height, weight, No. 15"
+  ],
+  [
+   "Bleacher Report: Reed Sheppard NBA Combine 2024 measurements",
+   "https://bleacherreport.com/articles/10121206-reed-sheppard-nba-combine-2024-measurements-analysis-and-impressions",
+   "Wingspan"
+  ]
+ ]
+}

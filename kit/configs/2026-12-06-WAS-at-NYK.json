@@ -1,0 +1,232 @@
+{
+ "team": "WAS",
+ "D": "  const D = {\n    date: 'Sun, Dec 6, 2026',\n    us: 115, them: 112, record: '8–15', usName: 'Wizards', themName: 'Knicks',\n    quarters: [[29, 25], [26, 31], [32, 27], [28, 29]],\n    leadUs: 12, leadThem: 5,\n    star: {name: 'Anthony Davis', stats: [['Points', 37, 40], ['Rebounds', 16, 20], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Anthony Davis', pts: 37, note: '14 of 23 · 16 rebounds'},\n      {name: 'AJ Dybantsa', pts: 22, note: '7 of 13 · 8 rebounds'},\n      {name: 'Kyshawn George', pts: 19, note: '4 of 6 from three'},\n      {name: 'Trae Young', pts: 15, note: '12 assists'},\n      {name: 'Will Riley', pts: 10, note: 'off the bench · 3 steals'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 54, them: 42},\n      {label: 'Free throws made', us: 22, them: 15},\n      {label: 'Steals', us: 7, them: 4},\n      {label: 'Blocks', us: 5, them: 2},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 13},\n      {label: 'Bench points', us: 20, them: 24},\n    ],\n    next: {opp: 'vs Pacers', when: 'Thu, Dec 10, 7 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Anthony Davis' 10-foot fadeaway and the free throw with 3:16 left that made it 101–95, right after the Knicks' one chance to tie. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Davis’ and-one",
+  "subP": "Davis fades away, 3:16 left",
+  "subL": "Anthony Davis fades away, Wizards up 98–95 with 3:16 left",
+  "m0": "Wizards +3",
+  "m1": "Wizards +6",
+  "num": "23",
+  "cap1": "Davis’ and-one. Wizards by 6.",
+  "cap2": "101–95 with 3:16 left. Washington never trailed again.",
+  "clock": [
+   199,
+   196
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Wizards at Knicks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Wizards 115, Knicks 112 · Dec 6, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Wizards at', 'Knicks'] : ['Wizards at Knicks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Davis 37 and 16', 'at the Garden.'] : ['Anthony Davis had 37 points and 16 rebounds as Washington won at Madison Square Garden.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Wizards improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a 4-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Wizards down 1 at the half,', 'then won the third 32–27'] : ['Wizards down 1 at the half, then won the third 32–27']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Wizards ${D.leadUs}, Knicks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Wizards’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Davis: 37 points', 'and 16 rebounds'] : ['Anthony Davis: 37 points and 16 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 of 23 from the field,', '7 offensive rebounds.'] : ['14 of 23 from the field, 9 of 13 at the line, and 7 offensive rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Davis and Dybantsa:', '59 of the 115'] : ['Anthony Davis and AJ Dybantsa combined for 59 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and at the line'] : ['Won it in the paint and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Knicks in gray. Jalen Brunson', 'scored 37 for New York.'] : ['Knicks in gray. Jalen Brunson scored 37 on 15-of-26 shooting.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'12th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pacers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Adam Caporn’s first win as coach;', 'first over the Knicks since 2023.'] : ['Adam Caporn’s first win as interim coach, and Washington’s first over the Knicks since February 2023.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Wizards 115 · Knicks 112 · Dec 6'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Davis’ and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Davis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 230 : 270) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Wizards' 115 to 112 win at New York: Anthony Davis' fadeaway and free throw with 3 minutes 16 seconds left that made it 101 to 95, quarter-by-quarter scoring, Davis' 37 points and 16 rebounds, the top scorers, how the Wizards won, and the next game against the Pacers.",
+ "figure": {
+  "player": "Anthony Davis",
+  "home": false,
+  "tall": 1.0513,
+  "ape": 1.0915,
+  "mass": 1.058,
+  "label": "Anthony Davis, listed 6-10, 253 lb, No. 23 (RealGM; Basketball-Reference); 7-5½ wingspan (2012 draft combine via NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Jalen Brunson",
+   37,
+   "15 of 26 · 7 assists"
+  ],
+  [
+   "Karl-Anthony Towns",
+   20,
+   "13 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse for Washington's 115–112 win at New York on Dec 6, 2026, checked line by line against DigestSports' box score. All 115 Washington points and all 112 New York points add up from the player lines, as do the shooting totals (41 of 81, 11 of 28 from three, 22 of 32 FT for Washington; 42 of 85, 13 of 36, 15 of 19 for New York). Quarter scores (29–26–32–28 to 25–31–27–29) are from StatMuse and DigestSports; New York led 56–55 at the half and Washington 87–83 after three (AP). Points in the paint 54–42 are from Fastbreak Journal; free throws (22–15), steals (7–4), blocks (5–2), threes (11–13) and bench points (20–24) add up from the box score. Total rebounds and assists are left out (sources differ on team rebounds and on Mikal Bridges' assists). Biggest leads: Washington 12 at 95–83 early in the fourth (StatMuse; AP), New York 5 (StatMuse). Records and ranks are from the site's standings after Sunday's games.",
+  "Anthony Davis scored 37 on 14-of-23 shooting with 16 rebounds, 7 of them offensive (box score; Fastbreak Journal); the Wizards say he is the first Wizard since Moses Malone in April 1987 with 37 points, 16 rebounds and 4 assists in a game (team note via Heavy). Washington's 11–0 run across the third and fourth quarters made it 95–83, and New York's only chance to tie was Miles McBride's missed 3-pointer with 3:36 left (wire story via The Sports Leader). It was Adam Caporn's first win as interim coach, snapped a four-game skid and ended a 12-game losing streak against the Knicks going back to Feb. 24, 2023; the Knicks have lost five straight (AP; wire story). Jalen Brunson scored 37 and Karl-Anthony Towns had 20 and 13 (box score). Next: Washington hosts Indiana on Thursday (AP; SB Nation).",
+  "The play of the game is an original illustration of Anthony Davis' and-one with 3:16 left: Fastbreak Journal says \"At 3:16, Davis converted a 10-foot fadeaway plus the foul shot to make it 101-95\", assisted by Trae Young (DigestSports play-by-play). The board's Wizards +3 to Wizards +6 is 98–95 to 101–95. The side of the floor and the defender aren't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Washington Wizards or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Davis' listed 6-foot-10 and 253 pounds, No. 23 (RealGM; Basketball-Reference), with a 7-foot-5½ wingspan from the 2012 draft combine (NBADraft.net), in the Wizards' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Wizards at Knicks, Dec 6, 2026",
+   "https://www.statmuse.com/nba/game/12-6-2026-was-at-nyk-79768",
+   "Player box, quarter scores, biggest leads"
+  ],
+  [
+   "DigestSports: Wizards vs Knicks NBA Box Score, Dec 6, 2026",
+   "https://digestsports.com/nba/games/wizards-vs-knicks-2026-12-06/",
+   "Box score check, fourth-quarter play-by-play"
+  ],
+  [
+   "AP via CBS Sports: Anthony Davis scores 37 as Wizards hand Knicks fifth straight loss",
+   "https://www.cbssports.com/nba/news/anthony-davis-scores-37-as-wizards-hand-knicks-fifth-straight-loss/",
+   "Score by quarter breaks, 12-point lead, streaks, next games"
+  ],
+  [
+   "Wire story via The Sports Leader: Wizards break 4-game skid with narrow win at Knicks",
+   "https://www.thesportsleader.com/2026/12/06/wizards-break-4-game-skid-with-narrow-win-at-knicks/",
+   "11–0 run, McBride's miss at 3:36, streak vs. New York"
+  ],
+  [
+   "Fastbreak Journal via Yardbarker: Wizards Beat Knicks As Anthony Davis Grabs 7 Offensive Rebounds",
+   "https://www.yardbarker.com/nba/articles/wizards_beat_knicks_as_anthony_davis_grabs_7_offensive_rebounds/s1_17908_44675844",
+   "Play of the game (10-foot fadeaway plus the foul shot, 101–95), paint points, offensive rebounds"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Recap: Wizards beat Knicks, 115-112",
+   "https://sports.yahoo.com/nba/articles/recap-wizards-beat-knicks-115-023817410.html",
+   "12-point lead (check), next game"
+  ],
+  [
+   "Heavy via Yahoo Sports: Wizards Announce Historic Anthony Davis Milestone in Win Over Knicks",
+   "https://sports.yahoo.com/nba/articles/wizards-announce-historic-anthony-davis-054627305.html",
+   "Moses Malone note"
+  ],
+  [
+   "RealGM: Anthony Davis",
+   "https://basketball.realgm.com/player/Anthony-Davis/Bio/13305",
+   "Listed height, weight, No. 23"
+  ],
+  [
+   "NBADraft.net: 2012 NBA Combine: Measurements",
+   "https://www.nbadraft.net/2012-nba-combine-measurements/",
+   "Wingspan"
+  ]
+ ]
+}

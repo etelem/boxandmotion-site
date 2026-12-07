@@ -1,0 +1,103 @@
+{
+ "headline": "Sengun's 35 gives Houston a sixth straight",
+ "dek": "Alperen Sengun had 35 points and 12 rebounds as Houston won its sixth straight.",
+ "three": [
+  [
+   "Alperen Sengun: 35 points and 12 rebounds",
+   "15 of 25 from the field, 8 assists, and 23 points by halftime."
+  ],
+  [
+   "Rockets up 21 at the half after winning the second quarter 41–26",
+   "Alperen Sengun and Jabari Smith Jr. combined for 55 of 121."
+  ],
+  [
+   "Won it in the paint and off the bench",
+   "Points in the paint 60–46; bench points 31–12. Devin Booker scored 31 and made 14 of 15 free throws."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   46
+  ],
+  [
+   "Bench points",
+   31,
+   12
+  ],
+  [
+   "Assists",
+   31,
+   24
+  ],
+  [
+   "Field goals made",
+   45,
+   40
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Alperen Sengun",
+   "HOU",
+   "15 of 25, 12 rebounds, 8 assists",
+   35
+  ],
+  [
+   "Jabari Smith Jr.",
+   "HOU",
+   "7 of 15, 6 rebounds",
+   20
+  ],
+  [
+   "Reed Sheppard",
+   "HOU",
+   "off the bench, 4 of 6 from three",
+   18
+  ],
+  [
+   "Kevin Durant",
+   "HOU",
+   "6 of 11 from the field",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   26,
+   26,
+   33
+  ],
+  "home": [
+   31,
+   41,
+   22,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-06-PHX-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Dillon Brooks",
+    "PHX",
+    "14 of 24 from the field",
+    32
+   ],
+   [
+    "Devin Booker",
+    "PHX",
+    "14 of 15 at the line",
+    31
+   ]
+  ],
+  "source": "box score"
+ }
+}

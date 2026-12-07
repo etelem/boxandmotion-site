@@ -1,0 +1,58 @@
+{
+ "out": "short-2026-12-06-WAS-NYK.html",
+ "team": "WAS",
+ "home": false,
+ "number": "23",
+ "player": "Anthony Davis",
+ "play_type": "jumper",
+ "three": false,
+ "build": {
+  "tall": 1.0513,
+  "ape": 1.0915,
+  "mass": 1.058
+ },
+ "build_note": "Listed 6-10, 253 lb, No. 23 (RealGM; Basketball-Reference); 7-5½ wingspan (2012 draft combine via NBADraft.net)",
+ "kicker": "WIZARDS 115 · KNICKS 112 · DEC 6",
+ "hook": [
+  "Anthony Davis",
+  "fades away at the Garden"
+ ],
+ "clock": "Q4 · 3:16",
+ "us": "WAS",
+ "them": "NYK",
+ "score_before": [
+  98,
+  95
+ ],
+ "score_make": [
+  100,
+  95
+ ],
+ "score_ft": [
+  101,
+  95
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "The free throw: Wizards by 6.",
+  "Washington led the rest of the way."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Wizards",
+  "them": "Knicks",
+  "us_pts": 115,
+  "them_pts": 112
+ },
+ "star": {
+  "name": "Anthony Davis",
+  "big": 37,
+  "big_label": "points",
+  "lines": [
+   "16 rebounds, 14 of 23",
+   "Knicks' fifth straight loss"
+  ]
+ },
+ "story": "Washington's first win over the Knicks since February 2023.",
+ "aria": "Animated Short: Anthony Davis' 10-foot fadeaway and free throw with 3 minutes 16 seconds left that put the Wizards up 101 to 95 at Madison Square Garden. Wizards win 115 to 112. An original illustration, not traced from footage, not to scale."
+}
