@@ -1,0 +1,227 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Mon, Dec 7, 2026',\n    us: 138, them: 110, record: '9–14', usName: 'Pacers', themName: 'Heat',\n    quarters: [[33, 34], [41, 36], [39, 24], [25, 16]],\n    leadUs: 32, leadThem: 7,\n    star: {name: 'Tyrese Haliburton', stats: [['Points', 33, 35], ['Threes', 6, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Tyrese Haliburton', pts: 33, note: '11 of 15 · 6 of 8 from three'},\n      {name: 'Pascal Siakam', pts: 22, note: '7 of 12 · 3 threes'},\n      {name: 'Aaron Nesmith', pts: 17, note: '6 of 9'},\n      {name: 'Ivica Zubac', pts: 16, note: '5 of 5 · 12 rebounds'},\n      {name: 'Kelly Oubre Jr.', pts: 16, note: 'off the bench · 4 threes'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 20, them: 11},\n      {label: 'Assists', us: 32, them: 28},\n      {label: 'Free throws made', us: 24, them: 21},\n      {label: 'Rebounds', us: 42, them: 38},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 10, them: 15},\n      {label: 'Bench points', us: 45, them: 48},\n    ],\n    next: {opp: 'at Wizards', when: 'Thu, Dec 10', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tyrese Haliburton's 32-foot 3-pointer with 9:34 left in the third quarter that made it 83–72; Indiana led by double digits the rest of the way. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Haliburton from 32",
+  "subP": "Haliburton from 32 feet, 9:34 left in the third",
+  "subL": "Tyrese Haliburton pulls up from 32 feet, Pacers up 80–72 with 9:34 left in the third",
+  "m0": "Pacers +8",
+  "m1": "Pacers +11",
+  "num": "0",
+  "cap1": "Haliburton from 32. Pacers by 11.",
+  "cap2": "83–72. Double digits the rest of the way.",
+  "clock": [
+   577,
+   574
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Pacers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 138, Heat 110 · Dec 7, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Pacers'] : ['Heat at Pacers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Haliburton 33 in 21 minutes,', 'Pacers hit 20 threes.'] : ['Tyrese Haliburton scored 33 in 21 minutes and Indiana made 20 threes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Season-best 3 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers up 4 at the half,', 'won the second half 64–40'] : ['Pacers up 4 at the half, then won the second half 64–40']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pacers ${D.leadUs}, Heat ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Haliburton: 33 points', 'in 21 minutes'] : ['Tyrese Haliburton: 33 points in 21 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 15, 6 of 8 from three:', 'a season high.'] : ['11 of 15 from the field and 6 of 8 from three, a season high.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Haliburton and Siakam:', '55 of the 138'] : ['Tyrese Haliburton and Pascal Siakam combined for 55 of 138']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three,', '20 makes to 11'] : ['Won it from three, 20 makes to 11']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. Indiana made', '20 of 37 from three.'] : ['Heat in gray. Indiana made 20 of 37 from three.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami played without Giannis', 'Antetokounmpo (left toe).'] : ['Miami played without Giannis Antetokounmpo (left toe soreness), and its four-game win streak ended.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 138 · Heat 110 · Dec 7'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Haliburton from 32'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Haliburton'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 138 to 110 home win over Miami: Tyrese Haliburton's 32-foot 3-pointer with 9 minutes 34 seconds left in the third quarter that made it 83 to 72, quarter-by-quarter scoring, Haliburton's 33 points in 21 minutes, the top scorers, how the Pacers won, and the next game.",
+ "figure": {
+  "player": "Tyrese Haliburton",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0364,
+  "mass": 0.9336,
+  "label": "Tyrese Haliburton, listed 6-5, 185 lb (Basketball-Reference), No. 0; 6-7.8 wingspan (DraftBallr)"
+ },
+ "loser_top": [
+  [
+   "Bam Adebayo",
+   20,
+   "7 of 14 · 5 of 5 at the line"
+  ],
+  [
+   "Pelle Larsson",
+   14,
+   "6 of 6 at the line · 6 rebounds"
+  ],
+  [
+   "Nikola Jović",
+   12,
+   "off the bench · 9 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Pacers' 138–110 win over Miami on Dec 7, 2026; Digest Sports has the same player lines and team totals. All 138 Indiana points and all 110 Miami points add up from the player lines, as do the quarter scores (33–41–39–25 to 34–36–24–16). Shooting (47 of 80, 20 of 37 from three, 24 of 31 FT for Indiana; 39 of 89, 11 of 35, 21 of 24 for Miami), assists (32–28), rebounds (42–38) and offensive rebounds (10–15) are from both box scores; IBTimes has the same team shooting and Miami's 15 offensive rebounds. Bench points (45–48) are the sum of the bench players' lines and match Digest Sports. The biggest leads (Pacers 32, at 138–106 with 1:11 left; Heat 7, at 23–16 and 26–19 in the first quarter) are from Plain Text Sports' play-by-play; IBTimes also has Miami's seven and Indiana's 32. Records and ranks are from the site's standings after Monday's games.",
+  "Tyrese Haliburton scored a season-high 33 in 21 minutes on 11 of 15 shooting, 6 of 8 from three and 5 of 5 at the line, in his sixth game back from a left hamstring injury and first home game since Oct. 23 (AP via CBS Miami; CBS Sports). Miami led 34–33 after one; Indiana led 74–70 at the half and won the third 39–24 (box score; CBS Miami; IBTimes). Pascal Siakam had 22, Aaron Nesmith 17, Ivica Zubac 16 and 12 rebounds on 5 of 5, and Kelly Oubre Jr. 16 (box score; AP). It was Indiana's third straight win, its best streak of the season; Miami's four-game win streak ended (AP via CBS Miami). Giannis Antetokounmpo sat with left toe soreness and Klay Thompson left after rolling his left ankle (AP via CBS Miami). Next: the Pacers play at Washington on Thursday (AP; SI).",
+  "The play of the game is an original illustration of Tyrese Haliburton's 3-pointer with 9:34 left in the third quarter: Plain Text Sports' and Digest Sports' play-by-play both have his 32-foot 3-pointer (assisted by Pascal Siakam in Plain Text Sports) at 9:34 for 83–72, right after Siakam's dunk at 9:58 made it 80–72. The AP story says his early third-quarter 3 made it 83–72 and Indiana led by double digits the rest of the way. So the board goes from Pacers +8 to Pacers +11. The reel's play scene draws the template's deep pull-up from well beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Haliburton's listed 6-foot-5 and 185 pounds (Basketball-Reference) with No. 0, arms scaled to a 6-foot-7.8 wingspan (DraftBallr), in the Pacers' home kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Heat @ Pacers, Dec 7, 2026",
+   "https://plaintextsports.com/nba/2026-12-07/mia-ind",
+   "Player box, quarter scores, team totals, play-by-play (Haliburton's 32-foot three at 9:34 of the third, 80–72 to 83–72; biggest leads)"
+  ],
+  [
+   "Digest Sports: Heat vs Pacers NBA Box Score, Dec 7, 2026",
+   "https://digestsports.com/nba/games/heat-vs-pacers-2026-12-07/",
+   "Player lines and team totals (check), bench points, Haliburton's made shots with distances"
+  ],
+  [
+   "CBS Miami (AP): Tyrese Haliburton scores 33 in 21 minutes as Pacers rout Heat 138-110 without Antetokounmpo",
+   "https://www.cbsnews.com/miami/news/pacers-heat-138-110-haliburton-33-points-antetokounmpo-out-thompson-ankle/",
+   "Early third-quarter three to 83–72, double digits the rest of the way, season high, injuries, streaks, next game"
+  ],
+  [
+   "IBTimes: Haliburton Scores 33 as Pacers Bury Heat 138-110 Behind 20 Made 3-Pointers",
+   "https://ibtimes.com.au/haliburton-pacers-rout-heat-138-110-1880064",
+   "Biggest leads (Heat 7, Pacers 32), team shooting, Miami's 15 offensive rebounds"
+  ],
+  [
+   "SI (Pacers On SI): Haliburton shines as Pacers take down the Miami Heat",
+   "https://www.si.com/nba/pacers/onsi/haliburton-shines-as-pacers-take-down-the-miami-heat-01m99mavbt29",
+   "Stat lines (check), next game"
+  ],
+  [
+   "Basketball-Reference: Tyrese Haliburton",
+   "https://www.basketball-reference.com/players/h/halibty01.html",
+   "Listed height and weight for the figure"
+  ],
+  [
+   "DraftBallr: Tyrese Haliburton 2020 NBA Draft Profile",
+   "https://draftballr.com/players/tyrese-haliburton",
+   "Wingspan for the figure"
+  ]
+ ]
+}

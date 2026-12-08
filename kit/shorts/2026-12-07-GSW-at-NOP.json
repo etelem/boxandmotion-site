@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-07-GSW-NOP.html",
+ "team": "GSW",
+ "home": false,
+ "number": "28",
+ "player": "Charles Bassey",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 1.0454
+ },
+ "build_note": "Listed 6-9, 244 lb, No. 28 (Wikipedia); no sourced wingspan",
+ "kicker": "WARRIORS 120 · PELICANS 119 · DEC 7",
+ "hook": [
+  "Curry scores 47.",
+  "Bassey wins it."
+ ],
+ "clock": "Q4 · 0:30.1",
+ "us": "GSW",
+ "them": "NOP",
+ "score_before": [
+  118,
+  119
+ ],
+ "score_make": [
+  120,
+  119
+ ],
+ "stamp": "GAME-WINNER",
+ "beat": [
+  "Off Stephen Curry’s pass.",
+  "Williamson’s three missed."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Warriors",
+  "them": "Pelicans",
+  "us_pts": 120,
+  "them_pts": 119
+ },
+ "star": {
+  "name": "Stephen Curry",
+  "big": 47,
+  "big_label": "points in his return",
+  "lines": [
+   "9 of 12 from three",
+   "in 31 minutes"
+  ]
+ },
+ "story": "Down 7 with 4:25 left. Closed on a 13–5 run.",
+ "aria": "Animated Short: Charles Bassey's go-ahead layup off Stephen Curry's pass with 30.1 seconds left that made it 120 to 119 at New Orleans. Curry scored 47 in his return. Warriors win 120 to 119. An original illustration, not traced from footage, not to scale."
+}

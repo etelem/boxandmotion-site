@@ -1,0 +1,109 @@
+{
+ "headline": "Haliburton's 33 sends the Pacers past Miami",
+ "dek": "Tyrese Haliburton scored 33 in 21 minutes and Indiana made 20 threes.",
+ "three": [
+  [
+   "Tyrese Haliburton: 33 points in 21 minutes",
+   "11 of 15 from the field and 6 of 8 from three, a season high."
+  ],
+  [
+   "Pacers up 4 at the half, then won the second half 64–40",
+   "Tyrese Haliburton and Pascal Siakam combined for 55 of 138."
+  ],
+  [
+   "Won it from three, 20 makes to 11",
+   "Threes made 20–11; assists 32–28. Indiana made 20 of 37 from three."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   20,
+   11
+  ],
+  [
+   "Assists",
+   32,
+   28
+  ],
+  [
+   "Free throws made",
+   24,
+   21
+  ],
+  [
+   "Rebounds",
+   42,
+   38
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Tyrese Haliburton",
+   "IND",
+   "11 of 15, 6 of 8 from three",
+   33
+  ],
+  [
+   "Pascal Siakam",
+   "IND",
+   "7 of 12, 3 threes",
+   22
+  ],
+  [
+   "Aaron Nesmith",
+   "IND",
+   "6 of 9",
+   17
+  ],
+  [
+   "Ivica Zubac",
+   "IND",
+   "5 of 5, 12 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   36,
+   24,
+   16
+  ],
+  "home": [
+   33,
+   41,
+   39,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-07-MIA-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Bam Adebayo",
+    "MIA",
+    "7 of 14 · 5 of 5 at the line",
+    20
+   ],
+   [
+    "Pelle Larsson",
+    "MIA",
+    "6 of 6 at the line · 6 rebounds",
+    14
+   ],
+   [
+    "Nikola Jović",
+    "MIA",
+    "off the bench · 9 assists",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

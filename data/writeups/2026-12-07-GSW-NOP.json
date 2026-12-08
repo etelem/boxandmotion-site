@@ -1,0 +1,103 @@
+{
+ "headline": "Curry scores 47, Bassey's layup wins it",
+ "dek": "Stephen Curry scored 47 in his return, and Charles Bassey’s layup with 30.1 seconds left won it.",
+ "three": [
+  [
+   "Stephen Curry: 47 points, 9 of 12 from three",
+   "21 by halftime and 47 in 31 minutes, back from a nine-game absence."
+  ],
+  [
+   "Warriors up 2 at the half, down 7 late, then closed on a 13–5 run",
+   "Stephen Curry and Charles Bassey combined for 61 of 120."
+  ],
+  [
+   "Won it on the offensive glass",
+   "Offensive rebounds 21–5; rebounds 63–39. Golden State had 21 offensive rebounds to New Orleans’ 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Offensive rebounds",
+   21,
+   5
+  ],
+  [
+   "Rebounds",
+   63,
+   39
+  ],
+  [
+   "Free throws made",
+   26,
+   25
+  ],
+  [
+   "Threes made",
+   14,
+   16
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Stephen Curry",
+   "GSW",
+   "14 of 21, 9 of 12 from three",
+   47
+  ],
+  [
+   "Charles Bassey",
+   "GSW",
+   "off the bench, 11 rebounds",
+   14
+  ],
+  [
+   "Gui Santos",
+   "GSW",
+   "8 rebounds, 2 threes",
+   13
+  ],
+  [
+   "Brandon Williams",
+   "GSW",
+   "off the bench, 4 of 7",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   33,
+   35,
+   29
+  ],
+  "home": [
+   20,
+   34,
+   33,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-07-GSW-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Zion Williamson",
+    "NOP",
+    "10 of 17 · 9 rebounds",
+    29
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "off the bench · 7 of 12",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
