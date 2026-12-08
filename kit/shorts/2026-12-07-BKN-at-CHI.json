@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-07-BKN-CHI.html",
+ "team": "BKN",
+ "home": false,
+ "number": "2",
+ "player": "Danny Wolf",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0641,
+  "ape": 1.0392,
+  "mass": 1.0453
+ },
+ "build_note": "Listed 6-11, 250 lb, No. 2 (RealGM); 7-2¼ wingspan at the 2025 combine (On3)",
+ "kicker": "NETS 118 · BULLS 91 · DEC 7",
+ "hook": [
+  "Danny Wolf",
+  "three threes in 40 seconds"
+ ],
+ "clock": "Q3 · 10:08",
+ "us": "BKN",
+ "them": "CHI",
+ "score_before": [
+  71,
+  55
+ ],
+ "score_make": [
+  74,
+  55
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Third straight three: Nets by 19.",
+  "Chicago called time out."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Nets",
+  "them": "Bulls",
+  "us_pts": 118,
+  "them_pts": 91
+ },
+ "star": {
+  "name": "Danny Wolf",
+  "big": 22,
+  "big_label": "points, a season high",
+  "lines": [
+   "6 of 8 from three, a career high",
+   "10 rebounds"
+  ]
+ },
+ "story": "Brooklyn won the third 35–14 for its first win streak of the season.",
+ "aria": "Animated Short: Danny Wolf's 3-pointer with 10 minutes 8 seconds left in the third quarter, his third straight three in 40 seconds, that put the Nets up 74 to 55 at Chicago. Nets win 118 to 91. An original illustration, not traced from footage, not to scale."
+}

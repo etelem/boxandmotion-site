@@ -1,0 +1,242 @@
+{
+ "team": "BKN",
+ "D": "  const D = {\n    date: 'Mon, Dec 7, 2026',\n    us: 118, them: 91, record: '7–15', usName: 'Nets', themName: 'Bulls',\n    quarters: [[38, 27], [25, 26], [35, 14], [20, 24]],\n    leadUs: 37, leadThem: 1,\n    star: {name: 'Danny Wolf', stats: [['Points', 22, 25], ['Rebounds', 10, 15], ['Threes', 6, 10]]},\n    scorers: [\n      {name: 'Julius Randle', pts: 24, note: '8 rebounds · 10 of 10 FT'},\n      {name: 'Danny Wolf', pts: 22, note: '6 of 8 from three · 10 rebounds'},\n      {name: 'Michael Porter Jr.', pts: 21, note: '8 of 14 · 5 threes'},\n      {name: 'Mikel Brown Jr.', pts: 12, note: '4 of 8 · 3 steals'},\n      {name: 'Noah Clowney', pts: 9, note: '5 of 6 FT'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 47, them: 32},\n      {label: 'Points in the paint', us: 42, them: 36},\n      {label: 'Free throws made', us: 23, them: 11},\n      {label: 'Threes made', us: 17, them: 14},\n    ],\n    gaps: [\n      {label: 'Bench points', us: 35, them: 59},\n      {label: 'Points off turnovers', us: 23, them: 28},\n    ],\n    next: {opp: 'vs Pelicans', when: 'Thu, Dec 10, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Danny Wolf's 3-pointer at 10:08 of the third quarter that made it 74–55, his third straight three in 40 seconds. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Wolf’s third straight three",
+  "subP": "Wolf from three, 10:08 in the 3rd",
+  "subL": "Danny Wolf from three, Nets up 71–55 with 10:08 left in the third",
+  "m0": "Nets +16",
+  "m1": "Nets +19",
+  "num": "2",
+  "cap1": "Wolf’s third three in 40 seconds. Nets by 19.",
+  "cap2": "74–55. Chicago called time out.",
+  "clock": [
+   611,
+   608
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nets at Bulls Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nets 118, Bulls 91 · Dec 7, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nets at', 'Bulls'] : ['Nets at Bulls']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wolf hit six threes.', 'Nets won the third 35–14.'] : ['Danny Wolf hit six threes and Brooklyn won the third quarter 35–14.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'First win streak of the season'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nets up 10 at the half,', 'won the third 35–14'] : ['Nets up 10 at the half, then won the third quarter 35–14']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nets ${D.leadUs}, Bulls ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wolf: 22 points,', '10 rebounds, 6 threes'] : ['Danny Wolf: 22 points, 10 rebounds, 6 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 8 from three,', 'a career high.'] : ['6 of 8 from three, a career high, and a season-high 22.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Randle, Wolf, Porter:', '67 of the 118'] : ['Julius Randle, Danny Wolf and Michael Porter Jr. combined for 67 of 118']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and at the line'] : ['Won it on the glass and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in white, Bulls in gray.', '47 rebounds to 32.'] : ['Nets in white, Bulls in gray. Brooklyn out-rebounded Chicago 47–32.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pelicans’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '7–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Evened the season series 1–1:', 'Chicago won 137–107 on Nov 18.'] : ['Evened the season series 1–1 after Chicago won 137–107 in Brooklyn on Nov 18.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nets 118 · Bulls 91 · Dec 7'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wolf’s third straight three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wolf'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 365 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nets' 118 to 91 road win over Chicago: Danny Wolf's 3-pointer with 10 minutes 8 seconds left in the third quarter that made it 74 to 55, his third straight three in 40 seconds, quarter-by-quarter scoring, Wolf's 22 points and six threes, the top scorers, how the Nets won, and the next game.",
+ "figure": {
+  "player": "Danny Wolf",
+  "home": false,
+  "tall": 1.0641,
+  "ape": 1.0392,
+  "mass": 1.0453,
+  "label": "Danny Wolf, listed 6-11, 250 lb (RealGM), 7-2¼ wingspan at the 2025 combine (On3), No. 2"
+ },
+ "loser_top": [
+  [
+   "Jaylin Sellers",
+   13,
+   "3 threes · 3 steals off the bench"
+  ],
+  [
+   "Dailyn Swain",
+   12,
+   "5 of 6 off the bench"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for Brooklyn's 118–91 win at Chicago on Dec 7, 2026. All 118 Brooklyn points and all 91 Chicago points add up from the player lines, as do the shooting totals (39 of 82, 17 of 38 from three, 23 of 25 FT for Brooklyn; 33 of 81, 14 of 36, 11 of 12 for Chicago) and the bench points (35–59). Quarter scores (38–25–35–20 to 27–26–14–24) are on Hoops Nightly and match the Sportbusy play-by-play. Rebounds (47–32) are the sum of the player lines and match Roundtable Sports and On Tap Sports Net; Hoops Nightly's team line prints 56–38, which appears to include team rebounds, so the player totals are used. Points in the paint (42–36) and points off turnovers (23–28) are from Hoops Nightly. Biggest leads (Brooklyn 37 at 98–61, Chicago 1 at 9–8) are from Hoops Nightly and On Tap Sports Net, and the Sportbusy play-by-play has both scores. Records and ranks are from the site's standings after Monday's games.",
+  "Danny Wolf scored a season-high 22 with 10 rebounds and a career-high six threes on 8 tries (SB Nation; KNBR; Hoops Nightly box). Julius Randle had 24 with 8 rebounds, 10 of 10 from the line, and Michael Porter Jr. 21 with five threes, 13 of them in the first quarter (SB Nation; box). Brooklyn led 38–27 after one and by 20 late in the second before Chicago's 10–0 run made it 63–53 at the half (KNBR; NY Post), then won the third 35–14 to lead 98–67 (On Tap Sports Net; Hoops Nightly). It was Brooklyn's first win streak of the season (SB Nation; Chicago Bulls On SI) and evened the season series 1–1 after Chicago's 137–107 win in Brooklyn on Nov 18 (On Tap Sports Net). Chicago was without Josh Giddey (late scratch, right hamstring), Norman Powell and Caleb Wilson (On Tap Sports Net). Jaylin Sellers scored 13 with three threes and three steals and Dailyn Swain 12 on 5 of 6, both off the bench; Chicago's bench outscored its starters 59–32 (On Tap Sports Net; box). Next: Brooklyn hosts New Orleans and Chicago visits Orlando on Thursday (SB Nation; Ball Exclusives for the tip times).",
+  "The play of the game is an original illustration of Danny Wolf's 3-pointer at 10:08 of the third quarter. KNBR: Wolf \"drilled three 3-pointers over 40 seconds early in the third quarter. The last trey of that sequence put the Nets ahead 74-55 at the 10:08 mark.\" Chicago Bulls On SI: \"With the score sitting at 65-55, Wolf made three straight threes to suddenly put the Nets up 19 points.\" Hoops Nightly has the run starting at 10:48 from 65–55 and a Chicago timeout at 10:06 with Brooklyn up 74–55, and On Tap Sports Net has the same 10:06 timeout. So the board's Nets +16 to Nets +19 is 71–55 to 74–55. On Tap Sports Net says two of the three were assisted by Mikel Brown Jr. and one by Day'Ron Sharpe, without saying which; the shot's spot and the pass are not described, so it is drawn with the template's plain pull-up from beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Brooklyn Nets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Danny Wolf's listed 6-foot-11 and 250 pounds with No. 2 (RealGM), with arms scaled to the 7-foot-2¼ wingspan measured at the 2025 draft combine (On3), in Brooklyn's road kit. He has no approved look yet: he is drawn with a proposed look (light skin tone, short brown hair) waiting for the owner's sign-off. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Nets at Bulls (Dec 7, 2026)",
+   "https://hoopsnightly.com/games/2026-12-07-bkn-at-chi",
+   "Player box, quarter scores, team totals, points in the paint, points off turnovers, runs, biggest leads, 10:06 timeout"
+  ],
+  [
+   "Sportbusy: Brooklyn Nets at Chicago Bulls play-by-play (Dec 7, 2026)",
+   "https://www.sportbusy.com/games/nba/14746273-brooklyn-nets-at-chicago-bulls-2026-12-07/",
+   "Scoring sequence (three straight Brooklyn threes from 65–55 to 74–55), 9–8 and 98–61 (check)"
+  ],
+  [
+   "KNBR: Nets overpower Bulls, cruise to easy win",
+   "https://www.thesportsleader.com/2026/12/07/nets-overpower-bulls-cruise-to-easy-win/",
+   "Play of the game (three threes over 40 seconds, 74–55 at 10:08 of the third), Wolf's career-high six threes, 63–43 before Chicago's 10–0 run"
+  ],
+  [
+   "Chicago Bulls On SI via Yahoo Sports: What Went Wrong as Bulls Get Blown Out By Nets",
+   "https://sports.yahoo.com/nba/articles/went-wrong-bulls-blown-nets-034430648.html",
+   "Wolf's three straight threes from 65–55 to a 19-point lead (check), Brooklyn's first win streak"
+  ],
+  [
+   "On Tap Sports Net: Bulls vs. Nets: Nets Rout Giddey-less Bulls 118-91 After 35-14 Third",
+   "https://ontapsportsnet.com/nba/chicago-bulls/bulls-nets-recap-december-7-2026/",
+   "Three threes in 40 seconds, 10:06 timeout, 98–61, absences, Chicago's bench and starters, Nov 18 meeting, season series, records"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Nets blow out Bulls, secure first win streak of the season",
+   "https://sports.yahoo.com/nba/articles/nets-blow-bulls-secure-first-033931174.html",
+   "Wolf's season high, Porter's 13 in the first, first win streak, next game"
+  ],
+  [
+   "NY Post via Yahoo Sports: Nets blow out Bulls to avenge loss for season's sweetest win",
+   "https://sports.yahoo.com/nba/articles/nets-blow-bulls-avenge-loss-040203802.html",
+   "20-point lead cut to 10 before the half, Wolf's threes in the third-quarter blitz"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Nets Deliver Dominant Road Win to Get Revenge on Bulls",
+   "https://sports.yahoo.com/nba/articles/nets-deliver-dominant-road-win-040011250.html",
+   "Rebounds 47–32 (check), quarter scores (check)"
+  ],
+  [
+   "Ball Exclusives: Nets vs. Bulls score, Monday Dec. 7",
+   "https://ballexclusives.com/nets-at-bulls-score-and-updates/",
+   "Records, next games and tip times"
+  ],
+  [
+   "RealGM: Danny Wolf",
+   "https://basketball.realgm.com/player/Danny-Wolf/NBA/182083",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "On3: Michigan at NBA Draft Combine: Measurements for Vladislav Goldin, Danny Wolf, Yaxel Lendeborg",
+   "https://on3.com/teams/michigan-wolverines/news/michigan-at-combine-measurements-for-vlad-goldin-danny-wolf-yaxel-lendeborg",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "Wolf and a 35–14 third sink the Bulls",
+ "dek": "Danny Wolf hit six threes and Brooklyn won the third quarter 35–14.",
+ "three": [
+  [
+   "Danny Wolf: 22 points, 10 rebounds, 6 threes",
+   "6 of 8 from three, a career high, and a season-high 22."
+  ],
+  [
+   "Nets up 10 at the half, then won the third quarter 35–14",
+   "Julius Randle, Danny Wolf and Michael Porter Jr. combined for 67 of 118."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 47–32; points in the paint 42–36. Brooklyn out-rebounded Chicago 47–32."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   47,
+   32
+  ],
+  [
+   "Points in the paint",
+   42,
+   36
+  ],
+  [
+   "Free throws made",
+   23,
+   11
+  ],
+  [
+   "Threes made",
+   17,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Julius Randle",
+   "BKN",
+   "8 rebounds, 10 of 10 FT",
+   24
+  ],
+  [
+   "Danny Wolf",
+   "BKN",
+   "6 of 8 from three, 10 rebounds",
+   22
+  ],
+  [
+   "Michael Porter Jr.",
+   "BKN",
+   "8 of 14, 5 threes",
+   21
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "4 of 8, 3 steals",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   38,
+   25,
+   35,
+   20
+  ],
+  "home": [
+   27,
+   26,
+   14,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-07-BKN-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Jaylin Sellers",
+    "CHI",
+    "3 threes · 3 steals off the bench",
+    13
+   ],
+   [
+    "Dailyn Swain",
+    "CHI",
+    "5 of 6 off the bench",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}
