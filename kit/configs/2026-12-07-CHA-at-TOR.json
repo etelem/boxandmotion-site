@@ -1,0 +1,247 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Mon, Dec 7, 2026',\n    us: 117, them: 111, record: '9–13', usName: 'Raptors', themName: 'Hornets',\n    quarters: [[26, 23], [35, 30], [22, 30], [34, 28]],\n    leadUs: 11, leadThem: 8,\n    star: {name: 'Scottie Barnes', stats: [['Points', 54, 55], ['Rebounds', 7, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Scottie Barnes', pts: 54, note: '23 of 38 · ties the team record'},\n      {name: 'Jakob Poeltl', pts: 18, note: '8 of 11 · 10 rebounds, 3 blocks'},\n      {name: 'Jamison Battle', pts: 14, note: 'off the bench · 3 of 4 from three'},\n      {name: 'Alijah Martin', pts: 9, note: 'off the bench · 2 steals'},\n      {name: 'Immanuel Quickley', pts: 8, note: '10 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 66, them: 40},\n      {label: 'Assists', us: 33, them: 15},\n      {label: 'Blocks', us: 5, them: 4},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 7, them: 13},\n      {label: 'Free throws made', us: 20, them: 30},\n      {label: 'Rebounds', us: 42, them: 47},\n    ],\n    next: {opp: 'at Bucks', when: 'Thu, Dec 10, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Scottie Barnes' driving floater with 19 seconds left that made it 114–111, his 53rd point; Charlotte didn't score again. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Barnes’ floater",
+  "subP": "Barnes drives, 0:19 left",
+  "subL": "Scottie Barnes drives, Raptors up 112–111 with 19 seconds left",
+  "m0": "Raptors +1",
+  "m1": "Raptors +3",
+  "num": "4",
+  "cap1": "Barnes’ floater. Raptors by 3.",
+  "cap2": "114–111, his 53rd point. Charlotte didn’t score again.",
+  "clock": [
+   22,
+   19
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hornets at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 117, Hornets 111 · Dec 7, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hornets at', 'Raptors'] : ['Hornets at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Barnes scored 54, tying', 'the Raptors record.'] : ['Scottie Barnes scored 54, tying the Raptors record.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a two-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors up 8 at the half,', 'won the fourth 34–28'] : ['Raptors up 8 at the half, tied 83–83 after three, then won the fourth 34–28']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Barnes: 54 points,', '7 rebounds, 7 assists'] : ['Scottie Barnes: 54 points, 7 rebounds, 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['31 by halftime,', 'on 23 of 38 shooting.'] : ['31 by halftime and 54 by the end, on 23 of 38 shooting.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Barnes and Poeltl:', '72 of the 117'] : ['Scottie Barnes and Jakob Poeltl combined for 72 of 117']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 60;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and with 33 assists'] : ['Won it in the paint and with 33 assists']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Raptors in red, Hornets in gray.', '33 assists on 45 baskets.'] : ['Raptors in red, Hornets in gray. Toronto assisted on 33 of its 45 baskets.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Barnes tied Fred VanVleet’s 54', '(Feb. 2, 2021) for the record.'] : ['Barnes tied Fred VanVleet’s team record of 54 points, set Feb. 2, 2021.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 117 · Hornets 111 · Dec 7'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Barnes’ floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Barnes'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 150 : 170) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 117 to 111 home win over Charlotte: Scottie Barnes' driving floater with 19 seconds left that made it 114 to 111, quarter-by-quarter scoring, Barnes' 54 points that tied the Raptors record, the top scorers, how the Raptors won, and the next game.",
+ "figure": {
+  "player": "Scottie Barnes",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0844,
+  "mass": 1.0367,
+  "label": "Scottie Barnes, listed 6-8, 237 lb (Basketball-Reference; RealGM), 7-2¾ wingspan at the 2021 draft combine (Bleacher Report), No. 4"
+ },
+ "loser_top": [
+  [
+   "Naz Reid",
+   24,
+   "14 rebounds · 3 of 4 from three"
+  ],
+  [
+   "Coby White",
+   20,
+   "4 threes · 8 of 22"
+  ],
+  [
+   "Moussa Diabaté",
+   19,
+   "11 rebounds · 9 of 12 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Raptors' 117–111 home win over Charlotte on Dec 7, 2026. All 117 Toronto points and all 111 Charlotte points add up from the player lines, as do the quarter scores (26–35–22–34 to 23–30–30–28). Shooting (45 of 87, 7 of 23 from three, 20 of 27 FT for Toronto; 34 of 88, 13 of 32, 30 of 38 for Charlotte), rebounds (42–47), assists (33–15) and blocks (5–4) are the sums of the player lines; the biggest leads (Raptors 11, Hornets 8) are from Plain Text Sports, and the Canadian Press also has Toronto's 11. Points in the paint (66–40) are from NerdSports and Raptors On SI. Records and ranks are from the site's standings after Monday's games.",
+  "Scottie Barnes scored a career-high 54 with 7 rebounds and 7 assists on 23 of 38 shooting (1 of 3 from three, 7 of 10 FT), tying Fred VanVleet's Raptors record of 54 from Feb. 2, 2021 (AP; The Sporting News; Canadian Press). He had 31 in the first half, tying the Raptors' record for a half, and set team records with 23 field goals and 34 points in the paint (AP). He made the first of two free throws with 2.3 seconds left and missed the second, one point short of the outright record (AP). Toronto led 61–53 at the half; a 12–2 Charlotte run put the Hornets up 83–80 late in the third before Jamison Battle's three tied it 83–83 (Field Level Media/Reuters). Naz Reid's jumper with 1:35 left gave Charlotte its last lead, 111–110, and Immanuel Quickley's layup put Toronto back in front (Field Level Media/Reuters; SI play-by-play). The win snapped Toronto's two-game skid; Charlotte has lost nine straight on the road (AP). Jakob Poeltl had 18 and 10, Battle 14 off the bench, Quickley 10 assists (box score). Naz Reid had 24 and 14, Coby White 20 and Moussa Diabaté 19 and 11 for Charlotte (box score; Field Level Media/Reuters). RJ Barrett and Kawhi Leonard were out for Toronto, Kon Knueppel for Charlotte (AP; Canadian Press). Next: Toronto visits Milwaukee in an NBA Cup makeup game and Charlotte hosts New York on Thursday (Canadian Press; Sportbusy for the 8:00 PM ET tip).",
+  "The play of the game is an original illustration of Scottie Barnes' driving floater with 19 seconds left. SI's play-by-play has Barnes' driving floater, assisted by Quickley, at 0:19 making it 114–111 after Quickley's driving layup at 1:20 made it 112–111; Yahoo Sports and Field Level Media/Reuters have Barnes' basket with 19.2 seconds left for 114–111, and AFP describes the driving floater that sealed it. Charlotte missed its last four shots (Field Level Media/Reuters). So the board's Raptors +1 to Raptors +3 is 112–111 to 114–111. The scene draws the template's drive-and-floater; the defender and spacing are not from footage. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Scottie Barnes' listed 6-foot-8 and 237 pounds with No. 4 (Basketball-Reference; RealGM), with his arms scaled to a 7-foot-2¾ wingspan measured at the 2021 draft combine (Bleacher Report), in Toronto's home white. He has no approved look yet, so he is drawn in the kit with the default figure. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Hornets at Raptors (Dec 7, 2026)",
+   "https://plaintextsports.com/nba/2026-12-07/cha-tor",
+   "Player box, quarter scores, team totals, biggest leads"
+  ],
+  [
+   "SI: Hornets vs. Raptors live score and box score (Dec 7, 2026)",
+   "https://www.si.com/nba/scoreboard/hornets-vs-raptors-12-7-2026-2705",
+   "Play-by-play of the final three minutes: Reid's 111–110, Quickley's layup, Barnes' floater at 0:19 for 114–111"
+  ],
+  [
+   "AP via WSB-TV: Barnes matches Raptors record with career-high 54 points against Hornets",
+   "https://www.wsbtv.com/sports/scottie-barnes/HTPAOPBVBA7HJFNB57V7WXO4VQ/",
+   "Record tie, 31 in the half, 23 field goals, 34 paint points, missed free throw at 2.3 s, Charlotte's road skid, absences"
+  ],
+  [
+   "Canadian Press via Yahoo Sports: Scottie Barnes matches Raptors record with 54 points",
+   "https://ca.sports.yahoo.com/news/scottie-barnes-matches-raptors-record-032949439.html",
+   "Biggest lead 11, records, next games"
+  ],
+  [
+   "Field Level Media/Reuters via GMA News: Scottie Barnes scores 54, lifts Raptors past Hornets",
+   "https://www.gmanetwork.com/news/sports/basketball/1011990/nba-scottie-barnes-scores-54-lifts-raptors-past-hornets/story/",
+   "Runs, 83–83 after three, Reid's last lead at 1:35, Barnes' basket at 19.2 s"
+  ],
+  [
+   "Yahoo Sports: Scottie Barnes ties Raptors record with 54 points while hitting just one 3-point shot",
+   "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-1-3-point-shot-in-win-over-hornets-035835537.html",
+   "Barnes' basket at 19.2 s for 114–111 (his 53rd point), final free throw"
+  ],
+  [
+   "The Sporting News via Yahoo Sports: Scottie Barnes ties Raptors record with 54-point game vs. Hornets",
+   "https://sports.yahoo.com/nba/articles/scottie-barnes-ties-raptors-record-033149948.html",
+   "VanVleet's 54 on Feb. 2, 2021"
+  ],
+  [
+   "AFP via Flashscore: NBA round-up: Barnes hits 54 to spark Raptors to win over Hornets",
+   "https://www.flashscore.co.uk/news/basketball-nba-round-up-barnes-hits-54-to-spark-raptors-to-win-over-hornets/44ol8PNE/",
+   "Driving floater sealed it (check)"
+  ],
+  [
+   "NerdSports: Raptors Beat Hornets 117-111 Behind Barnes' 54 Points",
+   "https://nerdsports.com/2026/12/07/raptors-hornets-scottie-barnes-54-points/",
+   "Halftime 61–53, points in the paint 66–40, Poeltl's 8 offensive rebounds"
+  ],
+  [
+   "Raptors On SI: Two Takeaways from Scottie Barnes' 54 Point Gem",
+   "https://si.com/nba/raptors/onsi/two-takeaways-from-scottie-barnes-54-point-gem-raptors-win-over-hornets",
+   "Points in the paint (check), assists"
+  ],
+  [
+   "Sportbusy: Toronto Raptors at Milwaukee Bucks (Dec 10, 2026)",
+   "https://www.sportbusy.com/games/nba/14746285-toronto-raptors-at-milwaukee-bucks-2026-12-10/",
+   "Next game tip time"
+  ]
+ ]
+}

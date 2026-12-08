@@ -1,0 +1,109 @@
+{
+ "headline": "Barnes’ 54 ties the Raptors record",
+ "dek": "Scottie Barnes scored 54, tying the Raptors record.",
+ "three": [
+  [
+   "Scottie Barnes: 54 points, 7 rebounds, 7 assists",
+   "31 by halftime and 54 by the end, on 23 of 38 shooting."
+  ],
+  [
+   "Raptors up 8 at the half, tied 83–83 after three, then won the fourth 34–28",
+   "Scottie Barnes and Jakob Poeltl combined for 72 of 117."
+  ],
+  [
+   "Won it in the paint and with 33 assists",
+   "Points in the paint 66–40; assists 33–15. Toronto assisted on 33 of its 45 baskets."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   66,
+   40
+  ],
+  [
+   "Assists",
+   33,
+   15
+  ],
+  [
+   "Blocks",
+   5,
+   4
+  ],
+  [
+   "Threes made",
+   7,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Scottie Barnes",
+   "TOR",
+   "23 of 38, ties the team record",
+   54
+  ],
+  [
+   "Jakob Poeltl",
+   "TOR",
+   "8 of 11, 10 rebounds, 3 blocks",
+   18
+  ],
+  [
+   "Jamison Battle",
+   "TOR",
+   "off the bench, 3 of 4 from three",
+   14
+  ],
+  [
+   "Alijah Martin",
+   "TOR",
+   "off the bench, 2 steals",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   30,
+   30,
+   28
+  ],
+  "home": [
+   26,
+   35,
+   22,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-07-CHA-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Naz Reid",
+    "CHA",
+    "14 rebounds · 3 of 4 from three",
+    24
+   ],
+   [
+    "Coby White",
+    "CHA",
+    "4 threes · 8 of 22",
+    20
+   ],
+   [
+    "Moussa Diabaté",
+    "CHA",
+    "11 rebounds · 9 of 12 FT",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
