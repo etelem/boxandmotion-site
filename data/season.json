@@ -1,24 +1,24 @@
 {
- "updated": "after Sun, Dec 6 games",
- "updated_short": "Sun, Dec 6",
+ "updated": "after Mon, Dec 7 games",
+ "updated_short": "Mon, Dec 7",
  "standings": {
   "PHI": [
    18,
    6
   ],
-  "MIA": [
-   14,
-   7
-  ],
   "BOS": [
    15,
    8
   ],
-  "ATL": [
+  "MIA": [
    14,
    8
   ],
   "DET": [
+   14,
+   8
+  ],
+  "ATL": [
    14,
    8
   ],
@@ -35,14 +35,14 @@
    13
   ],
   "TOR": [
-   8,
-   13
-  ],
-  "CHI": [
-   8,
+   9,
    13
   ],
   "IND": [
+   9,
+   14
+  ],
+  "CHI": [
    8,
    14
   ],
@@ -51,12 +51,12 @@
    15
   ],
   "BKN": [
-   6,
+   7,
    15
   ],
   "CHA": [
    5,
-   15
+   16
   ],
   "MIL": [
    5,
@@ -95,7 +95,7 @@
    10
   ],
   "GSW": [
-   11,
+   12,
    10
   ],
   "OKC": [
@@ -108,7 +108,7 @@
   ],
   "NOP": [
    7,
-   16
+   17
   ],
   "UTA": [
    6,
@@ -125,16 +125,16 @@
  },
  "seeds": {
   "PHI": 1,
-  "MIA": 2,
-  "BOS": 3,
-  "ATL": 4,
-  "DET": 5,
+  "BOS": 2,
+  "MIA": 3,
+  "DET": 4,
+  "ATL": 5,
   "ORL": 6,
   "NYK": 7,
   "CLE": 8,
   "TOR": 9,
-  "CHI": 10,
-  "IND": 11,
+  "IND": 10,
+  "CHI": 11,
   "WAS": 12,
   "BKN": 13,
   "CHA": 14,
@@ -2099,45 +2099,54 @@
    "NYK",
    112,
    ""
+  ],
+  [
+   "2026-12-07",
+   "BKN",
+   118,
+   "CHI",
+   91,
+   ""
+  ],
+  [
+   "2026-12-07",
+   "CHA",
+   111,
+   "TOR",
+   117,
+   ""
+  ],
+  [
+   "2026-12-07",
+   "GSW",
+   120,
+   "NOP",
+   119,
+   ""
+  ],
+  [
+   "2026-12-07",
+   "MIA",
+   110,
+   "IND",
+   138,
+   ""
   ]
  ],
  "upcoming": [
   [
-   "Mon, Dec 7",
-   "7:00 PM",
-   "MIA",
-   "IND",
-   "Peacock"
-  ],
-  [
-   "Mon, Dec 7",
-   "7:30 PM",
-   "CHA",
-   "TOR"
-  ],
-  [
-   "Mon, Dec 7",
-   "8:00 PM",
-   "BKN",
-   "CHI"
-  ],
-  [
-   "Mon, Dec 7",
-   "8:00 PM",
-   "GSW",
-   "NOP"
-  ],
-  [
    "Tue, Dec 8",
    "7:00 PM",
    "BOS",
-   "ATL"
+   "ATL",
+   "Prime Video"
   ],
   [
    "Tue, Dec 8",
    "9:30 PM",
    "SAS",
-   "MEM"
+   "MEM",
+   "Prime Video"
   ]
  ],
  "linescores": {
