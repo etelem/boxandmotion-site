@@ -1,0 +1,103 @@
+{
+ "headline": "Wembanyama's fast start sends the Spurs back to the Cup final",
+ "dek": "Victor Wembanyama scored 20 in the first quarter and the Spurs are back in the NBA Cup final.",
+ "three": [
+  [
+   "Victor Wembanyama: 35 points and 14 rebounds",
+   "20 in the first quarter, with all four of his threes, and 9 of 11 at the line."
+  ],
+  [
+   "Spurs up 13 at the half and never trailed; Memphis got no closer than 9 late",
+   "Victor Wembanyama and Stephon Castle combined for 55 of 109."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 15–10; free throws made 26–13. San Antonio made 15 threes to Memphis’ 10 and 26 free throws to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   15,
+   10
+  ],
+  [
+   "Free throws made",
+   26,
+   13
+  ],
+  [
+   "Blocks",
+   8,
+   3
+  ],
+  [
+   "Steals",
+   7,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "11 of 24, 14 rebounds",
+   35
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "10 of 11 FT, 2 threes",
+   20
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "3 threes, 3 steals, 3 blocks",
+   16
+  ],
+  [
+   "De’Aaron Fox",
+   "SAS",
+   "7 assists, 2 of 2 from three",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   34,
+   26,
+   21
+  ],
+  "home": [
+   19,
+   30,
+   21,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-08-SAS-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Cedric Coward",
+    "MEM",
+    "8 rebounds · 3 threes",
+    17
+   ],
+   [
+    "Cam Spencer",
+    "MEM",
+    "6 rebounds · 6 assists",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

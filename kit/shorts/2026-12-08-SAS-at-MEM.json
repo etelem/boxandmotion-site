@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-08-SAS-MEM.html",
+  "team": "SAS",
+  "home": false,
+  "number": "5",
+  "player": "Stephon Castle",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0,
+    "ape": 1.0,
+    "mass": 1.0
+  },
+  "build_note": "Listed 6-6, 215 lb, No. 5 (RealGM); no wingspan from a named source",
+  "kicker": "SPURS 109 · GRIZZLIES 91 · DEC 8",
+  "hook": [
+    "Stephon Castle's three",
+    "stops a 7–0 run"
+  ],
+  "clock": "Q4 · 4:16",
+  "us": "SAS",
+  "them": "MEM",
+  "score_before": [
+    98,
+    89
+  ],
+  "score_make": [
+    101,
+    89
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Off Devin Vassell's pass.",
+    "27 feet out. Spurs by 12."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Spurs",
+    "them": "Grizzlies",
+    "us_pts": 109,
+    "them_pts": 91
+  },
+  "star": {
+    "name": "Victor Wembanyama",
+    "big": 35,
+    "big_label": "points on 11-of-24 shooting",
+    "lines": [
+      "14 rebounds, 20 in the 1st quarter",
+      "Castle: 20 points"
+    ]
+  },
+  "story": "Memphis cut it to 98–89 with a 7–0 run. Stephon Castle answered from 27 feet with 4:16 left, and the Spurs won 109–91 to reach the NBA Cup final again.",
+  "aria": "Animated Short: Stephon Castle's 27-foot 3-pointer off Devin Vassell's pass with 4:16 left that made it 101–89 Spurs, right after a 7–0 Memphis run. San Antonio beats Memphis 109–91 in the NBA Cup semifinals. An original illustration, not traced from footage, not to scale."
+}
