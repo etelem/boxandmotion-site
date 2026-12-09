@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-08-BOS-ATL.html",
+ "team": "BOS",
+ "home": false,
+ "number": "0",
+ "player": "Jayson Tatum",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191
+ },
+ "build_note": "Listed 6-8, 229 lb, No. 0 (Wikipedia); 6-11 wingspan at the 2016 Nike Hoop Summit (DraftExpress)",
+ "kicker": "CELTICS 111 · HAWKS 97 · DEC 8",
+ "hook": [
+  "Jayson Tatum",
+  "from half-court at the horn"
+ ],
+ "clock": "Q2 · 0:04.4",
+ "us": "BOS",
+ "them": "ATL",
+ "score_before": [
+  59,
+  45
+ ],
+ "score_make": [
+  62,
+  45
+ ],
+ "stamp": "BUZZER-BEATER",
+ "beat": [
+  "Banked in. Up 17 at the half.",
+  "They led by 22 early in the third."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Celtics",
+  "them": "Hawks",
+  "us_pts": 111,
+  "them_pts": 97
+ },
+ "star": {
+  "name": "Jayson Tatum",
+  "big": 33,
+  "big_label": "points on 10-of-17 shooting",
+  "lines": [
+   "7 of 11 from three, a season high",
+   "10 rebounds"
+  ]
+ },
+ "story": "Boston is into its first NBA Cup final, against the Spurs on Friday in Indianapolis.",
+ "aria": "Animated Short: Jayson Tatum races upcourt with 4.4 seconds left in the first half and banks in a pull-up from near half-court at the buzzer to put the Celtics up 62 to 45 at Atlanta in the NBA Cup semifinals. Celtics win 111 to 97. An original illustration, not traced from footage, not to scale."
+}

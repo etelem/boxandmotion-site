@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum's seven threes send Boston to the Cup final",
+ "dek": "Jayson Tatum scored 33 with seven threes to send the Celtics to the NBA Cup final.",
+ "three": [
+  [
+   "Jayson Tatum: 33 points and 7 threes",
+   "10 of 17 from the field, 7 of 11 from three, 10 rebounds."
+  ],
+  [
+   "Celtics up 17 at the half, then won the fourth 22–14",
+   "Jayson Tatum and Payton Pritchard combined for 53 of 111."
+  ],
+  [
+   "Won it from three and with 12 steals",
+   "Field goals made 38–32; threes made 16–13. Atlanta shot 32 of 88 from the field."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   38,
+   32
+  ],
+  [
+   "Threes made",
+   16,
+   13
+  ],
+  [
+   "Steals",
+   12,
+   4
+  ],
+  [
+   "Blocks",
+   4,
+   1
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "10 of 17, 7 of 11 from three",
+   33
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 11 in the 4th",
+   20
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "5 assists",
+   16
+  ],
+  [
+   "Hugo González",
+   "BOS",
+   "off the bench, 3 of 3",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   30,
+   27,
+   22
+  ],
+  "home": [
+   23,
+   22,
+   38,
+   14
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-08-BOS-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "9 of 10 free throws",
+    20
+   ],
+   [
+    "Onyeka Okongwu",
+    "ATL",
+    "14 rebounds · 8 assists",
+    19
+   ],
+   [
+    "Aaron Wiggins",
+    "ATL",
+    "off the bench · 4 threes",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

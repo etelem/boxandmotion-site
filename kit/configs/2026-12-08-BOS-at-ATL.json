@@ -1,0 +1,246 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Tue, Dec 8, 2026',\n    us: 111, them: 97, record: '16–8', usName: 'Celtics', themName: 'Hawks',\n    quarters: [[32, 23], [30, 22], [27, 38], [22, 14]],\n    leadUs: 22, leadThem: 2,\n    star: {name: 'Jayson Tatum', stats: [['Points', 33, 35], ['Rebounds', 10, 15], ['Threes made', 7, 10]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 33, note: '10 of 17 · 7 of 11 from three'},\n      {name: 'Payton Pritchard', pts: 20, note: 'off the bench · 11 in the 4th'},\n      {name: 'Derrick White', pts: 16, note: '5 assists'},\n      {name: 'Hugo González', pts: 11, note: 'off the bench · 3 of 3'},\n      {name: 'Paul George', pts: 9, note: '3 steals'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 38, them: 32},\n      {label: 'Threes made', us: 16, them: 13},\n      {label: 'Steals', us: 12, them: 4},\n      {label: 'Blocks', us: 4, them: 1},\n    ],\n    gaps: [\n      {label: 'Assists', us: 22, them: 25},\n      {label: 'Free throws made', us: 19, them: 20},\n    ],\n    next: {opp: 'vs Spurs', when: 'Fri, Dec 11 · NBA Cup final', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's pull-up from near half-court at the first-half buzzer: he got the ball with 4.4 seconds left, raced upcourt and banked it in to make it 62–45 at the half. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Tatum at the buzzer",
+  "subP": "Tatum from half-court, end of the 2nd",
+  "subL": "Jayson Tatum races upcourt, Celtics up 59–45 with 4.4 seconds left in the half",
+  "m0": "Celtics +14",
+  "m1": "Celtics +17",
+  "num": "0",
+  "cap1": "Tatum from half-court. Celtics by 17.",
+  "cap2": "62–45 at the half, banked in at the buzzer.",
+  "clock": [
+   4.4,
+   0.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Celtics at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 111, Hawks 97 · Dec 8, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Celtics at', 'Hawks'] : ['Celtics at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Tatum 33, seven threes.', 'Into the Cup final.'] : ['Jayson Tatum scored 33 with seven threes to send the Celtics to the NBA Cup final.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Into the NBA Cup final'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 17 at the half,', 'then won the fourth 22–14'] : ['Celtics up 17 at the half, then won the fourth 22–14']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Hawks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 33 points', 'and 7 threes'] : ['Jayson Tatum: 33 points and 7 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 17, 7 of 11 from three,', '10 rebounds.'] : ['10 of 17 from the field, 7 of 11 from three, 10 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and Pritchard:', '53 of the 111'] : ['Jayson Tatum and Payton Pritchard combined for 53 of 111']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with 12 steals'] : ['Won it from three and with 12 steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hawks in gray. Atlanta shot', '32 of 88 from the field.'] : ['Hawks in gray. Atlanta shot 32 of 88 from the field.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Spurs’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–5';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['NBA Cup final in Indianapolis. The', 'Spurs won the Nov 29 meeting 126–105.'] : ['The NBA Cup final is in Indianapolis. San Antonio won the Nov 29 meeting 126–105.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 111 · Hawks 97 · Dec 8'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum at the buzzer'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 500 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 111 to 97 win at Atlanta in the NBA Cup semifinals: Jayson Tatum's banked pull-up from near half-court at the first-half buzzer that made it 62 to 45, quarter-by-quarter scoring, Tatum's 33 points and seven threes, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (Wikipedia); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Nickeil Alexander-Walker",
+   20,
+   "9 of 10 free throws"
+  ],
+  [
+   "Onyeka Okongwu",
+   19,
+   "14 rebounds · 8 assists"
+  ],
+  [
+   "Aaron Wiggins",
+   16,
+   "off the bench · 4 threes"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for Boston's 111–97 win at Atlanta in the NBA Cup semifinals on Dec 8, 2026. All 111 Boston points and all 97 Atlanta points add up from the player lines, as do the shooting totals (38 of 82, 16 of 41 from three, 19 of 25 FT for Boston; 32 of 88, 13 of 47, 20 of 22 FT for Atlanta); the made field goals, threes and free throws match Roundtable Sports, and the starters' points, rebounds, assists, steals and blocks match Bleacher Report's except Paul George's and Neemias Queta's rebounds (left out). Quarter scores (32–30–27–22 to 23–22–38–14) are from Plain Text Sports; Boston led 32–23 after one, 62–45 at the half and 89–83 after three (Yahoo Sports live blog; Roundtable Sports). Field goals (38–32), threes (16–13), steals (12–4), blocks (4–1), assists (22–25) and free throws made (19–20) add up from the box score. Total rebounds are left out (sources count team rebounds differently). Biggest leads: Boston 22 early in the third (Plain Text Sports; Bleacher Report), Atlanta 2 on Onyeka Okongwu's opening layup (Plain Text Sports; Yahoo Sports). Records and ranks are from the site's standings after Tuesday's games.",
+  "Jayson Tatum scored 33 on 10-of-17 shooting with a season-high seven threes on 11 tries and 10 rebounds, 19 of them by halftime (box score; AP via Yahoo Sports; Yahoo Sports). Payton Pritchard scored 20 off the bench, 11 in the fourth quarter (AP), and Mitchell Robinson had 15 rebounds, eight in the fourth, in 21 minutes (AP; Roundtable Sports). Atlanta cut a 22-point lead to 89–83 after three, on Aaron Wiggins' three with two seconds left (Roundtable Sports), then scored 14 in the fourth. Atlanta's 36.4% shooting tied its season low (Bleacher Report). It is Boston's first NBA Cup final (AP; WCVB). Next: the final against San Antonio on Friday, Dec 11, at Hinkle Fieldhouse in Indianapolis (AP; Roundtable Sports); the Spurs beat Memphis 109–91 in the other semifinal (AP) and won the Nov 29 meeting 126–105 (our results).",
+  "The play of the game is an original illustration of Jayson Tatum's shot at the end of the first half: ClutchPoints says he got the ball with 4.4 seconds left, raced the other way, pulled up from near half-court and banked it in at the buzzer; AP says he beat the buzzer from near midcourt, SB Nation calls it a half-court buzzer-beater, and the Yahoo Sports live blog a logo three off the backboard. With 62–45 at the half, the board's Celtics +14 to Celtics +17 is 59–45 to 62–45. The defender isn't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Tatum's listed 6-foot-8 and 229 pounds, No. 0 (Wikipedia), with a 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Celtics vs. Hawks (Dec 8, 2026)",
+   "https://plaintextsports.com/nba/2026-12-08/bos-atl",
+   "Player box, quarter scores, team totals, biggest leads, records"
+  ],
+  [
+   "AP via Yahoo Sports: Tatum makes season-high 7 3s as the Celtics beat the Hawks to reach the NBA Cup final",
+   "https://sports.yahoo.com/nba/articles/tatum-makes-season-high-7-060606648.html",
+   "Halftime buzzer shot from near midcourt, Pritchard's 11 in the fourth, Robinson's 15 rebounds, Spurs 109–91, final at Hinkle Fieldhouse"
+  ],
+  [
+   "ClutchPoints via Yahoo Sports: Celtics' Jayson Tatum beats first-half buzzer vs. Hawks with deep bank shot",
+   "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-beats-first-031258924.html",
+   "Play of the game: 4.4 seconds left, pull-up from near half-court, banked in"
+  ],
+  [
+   "Yahoo Sports: NBA Cup: Celtics blow out Hawks behind 33 points from Jayson Tatum",
+   "https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html",
+   "Quarter-end scores, runs, Okongwu's opening layup, logo three off the backboard"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: 4 Takeaways From Hawks' NBA Cup Semifinal Loss to Celtics",
+   "https://sports.yahoo.com/nba/articles/4-takeaways-hawks-nba-cup-064147018.html",
+   "Third and fourth quarter plays with clock and score, 89–83 after three, shooting totals (check), final on Friday, Dec 11"
+  ],
+  [
+   "Bleacher Report: Celtics Eliminate Hawks from NBA Cup",
+   "https://bleacherreport.com/articles/25543202-celtics-eliminate-hawks-nba-cup-box-score-stats-highlights-tatum-george-top-players",
+   "Stat lines (check), 22-point lead, deep three at the first-half buzzer, Atlanta's season-low shooting"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Hawks' cup run ends at hands of Celtics, 111-97",
+   "https://sports.yahoo.com/nba/articles/hawks-cup-run-ends-hands-024830285.html",
+   "Half-court buzzer-beater (check), Atlanta's side"
+  ],
+  [
+   "WCVB: Celtics advance to first NBA Cup final, beat Hawks 111-97 in Atlanta",
+   "https://www.wcvb.com/article/celtics-beat-hawks-dec-8-2026/74645519",
+   "First NBA Cup final"
+  ],
+  [
+   "Wikipedia: Jayson Tatum",
+   "https://en.wikipedia.org/wiki/Jayson_Tatum",
+   "Listed height, weight, No. 0 for the figure"
+  ],
+  [
+   "DraftExpress: Jayson Tatum profile",
+   "http://www.draftexpress.com/profile/Jayson-Tatum-7249/",
+   "Wingspan (2016 Hoop Summit) for the figure"
+  ]
+ ]
+}
