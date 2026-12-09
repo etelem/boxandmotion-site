@@ -1,9 +1,9 @@
 {
  "ATL": {
-  "top6": 81,
-  "top10": 100,
-  "wins": 48,
-  "chg": 0,
+  "top6": 75,
+  "top10": 99,
+  "wins": 47,
+  "chg": -6,
   "rec_before": [
    14,
    8
@@ -20,10 +20,10 @@
   ]
  },
  "BOS": {
-  "top6": 96,
+  "top6": 97,
   "top10": 100,
   "wins": 54,
-  "chg": -1,
+  "chg": 0,
   "rec_before": [
    15,
    8
@@ -41,7 +41,7 @@
  },
  "CHI": {
   "top6": 0,
-  "top10": 14,
+  "top10": 15,
   "wins": 28,
   "chg": -1,
   "rec_before": [
@@ -50,20 +50,20 @@
   ]
  },
  "CLE": {
-  "top6": 29,
+  "top6": 30,
   "top10": 91,
   "wins": 41,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    10,
    13
   ]
  },
  "DET": {
-  "top6": 95,
+  "top6": 96,
   "top10": 100,
   "wins": 53,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    14,
    8
@@ -82,7 +82,7 @@
  "MIA": {
   "top6": 77,
   "top10": 99,
-  "wins": 48,
+  "wins": 47,
   "chg": -5,
   "rec_before": [
    14,
@@ -100,20 +100,20 @@
   ]
  },
  "NYK": {
-  "top6": 51,
+  "top6": 52,
   "top10": 97,
   "wins": 44,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    12,
    11
   ]
  },
  "ORL": {
-  "top6": 42,
+  "top6": 43,
   "top10": 95,
   "wins": 43,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    11,
    10
@@ -130,10 +130,10 @@
   ]
  },
  "TOR": {
-  "top6": 21,
-  "top10": 86,
+  "top6": 22,
+  "top10": 87,
   "wins": 39,
-  "chg": 5,
+  "chg": 6,
   "rec_before": [
    8,
    13
@@ -150,20 +150,20 @@
   ]
  },
  "DAL": {
-  "top6": 10,
+  "top6": 11,
   "top10": 83,
   "wins": 42,
-  "chg": -1,
+  "chg": 0,
   "rec_before": [
    12,
    10
   ]
  },
  "DEN": {
-  "top6": 40,
+  "top6": 41,
   "top10": 97,
   "wins": 48,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    12,
    9
@@ -210,10 +210,10 @@
   ]
  },
  "MEM": {
-  "top6": 50,
-  "top10": 98,
-  "wins": 49,
-  "chg": -1,
+  "top6": 43,
+  "top10": 97,
+  "wins": 48,
+  "chg": -8,
   "rec_before": [
    16,
    8
@@ -240,30 +240,30 @@
   ]
  },
  "OKC": {
-  "top6": 48,
+  "top6": 50,
   "top10": 98,
   "wins": 49,
-  "chg": 0,
+  "chg": 2,
   "rec_before": [
    11,
    12
   ]
  },
  "PHX": {
-  "top6": 2,
+  "top6": 1,
   "top10": 40,
   "wins": 37,
-  "chg": 1,
+  "chg": 0,
   "rec_before": [
    10,
    12
   ]
  },
  "POR": {
-  "top6": 56,
+  "top6": 58,
   "top10": 99,
   "wins": 50,
-  "chg": -1,
+  "chg": 1,
   "rec_before": [
    15,
    8

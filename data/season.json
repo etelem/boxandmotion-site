@@ -1,13 +1,13 @@
 {
- "updated": "after Mon, Dec 7 games",
- "updated_short": "Mon, Dec 7",
+ "updated": "after Tue, Dec 8 games",
+ "updated_short": "Tue, Dec 8",
  "standings": {
   "PHI": [
    18,
    6
   ],
   "BOS": [
-   15,
+   16,
    8
   ],
   "MIA": [
@@ -20,7 +20,7 @@
   ],
   "ATL": [
    14,
-   8
+   9
   ],
   "ORL": [
    11,
@@ -63,7 +63,7 @@
    19
   ],
   "SAS": [
-   19,
+   20,
    5
   ],
   "HOU": [
@@ -80,7 +80,7 @@
   ],
   "MEM": [
    16,
-   8
+   9
   ],
   "POR": [
    15,
@@ -2131,22 +2131,102 @@
    "IND",
    138,
    ""
+  ],
+  [
+   "2026-12-08",
+   "BOS",
+   111,
+   "ATL",
+   97,
+   ""
+  ],
+  [
+   "2026-12-08",
+   "SAS",
+   109,
+   "MEM",
+   91,
+   ""
   ]
  ],
  "upcoming": [
   [
-   "Tue, Dec 8",
+   "Thu, Dec 10",
    "7:00 PM",
-   "BOS",
-   "ATL",
-   "Prime Video"
+   "NYK",
+   "CHA"
   ],
   [
-   "Tue, Dec 8",
-   "9:30 PM",
-   "SAS",
-   "MEM",
-   "Prime Video"
+   "Thu, Dec 10",
+   "7:00 PM",
+   "CHI",
+   "ORL"
+  ],
+  [
+   "Thu, Dec 10",
+   "7:00 PM",
+   "IND",
+   "WAS"
+  ],
+  [
+   "Thu, Dec 10",
+   "7:00 PM",
+   "DET",
+   "PHI"
+  ],
+  [
+   "Thu, Dec 10",
+   "7:30 PM",
+   "NOP",
+   "BKN"
+  ],
+  [
+   "Thu, Dec 10",
+   "7:30 PM",
+   "CLE",
+   "MIA"
+  ],
+  [
+   "Thu, Dec 10",
+   "8:00 PM",
+   "TOR",
+   "MIL"
+  ],
+  [
+   "Thu, Dec 10",
+   "8:00 PM",
+   "POR",
+   "DAL"
+  ],
+  [
+   "Thu, Dec 10",
+   "9:00 PM",
+   "OKC",
+   "PHX"
+  ],
+  [
+   "Thu, Dec 10",
+   "10:00 PM",
+   "DEN",
+   "GSW"
+  ],
+  [
+   "Thu, Dec 10",
+   "10:00 PM",
+   "UTA",
+   "LAL"
+  ],
+  [
+   "Thu, Dec 10",
+   "10:00 PM",
+   "MIN",
+   "SAC"
+  ],
+  [
+   "Thu, Dec 10",
+   "10:30 PM",
+   "HOU",
+   "LAC"
   ]
  ],
  "linescores": {
