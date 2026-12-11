@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-10-DEN-GSW.html",
+  "team": "GSW",
+  "home": true,
+  "number": "30",
+  "player": "Stephen Curry",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.027,
+    "mass": 0.9902
+  },
+  "build_note": "Listed 6-2, 200 lb (Basketball-Reference), reported 6-4 wingspan (Sportskeeda), No. 30",
+  "kicker": "WARRIORS 142 · NUGGETS 117 · DEC 10",
+  "hook": [
+    "Stephen Curry's step-back",
+    "from 29 feet"
+  ],
+  "clock": "Q4 · 9:38",
+  "us": "GSW",
+  "them": "DEN",
+  "score_before": [
+    105,
+    93
+  ],
+  "score_make": [
+    108,
+    93
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "14 seconds after his four-point play.",
+    "29 feet out. Warriors by 15."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Warriors",
+    "them": "Nuggets",
+    "us_pts": 142,
+    "them_pts": 117
+  },
+  "star": {
+    "name": "Yaxel Lendeborg",
+    "big": 25,
+    "big_label": "points on 11-of-13 shooting",
+    "lines": [
+      "9 rebounds, 8 assists",
+      "Curry: 23, 14 in the 4th"
+    ]
+  },
+  "story": "Denver cut it to 101–93 early in the fourth. Stephen Curry hit a 29-foot pull-up three for a four-point play, then a 29-foot step-back 14 seconds later, and the Warriors won 142–117.",
+  "aria": "Animated Short: Stephen Curry's 29-foot step-back 3-pointer with 9:38 left that made it 108–93 Warriors, 14 seconds after his four-point play. Golden State beats Denver 142–117. An original illustration, not traced from footage, not to scale."
+}

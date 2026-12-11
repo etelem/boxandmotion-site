@@ -1,0 +1,109 @@
+{
+ "headline": "Young's late floater and 20 blocks beat Indiana",
+ "dek": "Trae Young’s floater with 9.1 seconds left won it, and Washington blocked 20 shots.",
+ "three": [
+  [
+   "Trae Young: 26 points and 12 assists",
+   "8 of 15 shooting, 5 of 11 from three, and the winning floater."
+  ],
+  [
+   "Wizards tied 54–54 at the half, down 80–78 after three, then won the fourth 28–25",
+   "Trae Young and Kyshawn George combined for 43 of 106."
+  ],
+  [
+   "Won it in the paint and at the rim",
+   "Points in the paint 50–32; blocks 20–4. Washington blocked 20 shots and won the paint 50–32."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   50,
+   32
+  ],
+  [
+   "Blocks",
+   20,
+   4
+  ],
+  [
+   "Fast-break points",
+   16,
+   5
+  ],
+  [
+   "Assists",
+   29,
+   27
+  ]
+ ],
+ "battle_labels": [
+  "WAS",
+  "IND"
+ ],
+ "top": [
+  [
+   "Trae Young",
+   "WAS",
+   "8 of 15, 12 assists, 5 threes",
+   26
+  ],
+  [
+   "Kyshawn George",
+   "WAS",
+   "6 blocks, 3 threes",
+   17
+  ],
+  [
+   "AJ Dybantsa",
+   "WAS",
+   "10 rebounds, 4 of 4 FT",
+   16
+  ],
+  [
+   "Anthony Davis",
+   "WAS",
+   "14 rebounds, 7 assists, 5 blocks",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   26,
+   26,
+   25
+  ],
+  "home": [
+   22,
+   32,
+   24,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-IND-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Pascal Siakam",
+    "IND",
+    "7 of 16 · 4 of 6 from three",
+    20
+   ],
+   [
+    "Ivica Zubac",
+    "IND",
+    "13 rebounds",
+    14
+   ],
+   [
+    "Tyrese Haliburton",
+    "IND",
+    "8 assists · 5 of 18",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

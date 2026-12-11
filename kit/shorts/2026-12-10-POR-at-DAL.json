@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-10-POR-DAL.html",
+  "team": "DAL",
+  "home": true,
+  "number": "21",
+  "player": "Daniel Gafford",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0513,
+    "ape": 1.0,
+    "mass": 1.0828
+  },
+  "build_note": "Listed 6-10, 265 lb, No. 21 (RealGM); no wingspan from a named source",
+  "kicker": "MAVERICKS 129 · BLAZERS 95 · DEC 10",
+  "hook": [
+    "Daniel Gafford's three",
+    "off Cooper Flagg's pass"
+  ],
+  "clock": "Q2 · 0:28.8",
+  "us": "DAL",
+  "them": "POR",
+  "score_before": [
+    64,
+    55
+  ],
+  "score_make": [
+    67,
+    55
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "25 feet out, off Flagg's pass.",
+    "Gafford: 20 by the half, 8 of 8."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Mavericks",
+    "them": "Blazers",
+    "us_pts": 129,
+    "them_pts": 95
+  },
+  "star": {
+    "name": "Cooper Flagg",
+    "big": 25,
+    "big_label": "points on 8-of-15 shooting",
+    "lines": [
+      "10 assists, 8 rebounds",
+      "Gafford: 22 points, 4 blocks"
+    ]
+  },
+  "story": "Daniel Gafford, Dallas' center, hit a 25-foot three off Cooper Flagg's pass with 28.8 seconds left in the half for 67–55. He was 8 of 8 for 20 by halftime, and the Mavericks routed Portland 129–95.",
+  "aria": "Animated Short: Daniel Gafford's 25-foot 3-pointer off Cooper Flagg's pass with 28.8 seconds left in the first half that made it 67–55 Mavericks. Dallas beats Portland 129–95; Flagg had 25 points and 10 assists. An original illustration, not traced from footage, not to scale."
+}

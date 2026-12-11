@@ -1,0 +1,216 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 129, them: 95, record: '13–10', usName: 'Mavericks', themName: 'Blazers',\n    quarters: [[41, 39], [28, 16], [32, 22], [28, 18]],\n    leadUs: 34, leadThem: 5,\n    star: {name: 'Cooper Flagg', stats: [['Points', 25, 30], ['Rebounds', 8, 10], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 25, note: '8 of 15 · 10 assists · 3 steals'},\n      {name: 'Daniel Gafford', pts: 22, note: '9 of 11 · 4 blocks'},\n      {name: 'Kyrie Irving', pts: 18, note: '6 assists · 6 of 7 FT'},\n      {name: 'P.J. Washington', pts: 15, note: '3 of 5 from three'},\n      {name: 'Santi Aldama', pts: 10, note: 'off the bench · 2 of 2 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 58, them: 36},\n      {label: 'Points off turnovers', us: 35, them: 7},\n      {label: 'Free throws made', us: 26, them: 14},\n      {label: 'Steals', us: 16, them: 7},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 10, them: 26},\n      {label: 'Rebounds', us: 38, them: 52},\n    ],\n    next: {opp: 'vs Bucks', when: 'Mon, Dec 14', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Daniel Gafford's 25-foot 3-pointer off Cooper Flagg's pass with 28.8 seconds left in the first half that made it 67–55, part of the 11–0 run that closed the half. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Gafford’s three",
+  "subP": "Gafford from 25 feet, 28.8 left in the half",
+  "subL": "Daniel Gafford from 25 feet off Cooper Flagg’s pass, Mavericks up 64–55 with 28.8 left in the half",
+  "m0": "Mavericks +9",
+  "m1": "Mavericks +12",
+  "num": "21",
+  "cap1": "Gafford’s three. Mavericks by 12.",
+  "cap2": "67–55, his second three of the night, both from Flagg.",
+  "clock": [
+   31.5,
+   28.8
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Blazers at Mavericks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 129, Blazers 95 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Blazers at', 'Mavericks'] : ['Blazers at Mavericks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 25 and 10 assists,', 'Gafford 20 by the half.'] : ['Cooper Flagg had 25 points and 10 assists, and Daniel Gafford scored 20 by halftime on 8 of 8.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 14 at the half,', 'then a 19–1 run in the 3rd'] : ['Mavericks up 14 at the half after an 11–0 close, then a 19–1 run in the third']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}, Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 25 points', 'and 10 assists'] : ['Cooper Flagg: 25 points, 10 assists, 8 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['A double-double by halftime,', 'a first in his career.'] : ['A double-double by halftime for the first time in his career, plus 3 steals.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Gafford:', '47 of the 129'] : ['Cooper Flagg and Daniel Gafford combined for 47 of 129']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off turnovers'] : ['Won it in the paint and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Dallas scored', '35 points off 26 turnovers.'] : ['Blazers in gray. Dallas scored 35 points off Portland’s 26 turnovers.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–20';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First game since the Dec 4', 'Cup loss to the Spurs.'] : ['Their first game since the Dec 4 NBA Cup loss to the Spurs, which ended a three-game skid.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 129 · Blazers 95 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Gafford’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 350 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 300, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 332, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 129 to 95 home win over Portland: Daniel Gafford's 25-foot 3-pointer off Cooper Flagg's pass with 28.8 seconds left in the first half that made it 67 to 55, quarter-by-quarter scoring, Cooper Flagg's 25 points, 10 assists and 8 rebounds, the top scorers, how the Mavericks won in the paint and off turnovers, and the next game.",
+ "figure": {
+  "player": "Daniel Gafford",
+  "home": true,
+  "tall": 1.0513,
+  "ape": 1.0,
+  "mass": 1.0828,
+  "label": "Daniel Gafford, listed 6-10, 265 lb, No. 21 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Deni Avdija",
+   27,
+   "9 of 20 · 9 rebounds"
+  ],
+  [
+   "Toumani Camara",
+   17,
+   "4 threes · 3 blocks"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Mavericks' 129–95 home win over Portland on Dec 10, 2026. All 129 Dallas points and all 95 Portland points add up from the player lines, and the quarter scores (41–28–32–28 to 39–16–22–18) add up to the final. Shooting (45 of 84, 13 of 31 from three, 26 of 30 FT for Dallas; 34 of 101, 13 of 54, 14 of 19 for Portland), rebounds (38–52, offensive 10–26), steals (16–7) and turnovers (15–26) are from Plain Text Sports; the AP story (via ABC News) and the Dallas Sports Journal have the same three-point and shooting numbers, 16 steals, Portland's 26 turnovers and Dallas' 35–7 edge in points off turnovers. Points in the paint (58, 22 more than Portland) are from the Dallas Sports Journal. Biggest leads (Dallas 34, at the final; Portland 5) are from Plain Text Sports. Records and ranks are from the site's standings after Thursday's games.",
+  "Cooper Flagg had 25 points, 10 assists, 8 rebounds and 3 steals; his double-double came by halftime, the first time in his career, and it was his seventh double-double of the season (AP). Daniel Gafford scored 22 on 9 of 11 with 9 rebounds and a season-high 4 blocks; he was 8 of 8 for 20 points in the first half and made both of his threes, putting him 7 for 7 from three this season (AP; WBBW; Dallas Sports Journal). Dallas led 41–39 after one, closed the first half on an 11–0 run for 69–55 and went on a 19–1 run in the third quarter, from 80–66 to 99–67 (AP; WBBW; Plain Text Sports play-by-play). The win snapped a three-game losing streak and was Dallas' first game since the Dec 4 NBA Cup quarterfinal loss to San Antonio (AP; Dallas Sports Journal). Deni Avdija scored 27 for Portland with a career-high 11 turnovers; Damian Lillard (right calf) missed his sixth straight game and Jrue Holiday (left shoulder) his second (AP; WBBW). Next: Dallas hosts Milwaukee on Monday; Portland hosts Atlanta on Saturday (AP).",
+  "The play of the game is an original illustration of Daniel Gafford's 3-pointer with 28.8 seconds left in the first half: Plain Text Sports' play-by-play has Gafford's 25-foot three, assisted by Cooper Flagg, at 0:28.8 of the second quarter for 67–55, after Gafford's alley-oop dunk off Flagg's pass at 1:02 made it 64–55. The Dallas Sports Journal describes the same sequence: Flagg found Gafford for a dunk and then a 25-foot three in the final 62 seconds of the half. So the board goes from Mavericks +9 to Mavericks +12. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Gafford's listed 6-foot-10 and 265 pounds with No. 21 (RealGM), in the Mavericks' home kit. No wingspan from a named source, so his arms are drawn at standard length. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Trail Blazers vs. Mavericks, Dec 10, 2026",
+   "https://plaintextsports.com/nba/2026-12-10/por-dal",
+   "Player box, quarter scores, team totals, biggest leads, play-by-play (Gafford's 25-foot three off Flagg's pass at 0:28.8 Q2, 64–55 to 67–55; the 19–1 third-quarter run)"
+  ],
+  [
+   "ABC News (AP): Cooper Flagg, Daniel Gafford lead Mavericks to 129-95 rout of Trail Blazers",
+   "https://abcnews.com/Sports/wireStory/cooper-flagg-daniel-gafford-lead-mavericks-129-95-138839017",
+   "Stat lines, Flagg's first-half double-double, Gafford 8 of 8 for 20 in the first half, 11–0 close to the half, 19–1 run, 35–7 off turnovers, injuries, next games"
+  ],
+  [
+   "WBBW: Cooper Flagg leads Mavericks' rout of Trail Blazers",
+   "https://www.wbbw.com/2026/12/10/cooper-flagg-leads-mavericks-rout-of-trail-blazers/",
+   "Stat lines, shooting, 16 steals, third- and fourth-quarter scores (check)"
+  ],
+  [
+   "Dallas Sports Journal: Dallas Mavericks Beat Portland Trail Blazers 129-95 As Cooper Flagg Feeds Daniel Gafford",
+   "https://dallassportsjournal.com/mavericks-trail-blazers-recap-cooper-flagg-december-10-2026/",
+   "Flagg-to-Gafford dunk and 25-foot three in the last 62 seconds of the half, 58 paint points, records, first game since Dec 4"
+  ],
+  [
+   "RealGM: Daniel Gafford profile",
+   "https://basketball.realgm.com/player/Daniel-Gafford/Summary/97090",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

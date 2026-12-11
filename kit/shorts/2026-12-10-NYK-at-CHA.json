@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-10-NYK-CHA.html",
+  "team": "NYK",
+  "home": false,
+  "number": "3",
+  "player": "Josh Hart",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0455,
+    "mass": 1.0065
+  },
+  "build_note": "Listed 6-5, 215 lb, No. 3 (RealGM); 6-8.5 wingspan at the 2016 draft combine (NBADraft.net)",
+  "kicker": "KNICKS 114 · HORNETS 103 · DEC 10",
+  "hook": [
+    "Josh Hart's three",
+    "puts the Knicks back in front"
+  ],
+  "clock": "Q4 · 4:22",
+  "us": "NYK",
+  "them": "CHA",
+  "score_before": [
+    97,
+    98
+  ],
+  "score_make": [
+    100,
+    98
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "25 feet out. Knicks up 2.",
+    "First lead since the 1st quarter."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Knicks",
+    "them": "Hornets",
+    "us_pts": 114,
+    "them_pts": 103
+  },
+  "star": {
+    "name": "Karl-Anthony Towns",
+    "big": 33,
+    "big_label": "points, 14 of 15 at the line",
+    "lines": [
+      "10 rebounds, 6 assists",
+      "Knicks closed on a 23–5 run"
+    ]
+  },
+  "story": "Charlotte led by 10 in the fourth. Josh Hart's 25-foot three with 4:22 left gave the Knicks their first lead since the first quarter, and they closed on a 23–5 run to win 114–103 and end a five-game skid.",
+  "aria": "Animated Short: Josh Hart's 25-foot 3-pointer with 4:22 left that turned a 98–97 deficit into a 100–98 Knicks lead, their first since the first quarter. New York beats Charlotte 114–103 to end a five-game losing streak. An original illustration, not traced from footage, not to scale."
+}

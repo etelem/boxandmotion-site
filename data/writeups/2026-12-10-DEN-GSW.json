@@ -1,0 +1,109 @@
+{
+ "headline": "Warriors pull away from Denver behind Lendeborg's 25",
+ "dek": "Yaxel Lendeborg scored 25 and Brandin Podziemski made all 9 of his shots.",
+ "three": [
+  [
+   "Yaxel Lendeborg: 25 points, 9 rebounds and 8 assists",
+   "18 by halftime on 8 of 10 shooting, 11 of 13 by the end."
+  ],
+  [
+   "Warriors up 6 at the half, then won the second half 81–62",
+   "All five starters scored 14 or more: 101 of the 142."
+  ],
+  [
+   "Won it from three and in the paint",
+   "Threes made 21–12; assists 40–30. Golden State made 21 threes to Denver’s 12, with 40 assists to 30."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   21,
+   12
+  ],
+  [
+   "Assists",
+   40,
+   30
+  ],
+  [
+   "Points in the paint",
+   58,
+   48
+  ],
+  [
+   "Rebounds",
+   46,
+   28
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "DEN"
+ ],
+ "top": [
+  [
+   "Yaxel Lendeborg",
+   "GSW",
+   "11 of 13, 9 rebounds, 8 assists",
+   25
+  ],
+  [
+   "Brandin Podziemski",
+   "GSW",
+   "9 of 9, 7 rebounds, 7 assists",
+   23
+  ],
+  [
+   "Stephen Curry",
+   "GSW",
+   "6 threes, 14 in the 4th",
+   23
+  ],
+  [
+   "Gui Santos",
+   "GSW",
+   "4 of 6 from three, 6 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   29,
+   31,
+   31
+  ],
+  "home": [
+   35,
+   26,
+   38,
+   43
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-DEN-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Nikola Jokić",
+    "DEN",
+    "7 assists · 6 of 13",
+    18
+   ],
+   [
+    "Jamal Murray",
+    "DEN",
+    "7 assists",
+    17
+   ],
+   [
+    "Julian Strawther",
+    "DEN",
+    "off the bench · 3 threes",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

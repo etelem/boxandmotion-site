@@ -1,0 +1,57 @@
+{
+ "out": "short-2026-12-10-HOU-LAC.html",
+ "team": "HOU",
+ "home": false,
+ "number": "28",
+ "player": "Alperen Şengün",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0884
+ },
+ "build_note": "Listed 6-11, 271 lb, No. 28 (RealGM); no sourced wingspan",
+ "kicker": "ROCKETS 127 · CLIPPERS 113 · DEC 10",
+ "hook": [
+  "Alperen Şengün’s and-one",
+  "in a triple-double night"
+ ],
+ "clock": "Q4 · 6:28",
+ "us": "HOU",
+ "them": "LAC",
+ "score_before": [
+  106,
+  94
+ ],
+ "score_make": [
+  108,
+  94
+ ],
+ "score_ft": [
+  109,
+  94
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "+1 at the line.",
+  "Rockets by 15, 6:28 left."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Rockets",
+  "them": "Clippers",
+  "us_pts": 127,
+  "them_pts": 113
+ },
+ "star": {
+  "name": "Kevin Durant",
+  "big": 33,
+  "big_label": "points, a season high",
+  "lines": [
+   "18 in the first quarter",
+   "Şengün: 21, 10 rebounds, 11 assists"
+  ]
+ },
+ "story": "Houston never trailed and won its seventh straight. 6–4 on the road, 13–1 at home.",
+ "aria": "Animated Short: Alperen Şengün drives for a layup with 6 minutes 28 seconds left, Rockets up 106 to 94, then makes the free throw for a 109 to 94 lead in an 11 to 3 run. Rockets win 127 to 113 at the Clippers behind Kevin Durant's season-high 33. An original illustration, not traced from footage, not to scale."
+}

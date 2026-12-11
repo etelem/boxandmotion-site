@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-10-IND-WAS.html",
+ "team": "WAS",
+ "home": true,
+ "number": "3",
+ "player": "Trae Young",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9359,
+  "ape": 1.0,
+  "mass": 0.9028
+ },
+ "build_note": "Listed 6-1, 164 lb, No. 3 (RealGM); no sourced wingspan",
+ "kicker": "WIZARDS 106 · PACERS 105 · DEC 10",
+ "hook": [
+  "Trae Young",
+  "answers with 9.1 left"
+ ],
+ "clock": "Q4 · 0:09.1",
+ "us": "WAS",
+ "them": "IND",
+ "score_before": [
+  104,
+  105
+ ],
+ "score_make": [
+  106,
+  105
+ ],
+ "stamp": "GAME-WINNER",
+ "beat": [
+  "Wizards by 1, 9.1 seconds left.",
+  "Davis stopped Haliburton at the end."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Wizards",
+  "them": "Pacers",
+  "us_pts": 106,
+  "them_pts": 105
+ },
+ "star": {
+  "name": "Trae Young",
+  "big": 26,
+  "big_label": "points and 12 assists",
+  "lines": [
+   "8 of 15 from the field",
+   "5 of 11 from three"
+  ]
+ },
+ "story": "Washington blocked 20 shots, its most in nearly 40 years.",
+ "aria": "Animated Short: Trae Young's floater off a ball screen with 9.1 seconds left that made it 106 to 105 over Indiana, four seconds after Pascal Siakam's go-ahead 3-pointer. Wizards win 106 to 105; Young had 26 points and 12 assists. An original illustration, not traced from footage, not to scale."
+}

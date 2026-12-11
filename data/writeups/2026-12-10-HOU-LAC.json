@@ -1,0 +1,109 @@
+{
+ "headline": "Durant's 33 makes it seven straight for Houston",
+ "dek": "Kevin Durant scored a season-high 33, 18 in the first quarter, and Alperen Şengün had a triple-double.",
+ "three": [
+  [
+   "Kevin Durant: 33 points, a season high",
+   "18 in the first quarter, with 5 threes and 8 assists."
+  ],
+  [
+   "Rockets up 15 at the half and never trailed; L.A. got within 7 late in the third",
+   "Kevin Durant and Alperen Şengün combined for 54 of 127."
+  ],
+  [
+   "Won it from three and with the pass",
+   "Threes made 19–12; assists 33–25. Houston made 19 threes to L.A.’s 12 and had 33 assists to 25."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   12
+  ],
+  [
+   "Assists",
+   33,
+   25
+  ],
+  [
+   "Blocks",
+   6,
+   2
+  ],
+  [
+   "Steals",
+   8,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Kevin Durant",
+   "HOU",
+   "11 of 20, 5 threes, 8 assists",
+   33
+  ],
+  [
+   "Alperen Şengün",
+   "HOU",
+   "10 rebounds, 11 assists",
+   21
+  ],
+  [
+   "Jabari Smith Jr.",
+   "HOU",
+   "5 of 10 from three",
+   17
+  ],
+  [
+   "Reed Sheppard",
+   "HOU",
+   "off the bench, 4 threes",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   40,
+   30,
+   23,
+   34
+  ],
+  "home": [
+   28,
+   27,
+   27,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-HOU-at-LAC.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Garland",
+    "LAC",
+    "9 of 15 · 7 assists",
+    22
+   ],
+   [
+    "Brandon Ingram",
+    "LAC",
+    "8 assists · 6 of 6 FT",
+    18
+   ],
+   [
+    "Baba Miller",
+    "LAC",
+    "career high, all in the fourth · 6 of 7",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

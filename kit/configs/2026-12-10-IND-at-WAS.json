@@ -1,0 +1,227 @@
+{
+ "team": "WAS",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 106, them: 105, record: '9–15', usName: 'Wizards', themName: 'Pacers',\n    quarters: [[22, 28], [32, 26], [24, 26], [28, 25]],\n    leadUs: 6, leadThem: 10,\n    star: {name: 'Trae Young', stats: [['Points', 26, 30], ['Threes', 5, 10], ['Assists', 12, 15]]},\n    scorers: [\n      {name: 'Trae Young', pts: 26, note: '8 of 15 · 12 assists · 5 threes'},\n      {name: 'Kyshawn George', pts: 17, note: '6 blocks · 3 threes'},\n      {name: 'AJ Dybantsa', pts: 16, note: '10 rebounds · 4 of 4 FT'},\n      {name: 'Anthony Davis', pts: 15, note: '14 rebounds · 7 assists · 5 blocks'},\n      {name: 'Tre Johnson', pts: 11, note: 'off the bench · 3 threes'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 50, them: 32},\n      {label: 'Blocks', us: 20, them: 4},\n      {label: 'Fast-break points', us: 16, them: 5},\n      {label: 'Assists', us: 29, them: 27},\n    ],\n    gaps: [\n      {label: 'Bench points', us: 26, them: 43},\n      {label: 'Threes made', us: 13, them: 15},\n    ],\n    next: {opp: 'vs Hornets', when: 'Sat, Dec 12, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Trae Young's floater off a ball screen with 9.1 seconds left that made it 106–105, four seconds after Pascal Siakam's 3-pointer had put Indiana up 105–104; Anthony Davis then stopped Tyrese Haliburton's drive to end it. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Young’s floater",
+  "subP": "Young drives, 0:13 left",
+  "subL": "Trae Young drives off a ball screen, Pacers up 105–104 with 13 seconds left",
+  "m0": "Pacers +1",
+  "m1": "Wizards +1",
+  "num": "3",
+  "cap1": "Young’s floater. Wizards by 1.",
+  "cap2": "106–105, 9.1 left. Davis got the last stop.",
+  "clock": [
+   13,
+   9
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Wizards Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Wizards 106, Pacers 105 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Wizards'] : ['Pacers at Wizards']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Young’s floater, 9.1 left.', '20 Washington blocks.'] : ['Trae Young’s floater with 9.1 seconds left won it, and Washington blocked 20 shots.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Wizards improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Wizards tied 54–54 at the half,', 'won the fourth 28–25'] : ['Wizards tied 54–54 at the half, down 80–78 after three, then won the fourth 28–25']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Wizards ${D.leadUs}, Pacers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Wizards’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Young: 26 points,', '12 assists'] : ['Trae Young: 26 points and 12 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['5 of 11 from three,', 'and the winning floater.'] : ['8 of 15 shooting, 5 of 11 from three, and the winning floater.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Young and George:', '43 of the 106'] : ['Trae Young and Kyshawn George combined for 43 of 106']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and at the rim'] : ['Won it in the paint and at the rim']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in blue, Pacers in gray.', '20 blocks, 50–32 in the paint.'] : ['Wizards in blue, Pacers in gray. Washington blocked 20 shots and won the paint 50–32.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['20 blocks: most in the NBA', 'since the Lakers in Jan. 2020.'] : ['Washington’s 20 blocks were the most in the NBA since the Lakers’ 20 on Jan. 5, 2020.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Wizards 106 · Pacers 105 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Young’s floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Young'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 150 : 170) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Wizards' 106 to 105 home win over Indiana: Trae Young's floater off a ball screen with 9.1 seconds left that made it 106 to 105 after Pascal Siakam's go-ahead 3-pointer, quarter-by-quarter scoring, Young's 26 points and 12 assists, the top scorers, Washington's 20 blocks and 50 to 32 edge in the paint, and the next game.",
+ "figure": {
+  "player": "Trae Young",
+  "home": true,
+  "tall": 0.9359,
+  "ape": 1.0,
+  "mass": 0.9028,
+  "label": "Trae Young, listed 6-1, 164 lb, No. 3 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Pascal Siakam",
+   20,
+   "7 of 16 · 4 of 6 from three"
+  ],
+  [
+   "Ivica Zubac",
+   14,
+   "13 rebounds"
+  ],
+  [
+   "Tyrese Haliburton",
+   14,
+   "8 assists · 5 of 18"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for the Wizards' 106–105 home win over Indiana on Dec 10, 2026. All 106 Washington points and all 105 Indiana points add up from the player lines, and the quarter scores (22–32–24–28 to 28–26–26–25) add up to the final. Field goals (41 of 87 to 39 of 100), threes (13 of 36 to 15 of 34), free throws (11 of 15 to 12 of 14), assists (29–27) and blocks (20–4) add up from the player lines; points in the paint (50–32), fast-break points (16–5) and biggest leads (Washington 6, Indiana 10) are from Hoops Nightly's team stats, and bench points (26–43) add up from its bench player lines. Rebounds are left out because Hoops Nightly's team rebound lines don't match its player lines. The AP story (via ABC News and theScore), the Indianapolis Star (via Yahoo Sports) and 107.5 The Game have the same stat lines for Young, George, Dybantsa, Davis, Siakam, Zubac, Haliburton and Oubre. Tied 54–54 at the half on Kelly Oubre Jr.'s 3-pointer (107.5 The Game; Indianapolis Star); Indiana led 80–78 after three (107.5 The Game) and 97–92 with 3:30 left (Indianapolis Star); Indiana's lead reached 10 in the first quarter on a 15–0 run (Indianapolis Star; Hoops Nightly). Washington's biggest lead, 62–56, came on AJ Dybantsa's dunk to open the second half (107.5 The Game). Records and ranks are from the site's standings after Thursday's games.",
+  "Trae Young scored 26 on 8 of 15 shooting, 5 of 11 from three and 5 of 6 at the line, with 12 assists (Hoops Nightly; AP). Washington's 20 blocks were the most in the NBA since the Lakers had 20 against Detroit on Jan. 5, 2020, and the most for Washington since the Bullets had 20 against Indiana on Feb. 26, 1987 (AP). Kyshawn George had 6 blocks, Anthony Davis 5 and Alex Sarr 4 (Hoops Nightly; AP). The loss snapped Indiana's three-game winning streak (AP; Indianapolis Star); it was Washington's second straight win (107.5 The Game). Next: Washington hosts Charlotte on Saturday, Indiana hosts Detroit on Sunday (AP; Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Trae Young's floater with 9.1 seconds left. The AP has Pascal Siakam's 3-pointer putting Indiana ahead by a point with 13.3 seconds left and Young's floater with 9.1 seconds left for the 106–105 final; 107.5 The Game has Siakam's three making it 105–104 Pacers and Young's go-ahead floater with 9.1 seconds left; the Indianapolis Star says Young got going downhill off a ball screen and hit the floater with 9.1 seconds to go. So the board goes from Pacers +1 to Wizards +1. On Indiana's last possession Tyrese Haliburton's drive was stopped by Davis, who was credited with a block (AP; Indianapolis Star). The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Washington Wizards or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Young's listed 6-foot-1 and 164 pounds with No. 3 (RealGM; Basketball-Reference also lists 164 pounds), in the Wizards' home kit. No wingspan from a named source, so his arms are drawn at standard length. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Pacers at Wizards box score, Dec 10, 2026",
+   "https://hoopsnightly.com/games/2026-12-10-ind-at-was",
+   "Player box, quarter scores, team stats (paint, fast break, bench, biggest leads)"
+  ],
+  [
+   "ABC News (AP): Young's key shot, Wizards' 20 blocks lead to 106-105 win over Pacers to snap Indy's streak at 3",
+   "https://abcnews.com/Sports/wireStory/youngs-key-shot-wizards-20-blocks-lead-106-138835751",
+   "Siakam's three at 13.3 for a one-point lead, Young's floater at 9.1, Davis' block at the end, the 20-block record, stat lines, next games"
+  ],
+  [
+   "theScore (AP): Young hits late game-winner, Wizards tally 20 blocks to beat Pacers",
+   "https://www.thescore.com/nba/news/3680886/young-hits-late-game-winner-wizards-tally-20-blocks-to-beat-pacers",
+   "Same AP story (check): 20 blocks, Lakers Jan. 5, 2020 and Bullets Feb. 26, 1987"
+  ],
+  [
+   "Yahoo Sports (Indianapolis Star): Pacers fall to Wizards on final possession, snapping three-game winning streak",
+   "https://sports.yahoo.com/nba/articles/pacers-fall-wizards-final-possession-025354192.html",
+   "Young downhill off a ball screen for the floater at 9.1, Siakam's three at 13.3, 97–92 with 3:30 left, 15–0 run, tied 54–54 at the half"
+  ],
+  [
+   "107.5 The Game: Trae Young helps Wizards outlast Pacers 106-105",
+   "https://www.1075thegame.com/2026/12/10/trae-young-helps-wizards-outlast-pacers-106-105/",
+   "Siakam's three to 105–104 Pacers, Young's go-ahead floater at 9.1, Oubre's three to tie at the half, 80–78 after three, 62–56 after Dybantsa's dunk, second straight win"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score, next games and tip times"
+  ],
+  [
+   "RealGM: Trae Young player profile",
+   "https://basketball.realgm.com/player/Trae-Young/Summary/88934",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

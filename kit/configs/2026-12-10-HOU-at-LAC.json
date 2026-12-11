@@ -1,0 +1,211 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 127, them: 113, record: '19–5', usName: 'Rockets', themName: 'Clippers',\n    quarters: [[40, 28], [30, 27], [23, 27], [34, 31]],\n    leadUs: 18, leadThem: 0,\n    star: {name: 'Kevin Durant', stats: [['Points (season high)', 33, 35], ['Assists', 8, 10], ['Threes made', 5, 10]]},\n    scorers: [\n      {name: 'Kevin Durant', pts: 33, note: '11 of 20 · 5 threes · 8 assists'},\n      {name: 'Alperen Şengün', pts: 21, note: '10 rebounds · 11 assists'},\n      {name: 'Jabari Smith Jr.', pts: 17, note: '5 of 10 from three'},\n      {name: 'Reed Sheppard', pts: 14, note: 'off the bench · 4 threes'},\n      {name: 'Amen Thompson', pts: 12, note: '8 rebounds · 2 steals'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 19, them: 12},\n      {label: 'Assists', us: 33, them: 25},\n      {label: 'Blocks', us: 6, them: 2},\n      {label: 'Steals', us: 8, them: 6},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 22, them: 23},\n      {label: 'Offensive rebounds', us: 10, them: 12},\n    ],\n    next: {opp: 'at Bulls', when: 'Sun, Dec 13, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Alperen Şengün's driving layup and free throw with 6:28 left that made it 109–94, in the 11–3 run that put Houston up 111–94 after rookie Baba Miller's fourth-quarter scoring. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Şengün’s and-one",
+  "subP": "Şengün drives for the layup, 6:28 left",
+  "subL": "Alperen Şengün on the drive, 6:28 left, up 106–94",
+  "m0": "Rockets +12",
+  "m1": "Rockets +14",
+  "num": "28",
+  "cap1": "Şengün’s and-one. Rockets by 15.",
+  "cap2": "109–94 with the free throw, in an 11–3 run.",
+  "clock": [
+   391,
+   388
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Rockets at Clippers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 127, Clippers 113 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Rockets at', 'Clippers'] : ['Rockets at Clippers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Durant 33, 18 in the 1st.', 'Şengün a triple-double.'] : ['Kevin Durant scored a season-high 33, 18 in the first quarter, and Alperen Şengün had a triple-double.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Seven straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets up 15 at the half,', 'never trailed'] : ['Rockets up 15 at the half and never trailed; L.A. got within 7 late in the third']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}; Clippers never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Durant: 33,', 'a season high'] : ['Kevin Durant: 33 points, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['18 in the first quarter,', '5 threes, 8 assists.'] : ['18 in the first quarter, with 5 threes and 8 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Durant and Şengün:', '54 of the 127'] : ['Kevin Durant and Alperen Şengün combined for 54 of 127']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the pass'] : ['Won it from three and with the pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in red, Clippers in gray.', '19 threes to 12, 33 assists to 25.'] : ['Rockets in red, Clippers in gray. Houston made 19 threes to L.A.’s 12 and had 33 assists to 25.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston is 6–4 on the road,', '13–1 at home.'] : ['Houston is 6–4 on the road and 13–1 at home this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 127 · Clippers 113 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Şengün’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Durant'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 127 to 113 road win over the Clippers: Alperen Şengün's driving layup and free throw with 6 minutes 28 seconds left that made it 109 to 94, quarter-by-quarter scoring, Kevin Durant's season-high 33 points with 18 in the first quarter, the top scorers, how the Rockets won, and the next game.",
+ "figure": {
+  "player": "Alperen Şengün",
+  "home": false,
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0884,
+  "label": "Alperen Şengün, listed 6-11, 271 lb, No. 28 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Darius Garland",
+   22,
+   "9 of 15 · 7 assists"
+  ],
+  [
+   "Brandon Ingram",
+   18,
+   "8 assists · 6 of 6 FT"
+  ],
+  [
+   "Baba Miller",
+   16,
+   "career high, all in the fourth · 6 of 7"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports' game page for the Rockets' 127–113 win at the Clippers on Dec 10, 2026. All 127 Houston points and all 113 Los Angeles points add up from the player lines, and the quarter scores (40–30–23–34 to 28–27–27–31) add up to the final. Shooting (43 of 90, 19 of 45 from three, 22 of 31 FT for Houston; 39 of 89, 12 of 36, 23 of 29 for Los Angeles), assists (33–25), blocks (6–2), steals (8–6) and offensive rebounds (10–12) are from Plain Text Sports, and the player lines add up to each team total. The AP story (via ABC7 and theScore) and Field Level Media (via Yardbarker and WBBW) have Houston at 47.8% and Los Angeles at 43.8% from the field and the same stat lines for Durant, Şengün, Smith, Sheppard, Garland, Hachimura, Ingram and Miller. Field Level Media prints Houston's threes as 18 of 45; the player lines and the final (43 field goals and 22 free throws make 127 only with 19 threes) say 19, so 19 is used. Biggest lead 18 (40–22 late in the first quarter, again at 114–96 and 116–98 in the fourth; Plain Text Sports play-by-play; Field Level Media: an 18-point first-half lead). Los Angeles never led and tied once, at 2–2 (Plain Text Sports; AP: Houston never trailed). Records and ranks are from the site's standings after Thursday's games.",
+  "Kevin Durant scored a season-high 33 on 11 of 20 shooting, 5 of 10 from three and 6 of 6 at the line, with 8 assists; he had 18 in the first quarter and 20 by halftime (Plain Text Sports; AP; Field Level Media). Alperen Şengün had 21 points, 10 rebounds and 11 assists, his fourth triple-double of the season (Field Level Media). Houston led 40–28 after one and 70–55 at the half; Darius Garland's 3-pointer cut it to 78–70 with 6:45 left in the third and the Clippers got within 89–82 with just over a minute left in the third (Field Level Media; AP; Plain Text Sports). Houston led 93–82 after three, and an 11–3 run put it up 111–94 with 6:13 left (Field Level Media). Rookie Baba Miller scored a career-high 16, all in the fourth (AP; Field Level Media). Isaiah Jackson fouled out with 1:48 left in the third (Field Level Media). It is Houston's seventh straight win, a streak that began with a home win over the Clippers on Nov. 23; the Rockets are 6–4 on the road and 13–1 at home and a half game behind San Antonio in the West (Field Level Media; AP). The Clippers have lost three straight and 10 of 11 (AP). Next: the Rockets at Chicago and the Clippers at San Antonio, both on Sunday (AP); 6:00 PM ET for Houston at Chicago (Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Alperen Şengün's driving layup and the free throw after it with 6:28 left: Plain Text Sports' play-by-play has Şengün's driving layup, and-one, at 6:28 for 108–94 and the free throw for 109–94, after Baba Miller's and-one had made it 106–94 at 6:37. Field Level Media says Şengün had a three-point play in the 11–3 run that put Houston up 111–94 with 6:13 left. So the board goes from Rockets +12 to Rockets +14, then +15 with the free throw. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Şengün's listed 6-foot-11 and 271 pounds with No. 28 (RealGM), in the Rockets' road kit. No wingspan from a named source, so his arms are drawn at standard length. His look is the proposed one in the look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Rockets vs. Clippers, Dec 10, 2026",
+   "https://plaintextsports.com/nba/2026-12-10/hou-lac",
+   "Player box, quarter scores, team totals, play-by-play (Şengün's and-one at 6:28 Q4, 106–94 to 109–94; biggest lead; only tie 2–2)"
+  ],
+  [
+   "ABC7 Los Angeles (AP): Durant, Sengun carry Rockets past Clippers for 7th consecutive win",
+   "https://abc7.com/post/durant-sengun-carry-rockets-past-clippers-7th-consecutive-win/20145264/",
+   "Halftime 70–55, 89–82 late in the third, never trailed, shooting, home/road records, streaks, next games"
+  ],
+  [
+   "Yardbarker (Field Level Media): Alperen Sengun, Rockets extend winning streak to 7 with win over Clippers",
+   "https://www.yardbarker.com/nba/articles/alperen_sengun_rockets_extend_winning_streak_to_7_with_win_over_clippers/s1_17045_44695852",
+   "11–3 run to 111–94 at 6:13 with Şengün's three-point play, Garland's three to 78–70, Durant's 18 in the first, Şengün's fourth triple-double, Jackson fouling out"
+  ],
+  [
+   "theScore (AP): Durant, Sengun carry Rockets past Clippers for 7th straight win",
+   "https://www.thescore.com/nba/news/3681054/durant-sengun-carry-rockets-past-clippers-for-7-th-straight-win",
+   "Stat lines and game flow (check), Durant's 5 threes and 8 assists"
+  ],
+  [
+   "WBBW (Field Level Media): Alperen Sengun, Rockets extend winning streak to 7 with win over Clippers",
+   "https://www.wbbw.com/2026/12/11/alperen-sengun-rockets-extend-winning-streak-to-7-with-win-over-clippers/",
+   "Quarter flow and stat lines (check)"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Houston Rockets",
+   "https://plaintextsports.com/nba/2026-2027/teams/houston-rockets",
+   "Next game (Sun, Dec 13, 6:00 PM ET at Chicago), streak"
+  ],
+  [
+   "RealGM: Alperen Sengun bio",
+   "https://basketball.realgm.com/player/Alperen-Sengun/Bio/137853",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

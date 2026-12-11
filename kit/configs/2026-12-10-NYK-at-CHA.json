@@ -1,0 +1,237 @@
+{
+ "team": "NYK",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 114, them: 103, record: '13–11', usName: 'Knicks', themName: 'Hornets',\n    quarters: [[29, 34], [22, 28], [27, 24], [36, 17]],\n    leadUs: 11, leadThem: 13,\n    star: {name: 'Karl-Anthony Towns', stats: [['Points', 33, 35], ['Rebounds', 10, 15], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Karl-Anthony Towns', pts: 33, note: '8 of 16 · 14 of 15 FT · 10 rebounds'},\n      {name: 'Jalen Brunson', pts: 22, note: '18 in the second half · 5 assists'},\n      {name: 'Mikal Bridges', pts: 20, note: '9 of 14'},\n      {name: 'Landry Shamet', pts: 15, note: '4 of 7 from three · 7 rebounds'},\n      {name: 'Josh Hart', pts: 11, note: '5 of 6 · 5 assists'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 40, them: 33},\n      {label: 'Turnovers forced', us: 17, them: 7},\n      {label: 'Steals', us: 10, them: 3},\n      {label: 'Blocks', us: 4, them: 1},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 13, them: 17},\n      {label: 'Rebounds', us: 35, them: 38},\n    ],\n    next: {opp: 'at Heat', when: 'Sat, Dec 12, 8:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Josh Hart's 25-foot 3-pointer with 4:22 left that turned a 98–97 deficit into a 100–98 lead, the Knicks' first since the opening quarter. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Hart’s three",
+  "subP": "Hart from 25 feet, 4:22 left",
+  "subL": "Josh Hart from 25 feet, Knicks down 98–97 with 4:22 left",
+  "m0": "Hornets +1",
+  "m1": "Knicks +2",
+  "num": "3",
+  "cap1": "Hart’s three. Knicks up 2.",
+  "cap2": "100–98, their first lead since the 1st quarter.",
+  "clock": [
+   265,
+   262
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Knicks 114, Hornets 103 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Hornets'] : ['Knicks at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 10 in the 4th, then', 'a 23–5 finish. Skid over.'] : ['Down 10 in the fourth, the Knicks closed on a 23–5 run to end a five-game skid.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Knicks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five-game skid over'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Knicks down 11 at the half,', 'won the 4th 36–17'] : ['Knicks down 11 at the half, then won the fourth quarter 36–17']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Knicks ${D.leadUs}, Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Knicks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Towns: 33', 'and 10 rebounds'] : ['Karl-Anthony Towns: 33 points and 10 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 of 15 at the line,', '6 assists, 3 steals.'] : ['14 of 15 at the line, with 6 assists and 3 steals.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Towns and Brunson:', '55 of the 114'] : ['Karl-Anthony Towns and Jalen Brunson combined for 55 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the 4th', 'and on turnovers'] : ['Won it in the fourth quarter and on turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hornets in gray. New York forced', '17 turnovers and had 7.'] : ['Hornets in gray. New York forced 17 turnovers and had only 7, with 10 steals to 3.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami won the last meeting,', '108–105 in New York on Nov 27.'] : ['Miami won the last meeting, 108–105 in New York on Nov 27.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Knicks 114 · Hornets 103 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Hart’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Towns'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 350 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Knicks' 114 to 103 road win at Charlotte: Josh Hart's 25-foot 3-pointer with 4 minutes 22 seconds left that turned a 98 to 97 deficit into a 100 to 98 lead, quarter-by-quarter scoring, Karl-Anthony Towns' 33 points and 10 rebounds, the top scorers, how the Knicks won, and the next game.",
+ "figure": {
+  "player": "Josh Hart",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0455,
+  "mass": 1.0065,
+  "label": "Josh Hart, listed 6-5, 215 lb, No. 3 (RealGM); 6-8.5 wingspan (2016 draft combine via NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Naz Reid",
+   22,
+   "8 rebounds · 4 threes"
+  ],
+  [
+   "Coby White",
+   21,
+   "9 assists · 4 of 8 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com for the Knicks' 114–103 win at Charlotte on Dec 10, 2026. All 114 New York points and all 103 Charlotte points add up from the player lines, and the quarter scores (29–22–27–36 to 34–28–24–17) add up to the final. Shooting (40 of 82, 13 of 35 from three, 21 of 24 FT for New York; 33 of 73, 17 of 45, 20 of 27 for Charlotte), rebounds (35–38), steals (10–3), blocks (4–1) and turnovers (7–17) are from Covers. The AP story (via ABC News and ClickOnDetroit), Yahoo Sports and Yardbarker have the same lines for Karl-Anthony Towns (33 points, 10 rebounds, 6 assists, 3 steals, 2 blocks, 14 of 15 FT), Jalen Brunson (22), Mikal Bridges (20), Landry Shamet (15), Josh Hart (11), Naz Reid (22) and Coby White (21, 9 assists). Charlotte led 34–29 after one, 62–51 at the half and 86–78 after three; its biggest lead was 13, at 50–37 with 6:05 left in the second quarter (Yardbarker; AP says the Knicks rallied from 13 down). New York's biggest lead was the final 11 (Yardbarker). Records and ranks are from the site's standings after Thursday's games.",
+  "Charlotte led 96–86 after Grant Williams' three at 7:57 and 98–91 at 6:49 of the fourth (Yardbarker); the Knicks closed on a 23–5 run and won the fourth quarter 36–17 (AP; Yahoo Sports). Towns' cutting dunk off Hart's pass made it 98–97 with 4:56 left (Yardbarker; AP has it with about five minutes left); Towns and Moussa Diabaté exchanged words, and crew chief Jacyn Goble said the contact did not rise to the level of a technical foul (AP). Brunson scored 18 of his 22 in the second half (AP). Shamet hit two late threes, the second making it 112–103 with 1:22 left (Yardbarker; AP has the lead at nine with 1:20 left). The win ended a five-game losing streak, New York's longest since 2022-23 (AP). OG Anunoby was out with hamstring tightness (AP). Next: the Knicks play at Miami on Saturday; Miami won the last meeting 108–105 in New York on Nov 27 (the site's results). Charlotte plays at Washington on Saturday (AP).",
+  "The play of the game is an original illustration of Josh Hart's 3-pointer with 4:22 left: Yardbarker's play-by-play recap has Hart's 25-foot three at 4:22 for a 100–98 lead, the Knicks' first since the opening quarter, right after Towns' dunk made it 98–97 at 4:56. The Sports Leader has the same 100–98 score and first lead since the first quarter; Yahoo Sports says Hart's three gave New York the lead after Towns' dunk to 98–97; Vavel's live blog has Bridges rebounding and passing to Hart for the go-ahead three, followed by Hart's steal and layup and a timeout at 3:59. So the board goes from Hornets +1 to Knicks +2. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New York Knicks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Hart's listed 6-foot-5 and 215 pounds with No. 3 (RealGM), arms scaled to his 6-foot-8½ wingspan at the 2016 draft combine (NBADraft.net), in the Knicks' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers.com: Knicks vs Hornets Game Overview, Match Player Stats, Dec 10, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/396505",
+   "Player box, quarter scores, team totals"
+  ],
+  [
+   "ABC News (AP): Karl-Anthony Towns scores 33, Knicks rally to beat Hornets 114-103 to snap a 5-game losing streak",
+   "https://abcnews.com/Sports/wireStory/karl-anthony-towns-scores-33-knicks-rally-beat-138836026",
+   "Halftime 62–51, 13-point deficit, Hart's three and layup, Shamet's late threes, streak, Anunoby out, next games"
+  ],
+  [
+   "ClickOnDetroit (AP): Knicks flip the script, show intensity in the fourth quarter to beat Hornets, snap 5-game slide",
+   "https://www.clickondetroit.com/sports/2026/12/11/knicks-flip-the-script-show-intensity-in-the-fourth-quarter-to-beat-hornets-snap-5-game-slide/",
+   "Fourth quarter 36–17, Towns' dunk and the no-technical ruling, Brunson's 18 in the second half"
+  ],
+  [
+   "Yardbarker: Knicks Beat Hornets 114-103 As Karl-Anthony Towns Scores 33 Points",
+   "https://yardbarker.com/nba/articles/knicks_beat_hornets_114_103_as_karl_anthony_towns_scores_33_points/s1_17908_44696224",
+   "Fourth-quarter clock and scores (98–97 at 4:56, Hart's 25-foot three at 4:22 for 100–98, Shamet's threes to 112–103), quarter scores, biggest leads"
+  ],
+  [
+   "Yahoo Sports: Knicks end 5-game losing streak with fourth-quarter surge in 114-103 comeback win",
+   "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-fourth-quarter-surge-in-114-103-comeback-win-043635087.html",
+   "Record 13–11 and 6th in the East, 96–86 at 7:57, stat lines (check)"
+  ],
+  [
+   "Yahoo Sports: Knicks snap losing streak with 114-103 win at Hornets",
+   "https://sports.yahoo.com/nba/articles/knicks-snap-losing-streak-114-031315280.html",
+   "23–5 run, Hart's go-ahead three after Towns' dunk to 98–97"
+  ],
+  [
+   "The Sports Leader: Knicks rally past Hornets to end 5-game losing streak",
+   "https://www.thesportsleader.com/2026/12/10/knicks-rally-past-hornets-to-end-5-game-losing-streak/",
+   "Hart's three for 100–98, first lead since the first quarter; 98–91 before the rally"
+  ],
+  [
+   "Vavel: Knicks vs Hornets live score updates and play-by-play",
+   "https://vavel.com/en-us/nba/2026/12/10/1283117-knicks-vs-hornets-live-score-updates-stats-and-nba-play-by-play.html",
+   "Bridges' rebound and pass to Hart for the go-ahead three; Hart's steal and layup, timeout at 3:59"
+  ],
+  [
+   "RealGM: Josh Hart bio",
+   "https://basketball.realgm.com/player/Josh-Hart/Bio/41440",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "NBADraft.net: Josh Hart",
+   "https://www.nbadraft.net/players/josh-hart/",
+   "2016 combine wingspan for the figure"
+  ]
+ ]
+}

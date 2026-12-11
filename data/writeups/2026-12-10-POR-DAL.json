@@ -1,0 +1,103 @@
+{
+ "headline": "Flagg and Gafford run Portland out of Dallas",
+ "dek": "Cooper Flagg had 25 points and 10 assists, and Daniel Gafford scored 20 by halftime on 8 of 8.",
+ "three": [
+  [
+   "Cooper Flagg: 25 points, 10 assists, 8 rebounds",
+   "A double-double by halftime for the first time in his career, plus 3 steals."
+  ],
+  [
+   "Mavericks up 14 at the half after an 11–0 close, then a 19–1 run in the third",
+   "Cooper Flagg and Daniel Gafford combined for 47 of 129."
+  ],
+  [
+   "Won it in the paint and off turnovers",
+   "Points in the paint 58–36; points off turnovers 35–7. Dallas scored 35 points off Portland’s 26 turnovers."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   58,
+   36
+  ],
+  [
+   "Points off turnovers",
+   35,
+   7
+  ],
+  [
+   "Free throws made",
+   26,
+   14
+  ],
+  [
+   "Steals",
+   16,
+   7
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "POR"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "8 of 15, 10 assists, 3 steals",
+   25
+  ],
+  [
+   "Daniel Gafford",
+   "DAL",
+   "9 of 11, 4 blocks",
+   22
+  ],
+  [
+   "Kyrie Irving",
+   "DAL",
+   "6 assists, 6 of 7 FT",
+   18
+  ],
+  [
+   "P.J. Washington",
+   "DAL",
+   "3 of 5 from three",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   39,
+   16,
+   22,
+   18
+  ],
+  "home": [
+   41,
+   28,
+   32,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-POR-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Deni Avdija",
+    "POR",
+    "9 of 20 · 9 rebounds",
+    27
+   ],
+   [
+    "Toumani Camara",
+    "POR",
+    "4 threes · 3 blocks",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

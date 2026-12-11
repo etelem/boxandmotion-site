@@ -1,0 +1,103 @@
+{
+ "headline": "Towns' 33 ends the Knicks' skid in Charlotte",
+ "dek": "Down 10 in the fourth, the Knicks closed on a 23–5 run to end a five-game skid.",
+ "three": [
+  [
+   "Karl-Anthony Towns: 33 points and 10 rebounds",
+   "14 of 15 at the line, with 6 assists and 3 steals."
+  ],
+  [
+   "Knicks down 11 at the half, then won the fourth quarter 36–17",
+   "Karl-Anthony Towns and Jalen Brunson combined for 55 of 114."
+  ],
+  [
+   "Won it in the fourth quarter and on turnovers",
+   "Field goals made 40–33; turnovers forced 17–7. New York forced 17 turnovers and had only 7, with 10 steals to 3."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   40,
+   33
+  ],
+  [
+   "Turnovers forced",
+   17,
+   7
+  ],
+  [
+   "Steals",
+   10,
+   3
+  ],
+  [
+   "Blocks",
+   4,
+   1
+  ]
+ ],
+ "battle_labels": [
+  "NYK",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Karl-Anthony Towns",
+   "NYK",
+   "8 of 16, 14 of 15 FT, 10 rebounds",
+   33
+  ],
+  [
+   "Jalen Brunson",
+   "NYK",
+   "18 in the second half, 5 assists",
+   22
+  ],
+  [
+   "Mikal Bridges",
+   "NYK",
+   "9 of 14",
+   20
+  ],
+  [
+   "Landry Shamet",
+   "NYK",
+   "4 of 7 from three, 7 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   22,
+   27,
+   36
+  ],
+  "home": [
+   34,
+   28,
+   24,
+   17
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-NYK-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Naz Reid",
+    "CHA",
+    "8 rebounds · 4 threes",
+    22
+   ],
+   [
+    "Coby White",
+    "CHA",
+    "9 assists · 4 of 8 from three",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
