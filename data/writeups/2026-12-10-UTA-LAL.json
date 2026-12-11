@@ -1,0 +1,103 @@
+{
+ "headline": "George's step-back with 0.2 left caps a Jazz comeback",
+ "dek": "The Jazz were down 18 in the third quarter, and Keyonte George won it with a step-back three with 0.2 seconds left.",
+ "three": [
+  [
+   "Keyonte George: 26 points and 13 assists",
+   "10 of 16 from the field, 4 of 8 from three, the last one the winner."
+  ],
+  [
+   "Jazz down 14 after three quarters, then won the fourth 33–18",
+   "Keyonte George and Lauri Markkanen combined for 50 of 120."
+  ],
+  [
+   "Won it passing and in the fourth quarter",
+   "Fourth-quarter points 33–18; assists 35–26. Utah assisted on 35 of its 47 baskets and made 12 threes to L.A.’s 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Fourth-quarter points",
+   33,
+   18
+  ],
+  [
+   "Assists",
+   35,
+   26
+  ],
+  [
+   "Threes made",
+   12,
+   7
+  ],
+  [
+   "Points off turnovers",
+   11,
+   33
+  ]
+ ],
+ "battle_labels": [
+  "UTA",
+  "LAL"
+ ],
+ "top": [
+  [
+   "Keyonte George",
+   "UTA",
+   "10 of 16, 13 assists",
+   26
+  ],
+  [
+   "Lauri Markkanen",
+   "UTA",
+   "7 of 7 FT, first game back",
+   24
+  ],
+  [
+   "Jaxson Hayes",
+   "UTA",
+   "off the bench, 8 of 8",
+   19
+  ],
+  [
+   "Ace Bailey",
+   "UTA",
+   "10 in the fourth quarter",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   35,
+   29,
+   23,
+   33
+  ],
+  "home": [
+   39,
+   23,
+   39,
+   18
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-UTA-at-LAL.json",
+ "loser": {
+  "top": [
+   [
+    "Austin Reaves",
+    "LAL",
+    "7 assists · 4 steals",
+    34
+   ],
+   [
+    "Quentin Grimes",
+    "LAL",
+    "2 threes · 8 free throws",
+    24
+   ]
+  ],
+  "source": "box score"
+ }
+}

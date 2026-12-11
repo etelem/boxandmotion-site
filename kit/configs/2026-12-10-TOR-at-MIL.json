@@ -1,0 +1,242 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 130, them: 119, record: '10–13', usName: 'Raptors', themName: 'Bucks',\n    quarters: [[31, 24], [28, 29], [40, 37], [31, 29]],\n    leadUs: 14, leadThem: 6,\n    star: {name: 'Scottie Barnes', stats: [['Points', 27, 30], ['Rebounds', 6, 10], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Scottie Barnes', pts: 27, note: '12 of 25 · 11 assists'},\n      {name: 'Jamison Battle', pts: 23, note: 'off the bench · 7 of 12 from three'},\n      {name: 'RJ Barrett', pts: 17, note: 'all after halftime · back from injury'},\n      {name: 'Immanuel Quickley', pts: 16, note: '11 assists · 7 rebounds'},\n      {name: 'Collin Murray-Boyles', pts: 15, note: 'off the bench · 5 of 8'},\n    ],\n    edges: [\n      {label: 'Assists', us: 34, them: 23},\n      {label: 'Field goals made', us: 48, them: 38},\n      {label: 'Bench points', us: 58, them: 51},\n      {label: 'Steals', us: 6, them: 3},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 16, them: 17},\n      {label: 'Free throws made', us: 18, them: 26},\n    ],\n    next: {opp: 'at Thunder', when: 'Sun, Dec 13', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "RJ Barrett's 24-foot 3-pointer off Ja'Kobe Walter's pass with 5:39 left that made it 116–108, right after Kyle Kuzma's three had cut Toronto's lead to 113–108; it started the Raptors' closing 9–0 run. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Barrett answers",
+  "subP": "Barrett from 24 feet, 5:39 left",
+  "subL": "RJ Barrett from 24 feet, Raptors up 113–108 with 5:39 left",
+  "m0": "Raptors +5",
+  "m1": "Raptors +8",
+  "num": "9",
+  "cap1": "Barrett’s three. Raptors by 8.",
+  "cap2": "116–108, the start of a 9–0 run.",
+  "clock": [
+   342,
+   339
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 130, Bucks 119 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Bucks'] : ['Raptors at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Barnes 27 and 11 assists.', 'Battle 23, all in the 1st half.'] : ['Scottie Barnes had 27 points and 11 assists; Jamison Battle scored all 23 of his in the first half.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fourth straight win in Milwaukee'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors up 6 at the half,', 'held off two 5-point pushes'] : ['Raptors up 6 at the half and 9 after three; Milwaukee got within 5 twice in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}; never trailed after the 1st"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Barnes: 27 points', 'and 11 assists'] : ['Scottie Barnes: 27 points, 6 rebounds, 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 at halftime,', '14 in the fourth.'] : ['8 points at halftime, 14 in the fourth, and a season-high 11 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Barnes and Battle:', '50 of the 130'] : ['Scottie Barnes and Jamison Battle combined for 50 of 130']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it with the pass,', '34 assists to 23'] : ['Won it with the pass: 34 assists to 23']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Raptors in red, Bucks in gray.', '34 assists on 48 baskets.'] : ['Raptors in red, Bucks in gray. Toronto assisted on 34 of its 48 baskets.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Thunder’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Barnes’ run of five straight 30-point', 'games (tied a Raptors record) ended.'] : ['Milwaukee ended Barnes’ run of five straight 30-point games, which tied a Raptors record.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 130 · Bucks 119 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Barrett’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Barnes'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 130 to 119 road win at Milwaukee: RJ Barrett's 24-foot 3-pointer with 5 minutes 39 seconds left that made it 116 to 108 and started a closing 9 to 0 run, quarter-by-quarter scoring, Scottie Barnes' 27 points and 11 assists with 14 in the fourth quarter, the top scorers, how the Raptors won, and the next game.",
+ "figure": {
+  "player": "RJ Barrett",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 0.9977,
+  "label": "RJ Barrett, listed 6-6, 214 lb, No. 9 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Tyler Herro",
+   25,
+   "5 of 8 from three · 7 assists"
+  ],
+  [
+   "Jaime Jaquez Jr.",
+   20,
+   "7 of 11 · 7 rebounds"
+  ],
+  [
+   "Nate Ament",
+   19,
+   "career high · 5 of 5, 8 of 10 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Raptors' 130–119 win at Milwaukee on Dec 10, 2026. All 130 Toronto points and all 119 Milwaukee points add up from the player lines, and the quarter scores (31–28–40–31 to 24–29–37–29) add up to the final; halftime 59–53 and 99–90 after three match Field Level Media and SB Nation's rapid recap on Yahoo Sports. Shooting (48 of 97, 16 of 38 from three, 18 of 24 FT for Toronto; 38 of 77, 17 of 35, 26 of 34 for Milwaukee), assists (34–23), steals (6–3) and blocks (5–3) are from Digest Sports' team totals and add up from its player lines; bench points (58–51) are summed from its player lines. NerdSports has the same quarter scores, shooting and assist totals. Biggest Toronto lead 14, at 122–108 after Barnes' dunk at 3:03 of the fourth (Digest Sports play-by-play; it is also Kuzma's 113–108 plus the nine straight Toronto points in the AP and Field Level Media stories). Toronto took the lead for good in the first quarter: a 9–0 run turned a 20–18 deficit into 27–20 (AP; Field Level Media; Digest Sports play-by-play). Records (Toronto 10–13, Milwaukee 5–20) are from the Toronto Sun and NerdSports and match CBS Sports' pregame 9–13 and 5–19; Toronto's rank (8th in the East) and Oklahoma City's record (12–12) are from the site's standings after Thursday's games.",
+  "Scottie Barnes had 27 points on 12 of 25 shooting, 6 rebounds, a season-high 11 assists, 3 blocks and 2 steals (Digest Sports; AP; NerdSports). He had 8 points at halftime and 14 in the fourth quarter (Toronto Sun). Milwaukee ended his run of five straight 30-point games, which matched a Raptors record; he had tied the team's single-game record with 54 against Charlotte on Monday, as Fred VanVleet did at Orlando on Feb. 2, 2021 (AP). Jamison Battle scored all 23 of his points in the first half, 7 of 12 from three, tying his career high for threes (AP; Field Level Media). RJ Barrett scored all 17 of his after halftime in his return from a right hamstring injury that cost him seven games (AP). Immanuel Quickley had 16 points and 11 assists (AP). For Milwaukee, Tyler Herro scored 25 and Nate Ament a career-high 19 on his 20th birthday, 5 of 5 from the field (AP; Field Level Media; Sports Illustrated); Gary Trent Jr. was out with left adductor soreness (AP) and Myles Turner was out (CBS Sports' pregame injury list). Toronto has won two straight and four straight in Milwaukee (Field Level Media). Next: the Raptors play at Oklahoma City on Sunday; the Bucks open a three-game trip at Memphis on Saturday (AP).",
+  "The play of the game is an original illustration of RJ Barrett's 3-pointer with 5:39 left: Digest Sports' play-by-play has Barrett's 24-foot three, assisted by Ja'Kobe Walter, at 5:39 for 116–108, right after Kyle Kuzma's three made it 113–108 with 5:55 left. The AP and Field Level Media both have Kuzma's three cutting it to 113–108 at 5:55 and Toronto scoring the next nine points; the play-by-play has Barrett's three, his dunk off Jamal Shead's pass (118–108) and two Barnes dunks (120–108, 122–108). So the board goes from Raptors +5 to Raptors +8. The move before the shot isn't described, so it is drawn as the template's plain pull-up. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Barrett's listed 6-foot-6 and 214 pounds with No. 9 (RealGM), in the Raptors' road kit. No wingspan from a named source (he skipped testing at the 2019 combine, Bleacher Report), so his arms are drawn at standard length. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Raptors vs Bucks NBA Box Score, Dec 10, 2026",
+   "https://digestsports.com/nba/games/raptors-vs-bucks-2026-12-10/",
+   "Player box, quarter scores, team totals, offensive rebounds, play-by-play (Barrett's three off Walter's pass at 5:39, 113–108 to 116–108; Barnes' dunk to 122–108 at 3:03)"
+  ],
+  [
+   "TSN (AP): Barnes continues torrid stretch as Raptors beat Bucks",
+   "https://www.tsn.ca/nba/article/barnes-continues-torrid-stretch-as-raptors-beat-bucks/",
+   "Kuzma's three to 113–108 at 5:55 and the next nine points, 9–0 first-quarter run from 20–18, stat lines, Barnes' streak and record, Barrett's return, Trent out, next games"
+  ],
+  [
+   "GMA News (Field Level Media/Reuters): Scottie Barnes' 27 points, 11 assists power Raptors past Bucks",
+   "https://www.gmanetwork.com/news/sports/basketball/1012330/nba-scottie-barnes-27-points-11-assists-power-raptors-past-bucks/story/",
+   "Quarter flow (31–24, 59–53, 99–90), Herro's three to 108–103 at 8:42, Murray-Boyles' three-point play, Kuzma's three at 5:55, streaks"
+  ],
+  [
+   "107.5 The Game (Field Level Media): Scottie Barnes' 27 points, 11 assists power Raptors past Bucks",
+   "https://www.1075thegame.com/2026/12/10/scottie-barnes-27-points-11-assists-power-raptors-past-bucks/",
+   "Fourth-quarter sequence (check), two straight wins and four straight in Milwaukee"
+  ],
+  [
+   "Yahoo News Canada (Toronto Sun): Scottie Barnes scores 27 as Raptors beat Milwaukee Bucks",
+   "https://ca.news.yahoo.com/scottie-barnes-scores-27-raptors-035324829.html",
+   "Barnes' 14 in the fourth and 8 at halftime, record 10–13, Barrett's return, next game"
+  ],
+  [
+   "Yahoo Sports (SB Nation): Rapid Recap: Raptors 130, Bucks 119",
+   "https://sports.yahoo.com/nba/articles/rapid-recap-raptors-130-bucks-041456072.html",
+   "Quarter scores (check)"
+  ],
+  [
+   "NerdSports: Raptors Beat Bucks 130-119 Behind Scottie Barnes",
+   "https://nerdsports.com/2026/12/10/raptors-bucks-recap-scottie-barnes/",
+   "Quarter scores, shooting and assist totals (check), records 10–13 and 5–20"
+  ],
+  [
+   "Sports Illustrated (Bucks On SI): Bucks fall to Scottie Barnes and the Raptors",
+   "https://www.si.com/nba/bucks/onsi/bucks-become-the-latest-to-feel-the-wrath-of-scottie-barnes-01m9hakw3npb",
+   "Ament's 19 on 5 of 5 on his 20th birthday, Burries' line (check)"
+  ],
+  [
+   "CBS Sports: Raptors vs. Bucks gametracker, Dec 10, 2026 (pregame)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261210_TOR@MIL/",
+   "Pregame records 9–13 and 5–19, injury list"
+  ],
+  [
+   "RealGM: RJ Barrett bio",
+   "https://basketball.realgm.com/player/RJ-Barrett/Bio/103893",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

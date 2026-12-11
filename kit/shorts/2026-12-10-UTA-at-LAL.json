@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-10-UTA-LAL.html",
+  "team": "UTA",
+  "home": false,
+  "number": "3",
+  "player": "Keyonte George",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0,
+    "mass": 0.9336
+  },
+  "build_note": "Listed 6-5, 185 lb, No. 3 (RealGM); no sourced wingspan",
+  "kicker": "JAZZ 120 · LAKERS 119 · DEC 10",
+  "hook": [
+    "Keyonte George’s",
+    "step-back to win it"
+  ],
+  "clock": "Q4 · 0:04.2",
+  "us": "UTA",
+  "them": "LAL",
+  "score_before": [
+    117,
+    119
+  ],
+  "score_make": [
+    120,
+    119
+  ],
+  "stamp": "GAME-WINNER",
+  "beat": [
+    "Down 119–117, 4.2 seconds left.",
+    "0.2 left when it dropped."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Jazz",
+    "them": "Lakers",
+    "us_pts": 120,
+    "them_pts": 119
+  },
+  "star": {
+    "name": "Keyonte George",
+    "big": 26,
+    "big_label": "points and 13 assists",
+    "lines": [
+      "10 of 16 shooting",
+      "4 of 8 from three"
+    ]
+  },
+  "story": "Down 18 in the third, down 5 with 10.7 seconds left. George’s 26-foot step-back won it, 120–119.",
+  "aria": "Animated Short: Keyonte George's 26-foot step-back 3-pointer over Jake LaRavia with 0.2 seconds left that turned a 119–117 deficit into a 120–119 Jazz win at the Lakers. An original illustration, not traced from footage, not to scale."
+}

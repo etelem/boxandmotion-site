@@ -1,0 +1,103 @@
+{
+ "headline": "Giddey's late floater lifts the Bulls in Orlando",
+ "dek": "Josh Giddey scored 18, and six Bulls had 10 or more.",
+ "three": [
+  [
+   "Josh Giddey: 18 points, 8 rebounds and 4 assists",
+   "10 in the first quarter, 3 threes, and the floater with 44.9 seconds left."
+  ],
+  [
+   "Bulls up 1 at the half and 7 after three, with 14 ties and 17 lead changes",
+   "Six Bulls scored 10 or more."
+  ],
+  [
+   "Won it from three, at the line and off the bench",
+   "Free throws made 21–16; threes made 13–11. Chicago made 21 of 25 free throws to Orlando’s 16 of 18."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   21,
+   16
+  ],
+  [
+   "Threes made",
+   13,
+   11
+  ],
+  [
+   "Bench points",
+   41,
+   34
+  ],
+  [
+   "Fast-break points",
+   12,
+   8
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "ORL"
+ ],
+ "top": [
+  [
+   "Josh Giddey",
+   "CHI",
+   "7 of 16, 8 rebounds",
+   18
+  ],
+  [
+   "Tre Jones",
+   "CHI",
+   "off the bench, 6 of 10",
+   17
+  ],
+  [
+   "Norman Powell",
+   "CHI",
+   "back from injury, 6 of 13",
+   14
+  ],
+  [
+   "Jalen Smith",
+   "CHI",
+   "9 rebounds",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   27,
+   28,
+   24
+  ],
+  "home": [
+   24,
+   29,
+   22,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-CHI-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "Kevin Porter Jr.",
+    "ORL",
+    "off the bench · 8 of 14",
+    24
+   ],
+   [
+    "Franz Wagner",
+    "ORL",
+    "7 assists",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
