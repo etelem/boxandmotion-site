@@ -1,0 +1,232 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 139, them: 89, record: '15–8', usName: 'Heat', themName: 'Cavaliers',\n    quarters: [[39, 15], [30, 27], [36, 26], [34, 21]],\n    leadUs: 50, leadThem: 0,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 21, 25], ['Rebounds', 4, 5], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 21, note: '8 of 13 · 7 assists'},\n      {name: 'Bam Adebayo', pts: 20, note: '11 rebounds · 3 of 3 from three'},\n      {name: 'Ryan Conwell', pts: 19, note: 'off the bench · 5 threes'},\n      {name: 'Klay Thompson', pts: 12, note: '4 threes · 5 assists'},\n      {name: 'Andrew Wiggins', pts: 12, note: 'off the bench · 3 of 5'},\n    ],\n    edges: [\n      {label: 'Assists', us: 39, them: 16},\n      {label: 'Threes made', us: 21, them: 8},\n      {label: 'Steals', us: 11, them: 6},\n      {label: 'Bench points', us: 69, them: 38},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 8, them: 22},\n    ],\n    next: {opp: 'vs Knicks', when: 'Sat, Dec 12', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ryan Conwell's three from the wing off Bam Adebayo's pass with 9:01 left in the second quarter that made it 49–18, Miami's first 30-point lead. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Conwell’s three",
+  "subP": "Conwell from the wing, 9:01 left in the 2nd",
+  "subL": "Ryan Conwell from the wing, Heat up 46–18 with 9:01 left in the 2nd",
+  "m0": "Heat +28",
+  "m1": "Heat +31",
+  "num": "4",
+  "cap1": "Conwell’s three. Heat by 31.",
+  "cap2": "49–18, Miami’s first 30-point lead.",
+  "clock": [
+   544,
+   541
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Cavaliers at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 139, Cavaliers 89 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Cavaliers at', 'Heat'] : ['Cavaliers at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Giannis 21, Bam 20 and 11.', 'Miami by 50.'] : ['Giannis Antetokounmpo scored 21, Bam Adebayo had 20 and 11, and Miami won by 50.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second-biggest win in Heat history'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat up 24 after one,', 'won by 50'] : ['Heat up 24 after one quarter, 27 at the half, and won by 50']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}; Cavaliers never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 21', 'and 7 assists'] : ['Giannis Antetokounmpo: 21 points and 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 13 in 27 minutes.', 'He sat the 4th.'] : ['8 of 13 from the field in 27 minutes, and he sat the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis and Bam:', '41 of the 139'] : ['Giannis Antetokounmpo and Bam Adebayo combined for 41 of 139']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it with the pass', 'and from three'] : ['Won it with the pass and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gray. Miami had 39', 'assists to 16 and made 21 threes to 8.'] : ['Cavaliers in gray. Miami had 39 assists to Cleveland’s 16 and made 21 threes to 8.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Knicks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Nine straight home wins', 'for the Heat.'] : ['The Heat have won nine straight at home.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 139 · Cavaliers 89 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Conwell’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 75;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 139 to 89 home win over Cleveland: Ryan Conwell's three from the wing with 9 minutes 1 second left in the second quarter that made it 49 to 18, quarter-by-quarter scoring, Giannis Antetokounmpo's 21 points and 7 assists, the top scorers, how the Heat won with 39 assists and 21 threes, and the next game.",
+ "figure": {
+  "player": "Ryan Conwell",
+  "home": true,
+  "tall": 0.949,
+  "ape": 1.068,
+  "mass": 1.027,
+  "label": "Ryan Conwell, listed 6-2, 215 lb, No. 4 (RealGM); 6-7 wingspan at the 2026 combine (HoopsMatic)"
+ },
+ "loser_top": [
+  [
+   "Donovan Mitchell",
+   20,
+   "9 of 16 · 2 threes"
+  ],
+  [
+   "James Harden",
+   20,
+   "8 of 14 · 5 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker (STATS LLC) for the Heat's 139–89 win over Cleveland on Dec 10, 2026. All 139 Miami points and all 89 Cleveland points add up from the player lines, every player's shooting line adds up to his points, and the quarter scores (39–30–36–34 to 15–27–26–21) add up to the final. Shooting (48 of 86, 21 of 43 from three, 22 of 26 FT for Miami; 35 of 94, 8 of 31, 11 of 12 for Cleveland), assists (39–16), steals (11–6), offensive rebounds (8–22) and bench points (69–38) are summed from the CBS player lines. The AP, Sun Sentinel, Cleveland.com and Yahoo Sports stat lines match it. Miami led 39–15 after one, 69–42 at the half and 105–68 after three (CBS; Sun Sentinel; Field Level Media). Its biggest lead was the final margin, 50, on the last basket with 30 seconds left (CBS play-by-play); Cleveland never led (Yahoo Sports; Field Level Media). Records and ranks are from the site’s standings after Thursday’s games.",
+  "Giannis Antetokounmpo scored 21 on 8 of 13 with 7 assists in 27 minutes and sat the fourth quarter; Bam Adebayo had 20 points and 11 rebounds and made all 3 of his threes; rookie Ryan Conwell scored 19 off the bench with 5 threes (AP; Sun Sentinel; box score). The 50-point margin is the second-largest win in Heat history, behind 142–82 in March 2024 (AP; Sun Sentinel), and the second-largest in the NBA this season (AP). Miami opened 8–0 and a 16–0 run across the quarter break took it from 28–15 to 44–15 (CBS play-by-play; Field Level Media). The 39 assists were a season high (Yahoo Sports). Miami has won nine straight at home and Cleveland has lost six of seven (AP). Evan Mobley returned from an 11-game absence and scored 2 (AP; Cleveland.com). Next: Miami hosts the Knicks on Saturday; Cleveland hosts Golden State on Saturday (AP; Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Ryan Conwell's three with 9:01 left in the second quarter: CBS Sports' play-by-play has Conwell's three off Bam Adebayo's assist at 9:01 for 49–18, Field Level Media says Conwell hit a 3 from the wing with 9:01 left in the half to make it 49–18, and AP says his 3-pointer early in the second made it 49–18. It was Miami's first 30-point lead. So the board goes from Heat +28 to Heat +31. No source gives the distance or describes the move, so it is drawn as the template's plain pull-up just beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team’s colors but not the team’s logo.",
+  "The shooter in the play of the game is drawn to Conwell's listed 6-foot-2 and 215 pounds with No. 4 (RealGM; Basketball-Reference lists him at 6-4), with arms scaled to the 6-foot-7 wingspan measured at the 2026 draft combine (HoopsMatic), in the Heat's home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Cavaliers vs. Heat gametracker, Dec 10, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_CLE@MIA/",
+   "Player box, quarter scores, team totals, play-by-play (Conwell's three off Adebayo's pass at 9:01 Q2, 46–18 to 49–18; the 16–0 run; the final basket)"
+  ],
+  [
+   "WSVN (AP): Antetokounmpo, Adebayo lead Heat in 139-89 rout of Cavaliers",
+   "https://wsvn.com/sports/miami-heat/miami-heat-route-cavaliers/",
+   "Stat lines, 49–18 on Conwell's three, second-largest win in team history, nine straight home wins, Cleveland lost six of seven, Mobley's return, next games"
+  ],
+  [
+   "Yahoo Sports (Field Level Media): Miami scorches listless Cleveland",
+   "https://sports.yahoo.com/nba/articles/cavaliers-score-vs-heat-miami-034036234.html",
+   "Conwell's three from the wing at 9:01 for 49–18, the 8–0 start and 16–0 run, quarter scores, never trailed"
+  ],
+  [
+   "Yahoo Sports (Sun Sentinel): Heat thrash Cavs (by 50!) as Giannis returns",
+   "https://sports.yahoo.com/nba/articles/heat-thrash-cavs-50-giannis-025300553.html",
+   "Halftime and third-quarter scores, Giannis sat the fourth, stat lines, franchise-record context"
+  ],
+  [
+   "Yahoo Sports: Heat crushes Cavs by 50 points for second-most lopsided win in team history",
+   "https://sports.yahoo.com/nba/articles/heat-crushes-cavs-50-points-025720998.html",
+   "39 assists a season high, records"
+  ],
+  [
+   "Yahoo Sports (Cleveland.com): Free-falling Cavs hit rock bottom in Evan Mobley's return",
+   "https://sports.yahoo.com/nba/articles/free-falling-cavs-hit-rock-042307351.html",
+   "Cleveland's record, Mobley's return, next game"
+  ],
+  [
+   "Plain Text Sports: 2026-27 NBA schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score, next games"
+  ],
+  [
+   "RealGM: Ryan Conwell",
+   "https://basketball.realgm.com/player/Ryan-Conwell/Summary/199681",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "HoopsMatic: Ryan Conwell 2026 combine measurements",
+   "https://hoopsmatic.com/prospect-database?player=ryan-conwell",
+   "Wingspan for the figure"
+  ]
+ ]
+}

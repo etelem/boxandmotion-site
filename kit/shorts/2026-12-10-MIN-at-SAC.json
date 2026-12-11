@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-10-MIN-SAC.html",
+  "team": "SAC",
+  "home": true,
+  "number": "5",
+  "player": "Darius Acuff Jr.",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.949,
+    "ape": 1.061,
+    "mass": 0.965
+  },
+  "build_note": "Listed 6-2, 190 lb, No. 5 (RealGM, Basketball-Reference); 6-6½ wingspan at the 2026 combine (HoopsMatic)",
+  "kicker": "KINGS 109 · TIMBERWOLVES 106 · DEC 10",
+  "hook": [
+    "Darius Acuff Jr.'s three",
+    "caps a 20–2 run"
+  ],
+  "clock": "Q4 · 1:50",
+  "us": "SAC",
+  "them": "MIN",
+  "score_before": [
+    102,
+    100
+  ],
+  "score_make": [
+    105,
+    100
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "From 27 feet, 1:50 left.",
+    "Kings by 5."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Kings",
+    "them": "Wolves",
+    "us_pts": 109,
+    "them_pts": 106
+  },
+  "star": {
+    "name": "Darius Acuff Jr.",
+    "big": 29,
+    "big_label": "points, 18 in the 4th quarter",
+    "lines": [
+      "8 rebounds, 7 assists",
+      "Hunter: 25 points"
+    ]
+  },
+  "story": "Down 14 in the fourth, the Kings went on a 20–2 run. Rookie Darius Acuff Jr. capped it from 27 feet with 1:50 left, and Sacramento won 109–106.",
+  "aria": "Animated Short: Darius Acuff Jr.'s 27-foot pull-up 3-pointer with 1:50 left that made it 105–100 Kings, the end of a 20–2 run. Sacramento beats Minnesota 109–106. An original illustration, not traced from footage, not to scale."
+}

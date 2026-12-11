@@ -1,0 +1,103 @@
+{
+ "headline": "Jenkins and Collins lead short-handed Pistons past the 76ers",
+ "dek": "Daniss Jenkins scored 20 and John Collins 18, and Philadelphia made just 3 of 20 threes.",
+ "three": [
+  [
+   "Daniss Jenkins: 20 points and 6 assists",
+   "8 of 17 from the field and 4 of 9 from three, with a game-high +26."
+  ],
+  [
+   "Pistons up 22 at the half and led by as many as 29",
+   "Daniss Jenkins and John Collins combined for 38 of 110."
+  ],
+  [
+   "Won it from three and on steals",
+   "Threes made 14–3; steals 13–5. Detroit made 14 threes to Philadelphia’s 3 and had 13 steals to 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   14,
+   3
+  ],
+  [
+   "Steals",
+   13,
+   5
+  ],
+  [
+   "Offensive rebounds",
+   13,
+   9
+  ],
+  [
+   "Bench points",
+   33,
+   29
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Daniss Jenkins",
+   "DET",
+   "8 of 17, 4 threes, 6 assists",
+   20
+  ],
+  [
+   "John Collins",
+   "DET",
+   "6 of 8, 4 of 6 from three",
+   18
+  ],
+  [
+   "Duncan Robinson",
+   "DET",
+   "3 threes",
+   15
+  ],
+  [
+   "Ausar Thompson",
+   "DET",
+   "11 rebounds, 7 assists",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   34,
+   27,
+   18
+  ],
+  "home": [
+   24,
+   19,
+   28,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-DET-at-PHI.json",
+ "loser": {
+  "top": [
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "7 of 8 FT · 0 of 4 from three",
+    19
+   ],
+   [
+    "Joel Embiid",
+    "PHI",
+    "8 rebounds · 8 of 8 FT",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

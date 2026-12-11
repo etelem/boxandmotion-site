@@ -1,0 +1,232 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 110, them: 93, record: '15–8', usName: 'Pistons', themName: '76ers',\n    quarters: [[31, 24], [34, 19], [27, 28], [18, 22]],\n    leadUs: 29, leadThem: 2,\n    star: {name: 'Daniss Jenkins', stats: [['Points', 20, 25], ['Rebounds', 1, 5], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Daniss Jenkins', pts: 20, note: '8 of 17 · 4 threes · 6 assists'},\n      {name: 'John Collins', pts: 18, note: '6 of 8 · 4 of 6 from three'},\n      {name: 'Duncan Robinson', pts: 15, note: '3 threes'},\n      {name: 'Ausar Thompson', pts: 12, note: '11 rebounds · 7 assists'},\n      {name: 'Isaiah Joe', pts: 12, note: '8 assists · 2 threes'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 14, them: 3},\n      {label: 'Steals', us: 13, them: 5},\n      {label: 'Offensive rebounds', us: 13, them: 9},\n      {label: 'Bench points', us: 33, them: 29},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 12, them: 22},\n      {label: 'Blocks', us: 3, them: 6},\n    ],\n    next: {opp: 'at Pacers', when: 'Sun, Dec 13', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Daniss Jenkins' three off Duncan Robinson's pass with 2:28 left in the second quarter that made it 61–40, Detroit's first 21-point lead, and drew a Philadelphia timeout. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Jenkins’ three",
+  "subP": "Jenkins from three, 2:28 left in the 2nd",
+  "subL": "Daniss Jenkins from three, Pistons up 58–40 with 2:28 left in the 2nd",
+  "m0": "Pistons +18",
+  "m1": "Pistons +21",
+  "num": "24",
+  "cap1": "Jenkins’ three. Pistons by 21.",
+  "cap2": "61–40, and Philadelphia called timeout.",
+  "clock": [
+   151,
+   148
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pistons at 76ers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 110, 76ers 93 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pistons at', '76ers'] : ['Pistons at 76ers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jenkins 20, Collins 18.', 'Philly made 3 threes.'] : ['Daniss Jenkins scored 20 and John Collins 18, and Philadelphia made just 3 of 20 threes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won without Cunningham and Duren'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 22 at the half,', 'led by as many as 29'] : ['Pistons up 22 at the half and led by as many as 29']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, 76ers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jenkins: 20', 'and 6 assists'] : ['Daniss Jenkins: 20 points and 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 17 from the field,', '4 of 9 from three.'] : ['8 of 17 from the field and 4 of 9 from three, with a game-high +26.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Jenkins and Collins:', '38 of the 110'] : ['Daniss Jenkins and John Collins combined for 38 of 110']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on steals'] : ['Won it from three and on steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in gray. Detroit made', '14 threes to 3 and had 13 steals to 5.'] : ['76ers in gray. Detroit made 14 threes to Philadelphia’s 3 and had 13 steals to 5.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pacers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Philly’s 3 threes: the fewest by', 'any NBA team in a game this season.'] : ['Philadelphia’s 3 threes were the fewest by any NBA team in a game this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 110 · 76ers 93 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Jenkins’ three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jenkins'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 35;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 340 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 110 to 93 road win at Philadelphia: Daniss Jenkins' three with 2 minutes 28 seconds left in the second quarter that made it 61 to 40, quarter-by-quarter scoring, Jenkins' 20 points and 6 assists, the top scorers, how the Pistons won from three while the 76ers made 3 of 20, and the next game.",
+ "figure": {
+  "player": "Daniss Jenkins",
+  "home": false,
+  "tall": 0.974,
+  "ape": 1.0,
+  "mass": 0.887,
+  "label": "Daniss Jenkins, listed 6-4, 165 lb, No. 24 (RealGM, Basketball-Reference); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Tyrese Maxey",
+   19,
+   "7 of 8 FT · 0 of 4 from three"
+  ],
+  [
+   "Joel Embiid",
+   14,
+   "8 rebounds · 8 of 8 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Pistons' 110–93 win at Philadelphia on Dec 10, 2026, checked line by line against Hoops Nightly's game page. All 110 Detroit points and all 93 Philadelphia points add up from the player lines (Detroit's starters 77 and bench 33; Philadelphia's starters 64 and bench 29, the same bench totals Hoops Nightly gives), and the quarter scores (31–34–27–18 to 24–19–28–22) add up to the final; Hoops Nightly and NerdSports have the same quarters. Shooting (42 of 92, 14 of 47 from three, 12 of 18 FT for Detroit; 34 of 75, 3 of 20, 22 of 26 for Philadelphia), steals (13–5), blocks (3–6) and offensive rebounds (13–9, Hoops Nightly) are from the box score. The two sources differ by one on Philadelphia's assists (17 or 18) and swap a rebound between Joe and Robinson, so neither is used. Biggest leads: Detroit 29, at 78–49 after a Jenkins three at 8:13 of the third (Digest play-by-play; Field Level Media; Hoops Nightly; AP says the 76ers trailed by 29); Philadelphia 2, early in the first (Hoops Nightly). Records and ranks are from the site’s standings after Thursday’s games.",
+  "Daniss Jenkins scored a game-high 20 on 8 of 17 shooting with 4 of 9 from three, 6 assists and a +26; John Collins scored 18 on 6 of 8 with 4 of 6 from three and 3 steals; Ausar Thompson had 12 points, 11 rebounds and 7 assists (Field Level Media; AP; box score). Detroit led 31–24 after one and 65–43 at the half (AP; Field Level Media; NBC10) and 92–71 after three (Field Level Media). Philadelphia made 3 of 20 threes, the fewest by any NBA team in a game this season, and Detroit outscored it 42–9 from three (Field Level Media). LeBron James had 5 of the 76ers' 17 turnovers (Field Level Media). Detroit played without Cade Cunningham, Jalen Duren, Javonte Green and Paul Reed; Philadelphia without Jaylen Brown and Dean Wade (AP). It was the 76ers' first back-to-back losses of the season (NBC10). Next: Detroit plays at Indiana on Sunday; Philadelphia hosts Orlando on Saturday (AP; Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Daniss Jenkins' three with 2:28 left in the second quarter: Digest Sports' play-by-play has Jenkins' three off Duncan Robinson's assist at 2:28 for 61–40, right after Robinson's three at 3:01 made it 58–40, and Hoops Nightly logs a Philadelphia timeout at 2:28 with the score 61–40 after a 6–0 run. Field Level Media says Jenkins' three made it 61–40 with about 2:30 left in the half, AP says Jenkins made it a 21-point lead and NBC10 says his three pushed the deficit to 21 and drew another timeout. So the board goes from Pistons +18 to Pistons +21. The sources differ on where he shot it from (Digest logs 23 feet, NBC10 calls it a corner three) and none describes the move, so it is drawn as the template's plain pull-up from just beyond the arc. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team’s colors but not the team’s logo.",
+  "The shooter in the play of the game is drawn to Jenkins' listed 6-foot-4 and 165 pounds with No. 24 (RealGM; Basketball-Reference), in the Pistons' road kit. No wingspan from a named source, so his arms are drawn at standard length. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Pistons vs 76ers NBA Box Score, Dec 10, 2026",
+   "https://digestsports.com/nba/games/pistons-vs-76ers-2026-12-10/",
+   "Player box, quarter scores, team totals, play-by-play (Jenkins' three off Robinson's pass at 2:28 Q2, 58–40 to 61–40; Jenkins' three to 78–49)"
+  ],
+  [
+   "Hoops Nightly: Pistons at 76ers game page",
+   "https://hoopsnightly.com/games/2026-12-10-det-at-phi",
+   "Box score check, starters, bench and offensive rebounds, runs, timeouts (2:28 Q2 at 61–40), biggest leads"
+  ],
+  [
+   "Field Level Media: Pistons return to action with one-sided victory over 76ers",
+   "https://fieldlevelmedia.com/nba/pistons-return-to-action-with-one-sided-victory-over-76ers/",
+   "61–40 with about 2:30 left in the half, 78–49 largest lead, fewest threes this season, 42–9 from three, LeBron's 5 turnovers, scores by quarter"
+  ],
+  [
+   "ABC News (AP): Jenkins, Collins lead short-handed Pistons to rout of 76ers",
+   "https://abcnews.com/Sports/wireStory/jenkins-collins-lead-short-handed-pistons-rout-76ers-138835434",
+   "Storyline, halftime score, absences, Jenkins' basket to a 21-point lead, next games"
+  ],
+  [
+   "NBC10 Philadelphia: Observations after Sixers get crushed by Pistons",
+   "https://nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-pistons-analysis-joel-embiid-lebron-james-tyrese-maxey/4511087",
+   "Jenkins' three to 21 and the timeout, first back-to-back losses, records"
+  ],
+  [
+   "NerdSports: Pistons 110, 76ers 93: Jenkins Leads Detroit Road Win",
+   "https://nerdsports.com/2026/12/10/pistons-76ers-recap-jenkins-detroit-win/",
+   "Quarter scores (check)"
+  ],
+  [
+   "Plain Text Sports: 2026-27 NBA schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score, next games"
+  ],
+  [
+   "RealGM: Daniss Jenkins",
+   "https://basketball.realgm.com/player/Daniss-Jenkins/Summary/151862",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Basketball-Reference: Daniss Jenkins",
+   "https://www.basketball-reference.com/players/j/jenkida01.html",
+   "Height, weight, number (check)"
+  ]
+ ]
+}

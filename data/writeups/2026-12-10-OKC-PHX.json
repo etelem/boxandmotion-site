@@ -1,0 +1,103 @@
+{
+ "headline": "Four 20-point scorers put the Thunder back at .500",
+ "dek": "Shai Gilgeous-Alexander and Ajay Mitchell scored 25 each, Jared McCain and Bennett Stirtz 20, and the Thunder are back to .500.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 25 points and 9 rebounds",
+   "11 of them in the third quarter, and 6 of 6 at the line."
+  ],
+  [
+   "Thunder trailed 70–69 in the third, then went on a 21–5 run",
+   "Shai Gilgeous-Alexander and Ajay Mitchell combined for 50 of 123."
+  ],
+  [
+   "Won it inside and on the glass",
+   "Points in the paint 60–36; second-chance points 29–9. Oklahoma City scored 60 points in the paint to Phoenix’s 36 and 29 second-chance points to 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   36
+  ],
+  [
+   "Second-chance points",
+   29,
+   9
+  ],
+  [
+   "Offensive rebounds",
+   21,
+   15
+  ],
+  [
+   "Blocks",
+   4,
+   0
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "9 rebounds, 11 in the 3rd",
+   25
+  ],
+  [
+   "Ajay Mitchell",
+   "OKC",
+   "9 of 17, 6 of 6 FT",
+   25
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "8 of 13",
+   20
+  ],
+  [
+   "Bennett Stirtz",
+   "OKC",
+   "off the bench, 8 of 12",
+   20
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   26,
+   31,
+   33
+  ],
+  "home": [
+   29,
+   28,
+   21,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-OKC-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Dillon Brooks",
+    "PHX",
+    "season high · 5 of 6 from three",
+    33
+   ],
+   [
+    "Devin Booker",
+    "PHX",
+    "7 assists · 8 of 9 FT",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

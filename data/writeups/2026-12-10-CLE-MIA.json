@@ -1,0 +1,103 @@
+{
+ "headline": "Heat beat the Cavaliers by 50",
+ "dek": "Giannis Antetokounmpo scored 21, Bam Adebayo had 20 and 11, and Miami won by 50.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 21 points and 7 assists",
+   "8 of 13 from the field in 27 minutes, and he sat the fourth quarter."
+  ],
+  [
+   "Heat up 24 after one quarter, 27 at the half, and won by 50",
+   "Giannis Antetokounmpo and Bam Adebayo combined for 41 of 139."
+  ],
+  [
+   "Won it with the pass and from three",
+   "Assists 39–16; threes made 21–8. Miami had 39 assists to Cleveland’s 16 and made 21 threes to 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   39,
+   16
+  ],
+  [
+   "Threes made",
+   21,
+   8
+  ],
+  [
+   "Steals",
+   11,
+   6
+  ],
+  [
+   "Bench points",
+   69,
+   38
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "8 of 13, 7 assists",
+   21
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "11 rebounds, 3 of 3 from three",
+   20
+  ],
+  [
+   "Ryan Conwell",
+   "MIA",
+   "off the bench, 5 threes",
+   19
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "4 threes, 5 assists",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   15,
+   27,
+   26,
+   21
+  ],
+  "home": [
+   39,
+   30,
+   36,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-CLE-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "9 of 16 · 2 threes",
+    20
+   ],
+   [
+    "James Harden",
+    "CLE",
+    "8 of 14 · 5 rebounds",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

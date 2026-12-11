@@ -1,0 +1,222 @@
+{
+ "team": "SAC",
+ "D": "  const D = {\n    date: 'Thu, Dec 10, 2026',\n    us: 109, them: 106, record: '3–20', usName: 'Kings', themName: 'Timberwolves',\n    quarters: [[24, 22], [26, 30], [23, 29], [36, 25]],\n    leadUs: 6, leadThem: 14,\n    star: {name: 'Darius Acuff Jr.', stats: [['Points', 29, 30], ['Rebounds', 8, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Darius Acuff Jr.', pts: 29, note: '18 in the 4th · 8 rebounds · 7 assists'},\n      {name: 'De’Andre Hunter', pts: 25, note: '9 of 15 · 3 threes'},\n      {name: 'Keegan Murray', pts: 15, note: '9 rebounds'},\n      {name: 'Maxime Raynaud', pts: 11, note: 'off the bench · 5 of 8'},\n      {name: 'Emanuel Sharp', pts: 9, note: 'off the bench · 4 of 4 FT'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 48, them: 36},\n      {label: 'Points off turnovers', us: 24, them: 15},\n      {label: 'Rebounds', us: 48, them: 45},\n      {label: 'Offensive rebounds', us: 16, them: 14},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 10, them: 13},\n      {label: 'Bench points', us: 33, them: 45},\n    ],\n    next: {opp: 'vs Pelicans', when: 'Sun, Dec 13', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Darius Acuff Jr.'s 27-foot pull-up three with 1:50 left that made it 105–100, the last basket of a 20–2 Sacramento run, right after a Kings timeout. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Acuff’s three",
+  "subP": "Acuff from 27 feet, 1:50 left",
+  "subL": "Darius Acuff Jr. from 27 feet, Kings up 102–100 with 1:50 left",
+  "m0": "Kings +2",
+  "m1": "Kings +5",
+  "num": "5",
+  "cap1": "Acuff’s three. Kings by 5.",
+  "cap2": "105–100, the end of a 20–2 run.",
+  "clock": [
+   113,
+   110
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Kings 109, Timberwolves 106 · Dec 10, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Kings'] : ['Timberwolves at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Acuff 18 in the 4th.', 'Kings rally from 14 down.'] : ['Rookie Darius Acuff Jr. scored 18 of his 29 in the fourth as the Kings rallied from 14 down.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Kings improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Kings down 14 in the 4th,', 'then a 20–2 run'] : ['Kings trailed by 14 in the fourth, then went on a 20–2 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Kings ${D.leadUs}, Timberwolves ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Kings’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Acuff: 29', '18 in the 4th'] : ['Darius Acuff Jr.: 29 points, 18 in the fourth']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Season highs: 8 rebounds,', '7 assists. 7 of 7 at the line.'] : ['Season highs of 8 rebounds and 7 assists, and 7 of 7 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Acuff and Hunter:', '54 of the 109'] : ['Darius Acuff Jr. and De’Andre Hunter combined for 54 of 109']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off turnovers'] : ['Won it in the paint and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in gray. Sacramento', 'scored 48 in the paint to 36.'] : ['Timberwolves in gray. Sacramento scored 48 points in the paint to Minnesota’s 36 and 24 off turnovers to 15.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'15th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pelicans’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '7–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First win for interim', 'coach Mike Woodson.'] : ['The Kings snapped a six-game skid in interim coach Mike Woodson’s first win.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Kings 109 · Timberwolves 106 · Dec 10'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Acuff’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Acuff'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Kings' 109 to 106 home win over Minnesota: Darius Acuff Jr.'s 27-foot pull-up three with 1 minute 50 seconds left that made it 105 to 100 at the end of a 20 to 2 run, quarter-by-quarter scoring, Acuff's 29 points with 18 in the fourth quarter, the top scorers, how the Kings won in the paint, and the next game.",
+ "figure": {
+  "player": "Darius Acuff Jr.",
+  "home": true,
+  "tall": 0.949,
+  "ape": 1.061,
+  "mass": 0.965,
+  "label": "Darius Acuff Jr., listed 6-2, 190 lb, No. 5 (RealGM, Basketball-Reference); 6-6½ wingspan at the 2026 combine (HoopsMatic)"
+ },
+ "loser_top": [
+  [
+   "Bones Hyland",
+   21,
+   "off the bench · 6 of 12 from three"
+  ],
+  [
+   "Ayo Dosunmu",
+   21,
+   "9 of 18 · 5 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from Plain Text Sports for the Kings' 109–106 win over Minnesota on Dec 10, 2026 (page loaded after the final). All 109 Sacramento points and all 106 Minnesota points add up from the player lines, and so do field goals, threes, free throws, rebounds, assists, steals, blocks and turnovers; the quarter scores (24–26–23–36 to 22–30–29–25) add up to the final and match Field Level Media. Shooting (38 of 90, 10 of 32 from three, 23 of 27 FT for Sacramento; 35 of 86, 13 of 40, 23 of 33 for Minnesota), rebounds (48–45), offensive rebounds (16–14) and bench points (33–45, summed from the player lines) are from the box score; points in the paint (48–36) and points off turnovers (24–15) are from NBC Sports Bay Area. Minnesota led 52–50 at the half and 81–73 after three (Plain Text Sports; Field Level Media). Biggest leads: Minnesota 14, at 89–75 with 9:47 left; Sacramento 6, in the second quarter (Plain Text Sports); AP says the Kings overcame a 14-point fourth-quarter deficit. There were 14 lead changes and 15 ties. Records and ranks are from the site’s standings after Thursday’s games.",
+  "Rookie Darius Acuff Jr. scored 29 on 9 of 27 shooting with 4 of 10 from three and 7 of 7 at the line, plus 8 rebounds and 7 assists, both season highs; 18 of his points came in the fourth quarter (AP; NBC Sports Bay Area; play-by-play). De'Andre Hunter scored 25 and Keegan Murray 15 with 9 rebounds (AP). From 98–85 down with 5:40 left, Sacramento went on a 20–2 run (AP; Field Level Media). Hunter's fast-break dunk off Acuff's steal gave the Kings the lead for good at 102–100 with 2:38 left (AP; Field Level Media; NBC Sports Bay Area). Minnesota got within 107–104 on Ayo Dosunmu's layup with 30 seconds left; Emanuel Sharp made two free throws with 18.6 seconds left and Dosunmu's basket at the horn was the last (play-by-play; Field Level Media). Bones Hyland and Dosunmu scored 21 each for Minnesota, which played without Anthony Edwards and LaMelo Ball (NBC Sports Bay Area). The win snapped a six-game losing streak and was the first for interim coach Mike Woodson (AP; Field Level Media); it ended Minnesota's four-game winning streak (NBC Sports Bay Area). Next: Sacramento hosts New Orleans on Sunday; Minnesota plays at Phoenix on Saturday (AP; Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Darius Acuff Jr.'s three with 1:50 left: Plain Text Sports' play-by-play has a Kings timeout at 1:58 after Rudy Gobert blocked Acuff's layup, then Acuff's 27-foot pull-up 3-pointer, unassisted, at 1:50 for 105–100. AP says Acuff hit a 3-pointer with 1:50 left for a 105–100 lead, and Field Level Media says he hit a deep 3 as the shot clock expired. It was the last basket of the 20–2 run. So the board goes from Kings +2 to Kings +5. The move is drawn as the pull-up the play-by-play describes; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Sacramento Kings or the NBA, which is why it carries a plain basketball mark and the team’s colors but not the team’s logo.",
+  "The shooter in the play of the game is drawn to Acuff's listed 6-foot-2 and 190 pounds with No. 5 (RealGM; Basketball-Reference), with arms scaled to the 6-foot-6½ wingspan measured at the 2026 draft combine (HoopsMatic; Saturday Down South reports 6-7), in the Kings' home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Timberwolves vs. Kings, Dec 10, 2026",
+   "https://plaintextsports.com/nba/2026-12-10/min-sac",
+   "Player box, quarter scores, team totals, lead changes and ties, biggest leads, play-by-play (Kings timeout at 1:58, Acuff's 27-foot pull-up three at 1:50 Q4, 102–100 to 105–100; the last minute)"
+  ],
+  [
+   "ABC News (AP): Kings rally to beat Timberwolves 109-106 for 3rd victory of the season",
+   "https://abcnews.com/Sports/wireStory/kings-rally-beat-timberwolves-109-106-3rd-victory-138839621",
+   "Acuff's three at 1:50 for 105–100, 18 in the fourth, the 20–2 run, Hunter's go-ahead dunk, 14-point deficit, Woodson's first win, next games"
+  ],
+  [
+   "GMA News (Field Level Media): Darius Acuff Jr., Kings overtake Timberwolves, snap 6-game skid",
+   "https://www.gmanetwork.com/news/sports/basketball/1012341/nba-darius-acuff-jr-kings-overtake-timberwolves-snap-6-game-skid/story/",
+   "Deep 3 as the shot clock expired, the run from 98–85, final possessions, quarter scores"
+  ],
+  [
+   "Yahoo Sports (NBC Sports Bay Area): What we learned as Darius Acuff, De'Andre Hunter fuel Kings' third win of season",
+   "https://sports.yahoo.com/nba/articles/learned-darius-acuff-deandre-hunter-220841233.html",
+   "Acuff's season highs, points in the paint and off turnovers, Minnesota's streak, Edwards and Ball out"
+  ],
+  [
+   "Plain Text Sports: 2026-27 NBA schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score, next games"
+  ],
+  [
+   "RealGM: Darius Acuff Jr.",
+   "https://basketball.realgm.com/player/Darius-Acuff-Jr/FAQ/216187",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "HoopsMatic: Darius Acuff Jr. 2026 combine measurements",
+   "https://hoopsmatic.com/prospect-database?player=darius-acuff-jr",
+   "Wingspan for the figure"
+  ]
+ ]
+}

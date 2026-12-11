@@ -1,0 +1,103 @@
+{
+ "headline": "Acuff's 18 in the fourth rallies the Kings past Minnesota",
+ "dek": "Rookie Darius Acuff Jr. scored 18 of his 29 in the fourth as the Kings rallied from 14 down.",
+ "three": [
+  [
+   "Darius Acuff Jr.: 29 points, 18 in the fourth",
+   "Season highs of 8 rebounds and 7 assists, and 7 of 7 at the line."
+  ],
+  [
+   "Kings trailed by 14 in the fourth, then went on a 20–2 run",
+   "Darius Acuff Jr. and De’Andre Hunter combined for 54 of 109."
+  ],
+  [
+   "Won it in the paint and off turnovers",
+   "Points in the paint 48–36; points off turnovers 24–15. Sacramento scored 48 points in the paint to Minnesota’s 36 and 24 off turnovers to 15."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   48,
+   36
+  ],
+  [
+   "Points off turnovers",
+   24,
+   15
+  ],
+  [
+   "Rebounds",
+   48,
+   45
+  ],
+  [
+   "Offensive rebounds",
+   16,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "SAC",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Darius Acuff Jr.",
+   "SAC",
+   "18 in the 4th, 8 rebounds, 7 assists",
+   29
+  ],
+  [
+   "De’Andre Hunter",
+   "SAC",
+   "9 of 15, 3 threes",
+   25
+  ],
+  [
+   "Keegan Murray",
+   "SAC",
+   "9 rebounds",
+   15
+  ],
+  [
+   "Maxime Raynaud",
+   "SAC",
+   "off the bench, 5 of 8",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   30,
+   29,
+   25
+  ],
+  "home": [
+   24,
+   26,
+   23,
+   36
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-10-MIN-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Bones Hyland",
+    "MIN",
+    "off the bench · 6 of 12 from three",
+    21
+   ],
+   [
+    "Ayo Dosunmu",
+    "MIN",
+    "9 of 18 · 5 rebounds",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
