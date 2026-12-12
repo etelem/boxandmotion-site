@@ -1,0 +1,149 @@
+{
+ "slug": "stephen-curry",
+ "name": "Stephen Curry",
+ "team": "GSW",
+ "published": "2026-12-12",
+ "week": "Week of Dec 5",
+ "lede": "Back from a torn oblique after nine missed games, he scored 47 on 9-of-12 three-point shooting in a one-point win at New Orleans, then 23 with six threes, 14 of them in the fourth, as the Warriors beat Denver by 25.",
+ "dek": "35.0 a night in his first two games back, and the relocation three: give it up, find the space, get it back.",
+ "bio": "No. 30 · Warriors · 6-2 · 18th NBA season",
+ "card": "35.0 points a game this week",
+ "stats": [
+  [
+   "35.0",
+   "points per game"
+  ],
+  [
+   "2",
+   "games, both wins"
+  ],
+  [
+   "47",
+   "week high"
+  ],
+  [
+   "62.5%",
+   "from three"
+  ]
+ ],
+ "move": {
+  "kicker": "His go-to",
+  "title": "The relocation",
+  "text": "He gives the ball up and keeps going. He's “so good at getting rid of the ball, relocating,” Tuomas Iisalo, then coaching Memphis, said after Curry's 52-point night in April 2025: “he'll find some space and then use that space in order to get his shot off.” Steve Kerr says defenders don't want to leave him even when he doesn't have the ball (Basketball Network, Dec 10), and in his return on Dec 7 his first basket came off a cut behind Herb Jones (NBC Sports Bay Area).",
+  "anim": "stephen-curry-relocation.html",
+  "steps": [
+   [
+    "Give it up",
+    "He passes. His man turns to watch the ball."
+   ],
+   [
+    "Relocate",
+    "He sprints to open space behind the line."
+   ],
+   [
+    "Catch and fire",
+    "It comes back. Gone before the closeout."
+   ]
+  ]
+ },
+ "log": [
+  [
+   "Dec 10",
+   "vs. Nuggets",
+   "W 142–117",
+   23,
+   1,
+   6,
+   "7–15",
+   "6–12"
+  ],
+  [
+   "Dec 7",
+   "at Pelicans",
+   "W 120–119",
+   47,
+   2,
+   3,
+   "14–21",
+   "9–12"
+  ]
+ ],
+ "note": "Golden State played twice this week. Dec 7 was his first game after missing nine with a torn oblique (AP). Free throws: 10 of 11 on Dec 7, 3 of 3 on Dec 10.",
+ "sources": [
+  [
+   "Basketball-Reference: Warriors at Pelicans box score, Dec 7, 2026",
+   "https://www.basketball-reference.com/boxscores/202612070NOP.html",
+   "Dec 7 line: 47 pts, 2 reb, 3 ast, 14–21 FG, 9–12 3PT, 10–11 FT"
+  ],
+  [
+   "RealGM: Warriors at Pelicans box score, Dec 7, 2026",
+   "https://basketball.realgm.com/nba/boxscore/2026-12-07/Golden-State-at-New-Orleans/546669",
+   "Dec 7 line check (same line)"
+  ],
+  [
+   "FantasyData: Warriors vs Pelicans box score, Dec 7, 2026",
+   "https://fantasydata.com/nba/boxscore/25107-golden-state-warriors-vs-new-orleans-pelicans-dec-7-2026",
+   "Dec 7 line check; 120–119 final"
+  ],
+  [
+   "theScore: Steph drops 47 with 9 treys in return as Dubs hold off Pelicans",
+   "https://thescore.com/nba/news/3678669",
+   "Written check: 47 points, 14 of 21, 9 of 12 from three, 3 assists"
+  ],
+  [
+   "CBS Sports: Nuggets at Warriors gametracker, Dec 10, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261210_DEN@GS/",
+   "Dec 10 line: 23 pts, 1 reb, 6 ast, 7–15 FG, 6–12 3PT, 3–3 FT; Warriors 13–10"
+  ],
+  [
+   "Covers: Nuggets vs Warriors, Dec 10, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/396512",
+   "Dec 10 line check (same line)"
+  ],
+  [
+   "theScore (AP): Lendeborg scores 25, Curry adds 23 as Warriors beat Nuggets 142-117",
+   "https://www.thescore.com/nba/news/3681021/lendeborg-scores-25-curry-adds-23-as-warriors-beat-nuggets-142-117-in-highest-scoring-game-yet",
+   "Written check: 23 points, 7 of 15, six threes, 6 assists; the Warriors' first nine points of the fourth; second game back after nine missed"
+  ],
+  [
+   "Yardbarker: Warriors beat Nuggets as Yaxel Lendeborg scores 25 points",
+   "https://www.yardbarker.com/nba/articles/warriors_beat_nuggets_as_yaxel_lendeborg_scores_25_points/s1_17908_44699109",
+   "14 points in the fourth"
+  ],
+  [
+   "RealGM: Stephen Curry bio",
+   "https://basketball.realgm.com/player/Stephen-Curry/Bio/1600",
+   "Listed 6-2, 205 lb, No. 30, 2009 draft"
+  ],
+  [
+   "Tankathon: Stephen Curry 2009 draft profile",
+   "https://www.tankathon.com/players/stephen-curry",
+   "6-3½ wingspan for the figure"
+  ],
+  [
+   "LetsGoWarriors: Steph Curry relocating off the ball a “sight to behold” (Apr 4, 2025)",
+   "https://www.letsgowarriors.com/p/steph-curry-relocating-off-ball-sight-to-behold-movement-shooter-iisalo-gratitude-warriors-grizzlies",
+   "Iisalo: getting rid of the ball, relocating, finding space to get his shot off"
+  ],
+  [
+   "Bleacher Report: Steph Curry proving you don't need to dominate the ball to dominate the NBA (Feb 2, 2019)",
+   "https://bleacherreport.com/articles/2818073-steph-curry-proving-you-dont-need-to-dominate-the-ball-to-dominate-the-nba",
+   "Gives it up, cuts and relocates; catch-and-shoot threes"
+  ],
+  [
+   "Basketball Network via Yahoo Sports: “It's not the threes, it's the layups” (Dec 10, 2026)",
+   "https://sports.yahoo.com/nba/articles/not-threes-layups-steve-kerr-170600195.html",
+   "Kerr: defenders not wanting to leave him; shots he creates without touching the ball"
+  ],
+  [
+   "NBC Sports Bay Area: Warriors observations, Steph Curry erupts in return vs. Pelicans",
+   "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-return-47-points-pelicans/1986670/",
+   "First basket: snuck behind Herb Jones for Draymond Green's bounce pass"
+  ],
+  [
+   "Box & Motion results feed (data/season.json)",
+   "https://boxandmotion.com/",
+   "Golden State's games and scores Dec 5–11"
+  ]
+ ]
+}
