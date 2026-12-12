@@ -44,3 +44,4 @@ games_date,check,result,reason
 2026-12-08,06:40,done,2 games (fallback: BOS-ATL PTS+AP; SAS-MEM PTS schedule+AP; Covers pages old); FOX main+CBS stale; FOX MEM team page current; no national TV Dec 10; no highlight ids verified (YouTube rate-limited)
 2026-12-09,06:40,done,no games Wed Dec 9 (Cup break; PTS schedule); FOX current 05:13Z unchanged; added Fri Dec 11 Cup final SAS-BOS to upcoming (Prime Video: SMW+Advanced Television/Amazon)
 2026-12-10,06:40,done,13 games (fallback: Covers+PTS 6; Covers team page+PTS 4; CLE-MIA CBS+PTS; NOP-BKN MIN-SAC PTS+AP; Covers matchups old); FOX main current (CBS+FOX team pages stale); TV via SMW+Barrett/TV Insider; no highlight ids verified
+2026-12-11,06:40,done,no standings games Fri Dec 11: only the NBA Cup final BOS 94 SAS 84 (CBS+Hoops Rumors+PTS; not counted in standings so not added); FOX current 05:55Z unchanged; upcoming Sat+Sun refreshed (Sun: no national TV per SMW+PTS)

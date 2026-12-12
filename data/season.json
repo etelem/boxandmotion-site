@@ -2255,13 +2255,6 @@
  ],
  "upcoming": [
   [
-   "Fri, Dec 11",
-   "8:00 PM",
-   "SAS",
-   "BOS",
-   "Prime Video"
-  ],
-  [
    "Sat, Dec 12",
    "5:00 PM",
    "MIL",
@@ -2310,6 +2303,42 @@
    "10:00 PM",
    "ATL",
    "POR"
+  ],
+  [
+   "Sun, Dec 13",
+   "3:00 PM",
+   "BOS",
+   "BKN"
+  ],
+  [
+   "Sun, Dec 13",
+   "3:30 PM",
+   "TOR",
+   "OKC"
+  ],
+  [
+   "Sun, Dec 13",
+   "5:00 PM",
+   "DET",
+   "IND"
+  ],
+  [
+   "Sun, Dec 13",
+   "6:00 PM",
+   "HOU",
+   "CHI"
+  ],
+  [
+   "Sun, Dec 13",
+   "7:00 PM",
+   "LAC",
+   "SAS"
+  ],
+  [
+   "Sun, Dec 13",
+   "9:00 PM",
+   "NOP",
+   "SAC"
   ]
  ],
  "linescores": {
