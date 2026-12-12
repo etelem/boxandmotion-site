@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-11-SAS-BOS.html",
+  "team": "BOS",
+  "home": true,
+  "number": "13",
+  "player": "Paul George",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0385,
+    "ape": 1.0278,
+    "mass": 0.9927
+  },
+  "build_note": "Listed 6-9, 220 lb, No. 13 (Land of Basketball, as in our Nov 10 Celtics recap); 6-11.25 wingspan at the 2010 draft combine (NBADraft.net)",
+  "kicker": "CELTICS 94 · SPURS 84 · DEC 11",
+  "hook": [
+    "Paul George’s three",
+    "closes out the Cup"
+  ],
+  "clock": "Q4 · 3:25",
+  "us": "BOS",
+  "them": "SAS",
+  "score_before": [
+    84,
+    73
+  ],
+  "score_make": [
+    87,
+    73
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Off Tatum’s pass. Up 14.",
+    "An 11–1 run after the Spurs got within 4."
+  ],
+  "final": {
+    "label": "NBA CUP FINAL",
+    "us": "Celtics",
+    "them": "Spurs",
+    "us_pts": 94,
+    "them_pts": 84
+  },
+  "star": {
+    "name": "Paul George",
+    "big": 22,
+    "big_label": "points, 15 in the fourth",
+    "lines": [
+      "4 of 9 from three",
+      "Celtics’ first NBA Cup"
+    ]
+  },
+  "story": "San Antonio got within 76–72 with 6:19 left. Boston answered 11–1, capped by Paul George’s three, and won its first NBA Cup, 94–84.",
+  "aria": "Animated Short: Paul George's 3-pointer off Jayson Tatum's pass with 3:25 left that made it 87–73, capping an 11–1 Celtics run in the NBA Cup final. Boston beats San Antonio 94–84 for its first NBA Cup. An original illustration, not traced from footage, not to scale."
+}
