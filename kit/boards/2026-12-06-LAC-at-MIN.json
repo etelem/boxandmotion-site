@@ -1,0 +1,442 @@
+{
+  "slug": "timberwolves-kuminga-baseline-ato",
+  "team": "MIN",
+  "coach": "Chris Finch",
+  "game": "2026-12-06-clippers-at-timberwolves",
+  "kicker": "Coach's board · Chris Finch · Timberwolves",
+  "title": "Kuminga's baseline cut",
+  "situation": "Clippers at Timberwolves · Dec 6 · final seconds",
+  "aria": "Animated whiteboard of the Timberwolves' play out of a timeout against the Clippers on Dec 6: down 104-103 with 17.1 seconds left, Bones Hyland brings the ball up, passes to Rudy Gobert at the three-point arc, Brook Lopez steps up to Gobert, Jonathan Kuminga cuts along the baseline and Gobert bounces it to him for the winning dunk with 6.4 seconds left. Positions are illustrative.",
+  "note": "Original illustration. Actions are from published game stories; spots on the floor and the unnamed players are illustrative.",
+  "total": 10.4,
+  "players": {
+    "1": {
+      "side": "o",
+      "num": 1,
+      "name": "Hyland",
+      "x": -13,
+      "y": 31
+    },
+    "2": {
+      "side": "o",
+      "num": 2,
+      "x": 21,
+      "y": 5
+    },
+    "3": {
+      "side": "o",
+      "num": 3,
+      "x": -26,
+      "y": 30
+    },
+    "4": {
+      "side": "o",
+      "num": 4,
+      "name": "Kuminga",
+      "x": -21.5,
+      "y": 3
+    },
+    "5": {
+      "side": "o",
+      "num": 5,
+      "name": "Gobert",
+      "x": 3,
+      "y": 12
+    },
+    "x1": {
+      "side": "d",
+      "x": -11,
+      "y": 29.5
+    },
+    "x2": {
+      "side": "d",
+      "x": 17.5,
+      "y": 6.5
+    },
+    "x3": {
+      "side": "d",
+      "x": -22,
+      "y": 27
+    },
+    "x4": {
+      "side": "d",
+      "x": -16.5,
+      "y": 7.5
+    },
+    "x5": {
+      "side": "d",
+      "x": 1,
+      "y": 10
+    }
+  },
+  "ball": "3",
+  "actions": [
+    {
+      "type": "pass",
+      "from": "3",
+      "to": "1",
+      "t": [
+        0.8,
+        1.3
+      ]
+    },
+    {
+      "type": "move",
+      "who": "1",
+      "t": [
+        1.4,
+        5.2
+      ],
+      "path": [
+        [
+          -13,
+          31
+        ],
+        [
+          -9,
+          32
+        ],
+        [
+          -4,
+          31
+        ],
+        [
+          0,
+          29.5
+        ],
+        [
+          3,
+          27.5
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x1",
+      "trail": false,
+      "t": [
+        1.45,
+        5.2
+      ],
+      "path": [
+        [
+          -11,
+          29.5
+        ],
+        [
+          -7,
+          30
+        ],
+        [
+          -2.5,
+          29
+        ],
+        [
+          0.8,
+          27.4
+        ],
+        [
+          3.4,
+          25.6
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "3",
+      "trail": false,
+      "t": [
+        1.5,
+        3.0
+      ],
+      "path": [
+        [
+          -26,
+          30
+        ],
+        [
+          -22,
+          31
+        ],
+        [
+          -19,
+          33
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x3",
+      "trail": false,
+      "t": [
+        1.5,
+        3.0
+      ],
+      "path": [
+        [
+          -22,
+          27
+        ],
+        [
+          -19.5,
+          29.5
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "5",
+      "t": [
+        3.0,
+        5.0
+      ],
+      "path": [
+        [
+          3,
+          12
+        ],
+        [
+          -2,
+          18
+        ],
+        [
+          -7,
+          23.5
+        ],
+        [
+          -10,
+          26.5
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x5",
+      "trail": false,
+      "t": [
+        3.1,
+        5.0
+      ],
+      "path": [
+        [
+          1,
+          10
+        ],
+        [
+          -1.5,
+          13
+        ],
+        [
+          -3,
+          15
+        ]
+      ]
+    },
+    {
+      "type": "pass",
+      "from": "1",
+      "to": "5",
+      "t": [
+        5.4,
+        5.9
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x1",
+      "trail": false,
+      "t": [
+        5.5,
+        6.2
+      ],
+      "path": [
+        [
+          3.4,
+          25.6
+        ],
+        [
+          1,
+          24.5
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "4",
+      "key": true,
+      "t": [
+        5.5,
+        6.6
+      ],
+      "path": [
+        [
+          -21.5,
+          3
+        ],
+        [
+          -16,
+          2.4
+        ],
+        [
+          -10,
+          2.6
+        ],
+        [
+          -5,
+          3.6
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x4",
+      "trail": false,
+      "t": [
+        5.7,
+        6.7
+      ],
+      "path": [
+        [
+          -16.5,
+          7.5
+        ],
+        [
+          -14,
+          8
+        ],
+        [
+          -11,
+          8
+        ]
+      ]
+    },
+    {
+      "type": "move",
+      "who": "x5",
+      "trail": false,
+      "t": [
+        5.8,
+        6.45
+      ],
+      "path": [
+        [
+          -3,
+          15
+        ],
+        [
+          -6.5,
+          20
+        ],
+        [
+          -8.6,
+          23.6
+        ]
+      ]
+    },
+    {
+      "type": "pass",
+      "from": "5",
+      "to": "4",
+      "t": [
+        6.55,
+        6.95
+      ]
+    },
+    {
+      "type": "move",
+      "who": "4",
+      "t": [
+        6.95,
+        7.1
+      ],
+      "path": [
+        [
+          -5,
+          3.6
+        ],
+        [
+          -2.2,
+          4.6
+        ]
+      ]
+    },
+    {
+      "type": "shot",
+      "who": "4",
+      "plus": "+2",
+      "t": [
+        7.1,
+        7.35
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "t": 0,
+      "title": "The timeout",
+      "text": "Down 104–103, 17.1 seconds left. Chris Finch takes a timeout."
+    },
+    {
+      "t": 1.4,
+      "title": "Hyland brings it up",
+      "text": "Bones Hyland gets the inbound and works the clock."
+    },
+    {
+      "t": 5.4,
+      "title": "To the big",
+      "text": "Hyland swings it to Rudy Gobert at the arc, under 9 seconds left."
+    },
+    {
+      "t": 5.8,
+      "title": "The baseline cut",
+      "text": "Brook Lopez steps up to Gobert. Jonathan Kuminga cuts along the baseline behind him."
+    },
+    {
+      "t": 6.55,
+      "title": "The bounce pass",
+      "text": "Gobert bounces it to Kuminga. Two-handed dunk with 6.4 left: Wolves win 105–104."
+    }
+  ],
+  "clock": {
+    "start": 17.1,
+    "run": 1.3,
+    "stop": 7.35,
+    "end": 6.4
+  },
+  "score": {
+    "before": "LAC 104 · MIN 103",
+    "after": "MIN 105 · LAC 104",
+    "at": 7.35
+  },
+  "final": "Timberwolves 105, Clippers 104",
+  "sources": [
+    [
+      "Field Level Media: Finch's timeout after Ingram stepped out of bounds with 17 seconds left; Hyland's pass to Gobert, who quickly bounced it to Kuminga for the two-handed dunk with 6.4 left before Brook Lopez could recover; 105–104",
+      "https://fieldlevelmedia.com/nba/timberwolves-score-in-final-seconds-edge-clippers/"
+    ],
+    [
+      "Quartz: out of the timeout, Hyland dribbled for a few seconds, passed to Gobert, and Gobert fed Kuminga; dunk with 6.4 left, 105–104",
+      "https://qz.com/timberwolves-clippers-gobert-kuminga-winning-dunk-120726"
+    ],
+    [
+      "Defector (Chris Thompson, Dec 8): Finch's timeout down one, the ball to Gobert at the three-point arc with under nine seconds left, Kuminga caught it in stride for the dunk",
+      "https://defector.com/the-timberwolves-are-trying-thrilling-things-with-a-depleted-roster"
+    ],
+    [
+      "ClutchPoints: Finch after the game, \"When Lopez stepped up and found JK on the baseline\"",
+      "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-chris-finch-speaks-rudy-goberts-impact-win-clippers"
+    ],
+    [
+      "Fastbreak Journal (via Yardbarker): Ingram out of bounds with 17.1 left, Kuminga's cutting dunk off Gobert's pass with 6.4 left, 104–103 to 105–104",
+      "https://www.yardbarker.com/nba/articles/timberwolves_beat_clippers_as_kuminga_finishes_gobert_feed_late/s1_17908_44675810"
+    ],
+    [
+      "AP (via ABC News): Kuminga's dunk with 6.4 seconds left, 105–104 (read by the Dec 6 recap run)",
+      "https://abcnews.com/Sports/wireStory/kumingas-dunk-64-seconds-left-lifts-timberwolves-105-138713444"
+    ],
+    [
+      "Chris Finch named Timberwolves head coach, Feb 2021: AP via KSAT",
+      "https://www.ksat.com/sports/2021/02/22/timberwolves-fire-saunders-after-parts-of-3-seasons-as-coach/"
+    ]
+  ]
+}

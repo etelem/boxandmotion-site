@@ -1,6 +1,14 @@
 {
  "boards": [
   {
+   "config": "kit/boards/2026-12-06-LAC-at-MIN.json",
+   "anim": "timberwolves-kuminga-baseline-ato.html",
+   "published": "2026-12-12",
+   "coach_slug": "chris-finch",
+   "since": "2021",
+   "dek": "The play out of a timeout that beat the Clippers with 6.4 seconds left, drawn on the board."
+  },
+  {
    "config": "kit/boards/2026-11-15-NYK-at-TOR.json",
    "anim": "knicks-brunson-corner-ato.html",
    "published": "2026-11-21",

@@ -1,0 +1,32 @@
+{
+  "out": "stephen-curry-relocation.html",
+  "team": "GSW",
+  "number": "30",
+  "name": "Stephen Curry",
+  "title": "The relocation",
+  "sub": "35.0 points a game, Dec 5–11",
+  "kicker": "Scouting report · Stephen Curry",
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.0203,
+    "mass": 1.0025,
+    "skin": "#b07a55",
+    "hair": "crop",
+    "hairColor": "#1b1410",
+    "beard": true,
+    "stubble": 0.38,
+    "kneeSleeve": "#16181d",
+    "ankleBrace": "#16181d"
+  },
+  "build_note": "Listed 6-2, 205 lb (RealGM); 6-3 1/2 wingspan measured at the 2009 draft combine (Tankathon). Look from kit/looks.json (approved).",
+  "kit": {
+    "jersey": "#F4F4F2",
+    "number": "#1D428A"
+  },
+  "steps": [
+    ["1", "Give it up", "He passes. His man turns to watch the ball."],
+    ["2", "Relocate", "He sprints to open space behind the line."],
+    ["3", "Catch and fire", "It comes back. Gone before the closeout."]
+  ],
+  "aria": "Animated illustration of Stephen Curry's relocation three: he passes to a teammate inside the arc, his defender turns to watch the ball and sags toward it, Curry sprints away into open space behind the three-point line, gets the ball back and shoots before the defender's late closeout arrives. Afterimages trail his sprint and the space between him and his defender is marked. An original drawing, not traced from footage, not to scale."
+}
