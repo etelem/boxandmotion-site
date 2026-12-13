@@ -91,3 +91,6 @@ games_date,check_time_et,source,status
 2026-12-09,06:48,FOX,current
 2026-12-10,06:50,FOX,current
 2026-12-11,06:40,FOX,current
+2026-12-12,06:40,FOX,stale
+2026-12-12,06:40,CBS,stale
+2026-12-12,06:55,FOX team pages,current
