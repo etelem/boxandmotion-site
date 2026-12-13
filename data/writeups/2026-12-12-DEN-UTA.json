@@ -1,0 +1,103 @@
+{
+ "headline": "Murray’s 31 carries Denver past Utah",
+ "dek": "Jamal Murray scored 31 and Denver led from start to finish.",
+ "three": [
+  [
+   "Jamal Murray: 31 points on 11 of 18 shooting",
+   "5 of 8 from three, 4 of 5 at the line, no turnovers."
+  ],
+  [
+   "Nuggets up 5 at the half, then won the third quarter 36–26",
+   "Five Nuggets in double figures: 99 of the 137."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Points in the paint 58–48; points off turnovers 29–11. Utah turned it over 20 times, and Denver scored 29 points off them."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   58,
+   48
+  ],
+  [
+   "Points off turnovers",
+   29,
+   11
+  ],
+  [
+   "Fast-break points",
+   28,
+   17
+  ],
+  [
+   "Assists",
+   37,
+   33
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Jamal Murray",
+   "DEN",
+   "11 of 18, 5 threes, no turnovers",
+   31
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "10 assists, 9 of 14",
+   19
+  ],
+  [
+   "Christian Braun",
+   "DEN",
+   "6 of 10, 3 threes",
+   19
+  ],
+  [
+   "Julian Strawther",
+   "DEN",
+   "off the bench, 6 of 10",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   38,
+   32,
+   36,
+   31
+  ],
+  "home": [
+   33,
+   32,
+   26,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-12-DEN-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Brice Sensabaugh",
+    "UTA",
+    "off the bench · 6 threes · 9 rebounds",
+    35
+   ],
+   [
+    "Jusuf Nurkić",
+    "UTA",
+    "11 rebounds · 6 assists",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

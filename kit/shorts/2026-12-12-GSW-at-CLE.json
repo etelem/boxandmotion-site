@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-12-GSW-CLE.html",
+  "team": "GSW",
+  "home": false,
+  "number": "30",
+  "player": "Stephen Curry",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.027,
+    "mass": 0.9902
+  },
+  "build_note": "Listed 6-2, 200 lb (Basketball-Reference), reported 6-4 wingspan (Sportskeeda), No. 30",
+  "kicker": "WARRIORS 116 · CAVALIERS 106 · DEC 12",
+  "hook": [
+    "Stephen Curry checks in.",
+    "Two seconds later: three."
+  ],
+  "clock": "Q4 · 3:44",
+  "us": "GSW",
+  "them": "CLE",
+  "score_before": [
+    105,
+    91
+  ],
+  "score_make": [
+    108,
+    91
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "From 25 feet.",
+    "Warriors by 17, their biggest lead."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Warriors",
+    "them": "Cavaliers",
+    "us_pts": 116,
+    "them_pts": 106
+  },
+  "star": {
+    "name": "Stephen Curry",
+    "big": 24,
+    "big_label": "points",
+    "lines": [
+      "9 of 16 shooting",
+      "first 6 points of the 4th"
+    ]
+  },
+  "story": "Down 13 in the second quarter. The Warriors won the second half 65–49 and the game 116–106.",
+  "aria": "Animated Short: Stephen Curry's 25-foot 3-pointer off Yaxel Lendeborg's pass with 3 minutes 44 seconds left, two seconds after he checked in, that made it 108–91 in the Warriors' 116–106 win at Cleveland. An original illustration, not traced from footage, not to scale."
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Spencer and Coward, 25 each, rout the Bucks",
+ "dek": "Cam Spencer and Cedric Coward scored 25 each as Memphis led by as many as 35.",
+ "three": [
+  [
+   "Cedric Coward: 25 points, 11 rebounds and 7 assists",
+   "6 of 11 from three, the last from 42 feet at the third-quarter horn."
+  ],
+  [
+   "Grizzlies up 24 at the half after winning the second quarter 39–22",
+   "Cam Spencer and Cedric Coward combined for 50 of 136."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 60–36; rebounds 53–30. Memphis had 38 assists on its 50 baskets."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   36
+  ],
+  [
+   "Rebounds",
+   53,
+   30
+  ],
+  [
+   "Assists",
+   38,
+   26
+  ],
+  [
+   "Bench points",
+   51,
+   34
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Cedric Coward",
+   "MEM",
+   "6 of 11 from three, 11 rebounds, 7 assists",
+   25
+  ],
+  [
+   "Cam Spencer",
+   "MEM",
+   "10 of 16, 5 of 7 from three, 8 assists",
+   25
+  ],
+  [
+   "Zach Edey",
+   "MEM",
+   "7 of 8, 8 rebounds",
+   19
+  ],
+  [
+   "Javon Small",
+   "MEM",
+   "off the bench, 9 assists",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   22,
+   37,
+   23
+  ],
+  "home": [
+   28,
+   39,
+   31,
+   38
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-12-MIL-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Jaime Jaquez Jr.",
+    "MIL",
+    "9 of 15 · 3 threes",
+    22
+   ],
+   [
+    "Tyler Herro",
+    "MIL",
+    "3 threes",
+    17
+   ],
+   [
+    "Brayden Burries",
+    "MIL",
+    "off the bench · 5 steals",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}
