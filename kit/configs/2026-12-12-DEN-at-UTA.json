@@ -1,0 +1,257 @@
+{
+ "team": "DEN",
+ "D": "  const D = {\n    date: 'Sat, Dec 12, 2026',\n    us: 137, them: 123, record: '13–10', usName: 'Nuggets', themName: 'Jazz',\n    quarters: [[38, 33], [32, 32], [36, 26], [31, 32]],\n    leadUs: 26, leadThem: 0,\n    star: {name: 'Jamal Murray', stats: [['Points', 31, 35], ['Rebounds', 5, 10], ['Threes', 5, 10]]},\n    scorers: [\n      {name: 'Jamal Murray', pts: 31, note: '11 of 18 · 5 threes · no turnovers'},\n      {name: 'Nikola Jokić', pts: 19, note: '10 assists · 9 of 14'},\n      {name: 'Christian Braun', pts: 19, note: '6 of 10 · 3 threes'},\n      {name: 'Julian Strawther', pts: 17, note: 'off the bench · 6 of 10'},\n      {name: 'Cameron Johnson', pts: 13, note: '8 assists · 5 rebounds'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 58, them: 48},\n      {label: 'Points off turnovers', us: 29, them: 11},\n      {label: 'Fast-break points', us: 28, them: 17},\n      {label: 'Assists', us: 37, them: 33},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 34, them: 45},\n      {label: 'Offensive rebounds', us: 6, them: 12},\n    ],\n    next: {opp: 'at Trail Blazers', when: 'Tue, Dec 15, 11:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jamal Murray's 25-foot running pull-up 3-pointer with 10:23 left in the third quarter that made it 78–69, the second of his three straight threes after Utah got within 72–69. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Murray from 25",
+  "subP": "Murray from 25 feet, 10:23 in the 3rd",
+  "subL": "Jamal Murray’s running pull-up from 25 feet, Nuggets up 75–69 with 10:23 left in the 3rd",
+  "m0": "Nuggets +6",
+  "m1": "Nuggets +9",
+  "num": "27",
+  "cap1": "Murray’s pull-up three. Nuggets by 9.",
+  "cap2": "Second of three straight Murray threes.",
+  "clock": [
+   626,
+   623
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nuggets at Jazz Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nuggets 137, Jazz 123 · Dec 12, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nuggets at', 'Jazz'] : ['Nuggets at Jazz']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Murray 31. Denver led', 'wire to wire.'] : ['Jamal Murray scored 31 and Denver led from start to finish.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nuggets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 2 of their last 3'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nuggets up 5 at the half,', 'won the 3rd 36–26'] : ['Nuggets up 5 at the half, then won the third quarter 36–26']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nuggets ${D.leadUs}, Jazz never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nuggets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Murray: 31 on', '11 of 18 shooting'] : ['Jamal Murray: 31 points on 11 of 18 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['5 of 8 from three,', 'no turnovers.'] : ['5 of 8 from three, 4 of 5 at the line, no turnovers.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Five in double figures:', '99 of the 137'] : ['Five Nuggets in double figures: 99 of the 137']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the break'] : ['Won it in the paint and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gray. Utah’s 20 turnovers', 'became 29 Denver points.'] : ['Jazz in gray. Utah turned it over 20 times, and Denver scored 29 points off them.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Trail Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Portland won the first meeting', '118–110 in Denver on Nov 2.'] : ['Portland won the first meeting 118–110 in Denver on Nov 2.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nuggets 137 · Jazz 123 · Dec 12'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Murray from 25'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Murray'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 182, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 214, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nuggets' 137 to 123 road win over the Jazz: Jamal Murray's 25-foot running pull-up 3-pointer with 10 minutes 23 seconds left in the third quarter that made it 78 to 69, quarter-by-quarter scoring, Murray's 31 points on 11 of 18 shooting, the top scorers, how the Nuggets won in the paint and on the break, and the next game.",
+ "figure": {
+  "player": "Jamal Murray",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0395,
+  "mass": 1.0131,
+  "label": "Jamal Murray, listed 6-4, 215 lb, reported 6-7 wingspan (RealGM; Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Brice Sensabaugh",
+   35,
+   "off the bench · 6 threes · 9 rebounds"
+  ],
+  [
+   "Jusuf Nurkić",
+   15,
+   "11 rebounds · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from VAVEL USA's game page and The Sports Encounter for the Nuggets' 137–123 win at Utah on Dec 12, 2026; NerdSports and Fastbreak Journal (Yardbarker) have the same lines for the top players and the same team totals. All 137 Denver points and all 123 Utah points add up from the player lines, and the quarter scores (38–32–36–31 to 33–32–26–32) add up to the final (VAVEL; NerdSports; Hoops Nightly). Shooting (49 of 89, 16 of 37 from three, 23 of 29 FT for Denver; 45 of 93, 14 of 42, 19 of 24 for Utah), assists (37–33) and rebounds (34–45) also add up from the player lines. Points in the paint (58–48) are from The Sports Encounter, Fastbreak Journal and Hoops Nightly (Deseret News also has Denver's 58). Points off turnovers (29–11) and fast-break points (28–17) are from NerdSports, Fastbreak Journal and The Sports Encounter; offensive rebounds (6–12) from Deseret News. Biggest lead: Denver 26, at 132–106 with 3:36 left (Fastbreak Journal; Field Level Media and Hoops Nightly also have 26); Denver led wire to wire, Utah never led (Fastbreak Journal; Denver Stiffs' recap headline: \"Denver Nuggets jump on Utah Jazz early and earn wire to wire win\"). Records and ranks are from the site's standings after Saturday's games (data/season.json, morning update of Dec 13).",
+  "Jamal Murray scored 31 on 11 of 18 shooting, 5 of 8 from three and 4 of 5 at the line, with 5 rebounds, 4 assists and no turnovers (VAVEL; NerdSports; Fastbreak Journal). Nikola Jokić had 19 points on 9 of 14 and 10 assists; Christian Braun 19, Julian Strawther 17 off the bench and Cameron Johnson 13 with 8 assists (Field Level Media; Sportando). Utah's Brice Sensabaugh scored 35 off the bench, 27 in the first half, with six threes and 9 rebounds (Field Level Media; Roundtable Sports on Yahoo). Utah closed the first half on a 7–0 run to trail 70–65 (Field Level Media; Roundtable Sports). Utah committed 20 turnovers, 14 of them in the second half (Deseret News; Yahoo Sports). Denver has won two of its last three after a three-game losing streak (Field Level Media). Next: the Nuggets visit Portland on Tuesday at 11:00 PM ET (Covers; SportBusy); Portland won the first meeting 118–110 in Denver on Nov 2 (Covers; the site's results).",
+  "The play of the game is an original illustration of Jamal Murray's 25-foot running pull-up 3-pointer with 10:23 left in the third quarter. Fastbreak Journal has Darryn Peterson's floater cutting it to 72–69 at 11:22 and Murray's three straight threes at 10:47, 10:23 and 9:09; Hoops Nightly's play-by-play has Murray's three at 10:47 for 75–69, his 25-foot running pull-up three at 10:23 for 78–69 and his 26-foot pull-up three off Jokić's pass at 9:09 for 82–74. So the board goes from Nuggets +6 to Nuggets +9. The recaps don't describe the defense on the play, so it is drawn as the template's pull-up. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Denver Nuggets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Murray's listed 6-foot-4 and 215 pounds (RealGM), with arms scaled to a reported 6-foot-7 wingspan (Sportskeeda), in the Nuggets' road colors with No. 27. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "VAVEL USA: Denver Nuggets 137-123 Utah Jazz, Nikola Jokic and Jamal Murray command NBA win",
+   "https://www.vavel.com/en-us/nba/2026/12/12/1283438-nuggets-vs-jazz-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+   "Player box, team totals, quarter scores, halftime, third-quarter runs"
+  ],
+  [
+   "The Sports Encounter: Denver Nuggets Beat Utah Jazz as Murray and Jokić Pounce on Rebounds and Possessions",
+   "https://thesportsencounter.com/2026/12/13/denver-nuggets-utah-jazz-murray-jokic-possession-efficiency/",
+   "Player box (check), team totals, points in the paint, fast-break points, biggest lead"
+  ],
+  [
+   "Fastbreak Journal (Yardbarker): Nuggets Beat Jazz As Nikola Jokić Posts 19 Points And 10 Assists",
+   "https://www.yardbarker.com/nba/articles/nuggets_beat_jazz_as_nikola_joki_posts_19_points_and_10_assists/s1_17908_44704787",
+   "Wire to wire, biggest lead 132–106 at 3:36, Peterson's floater to 72–69, Murray's three threes at 10:47, 10:23, 9:09, team totals"
+  ],
+  [
+   "Hoops Nightly: Nuggets at Jazz, Dec 12",
+   "https://hoopsnightly.com/games/2026-12-12-den-at-uta",
+   "Quarter scores, play-by-play for Murray's threes (75–69, 78–69, 82–74), points in the paint, biggest lead"
+  ],
+  [
+   "NerdSports: Nuggets vs Jazz Recap: Murray Leads Denver to 137-123 Win",
+   "https://nerdsports.com/2026/12/12/nuggets-jazz-recap-murray-31/",
+   "Stat lines, quarter scores, team totals, turnovers, next games"
+  ],
+  [
+   "GMA News (Field Level Media/Reuters): Jamal Murray leads turnaround as Nuggets end Jazz's hot stretch",
+   "https://www.gmanetwork.com/news/sports/basketball/1012496/nba-jamal-murray-leads-turnaround-as-nuggets-end-jazz-s-hot-strh/story/",
+   "Stat lines, Sensabaugh's 27 in the first half, Utah's 7–0 close to the half, runs, biggest lead 26, two of three"
+  ],
+  [
+   "Deseret News: The Jazz can't overcome shooting woes and two other takeaways",
+   "https://deseret.com/sports/2026/12/12/the-jazz-cant-overcome-shooting-woes-and-two-other-takeaways-from-utahs-14-point-loss-to-the-denver-nuggets",
+   "Rebounds 45–34, offensive rebounds 12–6, turnovers by half, Denver's 58 in the paint"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Utah Jazz Fall to Denver Nuggets Despite Brice Sensabaugh's 35-Point Performance",
+   "https://sports.yahoo.com/nba/articles/utah-jazz-fall-denver-nuggets-061434375.html",
+   "Sensabaugh's first half, halftime 70–65 after a 7–0 run"
+  ],
+  [
+   "Sportando: Denver takes care of business in Salt Lake City with a 137-123 win",
+   "https://sportando.basketball/en/denver-takes-care-of-business-in-salt-lake-city-with-a-137-123-win",
+   "Stat lines (check)"
+  ],
+  [
+   "Denver Stiffs: Recap: Denver Nuggets jump on Utah Jazz early and earn wire to wire win",
+   "https://www.denverstiffs.com/recap-denver-nuggets-jump-on-utah-jazz-early-and-earn-wire-to-wire-win/",
+   "Wire to wire (headline only; page would not open)"
+  ],
+  [
+   "Covers: Denver Nuggets schedule and results",
+   "https://www.covers.com/sport/basketball/nba/teams/main/denver-nuggets",
+   "Next game at Portland Dec 15, 11:00 PM ET; Nov 2 meeting 110–118"
+  ],
+  [
+   "SportBusy: Denver Nuggets at Portland Trail Blazers",
+   "https://www.sportbusy.com/games/nba/14330386-denver-nuggets-at-portland-trail-blazers-2026-12-16/",
+   "Next game time (check)"
+  ],
+  [
+   "RealGM: Jamal Murray bio",
+   "https://basketball.realgm.com/player/Jamal-Murray/Bio/49976",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Sportskeeda: How tall is Jamal Murray?",
+   "https://www.sportskeeda.com/basketball/jamal-murray-height",
+   "Wingspan for the figure"
+  ]
+ ]
+}

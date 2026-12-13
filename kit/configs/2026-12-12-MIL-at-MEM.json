@@ -1,0 +1,241 @@
+{
+ "team": "MEM",
+ "D": "  const D = {\n    date: 'Sat, Dec 12, 2026',\n    us: 136, them: 103, record: '17–9', usName: 'Grizzlies', themName: 'Bucks',\n    quarters: [[28, 21], [39, 22], [31, 37], [38, 23]],\n    leadUs: 35, leadThem: 3,\n    star: {name: 'Cedric Coward', stats: [['Points', 25, 30], ['Rebounds', 11, 15], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Cedric Coward', pts: 25, note: '6 of 11 from three · 11 rebounds · 7 assists'},\n      {name: 'Cam Spencer', pts: 25, note: '10 of 16 · 5 of 7 from three · 8 assists'},\n      {name: 'Zach Edey', pts: 19, note: '7 of 8 · 8 rebounds'},\n      {name: 'Javon Small', pts: 17, note: 'off the bench · 9 assists'},\n      {name: 'Isaiah Stewart', pts: 10, note: 'off the bench · 4 of 8'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 60, them: 36},\n      {label: 'Rebounds', us: 53, them: 30},\n      {label: 'Assists', us: 38, them: 26},\n      {label: 'Bench points', us: 51, them: 34},\n    ],\n    gaps: [\n      {label: 'Steals', us: 6, them: 10},\n      {label: 'Third-quarter points', us: 31, them: 37},\n    ],\n    next: {opp: 'vs Warriors', when: 'Mon, Dec 14, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cedric Coward's 42-foot three that banked in at the third-quarter horn, off Zach Edey's rebound and pass, making it 98–80. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Coward at the horn",
+  "subP": "Coward from 42 feet, end of the 3rd",
+  "subL": "Cedric Coward from 42 feet, Grizzlies up 95–80 at the end of the 3rd",
+  "m0": "Grizzlies +15",
+  "m1": "Grizzlies +18",
+  "num": "23",
+  "cap1": "Coward banks it in. Grizzlies by 18.",
+  "cap2": "98–80 after the Bucks had cut it to 12.",
+  "clock": [
+   1.0,
+   0.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Grizzlies 136, Bucks 103 · Dec 12, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Grizzlies'] : ['Bucks at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Spencer and Coward,', '25 each. Up 35.'] : ['Cam Spencer and Cedric Coward scored 25 each as Memphis led by as many as 35.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Grizzlies improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Biggest halftime lead this season'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Grizzlies up 24 at the half', 'after a 39–22 second'] : ['Grizzlies up 24 at the half after winning the second quarter 39–22']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Grizzlies ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Grizzlies’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Coward: 25 points,', '11 boards, 7 assists'] : ['Cedric Coward: 25 points, 11 rebounds and 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 11 from three, the', 'last from 42 at the horn.'] : ['6 of 11 from three, the last from 42 feet at the third-quarter horn.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Spencer and Coward:', '50 of the 136'] : ['Cam Spencer and Cedric Coward combined for 50 of 136']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Memphis had', '38 assists on 50 baskets.'] : ['Bucks in gray. Memphis had 38 assists on its 50 baskets.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Warriors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Third game of a six-game', 'homestand at FedExForum.'] : ['The third game of a six-game homestand at FedExForum.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Grizzlies 136 · Bucks 103 · Dec 12'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Coward at the horn'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Coward'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 580) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 192, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 224, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Grizzlies' 136 to 103 home win over the Bucks: Cedric Coward's 42-foot three that banked in at the third-quarter horn to make it 98 to 80, quarter-by-quarter scoring, Coward's 25 points, 11 rebounds and 7 assists, Cam Spencer's 25, the top scorers, how the Grizzlies won, and the next game.",
+ "figure": {
+  "player": "Cedric Coward",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.1201,
+  "mass": 0.9852,
+  "label": "Cedric Coward, listed 6-5, 206 lb, No. 23 (Basketball-Reference); 7-2¼ wingspan (2025 draft combine, Sports Illustrated)"
+ },
+ "loser_top": [
+  [
+   "Jaime Jaquez Jr.",
+   22,
+   "9 of 15 · 3 threes"
+  ],
+  [
+   "Tyler Herro",
+   17,
+   "3 threes"
+  ],
+  [
+   "Brayden Burries",
+   14,
+   "off the bench · 5 steals"
+  ]
+ ],
+ "notes": [
+  "Box score from Sports Illustrated's scoreboard for the Grizzlies' 136–103 home win over Milwaukee on Dec 12, 2026; Digest Sports has the same player lines, starters and team totals. All 136 Memphis points and all 103 Milwaukee points add up from the player lines, and the quarter scores (28–39–31–38 to 21–22–37–23) add up to the final. Shooting (50 of 90, 19 of 38 from three, 17 of 23 FT for Memphis; 38 of 87, 18 of 46, 9 of 11 for Milwaukee), assists (38–26), steals (6–10) and rebounds (53–30, the player-line totals, as in the WJOX and Yahoo Sports stories; Hoops Nightly's team count is 65–34) are from the box score. Points in the paint (60–36) are from Hoops Nightly, WJOX and Yahoo Sports. Bench points (51–34) are summed from the player lines (Memphis starters Spencer, Coward, Edey, Murray and Wells; Milwaukee starters Jaquez, Herro, Ware, Nance and Rollins). Biggest leads: Memphis 35, at 136–101 (AP; Digest Sports play-by-play), and Milwaukee 3, at 3–0 and 8–5 in the first quarter (Digest Sports; WJOX). Records and ranks are from the site's standings after Saturday's games (data/season.json, morning update of Dec 13).",
+  "Cam Spencer and Cedric Coward each scored 25 (AP). Spencer made 10 of 16, 5 of 7 from three, with 8 assists; Coward had 11 rebounds and 7 assists and made 6 of 11 threes (AP; Yahoo Sports; box score). Zach Edey added 19 and 8 rebounds and Javon Small 17 with 9 assists off the bench (AP; Yahoo Sports). Memphis went on a 19–2 run in the first quarter to lead 24–10 (WJOX), scored 14 straight late in the second quarter (Yahoo Sports) and led 67–43 at the half, its largest halftime lead of the season (AP). Milwaukee won the third quarter 37–31 and twice cut it to 12 in its last 65 seconds (Yahoo Sports). Memphis had 38 assists, its second-most this season (WJOX). Bucks coach Taylor Jenkins faced Memphis for the first time since it fired him in March 2025 (AP). Ty Jerome (hamstring) and Cam Boozer (ankle) did not play; Jerami Grant returned after missing nine games (AP). Next: the Grizzlies host Golden State on Monday, the third game of a six-game homestand, and the Bucks visit Dallas on Monday (AP).",
+  "The play of the game is an original illustration of Cedric Coward's 42-foot three at the end of the third quarter. The Digest Sports play-by-play has Kel'el Ware's alley-oop dunk at 0:36 (92–80), Kris Murray's 24-foot three at 0:18 (95–80) and Coward's 42-foot three at 0:00 (98–80); the SI play-by-play has the same three at 0:00, assisted by Edey. Yahoo Sports says Edey grabbed the rebound and passed to Coward, whose 42-foot heave from near midcourt banked in before the horn; WJOX says he banked in a half-court shot at the buzzer. So the board goes from Grizzlies +15 to Grizzlies +18. The exact release time isn't reported, so the clock box only runs down the last second as the ball flies. It is drawn as the template's pull-up; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Memphis Grizzlies or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Coward's listed 6-foot-5 and 206 pounds (Basketball-Reference; No. 23), with arms scaled to his 7-foot-2¼ wingspan measured at the 2025 draft combine (Sports Illustrated), in the Grizzlies' home white with No. 23. He has no approved look yet, so he is drawn with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Sports Illustrated: Milwaukee Bucks vs Memphis Grizzlies Final Score & Box Score, December 12, 2026",
+   "https://www.si.com/nba/scoreboard/bucks-vs-grizzlies-12-12-2026-1816",
+   "Player box, quarter scores, play-by-play (Coward's three at 0:00 of the third, assisted by Edey)"
+  ],
+  [
+   "Digest Sports: Bucks vs Grizzlies NBA Box Score, Dec 12, 2026",
+   "https://digestsports.com/nba/games/bucks-vs-grizzlies-2026-12-12/",
+   "Player box, starters and team totals (check), biggest leads, play-by-play (Ware 92–80 at 0:36, Murray 95–80 at 0:18, Coward's 42-foot three for 98–80 at 0:00)"
+  ],
+  [
+   "ABC News (AP): Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103",
+   "https://abcnews.com/Sports/wireStory/spencer-coward-score-25-grizzlies-beat-bucks-136-138879748",
+   "Stat lines, largest halftime lead of the season, biggest lead 35, Jenkins, injuries, next games, six-game homestand"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Grizzlies' 39-22 Second Quarter Buries Bucks in 136-103 Win",
+   "https://sports.yahoo.com/nba/articles/grizzlies-39-22-second-quarter-020306077.html",
+   "Coward's 42-foot banked heave off Edey's rebound, 14 straight in the second, paint 60–36, rebounds 53–30, 17–9, starters"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): 3 Takeaways From Grizzlies' 136-103 Win vs. Bucks",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-grizzlies-136-103-023519806.html",
+   "Milwaukee cutting it to 12 twice late in the third, Coward's banked heave, Small's 17 and 9"
+  ],
+  [
+   "WJOX: Cam Spencer, Grizzlies coast past Bucks",
+   "https://www.joxfm.com/2026/12/12/cam-spencer-grizzlies-coast-past-bucks/",
+   "19–2 first-quarter run, 8–5 Milwaukee lead, half-court bank at the buzzer, 38 assists, paint points"
+  ],
+  [
+   "Hoops Nightly: Grizzlies score 39 in the second quarter and run the Bucks out of FedExForum",
+   "https://hoopsnightly.com/games/2026-12-12-mil-at-mem/story",
+   "Quarter flow, paint points, biggest lead (check)"
+  ],
+  [
+   "Basketball-Reference: Cedric Coward",
+   "https://basketball-reference.com/players/c/cowarce01.html",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Sports Illustrated: Potential Duke Basketball Prize Posts Absurd Draft Measurement",
+   "https://www.si.com/college/duke/basketball/potential-duke-basketball-prize-absurd-draft-measurement-5-12-25",
+   "Wingspan for the figure"
+  ]
+ ]
+}
