@@ -1,0 +1,103 @@
+{
+ "headline": "Hyland's seven threes carry Minnesota past Phoenix",
+ "dek": "Bones Hyland made 7 threes and scored 28 as Minnesota never trailed.",
+ "three": [
+  [
+   "Bones Hyland: 28 points and 7 threes",
+   "7 of 14 from three, with 6 assists and 5 rebounds."
+  ],
+  [
+   "Timberwolves up 23 at the half, then led by as many as 25",
+   "Bones Hyland and Zyon Pullin combined for 53 of 131."
+  ],
+  [
+   "Won it from three and moving the ball",
+   "Threes made 18–10; assists 30–25. Minnesota made 18 threes to Phoenix’s 10 and had 30 assists to 25."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   10
+  ],
+  [
+   "Assists",
+   30,
+   25
+  ],
+  [
+   "Rebounds",
+   36,
+   32
+  ],
+  [
+   "Offensive rebounds",
+   12,
+   8
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Bones Hyland",
+   "MIN",
+   "7 of 14 from three, 6 assists",
+   28
+  ],
+  [
+   "Zyon Pullin",
+   "MIN",
+   "off the bench, career high, 8 of 9",
+   25
+  ],
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "9 of 14, 5 of 7 from three",
+   25
+  ],
+  [
+   "Ayo Dosunmu",
+   "MIN",
+   "8 assists, 76-foot bank at the half",
+   23
+  ]
+ ],
+ "linescore": {
+  "away": [
+   43,
+   28,
+   32,
+   28
+  ],
+  "home": [
+   20,
+   28,
+   37,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-12-MIN-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Dillon Brooks",
+    "PHX",
+    "11 of 19 · 3 threes",
+    28
+   ],
+   [
+    "Miles Bridges",
+    "PHX",
+    "10 of 11 from the field",
+    26
+   ]
+  ],
+  "source": "box score"
+ }
+}

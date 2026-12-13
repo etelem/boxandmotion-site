@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-12-ORL-PHI.html",
+  "team": "ORL",
+  "home": false,
+  "number": "4",
+  "player": "Jalen Suggs",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0,
+    "mass": 0.9876
+  },
+  "build_note": "Listed 6-5, 207 lb, No. 4 (Wikipedia); no recent wingspan reported",
+  "kicker": "MAGIC 118 · 76ERS 100 · DEC 12",
+  "hook": [
+    "Jalen Suggs’s fifth three",
+    "shuts the door in Philly"
+  ],
+  "clock": "Q4 · 5:17",
+  "us": "ORL",
+  "them": "PHI",
+  "score_before": [
+    106,
+    91
+  ],
+  "score_make": [
+    109,
+    91
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "From 23 feet, 5:17 left.",
+    "Magic by 18."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Magic",
+    "them": "76ers",
+    "us_pts": 118,
+    "them_pts": 100
+  },
+  "star": {
+    "name": "Jalen Suggs",
+    "big": 22,
+    "big_label": "points, a season high",
+    "lines": [
+      "5 of 12 from three",
+      "Bane: 20 points"
+    ]
+  },
+  "story": "Orlando never trailed. When Philadelphia cut it to 13 in the fourth, Jalen Suggs answered from 23 feet with 5:17 left, and the Magic won 118–100.",
+  "aria": "Animated Short: Jalen Suggs's 23-foot 3-pointer off Anthony Black's pass with 5:17 left that made it 109–91 Magic. Orlando beats Philadelphia 118–100 and never trailed. An original illustration, not traced from footage, not to scale."
+}
