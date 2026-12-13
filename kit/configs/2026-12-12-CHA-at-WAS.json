@@ -1,0 +1,225 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Sat, Dec 12, 2026',\n    us: 96, them: 90, record: '6–17', usName: 'Hornets', themName: 'Wizards',\n    quarters: [[19, 33], [24, 25], [29, 17], [24, 15]],\n    leadUs: 6, leadThem: 23,\n    star: {name: 'Brandon Miller', stats: [['Points', 25, 30], ['Rebounds', 9, 10], ['Assists', 1, 5]]},\n    scorers: [\n      {name: 'Brandon Miller', pts: 25, note: '9 of 17 · 4 threes · 9 rebounds'},\n      {name: 'Coby White', pts: 16, note: '8 assists · the go-ahead layup'},\n      {name: 'Dennis Schröder', pts: 12, note: 'off the bench · 4 of 4 FT'},\n      {name: 'Moussa Diabaté', pts: 11, note: '10 rebounds · 6 offensive'},\n      {name: 'Grayson Allen', pts: 10, note: '2 threes · 5 rebounds'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 52, them: 43},\n      {label: 'Offensive rebounds', us: 18, them: 12},\n      {label: 'Threes made', us: 14, them: 10},\n      {label: 'Field goals made', us: 34, them: 33},\n    ],\n    gaps: [\n      {label: 'Blocks', us: 7, them: 11},\n      {label: 'Steals', us: 7, them: 9},\n    ],\n    next: {opp: 'vs Raptors', when: 'Mon, Dec 14, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Coby White's fast-break layup with 24.1 seconds left, right after he took the ball from Trae Young, that broke a 90–90 tie and gave Charlotte the lead for good. Drawn with the house drive-and-layup template: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "White’s steal and score",
+  "subP": "White off the steal, 24 seconds left",
+  "subL": "Coby White off the steal, tied 90–90 with 24 seconds left",
+  "m0": "Tied",
+  "m1": "Hornets +2",
+  "num": "3",
+  "cap1": "White’s go-ahead layup. Hornets by 2.",
+  "cap2": "92–90 with 24 seconds left, the lead for good.",
+  "clock": [
+   26,
+   24.1
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hornets at Wizards Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 96, Wizards 90 · Dec 12, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hornets at', 'Wizards'] : ['Hornets at Wizards']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 23, then a 20–3', 'finish. Skid over.'] : ['Down 23 in the second quarter and 11 in the fourth, the Hornets closed on a 20–3 run to end a three-game skid.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three-game skid over'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets down 15 at the half,', 'won the 2nd half 53–32'] : ['Hornets down 15 at the half, then won the second half 53–32']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Wizards ${D.leadThem}; Hornets came all the way back"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Miller: 25', 'and 9 rebounds'] : ['Brandon Miller: 25 points and 9 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 17, 4 threes, the', 'tying one at 0:38.5.'] : ['9 of 17 with 4 threes, the last one tying it 90–90 with 38.5 seconds left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Miller and White:', '41 of the 96'] : ['Brandon Miller and Coby White combined for 41 of 96']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and from three'] : ['Won it on the glass and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in gray. Charlotte had', '52 rebounds to 43, 18 offensive.'] : ['Wizards in gray. Charlotte out-rebounded Washington 52–43, with 18 offensive rebounds to 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'14th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Raptors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Charlotte also won the last', 'meeting, 115–103 on Nov 30.'] : ['Charlotte also won the last meeting, 115–103 on Nov 30.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 96 · Wizards 90 · Dec 12'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'White’s steal and score'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Miller'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 96 to 90 road win at Washington: Coby White's fast-break layup off a steal with 24 seconds left that broke a 90 to 90 tie, quarter-by-quarter scoring as Charlotte came back from 23 down, Brandon Miller's 25 points and 9 rebounds, the top scorers, how the Hornets won, and the next game.",
+ "figure": {
+  "player": "Coby White",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0132,
+  "mass": 1.0012,
+  "label": "Coby White, listed 6-4, 210 lb (Basketball-Reference), No. 3 (FOX Sports); 6-5 wingspan (2019 draft combine, via Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Trae Young",
+   16,
+   "6 of 16 · 4 assists"
+  ],
+  [
+   "Alex Sarr",
+   13,
+   "6 of 10 · 3 blocks"
+  ],
+  [
+   "Anthony Davis",
+   12,
+   "11 rebounds · 3 steals · 3 blocks"
+  ]
+ ],
+ "notes": [
+  "Box score from RealGM for the Hornets' 96–90 win at Washington on Dec 12, 2026. All 96 Charlotte points and all 90 Washington points add up from the player lines, and the quarter scores (19–24–29–24 to 33–25–17–15) add up to the final. Shooting (34 of 89, 14 of 42 from three, 14 of 16 FT for Charlotte; 33 of 81, 10 of 28, 14 of 16 for Washington), player rebounds (52–43; 18–12 offensive), steals (7–9) and blocks (7–11) are from RealGM; NerdSports and The Sports Leader have the same 52–43 rebounding edge, and NerdSports the same 18–12 offensive rebounds and 14-of-42 / 10-of-28 threes. The AP story (via ABC News), Yardbarker, NerdSports and The Sports Leader have the same lines for Brandon Miller (25 points, 9 rebounds, 9 of 17, 4 of 10 from three), Coby White (16, 8 assists), Moussa Diabaté (11 and 10, 6 offensive), Naz Reid (14 rebounds), Trae Young (16), Anthony Davis (12 and 11), AJ Dybantsa (12 and 10) and Alex Sarr (13, 3 blocks). Records and ranks are from the site's standings after Saturday's games.",
+  "Washington led 33–19 after one and 58–43 at the half; its biggest lead was 23, at 50–27 on Tre Johnson's 31-foot pull-up three with 6:11 left in the second quarter (Yardbarker; AP says Charlotte rallied from 23 down). Charlotte opened the second half on a 19–2 run, capped by White's 25-foot three for a 62–60 lead at 5:35 of the third, its first lead since the opening quarter (Yardbarker; The Sports Leader), but trailed 75–72 after three. Johnson's 30-foot step-back three made it 87–76 at 7:00 of the fourth; the Hornets then closed on a 20–3 run (AP; it adds up from 87–76 to 96–90): an 11–0 burst tied it at 87 on Diabaté's fast-break dunk at 3:57, Kyshawn George's 26-foot three put Washington up 90–87 at 2:14, and Miller's 27-foot three off Dennis Schröder's pass tied it at 38.5 seconds (Yardbarker). Washington did not score again (The Sports Leader). Reid and Schröder each made two free throws to close it. The Hornets won the second half 53–32 (NerdSports; from the quarter scores). The win ended a three-game losing streak (The Sports Leader; Yahoo Sports). Charlotte won the last meeting 115–103 on Nov 30 (the site's results). Next: Charlotte hosts Toronto on Monday; Washington plays at Boston (AP; NerdSports).",
+  "The play of the game is an original illustration of Coby White's go-ahead basket: Yardbarker's play-by-play recap has White taking the ball from Trae Young at 25.5 seconds and scoring on a fast-break layup at 24.1 for a 92–90 lead, right after Miller's tying three. The Sports Leader says Young tried a crossover on White, the ball got loose, and White stole it and scored on the fast break with 24 seconds left to give Charlotte the lead for good; the AP story and Yahoo Sports also call it the go-ahead layup with 24 seconds left, after a Young turnover. So the board goes from tied to Hornets +2. The house drive-and-layup drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Coby White's listed 6-foot-4 and 210 pounds (Basketball-Reference) with No. 3 (FOX Sports), arms scaled to his 6-foot-5 wingspan at the 2019 draft combine (Tankathon), in the Hornets' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "RealGM: Dec 12, 2026 - Charlotte Hornets 96 at Washington Wizards 90 box score",
+   "https://basketball.realgm.com/nba/boxscore/2026-12-12/Charlotte-at-Washington/530853",
+   "Player box, quarter scores, team totals, records"
+  ],
+  [
+   "ABC News (AP): Miller helps the Hornets rally from a 23-point deficit to beat the Wizards 96-90",
+   "https://abcnews.com/Sports/wireStory/miller-helps-hornets-rally-23-point-deficit-beat-138880231",
+   "23-point deficit, 20–3 finish, White's go-ahead layup, stat lines, next games"
+  ],
+  [
+   "Yardbarker: Hornets Beat Wizards As Brandon Miller Fuels 23-Point Comeback",
+   "https://www.yardbarker.com/nba/articles/hornets_beat_wizards_as_brandon_miller_fuels_23_point_comeback/s1_17908_44704074",
+   "Clock and scores: 50–27 at 6:11 Q2, 62–60 at 5:35 Q3, 87–76 at 7:00, 87–87 at 3:57, 90–87 at 2:14, Miller's three at 0:38.5, White's steal at 0:25.5 and layup at 0:24.1"
+  ],
+  [
+   "The Sports Leader: Hornets rally from down 23 to beat Wizards, snap 3-game skid",
+   "https://www.thesportsleader.com/2026/12/12/hornets-rally-from-down-23-to-beat-wizards-snap-3-game-skid/",
+   "How White's steal happened, 19–2 run, rebounds 52–43, streak"
+  ],
+  [
+   "NerdSports: Hornets Rally Past Wizards 96-90 Behind Brandon Miller",
+   "https://nerdsports.com/2026/12/12/hornets-wizards-recap-brandon-miller-comeback/",
+   "Quarter scores, second half 53–32, threes and rebounds (check), records, next games"
+  ],
+  [
+   "Yahoo Sports: Hornets Make Franchise History After Finding Themselves Down by 23 Points",
+   "https://sports.yahoo.com/nba/articles/hornets-franchise-history-finding-themselves-031652389.html",
+   "Young's turnover before White's layup, skid over"
+  ],
+  [
+   "Basketball-Reference: Coby White",
+   "https://www.basketball-reference.com/players/w/whiteco01.html",
+   "Listed height and weight for the figure"
+  ],
+  [
+   "FOX Sports: Coby White bio",
+   "https://www.foxsports.com/nba/coby-white-player-bio",
+   "Jersey number"
+  ],
+  [
+   "Tankathon: Coby White draft profile",
+   "https://www.tankathon.com/players/coby-white",
+   "2019 combine wingspan for the figure"
+  ]
+ ]
+}

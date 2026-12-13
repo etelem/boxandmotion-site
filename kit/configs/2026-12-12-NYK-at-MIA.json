@@ -1,0 +1,247 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Sat, Dec 12, 2026',\n    us: 104, them: 98, record: '16–8', usName: 'Heat', themName: 'Knicks',\n    quarters: [[27, 17], [27, 27], [29, 24], [21, 30]],\n    leadUs: 17, leadThem: 2,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 23, 25], ['Rebounds', 16, 20], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 23, note: '10 of 18 · 16 rebounds · 7 assists'},\n      {name: 'Ryan Conwell', pts: 17, note: 'off the bench · 4 of 8 from three'},\n      {name: 'Klay Thompson', pts: 15, note: '3 threes · 6 in the last 1:35'},\n      {name: 'Davion Mitchell', pts: 15, note: '6 of 14 · 7 assists'},\n      {name: 'Bobby Portis', pts: 12, note: 'off the bench · 4 of 6 from three'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 16, them: 12},\n      {label: 'Field goals made', us: 36, them: 35},\n      {label: 'Steals', us: 8, them: 7},\n    ],\n    gaps: [\n      {label: 'Shots taken', us: 83, them: 96},\n    ],\n    next: {opp: 'at Bulls', when: 'Mon, Dec 14, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Giannis Antetokounmpo's 3-pointer out of a timeout with 2:01 left that made it 98–93, right after Tyler Kolek's three had cut Miami's lead to 95–93. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Giannis’s three",
+  "subP": "Giannis from three, 2:01 left",
+  "subL": "Giannis Antetokounmpo out of a timeout, Heat up 95–93 with 2:01 left",
+  "m0": "Heat +2",
+  "m1": "Heat +5",
+  "num": "7",
+  "cap1": "Giannis’s three. Heat by 5.",
+  "cap2": "98–93, his only three of the night.",
+  "clock": [
+   124,
+   121
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 104, Knicks 98 · Dec 12, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Heat'] : ['Knicks at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Giannis 23, 16 boards.', 'Up 17, then held on.'] : ['Giannis Antetokounmpo had 23 points and 16 rebounds; Miami led by 17 and held off a late Knicks push.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'10 straight home wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat up 10 at the half,', 'by 15 after three'] : ['Heat up 10 at the half and 15 after three; the Knicks got within 2 late']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}, Knicks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 23,', '16 rebounds, 7 assists'] : ['Giannis Antetokounmpo: 23 points, 16 rebounds, 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 18, and the three', 'that stopped the rally.'] : ['10 of 18, and the three that stopped the Knicks’ rally with 2:01 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis and Conwell:', '40 of the 104'] : ['Giannis Antetokounmpo and Ryan Conwell combined for 40 of 104']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and off the bench'] : ['Won it at the line and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Knicks in gray. Miami made 16 free', 'throws to 12; its bench scored 40.'] : ['Knicks in gray. Miami made 16 free throws to New York’s 12, and its bench scored 40.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami has won 16 of its last', '20 after an 0–4 start.'] : ['Miami has won 16 of its last 20 after an 0–4 start.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 104 · Knicks 98 · Dec 12'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Giannis’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 100;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 104 to 98 home win over New York: Giannis Antetokounmpo's 3-pointer out of a timeout with 2 minutes 1 second left that made it 98 to 93 after the Knicks had cut a 17-point lead to 2, quarter-by-quarter scoring, his 23 points, 16 rebounds and 7 assists, the top scorers, how the Heat won, and the next game.",
+ "figure": {
+  "player": "Giannis Antetokounmpo",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0454,
+  "label": "Giannis Antetokounmpo, listed 6-11, 250 lb (StatMuse), No. 7 (Eurohoops); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Jalen Brunson",
+   24,
+   "9 of 26 · 6 assists"
+  ],
+  [
+   "OG Anunoby",
+   21,
+   "7 of 13 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from FantasyTeamAdvice for the Heat's 104–98 win over the Knicks on Dec 12, 2026; its Mikal Bridges row was cut off, so his line (16 points, 4 of 11, 4 threes, 4 of 6 FT, 7 rebounds, 1 steal) is from NBC Sports. With it, all 104 Miami points and all 98 New York points add up from the player lines, and the quarter scores (27–27–29–21 to 17–27–24–30, FantasyTeamAdvice; Yahoo Sports has the same 27–17, 54–44 and 83–68 checkpoints) add up to the final. Field goals (36 of 83 to 35 of 96; SI has New York at 36.5%), threes (16 each), free throws (16 of 27 to 12 of 18) and steals (8–7) are summed from those lines. Bleacher Report, Yahoo Sports, the AP story (via ABC News), Sportando and 640 WXSM have the same lines for Giannis Antetokounmpo (23 points, 16 rebounds, 7 assists; Sportando lists 17 rebounds), Ryan Conwell (17), Klay Thompson (15), Davion Mitchell (15), Bobby Portis (12), Bam Adebayo (11 and 14), Jalen Brunson (24, 9 of 26), OG Anunoby (21, 7 of 13 from three), Mikal Bridges (16), Karl-Anthony Towns (15 and 15) and Tyler Kolek (11). Miami's bench scored 40 (Yahoo Sports; Conwell, Andrew Wiggins, Nikola Jović, Portis and Dru Smith add up to 40). SI has 8 of Giannis' rebounds on the offensive glass. Records and ranks are from the site's standings after Saturday's games.",
+  "Miami closed the first quarter on a 14–0 run from a 12–12 tie (640 WXSM) and led 27–17 after one and 54–44 at the half (Yahoo Sports). Its biggest lead was 17, at 78–61 on Portis' 24-footer with 3:42 left in the third, after his three straight threes (640 WXSM; AP has an 18–5 third-quarter run to a 17-point lead). New York never led by more than 2 (SI). The Knicks cut it to 95–93 on Kolek's 23-footer off Bridges' pass with 2:26 left (Yardbarker; 640 WXSM). Giannis answered out of a timeout with a three at 2:01 for 98–93 (Yardbarker; Yahoo Sports; 640 WXSM). Thompson made 2 of 3 free throws at 1:35 for 100–93, banked in a layup at 34.5 seconds, and made two more at 14.2 seconds for the 104–98 final; Brunson's bank shot at 49.5 seconds and Anunoby's three at 17.0 seconds were New York's last points (Yardbarker). It was Miami's 10th straight home win (Bleacher Report), and the Heat are 16–4 in their last 20 after an 0–4 start (AP; 640 WXSM). New York has lost six of seven (AP; Yahoo Sports). Miami won the earlier meeting 108–105 in New York on Nov 27 (the site's results). Next: the Heat play at Chicago and the Knicks at Houston on Monday (AP).",
+  "The play of the game is an original illustration of Giannis Antetokounmpo's 3-pointer with 2:01 left: Yardbarker's play-by-play recap has it at 2:01 for a five-point lead, his only three of the game (the box score has him 1 of 2 from three), right after Kolek's three made it 95–93 at 2:26. Yahoo Sports and 640 WXSM say he hit it out of a timeout to answer Kolek. Yardbarker puts it at 27 feet and 640 WXSM at 26, so the drawing places it a step behind the arc without a distance on screen. So the board goes from Heat +2 to Heat +5. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Giannis Antetokounmpo's listed 6-foot-11 and 250 pounds (StatMuse), in the Heat's home white with No. 7 (Eurohoops). No wingspan from a named source was found, so his arms are drawn at the default length. His look is the proposed one on file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "FantasyTeamAdvice: New York Knicks vs Miami Heat Live Score & Player Stats - Dec 12, 2026",
+   "https://fantasyteamadvice.com/nba/scores/knicks-vs-heat-december-12-2026",
+   "Player box, quarter scores"
+  ],
+  [
+   "NBC Sports: Mikal Bridges hits four triples, scores 16 points",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/mikal-bridges-hits-four-triples-scores-16-points",
+   "Bridges' full line"
+  ],
+  [
+   "ABC News (AP): Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
+   "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-23-heat-hold-off-knicks-104-138881575",
+   "18–5 run, 17-point lead, Kolek's three to within 2, Giannis' answer, 16–4 in 20, next games"
+  ],
+  [
+   "Yardbarker: Miami Heat Beat Knicks As Giannis Antetokounmpo Posts 23 And 16",
+   "https://yardbarker.com/nba/articles/miami_heat_beat_knicks_as_giannis_antetokounmpo_posts_23_and_16/s1_17908_44704839",
+   "Fourth-quarter clock and scores: Kolek's three at 2:26, Giannis' three at 2:01, Thompson's free throws and layup, Anunoby's three"
+  ],
+  [
+   "Yahoo Sports: Heat 104, Knicks 98: \"A 9-24 from JB is hard to overcome\"",
+   "https://sports.yahoo.com/nba/articles/heat-104-knicks-98-9-043538406.html",
+   "Quarter checkpoints, Giannis' three out of a timeout, stat lines"
+  ],
+  [
+   "Yahoo Sports: Knicks fall to Heat for sixth loss in 7 games as comeback attempt fizzles out",
+   "https://sports.yahoo.com/nba/article/knicks-fall-to-heat-for-sixth-loss-in-7-games-as-comeback-attempt-fizzles-out-042757194.html",
+   "Miami bench 40, six losses in seven"
+  ],
+  [
+   "640 WXSM: Heat stay hot, continue Knicks' slide",
+   "https://www.640wxsm.com/2026/12/12/heat-stay-hot-continue-knicks-slide/",
+   "14–0 first-quarter run, 78–61 biggest lead, Kolek's three, Giannis' answer after a timeout, 16–4 since 0–4"
+  ],
+  [
+   "SI (All Heat): Giannis, Heat Defense Shut Down Defending Champion Knicks",
+   "https://www.si.com/nba/heat/onsi/giannis-heat-defense-lock-down-brunson-knicks-01m9pw3mmxg1",
+   "Knicks never led by more than 2, Giannis' 8 offensive rebounds, Knicks 36.5% shooting"
+  ],
+  [
+   "Bleacher Report: Giannis, Heat Beat Brunson, Knicks",
+   "https://bleacherreport.com/articles/25544616-giannis-heat-beat-brunson-knicks-box-score-stats-highlights-kat-bam-top-players",
+   "Records 16–8 and 13–12, 10th straight home win, stat lines (check)"
+  ],
+  [
+   "Sportando: Heat take down Knicks 104-98",
+   "https://sportando.basketball/en/miami-beat-new-york-heat-take-down-knicks-104-98",
+   "Stat lines (check)"
+  ],
+  [
+   "StatMuse: Giannis Antetokounmpo",
+   "https://www.statmuse.com/nba/player/antetokounmpo-97",
+   "Listed height and weight for the figure"
+  ],
+  [
+   "Eurohoops: Giannis Antetokounmpo to wear No. 7 with the Heat",
+   "https://www.eurohoops.net/en/nba-news/1988873/giannis-antetokounmpo-to-wear-no-7-with-the-heat/",
+   "Jersey number"
+  ]
+ ]
+}

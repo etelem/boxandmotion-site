@@ -1,0 +1,103 @@
+{
+ "headline": "Giannis' late three helps the Heat hold off the Knicks",
+ "dek": "Giannis Antetokounmpo had 23 points and 16 rebounds; Miami led by 17 and held off a late Knicks push.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 23 points, 16 rebounds, 7 assists",
+   "10 of 18, and the three that stopped the Knicks’ rally with 2:01 left."
+  ],
+  [
+   "Heat up 10 at the half and 15 after three; the Knicks got within 2 late",
+   "Giannis Antetokounmpo and Ryan Conwell combined for 40 of 104."
+  ],
+  [
+   "Won it at the line and off the bench",
+   "Free throws made 16–12; field goals made 36–35. Miami made 16 free throws to New York’s 12, and its bench scored 40."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   16,
+   12
+  ],
+  [
+   "Field goals made",
+   36,
+   35
+  ],
+  [
+   "Steals",
+   8,
+   7
+  ],
+  [
+   "Shots taken",
+   83,
+   96
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "10 of 18, 16 rebounds, 7 assists",
+   23
+  ],
+  [
+   "Ryan Conwell",
+   "MIA",
+   "off the bench, 4 of 8 from three",
+   17
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "3 threes, 6 in the last 1:35",
+   15
+  ],
+  [
+   "Davion Mitchell",
+   "MIA",
+   "6 of 14, 7 assists",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   17,
+   27,
+   24,
+   30
+  ],
+  "home": [
+   27,
+   27,
+   29,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-12-NYK-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "9 of 26 · 6 assists",
+    24
+   ],
+   [
+    "OG Anunoby",
+    "NYK",
+    "7 of 13 from three",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

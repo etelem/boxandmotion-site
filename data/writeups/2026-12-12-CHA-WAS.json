@@ -1,0 +1,109 @@
+{
+ "headline": "Hornets erase a 23-point deficit and close on a 20–3 run",
+ "dek": "Down 23 in the second quarter and 11 in the fourth, the Hornets closed on a 20–3 run to end a three-game skid.",
+ "three": [
+  [
+   "Brandon Miller: 25 points and 9 rebounds",
+   "9 of 17 with 4 threes, the last one tying it 90–90 with 38.5 seconds left."
+  ],
+  [
+   "Hornets down 15 at the half, then won the second half 53–32",
+   "Brandon Miller and Coby White combined for 41 of 96."
+  ],
+  [
+   "Won it on the glass and from three",
+   "Rebounds 52–43; offensive rebounds 18–12. Charlotte out-rebounded Washington 52–43, with 18 offensive rebounds to 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   52,
+   43
+  ],
+  [
+   "Offensive rebounds",
+   18,
+   12
+  ],
+  [
+   "Threes made",
+   14,
+   10
+  ],
+  [
+   "Field goals made",
+   34,
+   33
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Brandon Miller",
+   "CHA",
+   "9 of 17, 4 threes, 9 rebounds",
+   25
+  ],
+  [
+   "Coby White",
+   "CHA",
+   "8 assists, the go-ahead layup",
+   16
+  ],
+  [
+   "Dennis Schröder",
+   "CHA",
+   "off the bench, 4 of 4 FT",
+   12
+  ],
+  [
+   "Moussa Diabaté",
+   "CHA",
+   "10 rebounds, 6 offensive",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   19,
+   24,
+   29,
+   24
+  ],
+  "home": [
+   33,
+   25,
+   17,
+   15
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-12-CHA-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Trae Young",
+    "WAS",
+    "6 of 16 · 4 assists",
+    16
+   ],
+   [
+    "Alex Sarr",
+    "WAS",
+    "6 of 10 · 3 blocks",
+    13
+   ],
+   [
+    "Anthony Davis",
+    "WAS",
+    "11 rebounds · 3 steals · 3 blocks",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

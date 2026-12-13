@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-12-CHA-WAS.html",
+ "team": "CHA",
+ "home": false,
+ "number": "3",
+ "player": "Coby White",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9744,
+  "ape": 1.0132,
+  "mass": 1.0012
+ },
+ "build_note": "Listed 6-4, 210 lb (Basketball-Reference), No. 3 (FOX Sports); 6-5 wingspan at the 2019 draft combine (Tankathon)",
+ "kicker": "HORNETS 96 · WIZARDS 90 · DEC 12",
+ "hook": [
+  "Coby White steals it",
+  "and puts Charlotte ahead"
+ ],
+ "clock": "Q4 · 0:24.1",
+ "us": "CHA",
+ "them": "WAS",
+ "score_before": [
+  90,
+  90
+ ],
+ "score_make": [
+  92,
+  90
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Hornets by 2, 24 seconds left.",
+  "Washington didn’t score again."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hornets",
+  "them": "Wizards",
+  "us_pts": 96,
+  "them_pts": 90
+ },
+ "star": {
+  "name": "Brandon Miller",
+  "big": 25,
+  "big_label": "points and 9 rebounds",
+  "lines": [
+   "9 of 17 from the field",
+   "the tying three at 0:38.5"
+  ]
+ },
+ "story": "Washington led by 23 in the second quarter and by 11 with 7:00 left. Charlotte closed on a 20–3 run.",
+ "aria": "Animated Short: Coby White takes the ball from Trae Young and scores on a fast-break layup with 24.1 seconds left, breaking a 90 to 90 tie. Hornets win 96 to 90 at Washington after trailing by 23; Brandon Miller had 25 points and 9 rebounds. An original illustration, not traced from footage, not to scale."
+}
