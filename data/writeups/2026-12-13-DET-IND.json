@@ -1,0 +1,103 @@
+{
+ "headline": "Nesmith and Zubac take Detroit",
+ "dek": "Aaron Nesmith scored 32 and Ivica Zubac had 28 and 16 rebounds as Indiana pulled away.",
+ "three": [
+  [
+   "Aaron Nesmith: 32 points and 6 threes",
+   "Tied his career high with 32 on 8 of 14, with 6 of 8 from three and 10 of 11 FT."
+  ],
+  [
+   "Pacers up 11 at the half after a 41–29 second quarter",
+   "Aaron Nesmith and Ivica Zubac combined for 60 of 122."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Paint points 53–38; rebounds 46–40. Indiana outscored Detroit 53–38 in the paint and out-rebounded it 46–40."
+  ]
+ ],
+ "battle": [
+  [
+   "Paint points",
+   53,
+   38
+  ],
+  [
+   "Rebounds",
+   46,
+   40
+  ],
+  [
+   "Assists",
+   29,
+   23
+  ],
+  [
+   "Steals",
+   12,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "DET"
+ ],
+ "top": [
+  [
+   "Aaron Nesmith",
+   "IND",
+   "ties career high, 6 of 8 from three",
+   32
+  ],
+  [
+   "Ivica Zubac",
+   "IND",
+   "13 of 20, 16 rebounds",
+   28
+  ],
+  [
+   "Pascal Siakam",
+   "IND",
+   "6 of 17, 5 of 5 FT",
+   19
+  ],
+  [
+   "Andrew Nembhard",
+   "IND",
+   "10 assists",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   29,
+   28,
+   27
+  ],
+  "home": [
+   23,
+   41,
+   29,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-13-DET-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Daniss Jenkins",
+    "DET",
+    "5 of 9 from three",
+    23
+   ],
+   [
+    "John Collins",
+    "DET",
+    "8 of 13 · 9 rebounds",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

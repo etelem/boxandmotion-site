@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-13-DET-IND.html",
+  "team": "IND",
+  "home": true,
+  "number": "23",
+  "player": "Aaron Nesmith",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0649,
+    "mass": 1.0065
+  },
+  "build_note": "Listed 6-5, 215 lb, No. 23 (Wikipedia); 6-10 wingspan (NBADraft.net, 2020 draft profile)",
+  "kicker": "PACERS 122 · PISTONS 108 · DEC 13",
+  "hook": [
+    "Aaron Nesmith answers",
+    "Detroit’s push from 25 feet"
+  ],
+  "clock": "Q4 · 9:23",
+  "us": "IND",
+  "them": "DET",
+  "score_before": [
+    99,
+    89
+  ],
+  "score_make": [
+    102,
+    89
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "From 25 feet, 9:23 left.",
+    "Pacers by 13."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Pacers",
+    "them": "Pistons",
+    "us_pts": 122,
+    "them_pts": 108
+  },
+  "star": {
+    "name": "Aaron Nesmith",
+    "big": 32,
+    "big_label": "points, tying his career high",
+    "lines": [
+      "6 of 8 from three",
+      "Zubac: 28 and 16"
+    ]
+  },
+  "story": "Daniss Jenkins hit back-to-back threes early in the fourth to get Detroit within 9. Aaron Nesmith answered from 25 feet with 9:23 left, and Indiana won 122–108.",
+  "aria": "Animated Short: Aaron Nesmith's 25-foot 3-pointer off Ivica Zubac's pass with 9:23 left that made it 102–89 Pacers. Indiana beats Detroit 122–108. An original illustration, not traced from footage, not to scale."
+}
