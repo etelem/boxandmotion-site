@@ -2,19 +2,6 @@
  "_about": "Deep-dive Shorts waiting for a YouTube slot. The owner (Nov 29): two Shorts a morning; a waiting deep dive takes the second slot. Recap run 1 posts the first entry and removes it here. See kit/PROCEDURE.md 'The morning's two Shorts'.",
  "queue": [
   {
-   "kind": "scouting report",
-   "added": "2026-12-13",
-   "mp4": "https://boxandmotion.com/anim/stephen-curry-relocation.mp4",
-   "mp4_path": "src/anim/stephen-curry-relocation.mp4",
-   "page": "boxandmotion.com/players/stephen-curry/",
-   "id_file": "data/players/stephen-curry.json",
-   "id_field": "move.youtube",
-   "title": "Stephen Curry's relocation three, explained | Box & Motion scouting report",
-   "description": "Stephen Curry scored 35.0 points a game from Dec 5 to 11 in his first two games back, and his go-to is the relocation: he gives it up, his man watches the ball, and he sprints to open space for the three.",
-   "x_text": "Stephen Curry averaged 35.0 points from Dec 5 to 11 in his first two games back. His go-to: give it up, relocate, catch and fire, in motion.",
-   "hashtags": "#NBA #Shorts #Warriors #StephenCurry"
-  },
-  {
    "kind": "coach's board",
    "added": "2026-12-13",
    "mp4": "https://boxandmotion.com/anim/timberwolves-kuminga-baseline-ato.mp4",
