@@ -1,0 +1,109 @@
+{
+ "headline": "Bulls end the Rockets' seven-game streak",
+ "dek": "Jordan Hawkins scored 19, and Matas Buzelis and Isaac Okoro added 18 each.",
+ "three": [
+  [
+   "Matas Buzelis: 18 points, 8 rebounds and 3 threes",
+   "7 of 15 from the field and 3 of 10 from three."
+  ],
+  [
+   "Bulls up 2 at the half, then won the fourth 25–18",
+   "Hawkins, Buzelis and Okoro combined for 55 of the 115."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 15–5; bench points 52–20. Chicago made 15 threes to Houston’s 5, and its bench outscored Houston’s 52–20."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   15,
+   5
+  ],
+  [
+   "Bench points",
+   52,
+   20
+  ],
+  [
+   "Rebounds",
+   40,
+   35
+  ],
+  [
+   "Points in the paint",
+   58,
+   72
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Jordan Hawkins",
+   "CHI",
+   "off the bench, 8 of 15, 3 steals",
+   19
+  ],
+  [
+   "Matas Buzelis",
+   "CHI",
+   "7 of 15, 8 rebounds",
+   18
+  ],
+  [
+   "Isaac Okoro",
+   "CHI",
+   "7 of 9, 3 of 3 from three",
+   18
+  ],
+  [
+   "Nic Claxton",
+   "CHI",
+   "off the bench, 6 of 6",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   24,
+   36,
+   18
+  ],
+  "home": [
+   25,
+   30,
+   35,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-13-HOU-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Amen Thompson",
+    "HOU",
+    "13 of 19 · season high",
+    31
+   ],
+   [
+    "Kevin Durant",
+    "HOU",
+    "10 of 19 · 6 assists",
+    26
+   ],
+   [
+    "Alperen Sengun",
+    "HOU",
+    "11 assists · 8 rebounds",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

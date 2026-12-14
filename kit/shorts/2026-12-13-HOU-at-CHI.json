@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-13-HOU-CHI.html",
+  "team": "CHI",
+  "home": true,
+  "number": "14",
+  "player": "Matas Buzelis",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0,
+    "mass": 0.9428
+  },
+  "build_note": "Listed 6-8, 196 lb, no reported wingspan, No. 14",
+  "kicker": "BULLS 115 · ROCKETS 107 · DEC 13",
+  "hook": [
+    "Matas Buzelis caps a 9–0 run.",
+    "Houston’s streak is done."
+  ],
+  "clock": "Q4 · 3:31",
+  "us": "CHI",
+  "them": "HOU",
+  "score_before": [
+    107,
+    97
+  ],
+  "score_make": [
+    110,
+    97
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Three straight steals, then this.",
+    "Bulls by 13."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Bulls",
+    "them": "Rockets",
+    "us_pts": 115,
+    "them_pts": 107
+  },
+  "star": {
+    "name": "Matas Buzelis",
+    "big": 18,
+    "big_label": "points",
+    "lines": [
+      "8 rebounds",
+      "3 threes"
+    ]
+  },
+  "story": "Houston had won seven straight. Chicago made 15 threes to 5 and won 115–107.",
+  "aria": "Animated Short: Matas Buzelis's 3-pointer with 3 minutes 31 seconds left that capped a 9–0 run and made it 110–97 in the Bulls' 115–107 win over Houston, ending the Rockets' seven-game winning streak. An original illustration, not traced from footage, not to scale."
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum's 20-point third quarter flips it in Brooklyn",
+ "dek": "Jayson Tatum scored 36 with 11 assists. Derrick White added 22 and Sam Hauser 16.",
+ "three": [
+  [
+   "Jayson Tatum: 36 points, 11 assists and 5 threes",
+   "20 points in the third quarter, 5 of 5 from three in it."
+  ],
+  [
+   "Celtics down 8 at the half, then won the third quarter 44–22",
+   "Tatum, White and Hauser combined for 74 of the 115."
+  ],
+  [
+   "Won it from three and on the pass",
+   "Threes made 21–18; assists 28–25. Boston made 21 threes to Brooklyn’s 18 and had 28 assists to 25."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   21,
+   18
+  ],
+  [
+   "Assists",
+   28,
+   25
+  ],
+  [
+   "Points off turnovers",
+   24,
+   20
+  ],
+  [
+   "Rebounds",
+   35,
+   40
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "10 of 24, 11 assists, 11 of 13 FT",
+   36
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "8 of 18, 3 threes",
+   22
+  ],
+  [
+   "Sam Hauser",
+   "BOS",
+   "off the bench, 4 of 6 from three",
+   16
+  ],
+  [
+   "Baylor Scheierman",
+   "BOS",
+   "off the bench, 4 of 7 from three",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   24,
+   44,
+   24
+  ],
+  "home": [
+   29,
+   26,
+   22,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-13-BOS-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "8 of 12 · 8 rebounds",
+    26
+   ],
+   [
+    "Mikel Brown Jr.",
+    "BKN",
+    "4 of 11 from three",
+    18
+   ],
+   [
+    "Day’Ron Sharpe",
+    "BKN",
+    "9 rebounds, 8 offensive",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}
