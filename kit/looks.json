@@ -344,5 +344,9 @@
   "hair": "crop",
   "hairColor": "#6b4a2e",
   "beard": false
+ },
+ "Sam Hauser": {
+  "status": "proposed",
+  "skin": "#f0d2b6"
  }
 }

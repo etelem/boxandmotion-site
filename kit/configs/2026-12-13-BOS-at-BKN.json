@@ -1,0 +1,235 @@
+{
+  "team": "BOS",
+  "D": "  const D = {\n    date: 'Sun, Dec 13, 2026',\n    us: 115, them: 105, record: '17–8', usName: 'Celtics', themName: 'Nets',\n    quarters: [[23, 29], [24, 26], [44, 22], [24, 28]],\n    leadUs: 18, leadThem: 11,\n    star: {name: 'Jayson Tatum', stats: [['Points', 36, 40], ['Assists', 11, 15], ['Threes made', 5, 10]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 36, note: '10 of 24 · 11 assists · 11 of 13 FT'},\n      {name: 'Derrick White', pts: 22, note: '8 of 18 · 3 threes'},\n      {name: 'Sam Hauser', pts: 16, note: 'off the bench · 4 of 6 from three'},\n      {name: 'Baylor Scheierman', pts: 12, note: 'off the bench · 4 of 7 from three'},\n      {name: 'Mitchell Robinson', pts: 7, note: '3 of 4 · 7 rebounds · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 21, them: 18},\n      {label: 'Assists', us: 28, them: 25},\n      {label: 'Points off turnovers', us: 24, them: 20},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 35, them: 40},\n      {label: 'Offensive rebounds', us: 8, them: 10},\n    ],\n    next: {opp: 'vs Wizards', when: 'Mon, Dec 14, 7:30 PM ET', pUs: 0},\n  };\n",
+  "play": {
+    "comment": "Sam Hauser's corner 3-pointer, his second in 28 seconds, that made it 109–100 with 2:45 left after Brooklyn had cut it to 103–100 at 3:29. An original illustration from written accounts; not traced from footage, not to scale.\n",
+    "head": "Hauser from the corner",
+    "subP": "Hauser in the corner, 2:45 left",
+    "subL": "Sam Hauser in the corner, Celtics up 106–100 with 2:45 left",
+    "m0": "Celtics +6",
+    "m1": "Celtics +9",
+    "num": "30",
+    "cap1": "Hauser again. Celtics by 9.",
+    "cap2": "Two corner threes in 28 seconds.",
+    "clock": [
+      165,
+      165
+    ]
+  },
+  "subs": [
+    [
+      "<title>Lakers vs Blazers Recap</title>",
+      "<title>Celtics at Nets Recap</title>"
+    ],
+    [
+      "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+      "<h1 class=\"page-title\">Celtics 115, Nets 105 · Dec 13, 2026</h1>"
+    ],
+    [
+      "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+      "['Celtics at', 'Nets'] : ['Celtics at Nets']"
+    ],
+    [
+      "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+      "['Tatum 36 and 11 assists.', 'White 22, Hauser 16.'] : ['Jayson Tatum scored 36 with 11 assists. Derrick White added 22 and Sam Hauser 16.']"
+    ],
+    [
+      "`Lakers fall to ${D.record}`",
+      "`Celtics improve to ${D.record}`"
+    ],
+    [
+      "'Portland stays unbeaten at 3–0'",
+      "'13 of the last 14 vs. Brooklyn'"
+    ],
+    [
+      "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+      "['Celtics down 8 at the half,', 'won the 3rd quarter 44–22'] : ['Celtics down 8 at the half, then won the third quarter 44–22']"
+    ],
+    [
+      "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+      "Celtics ${D.leadUs}, Nets ${D.leadThem}"
+    ],
+    [
+      "Lakers’ margin in each quarter, then the game score after it.",
+      "Celtics’ margin in each quarter, then the game score after it."
+    ],
+    [
+      "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+      "['Tatum: 36 points', 'and 11 assists'] : ['Jayson Tatum: 36 points, 11 assists and 5 threes']"
+    ],
+    [
+      "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+      "['20 in the 3rd quarter,', '5 of 5 from three in it.'] : ['20 points in the third quarter, 5 of 5 from three in it.']"
+    ],
+    [
+      "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+      "['Tatum, White, Hauser:', '74 of the 115'] : ['Tatum, White and Hauser combined for 74 of the 115']"
+    ],
+    [
+      "th = 18, max = 45;",
+      "th = 18, max = 40;"
+    ],
+    [
+      "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+      "['Won it from three', 'and on the pass'] : ['Won it from three and on the pass']"
+    ],
+    [
+      "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+      "['Nets in gray. Boston made 21 threes', 'to 18 and had 28 assists to 25.'] : ['Nets in gray. Boston made 21 threes to Brooklyn’s 18 and had 28 assists to 25.']"
+    ],
+    [
+      "'First loss of the season'",
+      "'2nd in the East'"
+    ],
+    [
+      "'Clippers’ record so far'",
+      "'Wizards’ record so far'"
+    ],
+    [
+      "oddsNum.textContent = '1–2';",
+      "oddsNum.textContent = '9–16';"
+    ],
+    [
+      "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+      "(P ? ['Boston hosts Washington', 'again on Wednesday.'] : ['Boston hosts Washington again on Wednesday.'])"
+    ],
+    [
+      "'Blazers 136 · Lakers 129 · Oct 27'",
+      "'Celtics 115 · Nets 105 · Dec 13'"
+    ],
+    [
+      "{id: 'play', name: 'Dame Time'",
+      "{id: 'play', name: 'Hauser from the corner'"
+    ],
+    [
+      "{id: 'edge', name: 'How it slipped'",
+      "{id: 'edge', name: 'How they won'"
+    ],
+    [
+      "{id: 'triple', name: 'Luka'",
+      "{id: 'triple', name: 'Tatum'"
+    ],
+    [
+      "const max = 60;",
+      "const max = 50;"
+    ],
+    [
+      "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+      "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+    ],
+    [
+      "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+      "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+    ],
+    [
+      "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+      "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+    ],
+    [
+      "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+      "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+    ],
+    [
+      "'+3', 'd w', 72, 'end');",
+      "'+3', 'd w', 72, 'end');"
+    ],
+    [
+      "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+      "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+    ],
+    [
+      "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+      "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+    ],
+    [
+      "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+      "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+    ],
+    [
+      "S('rect', {x: lx + 160, y: ly - 18,",
+      "S('rect', {x: lx + 182, y: ly - 18,"
+    ],
+    [
+      "T(legend, lx + 192, ly, D.themName",
+      "T(legend, lx + 214, ly, D.themName"
+    ]
+  ],
+  "aria": "Animated recap of the Celtics' 115 to 105 road win over the Nets: Sam Hauser's corner 3-pointer with 2 minutes 45 seconds left that made it 109 to 100, quarter-by-quarter scoring from 8 down at the half to a 44 to 22 third quarter, Jayson Tatum's 36 points, 11 assists and 5 threes, the top scorers, how the Celtics won, and the next game.",
+  "figure": {
+    "player": "Sam Hauser",
+    "home": false,
+    "tall": 1.0128,
+    "ape": 1.0,
+    "mass": 0.9983,
+    "label": "Sam Hauser, listed 6-7, 217 lb, no reported wingspan (Basketball-Reference)"
+  },
+  "loser_top": [
+    [
+      "Julius Randle",
+      26,
+      "8 of 12 · 8 rebounds"
+    ],
+    [
+      "Mikel Brown Jr.",
+      18,
+      "4 of 11 from three"
+    ],
+    [
+      "Day’Ron Sharpe",
+      13,
+      "9 rebounds, 8 offensive"
+    ]
+  ],
+  "notes": [
+    "Box score from StatMuse for the Celtics' 115–105 win at Brooklyn on Dec 13, 2026. All 115 Boston points and all 105 Brooklyn points add up from the player lines, and the quarter scores (23–24–44–24 to 29–26–22–28) add up to the final; NerdSports and the Boston Globe have the same quarters. Shooting (38 of 82, 21 of 46 from three, 18 of 21 FT for Boston; 34 of 79, 18 of 46, 19 of 22 for Brooklyn), rebounds (35–40, offensive 8–10) and assists (28–25) are from StatMuse; NerdSports has the same threes, rebounds and assists, and Boston's 24–20 edge in points off turnovers. Turnover counts differ within StatMuse (Brooklyn 19 or 20), so they are left out; bench points are left out because the source doesn't mark starters. Biggest leads: Brooklyn 11 in the first half (Yahoo Sports; Sports Illustrated: a 10–0 run to an 11-point lead), Boston 18 early in the fourth (Yahoo Sports). Records and ranks are from the site's standings (data/season.json).",
+    "Jayson Tatum scored 36 with 11 assists and 6 rebounds (AP; StatMuse), 20 of them in the third quarter, where he made all five of his 3-point attempts (Yahoo Sports; Boston Globe; Sports Illustrated). Boston trailed 55–47 at the half and 67–60 with 6:41 left in the third, then went on a 31–10 run to lead 91–77 after three (AP). Derrick White scored 22, Sam Hauser 16, Baylor Scheierman 12; Paul George and Neemias Queta rested and Payton Pritchard missed the game for personal reasons (AP). Brooklyn cut it to 103–100 with 3:29 left before Hauser's back-to-back threes (AP); Julius Randle scored 26, Mikel Brown Jr. 18 and Trey Murphy III 12 in his Nets debut (AP). The loss ended Brooklyn's three-game winning streak (Yahoo Sports). It was Boston's 13th win in its last 14 games against Brooklyn, two days after the NBA Cup final win over San Antonio (Yahoo Sports; AP). Next: Boston hosts Washington on Monday and again on Wednesday (Yahoo Sports).",
+    "The play of the game is an original illustration of Sam Hauser's corner 3-pointer that put Boston up nine with 2:45 left. AP: Brooklyn cut it to 103–100 with 3:29 left, but Hauser hit back-to-back threes. Boston Globe: two corner threes in a 28-second span. Yahoo Sports: back-to-back threes put Boston up nine with 2:45 left. So the second three made it 109–100 at 2:45. The release and defender are drawn as the template's plain catch-and-shoot; no source describes the pass."
+  ],
+  "sources": [
+    [
+      "StatMuse: Celtics 115-105 Nets (Dec 13, 2026)",
+      "https://www.statmuse.com/nba/game/12-13-2026-bos-at-bkn-78910",
+      "Player box, team totals, quarter scores"
+    ],
+    [
+      "ABC News (AP): Tatum leads the Celtics past the Nets 115-105 in their return from the NBA Cup title",
+      "https://abcnews.com/Sports/wireStory/tatum-leads-celtics-past-nets-115-105-return-138892720",
+      "Halftime, the 31–10 run, 103–100 with 3:29 left, Hauser's back-to-back threes, who sat, next games"
+    ],
+    [
+      "Yahoo Sports: All it takes is one shot: Jayson Tatum catches fire in Celtics win over Nets",
+      "https://sports.yahoo.com/nba/articles/takes-one-shot-jayson-tatum-063224821.html",
+      "Tatum's 5 of 5 from three in the third, 13 of the last 14 vs Brooklyn, Wednesday's rematch with Washington"
+    ],
+    [
+      "Yahoo Sports: Nets let lead slip away during disastrous third quarter as loss to Celtics snaps win streak",
+      "https://sports.yahoo.com/nba/articles/nets-let-lead-slip-away-225823064.html",
+      "Biggest leads (Brooklyn 11, Boston 18), Hauser's threes put Boston up nine with 2:45 left, streak snapped"
+    ],
+    [
+      "Boston Globe: Jayson Tatum poured in 20 of his game-high 36 points in the third quarter",
+      "https://www.bostonglobe.com/2026/12/13/sports/celtics-nets-jayson-tatum/",
+      "Tatum's 20 in the third, Hauser's two corner threes in 28 seconds"
+    ],
+    [
+      "Sports Illustrated: What the Box Score Won't Tell You About Tatum's Monster 3rd Quarter",
+      "https://www.si.com/nba/celtics/onsi/what-the-box-score-won-t-tell-you-about-tatum-s-monster-3rd-quarter-in-boston-s-115-105-win-in-brooklyn-01m9rxqztbbf",
+      "Brooklyn's 10–0 run to an 11-point lead, 44–22 third quarter (check)"
+    ],
+    [
+      "NerdSports: Celtics Beat Nets 115-105 Behind Tatum's 36 Points",
+      "https://nerdsports.com/2026/12/13/celtics-nets-tatum-36-recap/",
+      "Quarter scores, threes, rebounds, assists, points off turnovers (check)"
+    ],
+    [
+      "Plain Text Sports: 2026-2027 NBA Schedule",
+      "https://plaintextsports.com/nba/2026-2027/schedule",
+      "Final score and records after the game"
+    ],
+    [
+      "Basketball-Reference: Sam Hauser",
+      "https://www.basketball-reference.com/players/h/hausesa01.html",
+      "Height, weight and number for the figure"
+    ]
+  ]
+}
