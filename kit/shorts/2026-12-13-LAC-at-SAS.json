@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-13-LAC-SAS.html",
+ "team": "SAS",
+ "home": true,
+ "number": "1",
+ "player": "Victor Wembanyama",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.1282,
+  "ape": 1.0909,
+  "mass": 0.9843
+ },
+ "build_note": "Listed 7-4, 235 lb (Basketball-Reference; Wikipedia), No. 1; reported 8-0 wingspan (Wikipedia, an estimate)",
+ "kicker": "SPURS 111 · CLIPPERS 106 · OT · DEC 13",
+ "hook": [
+  "Victor Wembanyama drives",
+  "for the Spurs' first lead"
+ ],
+ "clock": "Q4 · 1:25",
+ "us": "SAS",
+ "them": "LAC",
+ "score_before": [
+  94,
+  95
+ ],
+ "score_make": [
+  96,
+  95
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Spurs by 1, 1:25 left.",
+  "They had trailed by 24."
+ ],
+ "final": {
+  "label": "FINAL · OT",
+  "us": "Spurs",
+  "them": "Clippers",
+  "us_pts": 111,
+  "them_pts": 106
+ },
+ "star": {
+  "name": "Victor Wembanyama",
+  "big": 46,
+  "big_label": "points and 15 rebounds",
+  "lines": [
+   "18 of 35, 8 assists",
+   "8 of the 14 in overtime"
+  ]
+ },
+ "story": "The Clippers led 36–15 after one and by 24 early in the second. Tied 97–97 after regulation; the Spurs won overtime 14–9.",
+ "aria": "Animated Short: Victor Wembanyama drives for a layup with 1:25 left in regulation, turning a 95 to 94 Clippers lead into 96 to 95 Spurs, San Antonio's first lead after trailing by 24. Spurs win 111 to 106 in overtime; Wembanyama had 46 points and 15 rebounds. An original illustration, not traced from footage, not to scale."
+}

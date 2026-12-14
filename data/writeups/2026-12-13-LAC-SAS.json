@@ -1,0 +1,111 @@
+{
+ "headline": "Wembanyama's 46 brings the Spurs back from 24 down",
+ "dek": "Down 24 early in the second quarter, the Spurs came back behind Victor Wembanyama’s 46 points and won overtime 14–9.",
+ "three": [
+  [
+   "Victor Wembanyama: 46 points and 15 rebounds",
+   "18 of 35 with 8 assists, 3 steals and 3 blocks, and 8 of the Spurs’ 14 points in overtime."
+  ],
+  [
+   "Spurs down 21 after one and 18 at the half, tied 97–97 after regulation, then won overtime 14–9",
+   "Victor Wembanyama and Stephon Castle combined for 63 of 111."
+  ],
+  [
+   "Won it with steals and second-half defense",
+   "Steals 16–10; points off turnovers 23–17. San Antonio had 16 steals to 10 and held Los Angeles to 35 points in the second half."
+  ]
+ ],
+ "battle": [
+  [
+   "Steals",
+   16,
+   10
+  ],
+  [
+   "Points off turnovers",
+   23,
+   17
+  ],
+  [
+   "Blocks",
+   6,
+   2
+  ],
+  [
+   "Rebounds",
+   46,
+   43
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "18 of 35, 15 rebounds, 8 assists",
+   46
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "6 rebounds, 6 assists, OT three",
+   17
+  ],
+  [
+   "Ja’Kobi Gillespie",
+   "SAS",
+   "all after half, 5 of 7 from three, 5 steals",
+   17
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "5 rebounds, 3 steals",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   26,
+   15,
+   20,
+   9
+  ],
+  "home": [
+   15,
+   29,
+   26,
+   27,
+   14
+  ],
+  "ot": true
+ },
+ "source": "kit/configs/2026-12-13-LAC-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Garland",
+    "LAC",
+    "12 of 21 · 7 assists · 8 turnovers",
+    28
+   ],
+   [
+    "Brandon Ingram",
+    "LAC",
+    "8 of 19 · 6 rebounds · 6 assists",
+    22
+   ],
+   [
+    "Derrick Jones Jr.",
+    "LAC",
+    "4 of 5 from three",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

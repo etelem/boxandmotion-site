@@ -1,0 +1,247 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Sun, Dec 13, 2026',\n    us: 116, them: 110, record: '13–12', usName: 'Thunder', themName: 'Raptors',\n    quarters: [[27, 26], [32, 28], [26, 34], [31, 22]],\n    leadUs: 12, leadThem: 7,\n    star: {name: 'Shai Gilgeous-Alexander', stats: [['Points', 32, 35], ['Assists', 4, 5], ['Steals', 2, 5]]},\n    scorers: [\n      {name: 'Shai Gilgeous-Alexander', pts: 32, note: '13 of 19 · 13 in the 1st quarter'},\n      {name: 'Jared McCain', pts: 17, note: '4 of 6 from three · the 105–101 three'},\n      {name: 'Aday Mara', pts: 17, note: '12 rebounds · 4 blocks · 9 in the 4th'},\n      {name: 'Ajay Mitchell', pts: 14, note: '5 rebounds · the go-ahead free throws'},\n      {name: 'Bennett Stirtz', pts: 11, note: 'off the bench · 3 of 6 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 50, them: 46},\n      {label: 'Field goals made', us: 39, them: 37},\n      {label: 'Threes made', us: 10, them: 9},\n      {label: 'Free throws made', us: 28, them: 27},\n    ],\n    gaps: [\n      {label: 'Second-chance points', us: 11, them: 20},\n      {label: 'Points off turnovers', us: 9, them: 16},\n    ],\n    next: {opp: 'vs Kings', when: 'Wed, Dec 16, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jared McCain's 23-foot 3-pointer off a Shai Gilgeous-Alexander pass about 4:02 from the end, 12 seconds after Toronto had cut it to 102–101, that made it 105–101; the Raptors never got closer. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "McCain’s answer",
+  "subP": "McCain from 23 feet, 4:02 left",
+  "subL": "Jared McCain from 23 feet, Thunder up 102–101 with 4:02 left",
+  "m0": "Thunder +1",
+  "m1": "Thunder +4",
+  "num": "3",
+  "cap1": "McCain from three. Thunder by 4.",
+  "cap2": "105–101, 12 seconds after Toronto got within one.",
+  "clock": [
+   244,
+   242
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Thunder Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 116, Raptors 110 · Dec 13, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Thunder'] : ['Raptors at Thunder']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Gilgeous-Alexander 32.', 'Down 3, won the 4th.'] : ['Shai Gilgeous-Alexander scored 32 and the Thunder, down 88–85 after three, won the fourth quarter 31–22 without four of their opening-day starters.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder down 3 after three,', 'won the 4th 31–22'] : ['Thunder down 88–85 after three, then won the fourth quarter 31–22']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Thunder ${D.leadUs}, Raptors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Gilgeous-Alexander:', '32 on 13 of 19'] : ['Shai Gilgeous-Alexander: 32 points on 13 of 19']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 in the 1st quarter.', '6 of 7 FT, 4 assists.'] : ['13 in the first quarter on 6-of-6 shooting, 6 of 7 at the line and 4 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Gilgeous-Alexander and', 'McCain: 49 of 116'] : ['Shai Gilgeous-Alexander and Jared McCain combined for 49 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and in the fourth'] : ['Won it in the paint and in the fourth']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Thunder in blue, Raptors in gray.', 'Fourth quarter: 31 to 22.'] : ['Thunder in blue, Raptors in gray. Oklahoma City trailed 88–85 after three and won the fourth quarter 31–22.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '3–21';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Played without four of their', 'five opening-day starters.'] : ['Oklahoma City played without four of its five opening-day starters.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 116 · Raptors 110 · Dec 13'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'McCain’s answer'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Gilgeous-Alexander'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 340 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 116 to 110 home win over Toronto: Jared McCain's 3-pointer with about four minutes left that made it 105 to 101, 12 seconds after the Raptors got within one, quarter-by-quarter scoring as Oklahoma City came back from 88 to 85 down after three quarters, Shai Gilgeous-Alexander's 32 points on 13 of 19, the top scorers, how the Thunder won, and the next game.",
+ "figure": {
+  "player": "Jared McCain",
+  "home": true,
+  "tall": 0.9615,
+  "ape": 1.0067,
+  "mass": 0.9712,
+  "label": "Jared McCain, listed 6-3, 195 lb (Basketball-Reference), No. 3 (RealGM); 6-3.5 wingspan at the 2024 draft combine (Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Scottie Barnes",
+   24,
+   "14 rebounds · 6 assists · 9 of 22"
+  ],
+  [
+   "Ja'Kobe Walter",
+   21,
+   "17 in the first half · 6 of 9"
+  ],
+  [
+   "Immanuel Quickley",
+   12,
+   "11 assists"
+  ]
+ ],
+ "notes": [
+  "No single full final box score could be opened this morning that wasn't espn.com or nba.com (the CBS Sports and Yahoo game pages were still pregame or first-quarter copies). Player points are therefore filled in from written recaps and checked to add up: the AP story (via FOX Sports and Yahoo Sports) and Yardbarker's play-by-play recap give Shai Gilgeous-Alexander 32 (13 of 19, 6 of 7 FT, 4 assists), Jared McCain 17 (4 of 6 from three), Aday Mara 17 (12 rebounds, 4 blocks), Ajay Mitchell 14 (5 rebounds), Alex Caruso 11, Bennett Stirtz 11, Kenrich Williams 6, Jaylin Williams 4 and Nikola Topić 4, which add up to Oklahoma City's 116; and Scottie Barnes 24 (14 rebounds, 6 assists), Ja'Kobe Walter 21, RJ Barrett 16, Jakob Poeltl 14 (13 rebounds), Immanuel Quickley 12 (11 assists), Jamal Shead 9 and Alijah Martin 5. Basketnews.com's box score through three quarters (88–85 Toronto) has Jamison Battle with 7 and Nate Bittle with 0; Yardbarker has Bittle's tip-in in the fourth, and the fourth-quarter points by player (final minus three-quarter totals) add up to exactly 31 and 22, so Battle 7, Bittle 2 and Allen Graves 0 complete Toronto's 110. Shooting lines: Yahoo Sports (Stirtz 4 of 8, 3 of 6; McCain 6 of 13; Barnes 9 of 22), Hoops Nightly (Walter 6 of 9). Team totals: field goals 39 of 83 and 37 of 94, threes 10 of 27 and 9 of 32, free throws 28 of 39 and 27 of 31 (theScore, Yardbarker, Hoops Nightly); points in the paint 50–46 (Yardbarker, Hoops Nightly); second-chance points 20–11 and points off turnovers 16–9 for Toronto (Yardbarker). Rebound totals disagree between sources, so they are left out. Gilgeous-Alexander's rings use points, assists and steals (2, Yahoo Sports and Hoops Nightly) because no source we can use gives his final rebound total. Records and ranks are from the site's standings after Sunday's games.",
+  "Oklahoma City led 27–26 after one (Daily Thunder; theScore). Toronto's biggest lead was 14–7 on a Barnes turnaround with 9:17 left in the first; Mitchell's driving floater with 6:16 left in the second made it 47–35, Oklahoma City's biggest lead, after a 10–0 run, and it was 59–54 at the half (Yardbarker; AP). Toronto won the third quarter 34–26, Battle's fast-break layup tying it at 73 and his three putting Toronto up 82–76, and led 88–85 after three. Bittle's tip-in put the Raptors up 90–87 at 10:48 of the fourth; Mitchell answered with a 15-foot pull-up and two free throws at 9:27 for a 91–90 lead, the last of the game's lead changes (Yardbarker). Barrett's fast-break layup with 4:14 left cut it to 102–101 before McCain's three. Gilgeous-Alexander added a 13-foot pull-up with 30.9 seconds left and two free throws at 15.7, and Caruso's free throw at 8.3 seconds set the final margin (Yardbarker). Mara scored 9 in the fourth (Daily Thunder). The Thunder have won two straight and played without Isaiah Hartenstein (late scratch, back spasms), Cason Wallace, Jalen Williams and Chet Holmgren (AP). Next: Oklahoma City hosts Sacramento on Wednesday; Toronto plays at Charlotte on Monday (AP).",
+  "The play of the game is an original illustration of Jared McCain's 3-pointer: Yardbarker's play-by-play recap has Barrett's fast-break layup with 4:14 left cutting it to 102–101 and McCain answering 12 seconds later with a 23-foot 3-pointer off a Gilgeous-Alexander assist for 105–101 (so about 4:02 on the clock); Toronto never got closer. The AP story and Yahoo Sports confirm McCain's four threes. The house catch-and-shoot three is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jared McCain's listed 6-foot-3 and 195 pounds (Basketball-Reference) with No. 3 (RealGM), arms scaled to his 6-foot-3.5 wingspan at the 2024 draft combine (Tankathon), in the Thunder's home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Yardbarker: Thunder Rally Past Raptors Behind Gilgeous-Alexander's 32 Points",
+   "https://www.yardbarker.com/nba/articles/thunder_rally_past_raptors_behind_gilgeous_alexanders_32_points/s1_17908_44708093",
+   "Play-by-play with clock and score (McCain's three, 14–7, 47–35, 91–90), stat lines, paint and second-chance points"
+  ],
+  [
+   "FOX Sports (AP): Thunder rally in the 4th quarter and beat the Raptors 116-110",
+   "https://www.foxsports.com/articles/nba/thunder-rally-in-the-4th-quarter-and-beat-the-raptors-116110",
+   "Stat lines, quarter story, injuries, next games"
+  ],
+  [
+   "Yahoo Sports (AP): Thunder rally in the 4th quarter and beat the Raptors 116-110",
+   "https://sports.yahoo.com/nba/articles/thunder-rally-4th-quarter-beat-232935356.html",
+   "Stat lines and streak (check)"
+  ],
+  [
+   "theScore: Raptors at Thunder",
+   "https://www.thescore.com/nba/event/2462990",
+   "Final, line score, team shooting and free throws"
+  ],
+  [
+   "Basketnews.com: Oklahoma City Thunder vs Toronto Raptors box score",
+   "https://basketnews.com/games/view/127214-oklahoma-city-thunder-toronto-raptors.html",
+   "Player box through three quarters (bench points check)"
+  ],
+  [
+   "Yahoo Sports: Aday Mara's free throws help OKC Thunder seal win over Toronto Raptors",
+   "https://sports.yahoo.com/nba/articles/aday-maras-free-throws-help-232004434.html",
+   "Shooting lines for McCain, Stirtz, Barnes; Gilgeous-Alexander's steals"
+  ],
+  [
+   "Hoops Nightly: Thunder outscore Raptors 31-22 in fourth to rally past Toronto",
+   "https://hoopsnightly.com/games/2026-12-13-tor-at-okc/story",
+   "Gilgeous-Alexander's and Walter's lines, paint points, free throws"
+  ],
+  [
+   "Daily Thunder: Scoreboard: Thunder beat Raptors",
+   "https://dailythunder.com/scoreboard-0022600350-thunder-raptors",
+   "Quarter scores, Mara's fourth quarter"
+  ],
+  [
+   "Basketball-Reference: Jared McCain",
+   "https://www.basketball-reference.com/players/m/mccaija01.html",
+   "Listed height and weight for the figure"
+  ],
+  [
+   "RealGM: Jared McCain",
+   "https://basketball.realgm.com/player/Jared-McCain/Summary/161548",
+   "Jersey number"
+  ],
+  [
+   "Tankathon: Jared McCain draft profile",
+   "https://www.tankathon.com/players/jared-mccain",
+   "2024 combine wingspan for the figure"
+  ]
+ ]
+}

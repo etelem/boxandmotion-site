@@ -1,0 +1,109 @@
+{
+ "headline": "Gilgeous-Alexander's 32 leads a fourth-quarter rally",
+ "dek": "Shai Gilgeous-Alexander scored 32 and the Thunder, down 88–85 after three, won the fourth quarter 31–22 without four of their opening-day starters.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 32 points on 13 of 19",
+   "13 in the first quarter on 6-of-6 shooting, 6 of 7 at the line and 4 assists."
+  ],
+  [
+   "Thunder down 88–85 after three, then won the fourth quarter 31–22",
+   "Shai Gilgeous-Alexander and Jared McCain combined for 49 of 116."
+  ],
+  [
+   "Won it in the paint and in the fourth",
+   "Points in the paint 50–46; field goals made 39–37. Oklahoma City trailed 88–85 after three and won the fourth quarter 31–22."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   50,
+   46
+  ],
+  [
+   "Field goals made",
+   39,
+   37
+  ],
+  [
+   "Threes made",
+   10,
+   9
+  ],
+  [
+   "Free throws made",
+   28,
+   27
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "13 of 19, 13 in the 1st quarter",
+   32
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "4 of 6 from three, the 105–101 three",
+   17
+  ],
+  [
+   "Aday Mara",
+   "OKC",
+   "12 rebounds, 4 blocks, 9 in the 4th",
+   17
+  ],
+  [
+   "Ajay Mitchell",
+   "OKC",
+   "5 rebounds, the go-ahead free throws",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   28,
+   34,
+   22
+  ],
+  "home": [
+   27,
+   32,
+   26,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-13-TOR-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Scottie Barnes",
+    "TOR",
+    "14 rebounds · 6 assists · 9 of 22",
+    24
+   ],
+   [
+    "Ja'Kobe Walter",
+    "TOR",
+    "17 in the first half · 6 of 9",
+    21
+   ],
+   [
+    "Immanuel Quickley",
+    "TOR",
+    "11 assists",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}
