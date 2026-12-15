@@ -1,0 +1,109 @@
+{
+ "headline": "Bridges' 30 carries the Knicks in Houston",
+ "dek": "Mikal Bridges scored a season-high 30 and a 37-point third quarter carried New York past Houston.",
+ "three": [
+  [
+   "Mikal Bridges: a season-high 30 points, 6 of 10 from three",
+   "12 of 20 from the field, and 20 of his 30 after halftime."
+  ],
+  [
+   "Knicks down 56–55 at the half, then won the third quarter 37–23",
+   "Mikal Bridges and Landry Shamet combined for 49 of 113."
+  ],
+  [
+   "Won it from three and off turnovers",
+   "Threes made 16–10; assists 29–22. New York made 16 threes to 10 and scored 19 points off turnovers to 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   16,
+   10
+  ],
+  [
+   "Assists",
+   29,
+   22
+  ],
+  [
+   "Points off turnovers",
+   19,
+   7
+  ],
+  [
+   "Third-quarter points",
+   37,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "NYK",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Mikal Bridges",
+   "NYK",
+   "12 of 20, 6 of 10 from three",
+   30
+  ],
+  [
+   "Landry Shamet",
+   "NYK",
+   "off the bench, 5 threes",
+   19
+  ],
+  [
+   "Karl-Anthony Towns",
+   "NYK",
+   "13 rebounds, 6 of 8",
+   17
+  ],
+  [
+   "OG Anunoby",
+   "NYK",
+   "4 of 10 from three",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   24,
+   37,
+   21
+  ],
+  "home": [
+   24,
+   32,
+   23,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-NYK-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Kevin Durant",
+    "HOU",
+    "9 of 29 · 7 of 7 at the line",
+    27
+   ],
+   [
+    "Amen Thompson",
+    "HOU",
+    "17 rebounds · 6 assists",
+    26
+   ],
+   [
+    "Jabari Smith Jr.",
+    "HOU",
+    "8 rebounds · 1 of 11 from three",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

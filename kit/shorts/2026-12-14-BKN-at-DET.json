@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-14-BKN-DET.html",
+  "team": "BKN",
+  "home": false,
+  "number": "30",
+  "player": "Julius Randle",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 1.0385,
+    "ape": 1.037,
+    "mass": 1.0582
+  },
+  "build_note": "Listed 6-9, 250 lb (Basketball-Reference), No. 30; 7-0 wingspan (Tankathon)",
+  "kicker": "NETS 108 · PISTONS 106 · DEC 14",
+  "hook": [
+    "Julius Randle's",
+    "fadeaway at the buzzer"
+  ],
+  "clock": "Q4 · 0:00.3",
+  "us": "BKN",
+  "them": "DET",
+  "score_before": [
+    106,
+    106
+  ],
+  "score_make": [
+    108,
+    106
+  ],
+  "stamp": "GAME-WINNER",
+  "beat": [
+    "Tied at 106, 1.8 seconds left.",
+    "Jenkins had just tied it from 27 feet."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Nets",
+    "them": "Pistons",
+    "us_pts": 108,
+    "them_pts": 106
+  },
+  "star": {
+    "name": "Julius Randle",
+    "big": 25,
+    "big_label": "points",
+    "lines": [
+      "11 rebounds",
+      "His 1,000th career three"
+    ]
+  },
+  "story": "Detroit tied it with 1.8 seconds left. Out of a timeout, Julius Randle turned over John Collins and won it at the buzzer, 108–106.",
+  "aria": "Animated Short: Julius Randle's turnaround fadeaway jumper at the buzzer, off Egor Demin's inbounds pass, that broke a 106–106 tie at Detroit. Nets win 108–106; Randle scored 25 with 11 rebounds. An original illustration, not traced from footage, not to scale."
+}

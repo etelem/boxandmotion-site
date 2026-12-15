@@ -1,0 +1,103 @@
+{
+ "headline": "Reaves scores 31 as the Lakers win without Luka",
+ "dek": "Austin Reaves had 31 points and 10 assists with Luka Dončić out, and Jake LaRavia’s fourth quarter put it away.",
+ "three": [
+  [
+   "Austin Reaves: 31 points and 10 assists",
+   "18 points by halftime, 9 in the fourth, and 8 of 10 at the line."
+  ],
+  [
+   "Lakers up 57–55 at the half, down 81–79 after three, then won the fourth 32–22",
+   "Austin Reaves and Quentin Grimes combined for 50 of 111."
+  ],
+  [
+   "Won it in transition and in the paint",
+   "Fast-break points 28–2; points in the paint 62–52. L.A. had 28 fast-break points to 2 and 62 points in the paint to 52."
+  ]
+ ],
+ "battle": [
+  [
+   "Fast-break points",
+   28,
+   2
+  ],
+  [
+   "Points in the paint",
+   62,
+   52
+  ],
+  [
+   "Assists",
+   29,
+   21
+  ],
+  [
+   "Steals",
+   13,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Austin Reaves",
+   "LAL",
+   "10 assists, 8 of 10 at the line",
+   31
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "5 of 9 from three, 8 rebounds",
+   19
+  ],
+  [
+   "Jake LaRavia",
+   "LAL",
+   "11 in the fourth, 8 rebounds",
+   15
+  ],
+  [
+   "Walker Kessler",
+   "LAL",
+   "10 rebounds, 6 blocks",
+   10
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   25,
+   26,
+   22
+  ],
+  "home": [
+   28,
+   29,
+   22,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-NOP-at-LAL.json",
+ "loser": {
+  "top": [
+   [
+    "Zion Williamson",
+    "NOP",
+    "8 of 14 · fouled out late",
+    24
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "8 of 17 · 6 rebounds",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

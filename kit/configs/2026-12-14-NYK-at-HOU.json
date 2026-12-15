@@ -1,0 +1,237 @@
+{
+ "team": "NYK",
+ "D": "  const D = {\n    date: 'Mon, Dec 14, 2026',\n    us: 113, them: 107, record: '14–12', usName: 'Knicks', themName: 'Rockets',\n    quarters: [[31, 24], [24, 32], [37, 23], [21, 28]],\n    leadUs: 13, leadThem: 3,\n    star: {name: 'Mikal Bridges', stats: [['Points', 30, 35], ['Rebounds', 3, 5], ['Threes made', 6, 10]]},\n    scorers: [\n      {name: 'Mikal Bridges', pts: 30, note: '12 of 20 · 6 of 10 from three'},\n      {name: 'Landry Shamet', pts: 19, note: 'off the bench · 5 threes'},\n      {name: 'Karl-Anthony Towns', pts: 17, note: '13 rebounds · 6 of 8'},\n      {name: 'OG Anunoby', pts: 17, note: '4 of 10 from three'},\n      {name: 'Jalen Brunson', pts: 17, note: 'the three at 2:26'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 16, them: 10},\n      {label: 'Assists', us: 29, them: 22},\n      {label: 'Points off turnovers', us: 19, them: 7},\n      {label: 'Third-quarter points', us: 37, them: 23},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 46, them: 60},\n    ],\n    next: {opp: 'at Pelicans', when: 'Wed, Dec 16, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jalen Brunson's 24-foot three with 2:26 left, after Karl-Anthony Towns' offensive rebound, that made it 107–99. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Brunson’s dagger",
+  "subP": "Brunson from 24, 2:26 left",
+  "subL": "Jalen Brunson from 24 feet, Knicks up 104–99 with 2:26 left",
+  "m0": "Knicks +5",
+  "m1": "Knicks +8",
+  "num": "11",
+  "cap1": "Brunson from three. Knicks by 8.",
+  "cap2": "107–99 with 2:26 left, off a Towns offensive rebound.",
+  "clock": [
+   150,
+   146
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Knicks 113, Rockets 107 · Dec 14, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Rockets'] : ['Knicks at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Bridges scored 30. A 37-point', 'third quarter swung it.'] : ['Mikal Bridges scored a season-high 30 and a 37-point third quarter carried New York past Houston.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Knicks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Houston’s 2nd home loss'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Knicks down 1 at the half,', 'won the third 37–23'] : ['Knicks down 56–55 at the half, then won the third quarter 37–23']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Knicks ${D.leadUs}, Rockets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Knicks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Bridges: 30 points,', '6 of 10 from three'] : ['Mikal Bridges: a season-high 30 points, 6 of 10 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 20 from the field,', '20 of his 30 after half.'] : ['12 of 20 from the field, and 20 of his 30 after halftime.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Bridges and Shamet:', '49 of the 113'] : ['Mikal Bridges and Landry Shamet combined for 49 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off turnovers'] : ['Won it from three and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in gray. New York made 16', 'threes to 10.'] : ['Rockets in gray. New York made 16 threes to 10 and scored 19 points off turnovers to 7.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pelicans’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston has lost two straight', 'after a seven-game win streak.'] : ['Houston has lost two straight since a seven-game winning streak.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Knicks 113 · Rockets 107 · Dec 14'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brunson’s dagger'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Bridges'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Knicks' 113 to 107 road win over the Rockets: Jalen Brunson's 3-pointer with 2 minutes 26 seconds left that made it 107 to 99, quarter-by-quarter scoring from 56 to 55 down at the half to a 37 to 23 third quarter, Mikal Bridges' 30 points and 6 threes, the top scorers, how the Knicks won, and the next game.",
+ "figure": {
+  "player": "Jalen Brunson",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.0,
+  "mass": 0.9651,
+  "label": "Jalen Brunson, listed 6-2, 190 lb (RealGM), No. 11; no reported wingspan"
+ },
+ "loser_top": [
+  [
+   "Kevin Durant",
+   27,
+   "9 of 29 · 7 of 7 at the line"
+  ],
+  [
+   "Amen Thompson",
+   26,
+   "17 rebounds · 6 assists"
+  ],
+  [
+   "Jabari Smith Jr.",
+   17,
+   "8 rebounds · 1 of 11 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Knicks' 113–107 win at Houston on Dec 14, 2026. All 113 New York points and all 107 Houston points add up from the player lines, and the quarter scores (31–24–37–21 to 24–32–23–28) add up to the final; SportBusy and NerdSports have the same quarters. Mikal Bridges' 30 (a season high), Landry Shamet's 19, Karl-Anthony Towns' 17 and 13, Kevin Durant's 27 on 9 of 29 and Amen Thompson's 26, 17 and 6 are the same in the AP story (via CBS Sports) and Field Level Media. Threes 16–10, assists 29–22 and rebounds 46–60 are from Digest; points off turnovers 19–7 from NerdSports. Records and ranks are from the site's standings after Monday's games.",
+  "New York led 31–24 after one on James Wiseman's tip-in at the buzzer and went up 53–41 before Houston's 15–0 run; Houston led 56–55 at the half (Field Level Media). The Knicks scored 16 of the first 21 points of the third (Bleacher Report) and led 92–79 after three (Yahoo Sports); their biggest lead was 13 and Houston's 3 (SportBusy play-by-play). Tari Eason's two baskets cut it to 102–97 at 4:22; Bridges' layup made it 104–97 and Durant's jumper 104–99 at 3:27; after Brunson's three, Jabari Smith Jr.'s three made it 107–102 at 2:02, and Bridges' breakaway dunk at 40.6 made it 109–102 (Digest play-by-play; AP via CBS Sports). Bridges scored 20 of his 30 after halftime (Yahoo Sports). Rockets coach Ime Udoka was ejected in the second quarter (Field Level Media; AP). Houston has lost two straight after a seven-game winning streak (AP; Field Level Media) and fell to 13–2 at home (NerdSports; Bleacher Report). Next: New York plays at New Orleans on Wednesday at 8:00 PM ET; Houston hosts Milwaukee on Wednesday (Plain Text Sports; AP via CBS Sports).",
+  "The play of the game is an original illustration of Jalen Brunson's 24-foot three with 2:26 left: Bridges missed a three, Towns got the offensive rebound and found Brunson, from 104–99 to 107–99 (Digest play-by-play; Field Level Media: Towns' offensive rebound led to a dagger 3-pointer by Brunson; AP: Brunson's three extended the lead to eight with less than 2½ minutes left). So the board goes from Knicks +5 to Knicks +8. The release is drawn as the template's plain catch-and-shoot three; the rebound is not drawn. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New York Knicks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jalen Brunson's listed 6-foot-2 and 190 pounds (RealGM) with No. 11 (no wingspan reported, so arms are at the default length), in the Knicks' road kit with his look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Knicks vs Rockets NBA Box Score, Dec 14, 2026",
+   "https://digestsports.com/nba/games/knicks-vs-rockets-2026-12-14/",
+   "Player box, quarter scores, team stats, play-by-play (Brunson's three, the last four minutes)"
+  ],
+  [
+   "CBS Sports (AP): Mikal Bridges powers Knicks past Rockets with 30-point night",
+   "https://cbssports.com/nba/news/mikal-bridges-powers-knicks-past-rockets-with-30-point-night",
+   "Stat lines, runs, Brunson's three and Bridges' dunk, streaks, next games"
+  ],
+  [
+   "NewsBreak (Field Level Media): Mikal Bridges' season-best effort powers Knicks to win over Rockets",
+   "https://www.newsbreak.com/field-level-media-353847889/5070589899464-mikal-bridges-season-best-effort-powers-knicks-to-win-over-rockets",
+   "Halftime, the 15–0 run, Towns' rebound to Brunson's three, Udoka ejection"
+  ],
+  [
+   "Yahoo Sports: Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets",
+   "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
+   "92–79 after three, Bridges' second half"
+  ],
+  [
+   "Bleacher Report: Knicks Beat Rockets, Box Score Stats, Highlights",
+   "https://bleacherreport.com/articles/25545404-knicks-beat-rockets-box-score-stats-highlights-brunson-durant-kat-bridges-top-players",
+   "Start of the third, Houston's home record"
+  ],
+  [
+   "NerdSports: Knicks 113, Rockets 107: Bridges Leads New York Win",
+   "https://nerdsports.com/2026/12/14/knicks-rockets-recap-bridges-30-points/",
+   "Points off turnovers, records"
+  ],
+  [
+   "SportBusy: New York Knicks at Houston Rockets",
+   "https://www.sportbusy.com/games/nba/14330381-new-york-knicks-at-houston-rockets-2026-12-14/",
+   "Second play-by-play, biggest leads"
+  ],
+  [
+   "Plain Text Sports: 2026-27 New York Knicks",
+   "https://plaintextsports.com/nba/2026-2027/teams/new-york-knicks",
+   "Next game, recent results"
+  ],
+  [
+   "RealGM: Jalen Brunson",
+   "https://basketball.realgm.com/player/Jalen-Brunson/Bio/52545",
+   "Height, weight, number"
+  ]
+ ]
+}

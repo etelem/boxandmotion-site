@@ -1,0 +1,103 @@
+{
+ "headline": "Adebayo's 30 and Giannis' triple-double hold off Chicago",
+ "dek": "Bam Adebayo scored 30 and Giannis Antetokounmpo had a triple-double as Miami held off Chicago.",
+ "three": [
+  [
+   "Bam Adebayo: 30 points on 12 of 18 shooting",
+   "4 of 4 at the line, and the three that made it 125–120 with 1:14 left."
+  ],
+  [
+   "Heat up 17 at the half after a 47-point second quarter, then held off a 63–51 Chicago second half",
+   "Bam Adebayo and Giannis Antetokounmpo combined for 58 of 125."
+  ],
+  [
+   "Won it with 33 assists and a 47-point second quarter",
+   "Assists 33–24; second-quarter points 47–24. Miami had 33 assists to 24 and made 16 threes to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   33,
+   24
+  ],
+  [
+   "Second-quarter points",
+   47,
+   24
+  ],
+  [
+   "Threes made",
+   16,
+   13
+  ],
+  [
+   "Free throws made",
+   21,
+   17
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Bam Adebayo",
+   "MIA",
+   "12 of 18, the last basket",
+   30
+  ],
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "triple-double, 10 assists, 11 of 16",
+   28
+  ],
+  [
+   "Nikola Jović",
+   "MIA",
+   "off the bench, 4 of 5 from three",
+   15
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "4 of 9 from three",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   47,
+   28,
+   23
+  ],
+  "home": [
+   33,
+   24,
+   34,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-MIA-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Norman Powell",
+    "CHI",
+    "13 of 24 · 5 of 11 from three",
+    34
+   ],
+   [
+    "Josh Giddey",
+    "CHI",
+    "9 rebounds · 7 assists",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

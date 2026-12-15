@@ -1,0 +1,109 @@
+{
+ "headline": "Randle's fadeaway at the buzzer beats Detroit",
+ "dek": "Julius Randle’s turnaround fadeaway at the buzzer won it, 1.5 seconds after Detroit tied it.",
+ "three": [
+  [
+   "Julius Randle: 25 points, 11 rebounds and the winner",
+   "His 1,000th career three in the second quarter, then the shot at the horn."
+  ],
+  [
+   "Nets tied 52–52 at the half, down 81–77 after three, then won it at the buzzer",
+   "Julius Randle, Mikel Brown Jr. and Noah Clowney combined for 68 of 108."
+  ],
+  [
+   "Won it at the line and on the offensive glass",
+   "Free throws made 28–20; offensive rebounds 13–7. Brooklyn made 28 free throws to 20 and had 13 offensive rebounds to 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   28,
+   20
+  ],
+  [
+   "Offensive rebounds",
+   13,
+   7
+  ],
+  [
+   "Steals",
+   11,
+   7
+  ],
+  [
+   "Threes made",
+   12,
+   10
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "DET"
+ ],
+ "top": [
+  [
+   "Julius Randle",
+   "BKN",
+   "9 of 21, 11 rebounds, the winner",
+   25
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "8 assists, no turnovers",
+   22
+  ],
+  [
+   "Noah Clowney",
+   "BKN",
+   "7 of 7 at the line",
+   21
+  ],
+  [
+   "Egor Demin",
+   "BKN",
+   "off the bench, 9 of 9 at the line",
+   19
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   30,
+   25,
+   31
+  ],
+  "home": [
+   28,
+   24,
+   29,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-BKN-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Daniss Jenkins",
+    "DET",
+    "5 of 8 from three · tied it with 1.8 left",
+    21
+   ],
+   [
+    "Isaiah Joe",
+    "DET",
+    "7 assists · 3 of 6 from three",
+    15
+   ],
+   [
+    "Ausar Thompson",
+    "DET",
+    "9 rebounds · 6 assists",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}
