@@ -1,0 +1,227 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Mon, Dec 14, 2026',\n    us: 124, them: 106, record: '11–14', usName: 'Suns', themName: 'Hawks',\n    quarters: [[29, 31], [35, 27], [37, 23], [23, 25]],\n    leadUs: 23, leadThem: 6,\n    star: {name: 'Devin Booker', stats: [['Points', 33, 35], ['Rebounds', 1, 5], ['Assists', 2, 5]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 33, note: '12 of 21 · 4 threes'},\n      {name: 'Collin Gillespie', pts: 25, note: '7 of 11 from three'},\n      {name: 'Miles Bridges', pts: 19, note: '8 rebounds'},\n      {name: 'Dillon Brooks', pts: 16, note: '4 assists'},\n      {name: 'Khaman Maluach', pts: 12, note: '10 rebounds'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 46, them: 37},\n      {label: 'Rebounds', us: 41, them: 37},\n      {label: 'Steals', us: 7, them: 6},\n      {label: 'Threes made', us: 15, them: 14},\n    ],\n    gaps: [\n      {label: 'Assists', us: 23, them: 26},\n      {label: 'Free throws made', us: 17, them: 18},\n    ],\n    next: {opp: 'at Pistons', when: 'Wed, Dec 16', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Devin Booker's 29-foot 3-pointer off Collin Gillespie's handoff with 8:52 left in the third quarter that made it 73–65: his 6,498th field goal for Phoenix, one more than Walter Davis, the most in franchise history. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Booker's record three",
+  "subP": "Booker from 29 feet, 8:52 left in the 3rd",
+  "subL": "Devin Booker from 29 feet, Suns up 70–65 with 8:52 left in the third",
+  "m0": "Suns +5",
+  "m1": "Suns +8",
+  "num": "15",
+  "cap1": "Booker from deep. Suns by 8.",
+  "cap2": "73–65. His 6,498th field goal, a Suns record.",
+  "clock": [
+   535,
+   532
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hawks at Suns Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 124, Hawks 106 · Dec 14, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hawks at', 'Suns'] : ['Hawks at Suns']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 33 and a record.', 'Suns pull away.'] : ['Devin Booker scored 33 and became the Suns’ all-time leader in field goals as Phoenix pulled away.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a 3-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns up 6 at the half,', 'then won the third 37–23'] : ['Suns up 6 at the half, then won the third 37–23']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Hawks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 33 points', 'and a franchise record'] : ['Devin Booker: 33 points and a franchise record']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 21, 16 in the first.', 'Most field goals in Suns history.'] : ['12 of 21 with 16 in the first quarter, and the most field goals in Suns history.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Gillespie:', '58 of the 124'] : ['Devin Booker and Collin Gillespie combined for 58 of 124']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from the field', 'and on the glass'] : ['Won it from the field and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Suns in orange, Hawks in gray.', 'Shooting: 51% to 43%.'] : ['Suns in orange, Hawks in gray. Phoenix shot 51 percent to Atlanta’s 43 and made 46 field goals to 37.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['At Detroit on Wednesday,', 'first of four on the road.'] : ['At Detroit on Wednesday, the first game of a four-game road trip.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 124 · Hawks 106 · Dec 14'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Booker’s record three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 410 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 124 to 106 home win over Atlanta: Devin Booker's 29-foot three with 8 minutes 52 seconds left in the third quarter that made it 73 to 65 and gave him the most field goals in Suns history, quarter-by-quarter scoring, Booker's 33 points, the top scorers, how Phoenix won from the field and on the glass, and the next game.",
+ "figure": {
+  "player": "Devin Booker",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0422,
+  "mass": 0.9852,
+  "label": "Devin Booker, listed 6-5, 206 lb, No. 15 (Wikipedia); 6-8¼ wingspan (2015 combine, Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Kingston Flemings",
+   18,
+   "8 of 12 · 6 assists"
+  ],
+  [
+   "Onyeka Okongwu",
+   18,
+   "4 of 8 from three"
+  ],
+  [
+   "Aaron Wiggins",
+   18,
+   "off the bench · 4 threes"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from Digest Sports for the Suns' 124–106 win over Atlanta at Phoenix on Dec 14, 2026. All 124 Phoenix points and all 106 Atlanta points add up from the player lines. The quarter scores (Phoenix 29–35–37–23, Atlanta 31–27–23–25) add up to the final and match 95.3 The Score (Atlanta led 31–29 after one; Phoenix led 64–58 at the half) and SB Nation via Yahoo Sports (101–81 after three). Shooting (46 of 90, 15 of 38 from three, 17 of 23 FT for Phoenix; 37 of 86, 14 of 42, 18 of 20 for Atlanta), rebounds (41–37), assists (23–26) and steals (7–6) are from the box score. Atlanta's biggest lead was 6 (36–30 early in the second; SB Nation) and Phoenix's 23 (106–83 on Miles Bridges's three one minute into the fourth; 95.3 The Score, SB Nation, play-by-play at 11:01). Records and ranks are from the site's standings after Monday's games.",
+  "Devin Booker scored 33 on 12 of 21 with 4 threes and 16 points in the first quarter (95.3 The Score; box score). Collin Gillespie had 25 with 7 of 11 from three, a season high, including three straight threes in a 21–3 run in the second quarter, and twisted his right ankle with 3:39 left (95.3 The Score; SB Nation). Miles Bridges had 19 and 8 rebounds, Dillon Brooks 16 and Khaman Maluach 12 and 10 rebounds (box score). Phoenix had lost three straight; Atlanta played without Jalen Johnson (ankle) (95.3 The Score). Kingston Flemings, Onyeka Okongwu and Aaron Wiggins scored 18 each for Atlanta and Dyson Daniels had 15 rebounds and 11 assists (box score). Next: Phoenix opens a four-game road trip at Detroit on Wednesday (SB Nation).",
+  "The play of the game is an original illustration of Booker's record three: Digest Sports' play-by-play has Khaman Maluach's floater for 70–65, then Booker's 29-foot three, assisted by Collin Gillespie, at 8:52 of the third for 73–65; ClutchPoints has the same 73–65 three off Gillespie's handoff with about 8:52 left and calls it Booker's 6,498th field goal for Phoenix, passing Walter Davis's 6,497 (95.3 The Score also has Booker passing Davis on a third-quarter three, at 8:45 by its clock; the play-by-play clock is used here). So the board goes from Suns +5 to Suns +8. The written accounts describe the action only as a handoff into the three, so it is drawn as the template's plain pull-up from deep; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Booker's listed 6-foot-5 and 206 pounds with No. 15 (Wikipedia), in the Suns' home kit, with arms scaled to his 6-foot-8¼ wingspan at the 2015 combine (Tankathon). His look is the proposed one in the house look file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Hawks vs Suns NBA Box Score, Dec 14, 2026",
+   "https://digestsports.com/nba/games/hawks-vs-suns-2026-12-14/",
+   "Player box, quarter scores, team totals, play-by-play (Booker's 29-foot three off Gillespie at 8:52 Q3, 70–65 to 73–65; Bridges's three at 11:01 Q4 for 106–83)"
+  ],
+  [
+   "ClutchPoints: Devin Booker makes Phoenix history with 6,498th career field goal",
+   "https://clutchpoints.com/nba/phoenix-suns/suns-news-devin-booker-makes-phoenix-history-with-6498th-career-field-goal",
+   "The record three (73–65, about 8:52 left, off Gillespie's handoff), Davis's 6,497"
+  ],
+  [
+   "95.3 The Score: Sharpshooting Suns pull away late to beat Hawks",
+   "https://www.953thescore.com/2026/12/14/sharpshooting-suns-pull-away-late-to-beat-hawks/",
+   "First-quarter and halftime scores, 21–3 run, biggest lead 106–83, Booker's record, Gillespie's injury, skids"
+  ],
+  [
+   "Yahoo Sports (SB Nation): Game Recap: Booker sets franchise record, Gillespie exits with injury in win, 124-106",
+   "https://sports.yahoo.com/nba/articles/game-recap-booker-sets-franchise-043604762.html",
+   "Atlanta's biggest lead 36–30, 101–81 after three, road trip and next game"
+  ],
+  [
+   "Yahoo Sports (ClutchPoints): Devin Booker's shocked reaction to breaking Suns field goals record",
+   "https://sports.yahoo.com/nba/articles/devin-booker-shocked-reaction-breaking-071304472.html",
+   "Record on a third-quarter three (check)"
+  ],
+  [
+   "Wikipedia: Devin Booker",
+   "https://en.wikipedia.org/wiki/Devin_Booker",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Tankathon: Devin Booker",
+   "https://www.tankathon.com/players/devin-booker",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "out": "short-2026-12-14-MIL-DAL.html",
+  "team": "DAL",
+  "home": true,
+  "number": "32",
+  "player": "Cooper Flagg",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 1.0385,
+    "ape": 1.0,
+    "mass": 0.9582
+  },
+  "build_note": "Listed 6-9, 205 lb, No. 32 (RealGM; Wikipedia); no sourced wingspan",
+  "kicker": "MAVERICKS 119 · BUCKS 104 · DEC 14",
+  "hook": [
+    "Cooper Flagg's and-one",
+    "in a 40-point third"
+  ],
+  "clock": "Q3 · 5:28",
+  "us": "DAL",
+  "them": "MIL",
+  "score_before": [66, 61],
+  "score_make": [68, 61],
+  "score_ft": [69, 61],
+  "stamp": "AND-ONE",
+  "ft_line": [
+    "+1 at the line.",
+    "Mavericks by 8."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Mavericks",
+    "them": "Bucks",
+    "us_pts": 119,
+    "them_pts": 104
+  },
+  "star": {
+    "name": "Cooper Flagg",
+    "big": 35,
+    "big_label": "points and 11 assists",
+    "lines": [
+      "7 of 9 in the third",
+      "9 of 9 at the line"
+    ]
+  },
+  "story": "Milwaukee led 52–48 at the half. Dallas won the third 40–24 behind a 16–2 run and beat the Bucks for the first time since 2022.",
+  "aria": "Animated Short: Cooper Flagg's pull-up jumper and free throw with 5:28 left in the third quarter that turned a 66–61 Mavericks lead into 69–61. Dallas beats Milwaukee 119–104; Flagg had 35 points and 11 assists. An original illustration, not traced from footage, not to scale."
+}

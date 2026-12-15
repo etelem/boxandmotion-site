@@ -1,0 +1,217 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Mon, Dec 14, 2026',\n    us: 119, them: 104, record: '14–10', usName: 'Mavericks', themName: 'Bucks',\n    quarters: [[20, 26], [28, 26], [40, 24], [31, 28]],\n    leadUs: 20, leadThem: 10,\n    star: {name: 'Cooper Flagg', stats: [['Points', 35, 40], ['Rebounds', 7, 10], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 35, note: '11 assists · 9 of 9 FT'},\n      {name: 'Zaccharie Risacher', pts: 18, note: 'off the bench · 8 of 12'},\n      {name: 'Daniel Gafford', pts: 16, note: '11 rebounds · 3 steals'},\n      {name: 'Walter Clayton Jr.', pts: 16, note: 'off the bench · 6 of 6 FT'},\n      {name: 'P.J. Washington', pts: 14, note: '7 rebounds'},\n    ],\n    edges: [\n      {label: 'Paint points', us: 58, them: 46},\n      {label: 'Fast-break points', us: 27, them: 11},\n      {label: 'Rebounds', us: 44, them: 31},\n      {label: 'Free throws made', us: 22, them: 9},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 15},\n    ],\n    next: {opp: 'at Nets', when: 'Wed, Dec 16', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cooper Flagg's short pull-up jumper and the free throw with 5:28 left in the third quarter that made it 69–61, right after Dallas's 16–2 run had turned a seven-point deficit into the lead. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Flagg's and-one",
+  "subP": "Flagg pulls up, 5:28 left in the 3rd",
+  "subL": "Cooper Flagg pulls up, Mavericks up 66–61 with 5:28 left in the third",
+  "m0": "Mavericks +5",
+  "m1": "Mavericks +8",
+  "num": "32",
+  "cap1": "Flagg's and-one. Mavericks by 8.",
+  "cap2": "69–61 with 5:28 left in the third.",
+  "clock": [
+   331,
+   328
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Mavericks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 119, Bucks 104 · Dec 14, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Mavericks'] : ['Bucks at Mavericks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 35 and 11.', 'Mavericks pull away.'] : ['Cooper Flagg had 35 points and 11 assists as Dallas won the third quarter 40–24.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks down 4 at the half,', 'then won the third 40–24'] : ['Mavericks down 4 at the half, then won the third 40–24']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 35 points', 'and 11 assists'] : ['Cooper Flagg: 35 points and 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 of 9 in the third.', '9 of 9 at the line.'] : ['12 of 23 from the field, 7 of 9 in the third quarter, 9 of 9 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Risacher:', '53 of the 119'] : ['Cooper Flagg and Zaccharie Risacher combined for 53 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the break'] : ['Won it in the paint and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in silver, Bucks in gray.', 'Paint points: 58 to 46.'] : ['Mavericks in silver, Bucks in gray. Dallas outscored Milwaukee 58–46 in the paint and 27–11 on the break.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['At Brooklyn on Wednesday.', 'First win over the Bucks since 2022.'] : ['At Brooklyn on Wednesday. Dallas beat Milwaukee for the first time since April 2022.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 119 · Bucks 104 · Dec 14'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Flagg’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 210 : 250) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 119 to 104 home win over Milwaukee: Cooper Flagg's pull-up jumper and free throw with 5 minutes 28 seconds left in the third quarter that made it 69 to 61, quarter-by-quarter scoring, Flagg's 35 points and 11 assists, the top scorers, how Dallas won in the paint and on the break, and the next game.",
+ "figure": {
+  "player": "Cooper Flagg",
+  "home": true,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9582,
+  "label": "Cooper Flagg, listed 6-9, 205 lb, No. 32 (RealGM, Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Ryan Rollins",
+   24,
+   "11 of 14"
+  ],
+  [
+   "Brayden Burries",
+   21,
+   "off the bench · 8 of 16"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from Digest Sports for the Mavericks' 119–104 win over Milwaukee at Dallas on Dec 14, 2026, checked against StatMuse's box score and play-by-play. All 119 Dallas points and all 104 Milwaukee points add up from the player lines. The quarter scores (Dallas 20–28–40–31, Milwaukee 26–26–24–28) add up to the final and match AP (via CBS Sports; Milwaukee led 52–48 at the half) and NerdSports. Shooting (43 of 86, 11 of 37 from three, 22 of 26 FT for Dallas; 40 of 81, 15 of 32, 9 of 9 for Milwaukee) and rebounds (44–31) are from the box score; paint points (58–46) and fast-break points (27–11) are from NerdSports. Milwaukee's biggest lead was 10 (47–37 with 3:59 left in the second) and Dallas's 20 (98–78 with 7:41 left), from the play-by-play; AP also says Dallas led by 20 in the fourth. Records and ranks are from the site's standings after Monday's games.",
+  "Cooper Flagg had 35 points on 12 of 23 with 11 assists, 7 rebounds and 9 of 9 at the line, and went 7 of 9 with 5 assists in the third quarter, when Dallas used a 16–2 run to turn a seven-point deficit into a 66–59 lead (AP via CBS Sports; play-by-play: 57–50 Milwaukee at 10:53 to 66–59 Dallas at 6:03). Zaccharie Risacher scored 18 off the bench, Daniel Gafford had 16 and 11 rebounds, Walter Clayton Jr. 16 and P.J. Washington 14 (box score). Dallas won its second straight after a three-game skid and beat Milwaukee for the first time since April 3, 2022, ending an eight-game losing streak against the Bucks; Kyrie Irving sat out with a fractured thumb on his non-shooting hand. Milwaukee lost its fourth straight; Ryan Rollins scored 24 on 11 of 14 and Brayden Burries 21 off the bench (AP; box score). Next: Dallas visits Brooklyn and Milwaukee visits Houston on Wednesday (AP).",
+  "The play of the game is an original illustration of Flagg's three-point play with 5:28 left in the third: after Brayden Burries's layup made it 66–61 at 5:46, Digest Sports' play-by-play has 'Cooper Flagg makes 8-foot pullup jump shot' and his free throw 1 of 1 at 5:28 for 69–61 (StatMuse lists the same shot as a 9-foot pull-up and the free throw at 5:28). So the board goes from Mavericks +5 to Mavericks +8. The written accounts don't describe the move, so it is drawn as the template's plain pull-up from short range; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Flagg's listed 6-foot-9 and 205 pounds with No. 32 (RealGM; Wikipedia), in the Mavericks' home kit; no wingspan from a named source was found, so his arms are drawn to the standard proportion. His look is the proposed one in the house look file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Bucks vs Mavericks NBA Box Score, Dec 14, 2026",
+   "https://digestsports.com/nba/games/bucks-vs-mavericks-2026-12-14/",
+   "Player box, quarter scores, team totals, play-by-play (Flagg's pull-up and free throw at 5:28 Q3, 66–61 to 69–61; 16–2 run; biggest leads)"
+  ],
+  [
+   "StatMuse: Bucks 104-119 Mavericks (Dec 14, 2026)",
+   "https://www.statmuse.com/nba/game/12-14-2026-mil-at-dal-78920",
+   "Box score and play-by-play (check: 9-foot pull-up and free throw at 5:28)"
+  ],
+  [
+   "CBS Sports (AP): Milwaukee Bucks vs. Dallas Mavericks recap",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261214_MIL@DAL/",
+   "16–2 run, Flagg's third quarter, 20-point lead, streaks, Irving's thumb, next games"
+  ],
+  [
+   "NerdSports: Mavericks 119, Bucks 104: Cooper Flagg Leads Dallas",
+   "https://nerdsports.com/2026/12/14/bucks-mavericks-recap-cooper-flagg/",
+   "Quarter scores (check), paint points 58–46, fast-break points 27–11"
+  ],
+  [
+   "RealGM: Cooper Flagg player profile",
+   "https://basketball.realgm.com/player/Cooper-Flagg/Summary/196882",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Wikipedia: Cooper Flagg",
+   "https://en.wikipedia.org/wiki/Cooper_Flagg",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

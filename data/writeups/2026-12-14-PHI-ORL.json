@@ -1,0 +1,109 @@
+{
+ "headline": "Suggs and Black score 26 each in a Magic rout",
+ "dek": "Jalen Suggs and Anthony Black scored 26 each as Orlando beat Philadelphia for the second time in 48 hours.",
+ "three": [
+  [
+   "Jalen Suggs: 26 points, 10 rebounds, 7 assists",
+   "10 of 17 from the field and 3 steals: the first 20-point, 10-rebound game of his career."
+  ],
+  [
+   "Magic up 16 at the half after a 34–23 second quarter",
+   "Jalen Suggs and Anthony Black combined for 52 of 133."
+  ],
+  [
+   "Won it on the glass and from three",
+   "Rebounds 49–25; assists 33–23. Orlando out-rebounded Philadelphia 49–25 and made 19 threes to 10."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   49,
+   25
+  ],
+  [
+   "Assists",
+   33,
+   23
+  ],
+  [
+   "Threes made",
+   19,
+   10
+  ],
+  [
+   "Field goals made",
+   50,
+   37
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Jalen Suggs",
+   "ORL",
+   "10 rebounds, 7 assists, 3 steals",
+   26
+  ],
+  [
+   "Anthony Black",
+   "ORL",
+   "off the bench, 5 of 6 from three",
+   26
+  ],
+  [
+   "Desmond Bane",
+   "ORL",
+   "4 of 8 from three",
+   18
+  ],
+  [
+   "Tristan da Silva",
+   "ORL",
+   "5 assists",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   23,
+   23,
+   26
+  ],
+  "home": [
+   34,
+   34,
+   33,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-PHI-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "Joel Embiid",
+    "PHI",
+    "10 of 10 at the line · 9 rebounds",
+    26
+   ],
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "6 of 12",
+    15
+   ],
+   [
+    "LeBron James",
+    "PHI",
+    "6 assists · 3 steals",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "Flagg's 35 and a 40-point third sink the Bucks",
+ "dek": "Cooper Flagg had 35 points and 11 assists as Dallas won the third quarter 40–24.",
+ "three": [
+  [
+   "Cooper Flagg: 35 points and 11 assists",
+   "12 of 23 from the field, 7 of 9 in the third quarter, 9 of 9 at the line."
+  ],
+  [
+   "Mavericks down 4 at the half, then won the third 40–24",
+   "Cooper Flagg and Zaccharie Risacher combined for 53 of 119."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Paint points 58–46; fast-break points 27–11. Dallas outscored Milwaukee 58–46 in the paint and 27–11 on the break."
+  ]
+ ],
+ "battle": [
+  [
+   "Paint points",
+   58,
+   46
+  ],
+  [
+   "Fast-break points",
+   27,
+   11
+  ],
+  [
+   "Rebounds",
+   44,
+   31
+  ],
+  [
+   "Free throws made",
+   22,
+   9
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "11 assists, 9 of 9 FT",
+   35
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "off the bench, 8 of 12",
+   18
+  ],
+  [
+   "Daniel Gafford",
+   "DAL",
+   "11 rebounds, 3 steals",
+   16
+  ],
+  [
+   "Walter Clayton Jr.",
+   "DAL",
+   "off the bench, 6 of 6 FT",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   26,
+   24,
+   28
+  ],
+  "home": [
+   20,
+   28,
+   40,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-MIL-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Ryan Rollins",
+    "MIL",
+    "11 of 14",
+    24
+   ],
+   [
+    "Brayden Burries",
+    "MIL",
+    "off the bench · 8 of 16",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

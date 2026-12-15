@@ -1,0 +1,109 @@
+{
+ "headline": "Booker's 33 and a franchise record",
+ "dek": "Devin Booker scored 33 and became the Suns’ all-time leader in field goals as Phoenix pulled away.",
+ "three": [
+  [
+   "Devin Booker: 33 points and a franchise record",
+   "12 of 21 with 16 in the first quarter, and the most field goals in Suns history."
+  ],
+  [
+   "Suns up 6 at the half, then won the third 37–23",
+   "Devin Booker and Collin Gillespie combined for 58 of 124."
+  ],
+  [
+   "Won it from the field and on the glass",
+   "Field goals made 46–37; rebounds 41–37. Phoenix shot 51 percent to Atlanta’s 43 and made 46 field goals to 37."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   46,
+   37
+  ],
+  [
+   "Rebounds",
+   41,
+   37
+  ],
+  [
+   "Steals",
+   7,
+   6
+  ],
+  [
+   "Threes made",
+   15,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "12 of 21, 4 threes",
+   33
+  ],
+  [
+   "Collin Gillespie",
+   "PHX",
+   "7 of 11 from three",
+   25
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "8 rebounds",
+   19
+  ],
+  [
+   "Dillon Brooks",
+   "PHX",
+   "4 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   27,
+   23,
+   25
+  ],
+  "home": [
+   29,
+   35,
+   37,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-ATL-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Kingston Flemings",
+    "ATL",
+    "8 of 12 · 6 assists",
+    18
+   ],
+   [
+    "Onyeka Okongwu",
+    "ATL",
+    "4 of 8 from three",
+    18
+   ],
+   [
+    "Aaron Wiggins",
+    "ATL",
+    "off the bench · 4 threes",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
