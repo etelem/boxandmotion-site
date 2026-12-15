@@ -1,0 +1,241 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Mon, Dec 14, 2026',\n    us: 110, them: 99, record: '7–17', usName: 'Hornets', themName: 'Raptors',\n    quarters: [[23, 28], [30, 21], [29, 29], [28, 21]],\n    leadUs: 17, leadThem: 5,\n    star: {name: 'Brandon Miller', stats: [['Points', 23, 25], ['Rebounds', 4, 5], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Brandon Miller', pts: 23, note: '10 of 20 · 2 steals'},\n      {name: 'Coby White', pts: 21, note: '12 of 12 at the line · 6 assists'},\n      {name: 'Grayson Allen', pts: 16, note: '4 of 7 from three'},\n      {name: 'Christian Anderson', pts: 12, note: 'off the bench · 4 of 5 from three'},\n      {name: 'Moussa Diabate', pts: 10, note: '16 rebounds · 2 blocks'},\n    ],\n    edges: [\n      {label: '3-pointers made', us: 16, them: 8},\n      {label: 'Assists', us: 26, them: 16},\n      {label: 'Blocks', us: 9, them: 3},\n      {label: 'Rebounds', us: 42, them: 34},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 18, them: 29},\n    ],\n    next: {opp: 'vs Clippers', when: 'Wed, Dec 16, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Brandon Miller's turnaround fadeaway with 6:40 left that made it 99–85 and capped an 11–1 Charlotte run. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Miller caps the run",
+  "subP": "Miller turns and fades, 6:40 left",
+  "subL": "Brandon Miller turns and fades away, Hornets up 97–85 with 6:40 left",
+  "m0": "Hornets +12",
+  "m1": "Hornets +14",
+  "num": "24",
+  "cap1": "Miller’s fadeaway. Hornets by 14.",
+  "cap2": "99–85, the end of an 11–1 run.",
+  "clock": [
+   402,
+   400
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 110, Raptors 99 · Dec 14, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Hornets'] : ['Raptors at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Miller 23. Charlotte', 'made 16 threes.'] : ['Brandon Miller scored 23 and Charlotte made 16 threes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'2 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets up 4 at the half,', 'then an 11–1 run in the 4th'] : ['Hornets up 4 at the half, then pulled away with an 11–1 run in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hornets ${D.leadUs}, Raptors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Miller: 23 points', 'on 10 of 20'] : ['Brandon Miller: 23 points on 10 of 20 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Scoreless in the 1st quarter,', 'then the shot that capped the run.'] : ['Scoreless in the first quarter, then 23, including the fadeaway that capped an 11–1 run.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Miller, White, Allen:', '60 of the 110'] : ['Brandon Miller, Coby White and Grayson Allen combined for 60 of 110']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the pass'] : ['Won it from three and with the pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Raptors in gray. Charlotte made 16', 'threes to 8; 9 came off the bench.'] : ['Raptors in gray. Charlotte made 16 threes to Toronto’s 8, and 9 of them came off the bench.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'14th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Charlotte’s first back-to-back', 'wins since October.'] : ['Charlotte’s first back-to-back wins since October.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 110 · Raptors 99 · Dec 14'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Miller caps the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Miller'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 230 : 270) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 110 to 99 home win over the Raptors: Brandon Miller's turnaround fadeaway with 6:40 left that made it 99 to 85 and capped an 11 to 1 run, quarter-by-quarter scoring, Miller's 23 points, the top scorers, how Charlotte won, and the next game.",
+ "figure": {
+  "player": "Brandon Miller",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 0.9821,
+  "label": "Brandon Miller, listed 6-7, 210 lb, No. 24 (RealGM); no verified wingspan, so arms at his height"
+ },
+ "loser_top": [
+  [
+   "Scottie Barnes",
+   29,
+   "10 of 20 · 9 of 12 at the line"
+  ],
+  [
+   "Immanuel Quickley",
+   17,
+   "4 of 15 · 9 of 11 at the line"
+  ],
+  [
+   "Jamison Battle",
+   15,
+   "11 rebounds, his first career double-double"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Hornets' 110–99 home win over Toronto on Dec 14, 2026; the Toronto player lines are the same in Raptors Republic's box, and every Charlotte point is also in the Sports Illustrated play-by-play. All 110 Charlotte points and all 99 Toronto points add up from the player lines, and the quarter scores (23–30–29–28 to 28–21–29–21) add up to the final, which is also in the AP story (via WRAL), SI and Basketball-Reference. Shooting (38 of 76, 16 of 39 from three, 18 of 20 FT for Charlotte; 31 of 76, 8 of 29, 29 of 37 for Toronto), rebounds (42–34), assists (26–16), blocks (9–3) and steals (8–8) are from the box score; 16 threes to 8 is also in AP and NerdSports. Nine of Charlotte's 16 threes came from reserves (AP; the box score: Anderson 4, Salaun 3, Williams 2). Biggest leads: Charlotte 17, at 108–91 with 2:02 left (SI play-by-play; Ball Exclusives via NewsBreak), and Toronto 5, at 28–23 after one and 31–26 early in the second (SI play-by-play). There were 13 lead changes (SI; Ball Exclusives). The AP text has the halftime score as 43–39; the SI line score, the Toronto Sun and NerdSports have 53–49, which is used here. Records and ranks are from the site's standings after Monday's games (data/season.json, morning update of Dec 15).",
+  "Brandon Miller scored 23 (10 of 20) after a scoreless first quarter (AP), with 4 rebounds, 4 assists and 2 steals (box score). Coby White added 21 and made all 12 free throws (AP; box score). Ryan Kalkbrenner's running dunk at 2:38 of the third put Charlotte ahead 74–73 for good (SI play-by-play; Yahoo Sports' Hornets takeaways). From 88–84, Charlotte went on an 11–1 run from 9:59 to 6:40 of the fourth: Coby White's layup, Tidjane Salaun's three, Moussa Diabate's free throw and alley-oop and-one off White's lob, and Miller's turnaround fadeaway for 99–85 (SI play-by-play; Yardbarker). Grant Williams' three with 3:41 left made it 106–90 (AP; SI). Moussa Diabate had 10 points and 16 rebounds (box score). It is Charlotte's first winning streak since Oct 24 and 26 (AP). Toronto won the earlier meeting 117–111 on Dec 7 (site results; Basketball-Reference). Next: Charlotte hosts the Clippers on Wednesday at 7:00 PM ET; Toronto hosts San Antonio on Wednesday at 7:30 PM ET (Ball Exclusives via NewsBreak; AP).",
+  "The play of the game is an original illustration of Brandon Miller's basket: the Sports Illustrated play-by-play has \"Brandon Miller makes two point turnaround fadeaway jump shot\" at 6:40 of the fourth, from 97–85 to 99–85, and Yardbarker marks the 11–1 run as ending at the 6:40 mark. So the board goes from Hornets +12 to Hornets +14. The house jumper drawing is used for a mid-range fadeaway (the distance isn't given); the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Brandon Miller's listed 6-foot-7 and 210 pounds (RealGM; No. 24), in the Hornets' home white. No wingspan from a reliable source was found, so his arms are scaled to his height. He has no approved look yet, so he is drawn with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Raptors vs Hornets NBA Box Score, Dec 14, 2026",
+   "https://digestsports.com/nba/games/raptors-vs-hornets-2026-12-14/",
+   "Player box, quarter scores, team totals"
+  ],
+  [
+   "Sports Illustrated: Raptors vs Hornets final score and play-by-play",
+   "https://www.si.com/nba/scoreboard/raptors-vs-hornets-12-14-2026-1830",
+   "Line score, play-by-play (the 6:40 fadeaway, 11–1 run, leads, lead changes)"
+  ],
+  [
+   "WRAL (AP): Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+   "https://www.wral.com/news/ap/e8c7b-brandon-miller-scores-23-as-hornets-beat-raptors-110-99-for-1st-win-streak-since-october/",
+   "Final, scoreless first quarter, bench threes, Williams' three at 3:41, win streak"
+  ],
+  [
+   "Raptors Republic: Quick Reaction: Raptors 99, Hornets 110",
+   "https://raptorsrepublic.com/2026/12/14/quick-reaction-raptors-99-hornets-110/",
+   "Toronto box (check)"
+  ],
+  [
+   "Yardbarker: Hornets bury 16 threes and pull away from the Raptors",
+   "https://www.yardbarker.com/nba/articles/watch_hornets_bury_16_threes_and_pull_away_from_the_raptors/s1_17668_44714282",
+   "11–1 run ending at 6:40"
+  ],
+  [
+   "Yahoo Sports: Extending the Streak: Hornets takeaways",
+   "https://sports.yahoo.com/nba/articles/extending-streak-hornets-takeaways-win-035512480.html",
+   "Kalkbrenner's go-ahead dunk"
+  ],
+  [
+   "Yahoo Sports (Toronto Sun): Hurting Raptors mostly awful in loss",
+   "https://ca.news.yahoo.com/hurting-raptors-mostly-awful-loss-025405462.html",
+   "Halftime score, Battle's first double-double"
+  ],
+  [
+   "NewsBreak (Ball Exclusives): Hornets beat Raptors 110-99 as Miller scores 23",
+   "https://www.newsbreak.com/ball-exclusives-359366719/5069912496577-hornets-beat-raptors-110-99-as-miller-scores-23",
+   "17-point lead, lead changes, next games"
+  ],
+  [
+   "RealGM: Brandon Miller",
+   "https://basketball.realgm.com/player/Brandon-Miller/Bio/151234",
+   "Height, weight, number"
+  ]
+ ]
+}
