@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-14-GSW-MEM.html",
+  "team": "MEM",
+  "home": true,
+  "number": "24",
+  "player": "Cam Spencer",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9615,
+    "ape": 1.0267,
+    "mass": 0.9958
+  },
+  "build_note": "Listed 6-3, 205 lb, No. 24 (RealGM); 6-5 wingspan (2024 draft combine via Sportskeeda)",
+  "kicker": "GRIZZLIES 135 · WARRIORS 129 · DEC 14",
+  "hook": [
+    "Melton cuts it to 6.",
+    "Cam Spencer answers from 25."
+  ],
+  "clock": "Q4 · 3:24",
+  "us": "MEM",
+  "them": "GSW",
+  "score_before": [
+    126,
+    120
+  ],
+  "score_make": [
+    129,
+    120
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Pull-up from 25 feet.",
+    "Grizzlies by 9, 3:24 left."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Grizzlies",
+    "them": "Warriors",
+    "us_pts": 135,
+    "them_pts": 129
+  },
+  "star": {
+    "name": "Cedric Coward",
+    "big": 44,
+    "big_label": "points, a career high",
+    "lines": [
+      "16 of 26 shooting",
+      "Stephen Curry had 40"
+    ]
+  },
+  "story": "Golden State led 83–82 in the third. Memphis never trailed after that and won 135–129.",
+  "aria": "Animated Short: Cam Spencer's 25-foot pull-up three with 3 minutes 24 seconds left, right after De'Anthony Melton's three had cut the Memphis lead to six, making it 129–120 in the Grizzlies' 135–129 home win over Golden State. Cedric Coward scored a career-high 44. An original illustration, not traced from footage, not to scale."
+}

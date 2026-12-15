@@ -1,0 +1,109 @@
+{
+ "headline": "Miller and 16 threes make it two straight",
+ "dek": "Brandon Miller scored 23 and Charlotte made 16 threes.",
+ "three": [
+  [
+   "Brandon Miller: 23 points on 10 of 20 shooting",
+   "Scoreless in the first quarter, then 23, including the fadeaway that capped an 11–1 run."
+  ],
+  [
+   "Hornets up 4 at the half, then pulled away with an 11–1 run in the fourth",
+   "Brandon Miller, Coby White and Grayson Allen combined for 60 of 110."
+  ],
+  [
+   "Won it from three and with the pass",
+   "3-pointers made 16–8; assists 26–16. Charlotte made 16 threes to Toronto’s 8, and 9 of them came off the bench."
+  ]
+ ],
+ "battle": [
+  [
+   "3-pointers made",
+   16,
+   8
+  ],
+  [
+   "Assists",
+   26,
+   16
+  ],
+  [
+   "Blocks",
+   9,
+   3
+  ],
+  [
+   "Rebounds",
+   42,
+   34
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Brandon Miller",
+   "CHA",
+   "10 of 20, 2 steals",
+   23
+  ],
+  [
+   "Coby White",
+   "CHA",
+   "12 of 12 at the line, 6 assists",
+   21
+  ],
+  [
+   "Grayson Allen",
+   "CHA",
+   "4 of 7 from three",
+   16
+  ],
+  [
+   "Christian Anderson",
+   "CHA",
+   "off the bench, 4 of 5 from three",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   21,
+   29,
+   21
+  ],
+  "home": [
+   23,
+   30,
+   29,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-TOR-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Scottie Barnes",
+    "TOR",
+    "10 of 20 · 9 of 12 at the line",
+    29
+   ],
+   [
+    "Immanuel Quickley",
+    "TOR",
+    "4 of 15 · 9 of 11 at the line",
+    17
+   ],
+   [
+    "Jamison Battle",
+    "TOR",
+    "11 rebounds, his first career double-double",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Scheierman's 25 off the bench rolls the Celtics to six straight",
+ "dek": "Baylor Scheierman had 25 points and 14 rebounds off the bench as Boston led by as many as 33.",
+ "three": [
+  [
+   "Baylor Scheierman: 25 points and 14 rebounds",
+   "5 of 7 from three and a career-high 14 rebounds, off the bench."
+  ],
+  [
+   "Celtics up 18 after one and 24 at the half; they never trailed",
+   "Boston’s bench scored 59 of the 134."
+  ],
+  [
+   "Won it with the pass and from three",
+   "Assists 43–22; bench points 59–24. Boston had 43 assists on its 49 baskets, a season high."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   43,
+   22
+  ],
+  [
+   "Bench points",
+   59,
+   24
+  ],
+  [
+   "3-pointers made",
+   23,
+   12
+  ],
+  [
+   "Rebounds",
+   48,
+   39
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Baylor Scheierman",
+   "BOS",
+   "off the bench, 5 of 7 from three, 14 rebounds",
+   25
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "9 assists, 3 of 8 from three",
+   23
+  ],
+  [
+   "Luka Garza",
+   "BOS",
+   "off the bench, 7 of 11",
+   20
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "8 of 12, 7 rebounds",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   25,
+   29,
+   27
+  ],
+  "home": [
+   40,
+   31,
+   33,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-WAS-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Anthony Davis",
+    "WAS",
+    "13 rebounds · 11 of 11 at the line",
+    25
+   ],
+   [
+    "Trae Young",
+    "WAS",
+    "6 of 11 · 6 assists",
+    17
+   ],
+   [
+    "Alex Sarr",
+    "WAS",
+    "7 of 11 · 3 of 6 from three",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

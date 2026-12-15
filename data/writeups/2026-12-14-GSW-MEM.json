@@ -1,0 +1,109 @@
+{
+ "headline": "Coward's career-high 44 outlasts Curry's 40",
+ "dek": "Cedric Coward scored a career-high 44; Stephen Curry had 40 for Golden State.",
+ "three": [
+  [
+   "Cedric Coward: a career-high 44 points",
+   "16 of 26 from the field and 8 of 10 at the line, with 23 by halftime."
+  ],
+  [
+   "Grizzlies up 4 at the half, then ahead for good from 84–83 in the third",
+   "Memphis’ six reserves scored 59 of the 135."
+  ],
+  [
+   "Won it with steals and on the glass",
+   "Steals 10–3; offensive rebounds 15–9. Memphis had 10 steals to Golden State’s 3 and 15 offensive rebounds to 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Steals",
+   10,
+   3
+  ],
+  [
+   "Offensive rebounds",
+   15,
+   9
+  ],
+  [
+   "Free throws made",
+   25,
+   22
+  ],
+  [
+   "Bench points",
+   59,
+   57
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Cedric Coward",
+   "MEM",
+   "career high, 16 of 26, 8 of 10 at the line",
+   44
+  ],
+  [
+   "Jerami Grant",
+   "MEM",
+   "off the bench, 4 of 7 from three",
+   18
+  ],
+  [
+   "Isaiah Stewart",
+   "MEM",
+   "off the bench, 6 of 9, 8 rebounds",
+   15
+  ],
+  [
+   "Javon Small",
+   "MEM",
+   "off the bench, 7 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   29,
+   35,
+   31
+  ],
+  "home": [
+   43,
+   24,
+   34,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-14-GSW-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Stephen Curry",
+    "GSW",
+    "13 of 23 · 8 of 14 from three · 6 of 6 FT",
+    40
+   ],
+   [
+    "Brandon Williams",
+    "GSW",
+    "off the bench · 8 of 13 in 15 minutes",
+    22
+   ],
+   [
+    "De'Anthony Melton",
+    "GSW",
+    "5 of 8 from three · 4 threes in the last 5:15",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
