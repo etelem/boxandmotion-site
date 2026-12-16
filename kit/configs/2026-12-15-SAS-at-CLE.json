@@ -1,0 +1,205 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Tue, Dec 15, 2026',\n    us: 117, them: 113, record: '22–5', usName: 'Spurs', themName: 'Cavaliers',\n    quarters: [[34, 34], [31, 25], [24, 28], [28, 26]],\n    leadUs: 8, leadThem: 8,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 39, 40], ['Rebounds', 12, 15], ['Assists', 1, 5]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 39, note: '14 of 27 · 12 rebounds · 19 in the fourth'},\n      {name: 'Stephon Castle', pts: 23, note: 'season-high 14 assists · 6 rebounds'},\n      {name: 'Devin Vassell', pts: 16, note: '6 of 11 from the field'},\n      {name: 'Tobias Harris', pts: 11, note: 'off the bench · 6 rebounds'},\n      {name: 'Tarris Reed Jr.', pts: 8, note: 'off the bench · 3 of 4'},\n    ],\n    edges: [\n      {label: 'Second-chance points', us: 18, them: 5},\n      {label: 'Points in the paint', us: 48, them: 40},\n      {label: 'Steals', us: 10, them: 4},\n      {label: 'Assists', us: 29, them: 25},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 23, them: 28},\n    ],\n    next: {opp: 'at Raptors', when: 'Wed, Dec 16, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Victor Wembanyama's mid-range jumper off Stephon Castle's pass with 2:23 left that turned a 111–110 Cavaliers lead into 112–111 Spurs, a lead San Antonio never gave back. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Wembanyama for the lead",
+  "subP": "Wembanyama from the elbow, 2:23 left",
+  "subL": "Victor Wembanyama off Castle's pass, Cavaliers up 111–110 with 2:23 left",
+  "m0": "Cavaliers +1",
+  "m1": "Spurs +1",
+  "num": "1",
+  "cap1": "Wembanyama’s jumper. Spurs by 1.",
+  "cap2": "112–111 with 2:23 left. They never trailed again.",
+  "clock": [
+   145,
+   143
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Cavaliers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 117, Cavaliers 113 · Dec 15, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Cavaliers'] : ['Spurs at Cavaliers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['19 of Wembanyama’s 39', 'came in the fourth.'] : ['Victor Wembanyama scored 19 of his 39 in the fourth, including nine straight Spurs points late, and San Antonio won in Cleveland.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs down 8 in the third,', 'then 9 straight from Wemby'] : ['Spurs led 65–59 at the half, trailed 87–79 late in the third, ended it on a 10–0 run, then got nine straight points from Victor Wembanyama in the last 3:14']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Cavaliers ${D.leadThem}; 20 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin underneath. Tied 34–34 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 39', 'and 12 rebounds'] : ['Victor Wembanyama: 39 points and 12 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 of 27, 9 of 10 at the line.', '19 in the fourth quarter.'] : ['14 of 27 and 9 of 10 at the line, with 19 of his 39 in the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Castle:', '62 of the 117'] : ['Victor Wembanyama and Stephon Castle combined for 62 of 117']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside', 'and on second chances'] : ['Won it inside and on second chances']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gray. San Antonio had 18', 'second-chance points to 5.'] : ['Cavaliers in gray. San Antonio had 18 second-chance points to 5 and 48 in the paint to 40.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Raptors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First win over Cleveland since', 'Dec. 12, 2022, after 7 losses.'] : ['The Spurs’ first win over Cleveland since Dec. 12, 2022, ending a seven-game losing streak against them.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 117 · Cavaliers 113 · Dec 15'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wembanyama for the lead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 230 : 270) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 117 to 113 road win over the Cavaliers: Victor Wembanyama's jumper off Stephon Castle's pass with 2:23 left that turned a 111 to 110 Cleveland lead into 112 to 111 San Antonio, quarter-by-quarter scoring, Wembanyama's 39 points and 12 rebounds with 19 in the fourth, the top scorers, how the Spurs won, and the next game.",
+ "figure": {
+  "player": "Victor Wembanyama",
+  "home": false,
+  "tall": 1.1282,
+  "ape": 1.0909,
+  "mass": 0.9843,
+  "label": "Victor Wembanyama, listed 7-4, 235 lb (Basketball-Reference; Wikipedia), No. 1; reported 8-0 wingspan (Wikipedia, an estimate)"
+ },
+ "loser_top": [
+  [
+   "James Harden",
+   24,
+   "9 assists · 11 of 12 at the line"
+  ],
+  [
+   "Donovan Mitchell",
+   23,
+   "8 of 20 · 7 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Spurs' 117–113 win at Cleveland on Dec 15, 2026. All 117 San Antonio points and all 113 Cleveland points add up from the player lines, and the quarter scores (34–31–24–28 to 34–25–28–26) add up to the final; team field goals (41–90 and 36–77), threes (12–33 and 13–32), free throws (23–31 and 28–34), rebounds (41–43) and assists (29–25) are the sums of the player lines. Steals 10–4 are Digest's team totals. Points in the paint 48–40 and second-chance points 18–5 are from the AP story (Yahoo Sports, WRAL). Victor Wembanyama's 39 points and 12 rebounds (14 of 27, 9 of 10 FT) and Stephon Castle's 23 and season-high 14 assists match the AP story; AP's corrected copy gives Wembanyama 19 points in the fourth quarter, which matches the Digest play-by-play (three dunks, three jumpers, a three and 4 of 5 free throws in the quarter, 7 of 13 from the field as AP reports). Records and ranks are from the site's standings after Tuesday's games.",
+  "San Antonio led 65–59 at the half (Digest line score). Cleveland's biggest lead was 87–79 on Meleek Thomas' three at 2:28 of the third; the Spurs closed the quarter on a 10–0 run, ending with Harrison Barnes' three to tie it 87–87 and Wembanyama's two free throws with 0.1 left for 89–87 (Digest play-by-play; Pounding The Rock on Yahoo Sports). There were 20 lead changes and 15 ties (Digest), six lead changes and four ties in the fourth (AP). Donovan Mitchell's step-back three put Cleveland up 111–107 at 3:28; Wembanyama then scored nine straight Spurs points: a three at 3:14 (110–111), the go-ahead jumper at 2:23 (112–111), a turnaround at 1:31 (114–111) and a dunk off Castle at 1:01 (116–111) (Digest play-by-play; AP). James Harden scored at 20.3 for 116–113 and Castle's free throw made it 117–113 (Digest). It was San Antonio's fifth straight win and first over Cleveland since Dec. 12, 2022, ending a seven-game losing streak against the Cavaliers; Cleveland has lost eight of nine and five straight at home (AP). Next: the Spurs play at Toronto and the Cavaliers at Orlando on Wednesday (AP; Plain Text Sports schedule for the time).",
+  "The play of the game is an original illustration of Victor Wembanyama's go-ahead jumper: Digest Sports' play-by-play has his 16-foot jumper, assisted by Stephon Castle, at 2:23 of the fourth, from 111–110 Cavaliers to 112–111 Spurs; the AP story calls it a 17-footer with 2:23 remaining that gave the Spurs a lead they never gave up. Pounding The Rock describes the Spurs running pick-and-pop for Wembanyama's mid-range looks late, with Castle finding him. So the board goes from Cavaliers +1 to Spurs +1. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Victor Wembanyama's listed 7-foot-4 and 235 pounds (Basketball-Reference; Wikipedia) with No. 1, arms scaled to a reported 8-foot wingspan (Wikipedia, an estimate), in the Spurs' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Spurs vs Cavaliers NBA Box Score, Dec 15, 2026",
+   "https://digestsports.com/nba/games/spurs-vs-cavaliers-2026-12-15/",
+   "Player box, quarter scores, team totals, play-by-play (third-quarter run, the 2:23 jumper, the late nine straight), lead changes"
+  ],
+  [
+   "Yahoo Sports (AP): Victor Wembanyama takes control in 4th quarter as San Antonio Spurs rally for 117-113 victory over Cleveland Cavaliers",
+   "https://sports.yahoo.com/nba/articles/victor-wembanyama-takes-control-4th-040858389.html",
+   "Final (check), stat lines, paint and second-chance points, streaks, next games"
+  ],
+  [
+   "WRAL (AP): Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers",
+   "https://www.wral.com/news/ap/04d74-victor-wembanyama-takes-control-in-4th-quarter-as-spurs-rally-for-117-113-victory-over-cavaliers/",
+   "Corrected 19 fourth-quarter points, the 17-footer at 2:23, Mitchell's three at 3:28, first win over Cleveland since 2022"
+  ],
+  [
+   "Yahoo Sports (Pounding The Rock): San Antonio vs. Cleveland, Final Score: Wembanyama delivers in the clutch as Spurs win, 117-113",
+   "https://sports.yahoo.com/nba/articles/san-antonio-vs-cleveland-final-041011361.html",
+   "10–0 run to end the third, Castle's first half, the late pick-and-pop"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games, next game time"
+  ],
+  [
+   "Wikipedia: Victor Wembanyama",
+   "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+   "Height, weight, wingspan, number"
+  ]
+ ]
+}
