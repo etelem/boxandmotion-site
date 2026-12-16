@@ -1,6 +1,6 @@
 {
- "updated": "after Mon, Dec 14 games",
- "updated_short": "Mon, Dec 14",
+ "updated": "after Tue, Dec 15 games",
+ "updated_short": "Tue, Dec 15",
  "standings": {
   "BOS": [
    18,
@@ -34,10 +34,6 @@
    10,
    15
   ],
-  "CLE": [
-   10,
-   15
-  ],
   "CHI": [
    10,
    15
@@ -45,6 +41,10 @@
   "IND": [
    10,
    15
+  ],
+  "CLE": [
+   10,
+   16
   ],
   "BKN": [
    9,
@@ -63,7 +63,7 @@
    22
   ],
   "SAS": [
-   21,
+   22,
    5
   ],
   "LAL": [
@@ -82,17 +82,17 @@
    18,
    9
   ],
-  "POR": [
-   15,
-   10
-  ],
   "DAL": [
    14,
    10
   ],
   "DEN": [
-   13,
+   14,
    10
+  ],
+  "POR": [
+   15,
+   11
   ],
   "GSW": [
    14,
@@ -132,9 +132,9 @@
   "ORL": 6,
   "NYK": 7,
   "TOR": 8,
-  "CLE": 9,
-  "CHI": 10,
-  "IND": 11,
+  "CHI": 9,
+  "IND": 10,
+  "CLE": 11,
   "BKN": 12,
   "WAS": 13,
   "CHA": 14,
@@ -144,9 +144,9 @@
   "MIN": 3,
   "HOU": 4,
   "MEM": 5,
-  "POR": 6,
-  "DAL": 7,
-  "DEN": 8,
+  "DAL": 6,
+  "DEN": 7,
+  "POR": 8,
   "GSW": 9,
   "OKC": 10,
   "PHX": 11,
@@ -2451,23 +2451,25 @@
    "BOS",
    134,
    ""
+  ],
+  [
+   "2026-12-15",
+   "DEN",
+   120,
+   "POR",
+   111,
+   ""
+  ],
+  [
+   "2026-12-15",
+   "SAS",
+   117,
+   "CLE",
+   113,
+   ""
   ]
  ],
  "upcoming": [
-  [
-   "Tue, Dec 15",
-   "8:00 PM",
-   "SAS",
-   "CLE",
-   "NBC/Peacock"
-  ],
-  [
-   "Tue, Dec 15",
-   "11:00 PM",
-   "DEN",
-   "POR",
-   "NBC/Peacock"
-  ],
   [
    "Wed, Dec 16",
    "7:00 PM",
@@ -2547,6 +2549,25 @@
    "LAL",
    "MIN",
    "ESPN"
+  ],
+  [
+   "Thu, Dec 17",
+   "7:00 PM",
+   "POR",
+   "IND"
+  ],
+  [
+   "Thu, Dec 17",
+   "7:00 PM",
+   "DAL",
+   "PHI",
+   "NBA TV"
+  ],
+  [
+   "Thu, Dec 17",
+   "9:00 PM",
+   "ATL",
+   "DEN"
   ]
  ],
  "linescores": {
