@@ -1,0 +1,247 @@
+{
+ "team": "DEN",
+ "D": "  const D = {\n    date: 'Tue, Dec 15, 2026',\n    us: 120, them: 111, record: '14–10', usName: 'Nuggets', themName: 'Blazers',\n    quarters: [[24, 26], [32, 19], [34, 28], [30, 38]],\n    leadUs: 24, leadThem: 9,\n    star: {name: 'Nikola Jokić', stats: [['Points', 30, 35], ['Rebounds', 5, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Nikola Jokić', pts: 30, note: '9 of 20 · 11 of 16 at the line'},\n      {name: 'Jamal Murray', pts: 20, note: '5 of 11 · 8 of 8 at the line'},\n      {name: 'DeMar DeRozan', pts: 17, note: 'off the bench · 5 of 8'},\n      {name: 'Julian Strawther', pts: 10, note: 'off the bench · 4 assists'},\n      {name: 'Marvin Bagley III', pts: 10, note: 'off the bench · 4 of 4'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 44, them: 29},\n      {label: 'Free throws made', us: 35, them: 28},\n      {label: 'Steals', us: 14, them: 8},\n      {label: 'Field goals made', us: 38, them: 35},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 38, them: 45},\n      {label: 'Threes made', us: 9, them: 13},\n    ],\n    next: {opp: 'vs Hawks', when: 'Thu, Dec 17, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jamal Murray's 25-foot pull-up 3-pointer with 3:22 left in the fourth quarter that made it 115–100, after Portland had cut an 18-point lead to 12. An original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Murray from 25",
+  "subP": "Murray from 25 feet, 3:22 in the 4th",
+  "subL": "Jamal Murray’s pull-up from 25 feet, Nuggets up 112–100 with 3:22 left in the 4th",
+  "m0": "Nuggets +12",
+  "m1": "Nuggets +15",
+  "num": "27",
+  "cap1": "Murray’s pull-up three. Nuggets by 15.",
+  "cap2": "Portland had cut it from 18 to 12.",
+  "clock": [
+   202,
+   199
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nuggets at Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nuggets 120, Blazers 111 · Dec 15, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nuggets at', 'Blazers'] : ['Nuggets at Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jokić 30, then ejected.', 'Denver held on.'] : ['Nikola Jokić scored 30 before his ejection with 2:45 left, and Denver held on.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nuggets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 3 of their last 4'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nuggets up 11 at the half,', 'then led by as many as 24'] : ['Nuggets up 11 at the half after a 32–19 second quarter, then led by as many as 24']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nuggets ${D.leadUs}, Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nuggets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jokić: 30 points,', '6 assists, 5 rebounds'] : ['Nikola Jokić: 30 points, 6 assists, 5 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 16 at the line,', 'ejected with 2:45 left.'] : ['9 of 20 from the field and 11 of 16 at the line, before his ejection with 2:45 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Five in double figures:', '87 of the 120'] : ['Five Nuggets in double figures: 87 of the 120']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 50;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and at the line'] : ['Won it off the bench and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Denver made', '35 of 42 free throws.'] : ['Blazers in gray. Denver made 35 of 42 free throws and had 14 steals.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First meeting with the', 'Hawks this season.'] : ['Their first meeting with the Hawks this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nuggets 120 · Blazers 111 · Dec 15'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Murray from 25'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jokić'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 182, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 214, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nuggets' 120 to 111 road win over the Trail Blazers: Jamal Murray's 25-foot pull-up 3-pointer with 3 minutes 22 seconds left in the fourth quarter that made it 115 to 100, quarter-by-quarter scoring, Nikola Jokić's 30 points before his late ejection, the top scorers, how the Nuggets won off the bench and at the line, and the next game.",
+ "figure": {
+  "player": "Jamal Murray",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0395,
+  "mass": 1.0131,
+  "label": "Jamal Murray, listed 6-4, 215 lb, reported 6-7 wingspan (RealGM; Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Deni Avdija",
+   25,
+   "14 of 19 at the line · 6 assists"
+  ],
+  [
+   "Ja Morant",
+   21,
+   "9 of 18 · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' game page for the Nuggets' 120–111 win at Portland on Dec 15, 2026. All 120 Denver points and all 111 Portland points add up from the player lines, as do the field goals (38 of 75 and 35 of 83), threes (9 of 24 and 13 of 41) and free throws (35 of 42 and 28 of 34). The quarter scores (24–32–34–30 to 26–19–28–38) add up to the final and match NerdSports and the running scores in Field Level Media's story (Portland led 26–24 after one, Denver 56–45 at the half and 90–73 after three). Shooting percentages, rebounds (38–45), steals (14) and turnovers forced (18) also match NerdSports; Fastbreak Journal and Field Level Media have the same lines for the top players. Biggest leads (Denver 24, Portland 9) are from Covers, with the Associated Press (down as many as 24) and Field Level Media (trailed by as many as nine). Bench points 44–29 are from Roundtable Sports (Yahoo) and add up from Covers' player lines. Records and ranks are from the site's standings after Tuesday's games (data/season.json, morning update of Dec 16): Denver 14–10 and 7th in the West, Atlanta 15–10.",
+  "Nikola Jokić scored 30 on 9 of 20 shooting and 11 of 16 at the line, with 5 rebounds and 6 assists, before he and Ja Morant were ejected with 2:45 left after they tangled (Associated Press; CBS Sports; TalkBasket); denversports.com has the score at 115–103 when it happened. Jamal Murray scored 20 with 8 of 8 free throws; DeMar DeRozan had 17 off the bench, all in the first half (Field Level Media), including seven in a 10–0 run for a 39–31 lead. Julian Strawther and Marvin Bagley III added 10 each. Portland's Deni Avdija scored 25 (14 of 19 at the line) and Morant 21 with 7 rebounds; Donovan Clingan fouled out (AP; Field Level Media). Damian Lillard missed the game with a right calf injury (AP). Portland has lost four straight; Denver has won three of four (AP; Field Level Media). Next: the Nuggets host Atlanta on Thursday at 9:00 PM ET (Ball Exclusives on NewsBreak; AP); their first meeting this season (the site's results).",
+  "The play of the game is an original illustration of Jamal Murray's 25-foot pull-up 3-pointer with 3:22 left in the fourth quarter. Field Level Media has Murray's three making it 115–100 with 3:22 to play; Fastbreak Journal (Yardbarker) has the same clock and score and calls it a 25-foot pull-up, after Bagley's layup had made it 103–85 at 8:42. So the board goes from Nuggets +12 to Nuggets +15. The recaps don't describe the defense on the play, so it is drawn as the template's pull-up. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Denver Nuggets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Murray's listed 6-foot-4 and 215 pounds (RealGM), with arms scaled to a reported 6-foot-7 wingspan (Sportskeeda), in the Nuggets' road colors with No. 27. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Nuggets vs Trail Blazers game overview, Dec 15, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388853",
+   "Player box, team totals, quarter scores, biggest leads, turnovers, steals"
+  ],
+  [
+   "NerdSports: Nuggets Top Trail Blazers 120-111 Behind Jokic's 30",
+   "https://nerdsports.com/2026/12/16/nuggets-trail-blazers-jokic-game-recap/",
+   "Quarter scores, stat lines, shooting, rebounds, steals, turnovers (check)"
+  ],
+  [
+   "GMA News (Field Level Media/Reuters): Nikola Jokic goes for 30 points as Nuggets extend Blazers' skid",
+   "https://www.gmanetwork.com/news/sports/basketball/1012824/nba-nikola-jokic-goes-for-30-points-as-nuggets-extend-blazers-skid/story/",
+   "Running scores, DeRozan's 10-0 run, Murray's three at 3:22 for 115-100, stat lines, streaks"
+  ],
+  [
+   "Fastbreak Journal (Yardbarker): Denver Nuggets' Win Over Trail Blazers Comes With Jokić Ejection",
+   "https://www.yardbarker.com/nba/articles/denver_nuggets_win_over_trail_blazers_comes_with_joki_ejection/s1_17908_44719838",
+   "Murray's 25-foot pull-up at 3:22, Bagley's layup 103-85 at 8:42, ejection sequence"
+  ],
+  [
+   "Inquirer.net (Associated Press): Jokic scores 30 before ejection from Nuggets' win over Blazers",
+   "https://sports.inquirer.net/711468/nba-jokic-scores-30-before-ejection-from-nuggets-win-over-blazers",
+   "Ejection at 2:45, halftime, biggest lead, Clingan fouled out, Lillard, next games"
+  ],
+  [
+   "CBS Sports: Nikola Jokic, Ja Morant ejected late as Nuggets top Trail Blazers",
+   "https://www.cbssports.com/nba/news/nikola-jokic-ja-morant-ejected-late-as-nuggets-top-trail-blazers/",
+   "Ejection at 2:45 (check), score checkpoints"
+  ],
+  [
+   "denversports.com: Jokic, Morant ejected after late scuffle in Nuggets' win over Blazers",
+   "https://denversports.com/nba/denver-nuggets/jokic-morant-ejected-pdx-win",
+   "Score 115-103 at the ejection"
+  ],
+  [
+   "TalkBasket: Jokic, Morant ejected as Nuggets beat Trail Blazers",
+   "https://www.talkbasket.net/234427-jokic-morant-ejected-as-nuggets-beat-trail-blazers",
+   "Stat lines and team shooting (check), records"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Blazers Fall to Nuggets in Physical, High Emotion Game",
+   "https://sports.yahoo.com/nba/articles/blazers-fall-nuggets-physical-high-071724655.html",
+   "Bench points 44-29, Portland scorers"
+  ],
+  [
+   "NewsBreak (Ball Exclusives): Nuggets Beat Trail Blazers 120-111 as Jokic and Murray Combine for 50",
+   "https://www.newsbreak.com/ball-exclusives-359366719/5072368869751-nuggets-beat-trail-blazers-120-111-as-jokic-and-murray-combine-for-50",
+   "Next game time, records"
+  ],
+  [
+   "RealGM: Jamal Murray bio",
+   "https://basketball.realgm.com/player/Jamal-Murray/Bio/49976",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Sportskeeda: How tall is Jamal Murray?",
+   "https://www.sportskeeda.com/basketball/jamal-murray-height",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-15-DEN-POR.html",
+  "team": "DEN",
+  "home": false,
+  "number": "27",
+  "player": "Jamal Murray",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9744,
+    "ape": 1.0395,
+    "mass": 1.0131
+  },
+  "build_note": "Listed 6-4, 215 lb, No. 27 (RealGM); reported 6-7 wingspan (Sportskeeda)",
+  "kicker": "NUGGETS 120 · BLAZERS 111 · DEC 15",
+  "hook": [
+    "Portland cuts it to 12.",
+    "Jamal Murray answers from 25."
+  ],
+  "clock": "Q4 · 3:22",
+  "us": "DEN",
+  "them": "POR",
+  "score_before": [
+    112,
+    100
+  ],
+  "score_make": [
+    115,
+    100
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Pull-up from 25 feet.",
+    "Nuggets by 15, 3:22 left."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Nuggets",
+    "them": "Blazers",
+    "us_pts": 120,
+    "them_pts": 111
+  },
+  "star": {
+    "name": "Nikola Jokić",
+    "big": 30,
+    "big_label": "points",
+    "lines": [
+      "9 of 20, 11 of 16 at the line",
+      "Ejected with 2:45 left"
+    ]
+  },
+  "story": "Denver led by 24 in the third. Portland won the fourth 38–30, but the Nuggets won 120–111.",
+  "aria": "Animated Short: Jamal Murray's 25-foot pull-up three with 3 minutes 22 seconds left, after Portland had cut the Denver lead to 12, making it 115–100 in the Nuggets' 120–111 road win over the Trail Blazers. Nikola Jokić scored 30 before his late ejection. An original illustration, not traced from footage, not to scale."
+}
