@@ -1,0 +1,109 @@
+{
+ "headline": "Wembanyama's 8 blocks make it six straight",
+ "dek": "Victor Wembanyama had 26 points, 16 rebounds and eight blocks in 27 minutes, and San Antonio won its sixth straight.",
+ "three": [
+  [
+   "Victor Wembanyama: 26 points, 16 rebounds, 8 blocks",
+   "10 of 20 from the field in 27 minutes, with 15 points, 11 rebounds and 5 blocks by halftime."
+  ],
+  [
+   "Spurs led 56–50 at the half, then pulled away with an 11–0 run in the third quarter",
+   "Victor Wembanyama and Stephon Castle combined for 47 of 106."
+  ],
+  [
+   "Won it inside and at the rim",
+   "Points in the paint 56–44; rebounds 49–38. San Antonio blocked 11 shots to Toronto’s 3 and scored 56 in the paint to 44."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   56,
+   44
+  ],
+  [
+   "Rebounds",
+   49,
+   38
+  ],
+  [
+   "Blocks",
+   11,
+   3
+  ],
+  [
+   "Fast-break points",
+   20,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "10 of 20, 16 rebounds, 8 blocks",
+   26
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "8 of 13, 8 assists",
+   21
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "8 of 18, 7 assists",
+   17
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "4 of 8, 2 of 4 from three",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   33,
+   31,
+   19
+  ],
+  "home": [
+   28,
+   22,
+   23,
+   20
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-SAS-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Jakob Poeltl",
+    "TOR",
+    "season high · 11 of 16",
+    24
+   ],
+   [
+    "RJ Barrett",
+    "TOR",
+    "5 of 10 · 5 of 7 at the line",
+    17
+   ],
+   [
+    "Scottie Barnes",
+    "TOR",
+    "hurt late in the third, did not return",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

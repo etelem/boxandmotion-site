@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum's late three holds off Washington",
+ "dek": "Jayson Tatum scored 36, hit the go-ahead three with 22.7 seconds left, and Boston closed on a 7–0 run.",
+ "three": [
+  [
+   "Jayson Tatum: 36 points, 7 rebounds and 6 assists",
+   "12 of 27 and 8 of 10 at the line, with 14 of his 36 in the fourth quarter."
+  ],
+  [
+   "Celtics led 68–62 at the half, trailed 114–112 with 52 seconds left, then closed on a 7–0 run",
+   "Jayson Tatum and Neemias Queta combined for 54 of 119."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 33–19; threes made 12–7. Boston made 33 free throws to Washington’s 19 and 12 threes to 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   33,
+   19
+  ],
+  [
+   "Threes made",
+   12,
+   7
+  ],
+  [
+   "Blocks",
+   8,
+   3
+  ],
+  [
+   "Assists",
+   27,
+   24
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "12 of 27, 14 in the fourth",
+   36
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "11 rebounds, 4 blocks",
+   18
+  ],
+  [
+   "Baylor Scheierman",
+   "BOS",
+   "off the bench, 7 rebounds",
+   14
+  ],
+  [
+   "Sam Hauser",
+   "BOS",
+   "3 threes, layup with 5 left",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   30,
+   28,
+   24
+  ],
+  "home": [
+   35,
+   33,
+   23,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-WAS-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Anthony Davis",
+    "WAS",
+    "19 rebounds · 12 of 26",
+    31
+   ],
+   [
+    "AJ Dybantsa",
+    "WAS",
+    "7 of 16 · 4 assists",
+    19
+   ],
+   [
+    "Trae Young",
+    "WAS",
+    "12 assists · 7 of 9 at the line",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

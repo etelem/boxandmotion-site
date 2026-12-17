@@ -1,0 +1,103 @@
+{
+ "headline": "Oubre's 33 off the bench routs the Warriors",
+ "dek": "Kelly Oubre Jr. scored a season-high 33 with 8 threes off the bench, and Indiana routed a Golden State team without Stephen Curry.",
+ "three": [
+  [
+   "Kelly Oubre Jr.: 33 points and 8 threes",
+   "A season-high 33 off the bench on 12 of 18, 8 of 12 from three, with 12 in the third quarter."
+  ],
+  [
+   "Pacers up 10 at the half, won the third 33–18 and never trailed after a 10–0 run late in the first",
+   "Kelly Oubre Jr. and Obi Toppin combined for 48 off the bench."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 18–10; assists 36–23. Indiana made 18 threes to 10 and its bench outscored Golden State’s 74–45."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   10
+  ],
+  [
+   "Assists",
+   36,
+   23
+  ],
+  [
+   "Bench points",
+   74,
+   45
+  ],
+  [
+   "Field goals made",
+   49,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Kelly Oubre Jr.",
+   "IND",
+   "season high off the bench, 8 of 12 from three",
+   33
+  ],
+  [
+   "Obi Toppin",
+   "IND",
+   "off the bench, 6 of 7",
+   15
+  ],
+  [
+   "Pascal Siakam",
+   "IND",
+   "5 of 9, 3 of 4 FT",
+   14
+  ],
+  [
+   "Tyrese Haliburton",
+   "IND",
+   "7 assists, left in the third",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   31,
+   18,
+   35
+  ],
+  "home": [
+   31,
+   32,
+   33,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-GSW-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Brandin Podziemski",
+    "GSW",
+    "season high · 7 of 11 · 10 of 11 FT",
+    26
+   ],
+   [
+    "Gui Santos",
+    "GSW",
+    "6 of 12 · 2 threes",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

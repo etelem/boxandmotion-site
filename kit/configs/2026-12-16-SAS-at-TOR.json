@@ -1,0 +1,238 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 106, them: 93, record: '23–5', usName: 'Spurs', themName: 'Raptors',\n    quarters: [[23, 28], [33, 22], [31, 23], [19, 20]],\n    leadUs: 19, leadThem: 5,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 26, 30], ['Rebounds', 16, 20], ['Blocks', 8, 10]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 26, note: '10 of 20 · 16 rebounds · 8 blocks'},\n      {name: 'Stephon Castle', pts: 21, note: '8 of 13 · 8 assists'},\n      {name: 'Dylan Harper', pts: 17, note: '8 of 18 · 7 assists'},\n      {name: 'Devin Vassell', pts: 13, note: '4 of 8 · 2 of 4 from three'},\n      {name: 'Carter Bryant', pts: 10, note: 'off the bench · 2 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 56, them: 44},\n      {label: 'Rebounds', us: 49, them: 38},\n      {label: 'Blocks', us: 11, them: 3},\n      {label: 'Fast-break points', us: 20, them: 14},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 14, them: 20},\n    ],\n    next: {opp: 'vs Bulls', when: 'Fri, Dec 18, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Victor Wembanyama's 26-foot 3-pointer off Dylan Harper's pass with 2:26 left in the second quarter that turned a 47–45 Raptors lead into 48–47 Spurs, the last of the game's 10 lead changes; San Antonio never trailed or was tied again. An original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Wembanyama from 26",
+  "subP": "Wembanyama from 26 feet, 2:26 left in the 2nd",
+  "subL": "Victor Wembanyama off Dylan Harper's pass, Raptors up 47–45 with 2:26 left in the second",
+  "m0": "Raptors +2",
+  "m1": "Spurs +1",
+  "num": "1",
+  "cap1": "Wembanyama’s three. Spurs by 1.",
+  "cap2": "48–47. They never trailed again.",
+  "clock": [
+   149,
+   146
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 106, Raptors 93 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Raptors'] : ['Spurs at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama: 26, 16, 8 blocks.', 'Six straight for San Antonio.'] : ['Victor Wembanyama had 26 points, 16 rebounds and eight blocks in 27 minutes, and San Antonio won its sixth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 6 at the half,', 'then an 11–0 run in the third'] : ['Spurs led 56–50 at the half, then pulled away with an 11–0 run in the third quarter']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Raptors ${D.leadThem}; 10 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin underneath. Down 5 after one, up 14 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 26,', '16 boards, 8 blocks'] : ['Victor Wembanyama: 26 points, 16 rebounds, 8 blocks']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 20 in 27 minutes.', '5 blocks by halftime.'] : ['10 of 20 from the field in 27 minutes, with 15 points, 11 rebounds and 5 blocks by halftime.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Castle:', '47 of the 106'] : ['Victor Wembanyama and Stephon Castle combined for 47 of 106']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside', 'and at the rim'] : ['Won it inside and at the rim']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Raptors in gray. San Antonio', 'blocked 11 shots to 3.'] : ['Raptors in gray. San Antonio blocked 11 shots to Toronto’s 3 and scored 56 in the paint to 44.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Bulls visit Friday. Spurs won', 'in Chicago 124–119 on Nov. 11.'] : ['Chicago visits Friday. The Spurs won the first meeting 124–119 in Chicago on Nov. 11, after trailing by 22.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 106 · Raptors 93 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wembanyama from 26'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 106 to 93 road win over the Raptors: Victor Wembanyama's 26-foot three off Dylan Harper's pass with 2:26 left in the second quarter that turned a 47 to 45 Toronto lead into 48 to 47 San Antonio for good, quarter-by-quarter scoring, Wembanyama's 26 points, 16 rebounds and 8 blocks in 27 minutes, the top scorers, how the Spurs won, and the next game.",
+ "figure": {
+  "player": "Victor Wembanyama",
+  "home": false,
+  "tall": 1.1282,
+  "ape": 1.0909,
+  "mass": 0.9843,
+  "label": "Victor Wembanyama, listed 7-4, 235 lb (Wikipedia), No. 1; reported 8-0 wingspan (Wikipedia, an estimate)"
+ },
+ "loser_top": [
+  [
+   "Jakob Poeltl",
+   24,
+   "season high · 11 of 16"
+  ],
+  [
+   "RJ Barrett",
+   17,
+   "5 of 10 · 5 of 7 at the line"
+  ],
+  [
+   "Scottie Barnes",
+   15,
+   "hurt late in the third, did not return"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Spurs' 106–93 win at Toronto on Wed, Dec 16, 2026, checked against Digest Sports and the CBS Sports box score (all three agree). All 106 San Antonio points and all 93 Toronto points add up from the player lines, and the quarter scores (23–33–31–19 to 28–22–23–20) add up to the final; San Antonio trailed 28–23 after one, led 56–50 at the half and 87–73 after three. Team totals: field goals 41–91 and 33–82, threes 10–37 and 7–22, free throws 14–15 and 20–29, rebounds 49–38, assists 25–25, steals 9–7, blocks 11–3 (Plain Text Sports, Digest Sports). Points in the paint (56–44) and fast-break points (20–14) are from Plain Text Sports' team stats table, whose bench (23–24), offensive-rebound (15–11) and Spurs turnover (15) columns match the box score. Biggest leads: Spurs 19, Raptors 5; 10 lead changes and 12 ties (Plain Text Sports). Records (Spurs 23–5, Raptors 10–16) are from Plain Text Sports and the San Antonio Express-News; the Spurs' standing is from the Plain Text Sports schedule results through Wednesday.",
+  "Victor Wembanyama had 26 points, 16 rebounds and eight blocks, matching his season high in blocks, in 27 minutes (AP via CBS Sports; box score: 26:56, 10 of 20, 2 of 7 from three, 4 of 4 FT). He played limited minutes with a bruised glute and had 15 points, 11 rebounds and five blocks in the first half (San Antonio Express-News); the play-by-play shows all five first-half blocks in the second quarter. Stephon Castle scored 21 with eight assists and Dylan Harper 17 with seven (Express-News; box score). Jakob Poeltl scored a season-high 24 for Toronto and RJ Barrett 17 (AP; SB Nation). Scottie Barnes left late in the third quarter with a right leg injury and did not return (AP); Pounding The Rock and Roundtable Sports say he hurt his knee contesting a Jordan McLaughlin layup and later returned to the bench but not the floor. San Antonio shot 1 of 9 from three in the first quarter and 4 of 21 in the first half, then 5 of 9 in the third (AP).",
+  "The game turned late in the second quarter: Jakob Poeltl's jumper put Toronto up 47–45 at 2:45, Wembanyama's three at 2:26 made it 48–47, and the Spurs closed the half on an 11–3 run to lead 56–50 (Plain Text Sports and CBS Sports play-by-play; Pounding The Rock counts 11–6 from Wembanyama's return with about three minutes left). In the third, San Antonio went on an 11–0 run from 70–63 at 6:05 to 81–63 at 3:22, ending with Julian Champagnie's 39-foot three, and the lead reached 19 at 94–75 on Ja'Kobi Gillespie's three at 9:47 of the fourth (Plain Text Sports play-by-play). It was San Antonio's sixth straight win, on the second night of a back-to-back after Tuesday's win at Cleveland (AP; SB Nation for the back-to-back), and the Spurs have won seven straight meetings with Toronto (AP). Toronto has lost five of seven (AP). Next: the Bulls visit San Antonio on Friday at 8:00 PM ET (Plain Text Sports schedule; Pounding The Rock); the Spurs won the first meeting 124–119 in Chicago on Nov. 11 after trailing by 22 (site results; SB Nation).",
+  "The play of the game is an original illustration of Victor Wembanyama's go-ahead three: Plain Text Sports' play-by-play has his 26-foot 3-point jump shot, assisted by Dylan Harper, at 2:26 of the second quarter, from 45–47 to 48–47, and the CBS Sports play-by-play has the same three from Harper at 2:26 for 48–47. Counting the play-by-play, it was the last of the game's 10 lead changes, and Toronto never tied or led again. The written stories do not describe the shot itself, so the house three-point drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Victor Wembanyama's listed 7-foot-4 and 235 pounds (Wikipedia) with No. 1, arms scaled to a reported 8-foot wingspan (Wikipedia, an estimate), in the Spurs' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Spurs at Raptors, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/sas-tor",
+   "Player box, quarter scores, team stats (paint, fast break), biggest leads, lead changes, play-by-play (the 2:26 three, the third-quarter run, blocks)"
+  ],
+  [
+   "Digest Sports: Spurs vs Raptors NBA Box Score, Dec 16, 2026",
+   "https://digestsports.com/nba/games/spurs-vs-raptors-2026-12-16/",
+   "Box score and team totals check"
+  ],
+  [
+   "CBS Sports (AP): Victor Wembanyama powers Spurs past Raptors for sixth straight win",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261216_SA@TOR/",
+   "Final, records, sixth straight win, eight blocks matching his season high, Barnes injury, three-point shooting, seven straight over Toronto, play-by-play check of the 2:26 three"
+  ],
+  [
+   "Yahoo Sports (San Antonio Express-News): 3 takeaways as Wembanyama makes most of limited playing time in win over Raptors",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-wembanyama-makes-most-064259709.html",
+   "Glute bruise and minutes, first-half line, records"
+  ],
+  [
+   "Yahoo Sports (Pounding The Rock): San Antonio at Toronto, Final Score: Spurs beat Raptors 106-93 in a team effort",
+   "https://sports.yahoo.com/nba/articles/san-antonio-toronto-final-score-031125761.html",
+   "Late second-quarter run, Barnes injury, sixth straight, next game"
+  ],
+  [
+   "Yahoo Sports (SB Nation): Wembanyama leads tired Spurs to no-frills, valuable win against Raptors",
+   "https://sports.yahoo.com/nba/articles/wembanyama-leads-tired-spurs-no-041051672.html",
+   "Back-to-back, six straight, Poeltl's season high, Chicago's 22-point lead in the last meeting"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Spurs Push Past Raptors, Survive Offensive Avalanche From Unlikely Source",
+   "https://sports.yahoo.com/nba/articles/spurs-push-past-raptors-survive-025939440.html",
+   "Barnes injury details, 124-119 November win over Chicago"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Wednesday's results for the standings, Bulls' record, next game time"
+  ],
+  [
+   "Wikipedia: Victor Wembanyama",
+   "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+   "Height, weight, wingspan, number"
+  ]
+ ]
+}

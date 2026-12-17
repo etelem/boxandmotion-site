@@ -1,0 +1,109 @@
+{
+ "headline": "Luka's record 31-point quarter holds up in Minnesota",
+ "dek": "Luka Dončić scored 31 of his 42 in the first quarter, a Lakers record, and Austin Reaves added 35 as L.A. held on in Minneapolis.",
+ "three": [
+  [
+   "Luka Dončić: 42 points and 8 threes",
+   "31 in the first quarter, a Lakers record, with 7 threes in it."
+  ],
+  [
+   "Lakers up 19 after one and 10 at the half, down 118–117 with 1:43 left, then closed on a 4–0 run",
+   "Luka Dončić and Austin Reaves combined for 77 of 121."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 24–11; threes made 17–15. L.A. made 24 of 26 free throws to Minnesota’s 11 of 18."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   24,
+   11
+  ],
+  [
+   "Threes made",
+   17,
+   15
+  ],
+  [
+   "Rebounds",
+   43,
+   42
+  ],
+  [
+   "Assists",
+   23,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "13 of 28, 8 of 16 from three, 31 in the first",
+   42
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "11 of 22, 10 rebounds, 8 of 8 at the line",
+   35
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "off the bench, 3 of 4 from three",
+   14
+  ],
+  [
+   "Walker Kessler",
+   "LAL",
+   "12 rebounds, 4 blocks",
+   7
+  ]
+ ],
+ "linescore": {
+  "away": [
+   49,
+   18,
+   28,
+   26
+  ],
+  "home": [
+   30,
+   27,
+   36,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-LAL-at-MIN.json",
+ "loser": {
+  "top": [
+   [
+    "Ayo Dosunmu",
+    "MIN",
+    "12 of 19 · 10 rebounds",
+    28
+   ],
+   [
+    "LaMelo Ball",
+    "MIN",
+    "17 assists · 5 of 15 from three",
+    22
+   ],
+   [
+    "Trey Lyles",
+    "MIN",
+    "off the bench · 7 of 9, 4 of 6 from three",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}

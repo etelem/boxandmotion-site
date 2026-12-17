@@ -1,0 +1,220 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 121, them: 118, record: '20–6', usName: 'Lakers', themName: 'Timberwolves',\n    quarters: [[49, 30], [18, 27], [28, 36], [26, 25]],\n    leadUs: 20, leadThem: 4,\n    star: {name: 'Luka Dončić', stats: [['Points', 42, 45], ['Threes', 8, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 42, note: '13 of 28 · 8 of 16 from three · 31 in the first'},\n      {name: 'Austin Reaves', pts: 35, note: '11 of 22 · 10 rebounds · 8 of 8 at the line'},\n      {name: 'Quentin Grimes', pts: 14, note: 'off the bench · 3 of 4 from three'},\n      {name: 'Walker Kessler', pts: 7, note: '12 rebounds · 4 blocks'},\n      {name: 'Jake LaRavia', pts: 6, note: '4 rebounds · 4 assists'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 24, them: 11},\n      {label: 'Threes made', us: 17, them: 15},\n      {label: 'Rebounds', us: 43, them: 42},\n    ],\n    gaps: [\n      {label: 'Assists', us: 23, them: 36},\n      {label: 'Field goals made', us: 40, them: 46},\n    ],\n    next: {opp: 'at Timberwolves', when: 'Fri, Dec 18, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Luka Dončić's 27-foot step-back 3-pointer with 4.7 seconds left in the first quarter, his seventh three and 31st point of the quarter, a Lakers record for one quarter, from 46–30 to 49–30. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Luka’s 31-point quarter",
+  "subP": "Luka steps back, 4.7 left in the 1st",
+  "subL": "Luka Dončić steps back for his 31st point of the first quarter, Lakers up 46–30",
+  "m0": "Lakers +16",
+  "m1": "Lakers +19",
+  "num": "77",
+  "cap1": "Luka’s 31st of the quarter. Lakers by 19.",
+  "cap2": "49–30 after one. A Lakers record for a quarter.",
+  "clock": [
+   9,
+   4.7
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Timberwolves Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 121, Timberwolves 118 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Timberwolves'] : ['Lakers at Timberwolves']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Luka: 31 in the first,', '42 in all. Reaves 35.'] : ['Luka Dončić scored 31 of his 42 in the first quarter, a Lakers record, and Austin Reaves added 35 as L.A. held on in Minneapolis.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers up 19 after one,', 'closed on a 4–0 run'] : ['Lakers up 19 after one and 10 at the half, down 118–117 with 1:43 left, then closed on a 4–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Timberwolves ${D.leadThem}; 10 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin underneath. 49–30 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Luka: 42', 'and 8 threes'] : ['Luka Dončić: 42 points and 8 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['31 in the first quarter,', 'a Lakers record.'] : ['31 in the first quarter, a Lakers record, with 7 threes in it.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Luka and Reaves:', '77 of the 121'] : ['Luka Dončić and Austin Reaves combined for 77 of 121']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and from three'] : ['Won it at the line and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Lakers in gold, Wolves in gray.', 'Free throws: 24 of 26 to 11 of 18.'] : ['Lakers in gold, Timberwolves in gray. L.A. made 24 of 26 free throws to Minnesota’s 11 of 18.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Timberwolves’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Luka was back after missing', 'two games. Same teams Friday.'] : ['Luka Dončić was back after missing two games, and the same teams meet again Friday in Minneapolis.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 121 · Timberwolves 118 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Luka’s 31-point quarter'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Luka'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q1', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 121 to 118 road win over the Timberwolves: Luka Dončić's step-back 3-pointer with 4.7 seconds left in the first quarter, his 31st point of the quarter and a Lakers record, quarter-by-quarter scoring, Dončić's 42 points and 8 threes, Austin Reaves' 35 and 10 rebounds, the top scorers, how the Lakers won, and the next game.",
+ "figure": {
+  "player": "Luka Dončić",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0213,
+  "label": "Luka Dončić, listed 6-8, 230 lb (Basketball-Reference), No. 77; reported 6-11 wingspan (CraftedNBA)"
+ },
+ "loser_top": [
+  [
+   "Ayo Dosunmu",
+   28,
+   "12 of 19 · 10 rebounds"
+  ],
+  [
+   "LaMelo Ball",
+   22,
+   "17 assists · 5 of 15 from three"
+  ],
+  [
+   "Trey Lyles",
+   21,
+   "off the bench · 7 of 9, 4 of 6 from three"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from Plain Text Sports for the Lakers' 121–118 win at Minnesota on Dec 16, 2026 (regulation, no overtime). All 121 Los Angeles points and all 118 Minnesota points add up from the player lines, and the quarter scores (49–18–28–26 to 30–27–36–25) add up to the final; team field goals (40–87 and 46–93), threes (17–40 and 15–39), free throws (24–26 and 11–18), rebounds (43–42), assists (23–36), steals (5–7) and blocks (5–6) are the sums of the player lines. Lead changes (10), ties (2) and biggest leads (Lakers 20, Timberwolves 4) are the page's figures. Luka Dončić's 42 (13 of 28, 8 of 16 from three) and Austin Reaves' 35 and 10 rebounds (11 of 22, 8 of 8 FT) match the written stories (Silver Screen and Roll and The Sporting Tribune on Yahoo Sports; ClutchPoints). Records and ranks are from the site's standings after Wednesday's games and the Plain Text Sports page (Lakers 20–6, Timberwolves 20–8).",
+  "Dončić scored the game's first seven points and 31 in the first quarter, with seven threes, for a 49–30 lead after one (Plain Text Sports play-by-play; The Sporting Tribune). Silver Screen and Roll calls it the highest-scoring quarter in Lakers history, and Off Day Chatter on Yahoo Sports says he set a Lakers record with 31 points in one quarter. The Lakers led by as many as 20 and by 67–57 at the half after Minnesota's 13–0 run (The Sporting Tribune; Silver Screen and Roll). LaMelo Ball's 28-foot three at 8:36 of the third gave Minnesota its first lead, 72–71, and the Timberwolves led 99–95 early in the fourth after two Trey Lyles threes (Plain Text Sports). Reaves' threes at 9:17 and 8:34 put L.A. back in front, and Quentin Grimes' three at 5:43 made it 113–105. Ball's 30-foot three with 1:43 left put Minnesota up 118–117; Dončić made two free throws at 1:23 for 119–118, Reaves two with 12.6 seconds left for 121–118, and Walker Kessler blocked Ball's 31-foot three with 1.5 seconds left (Plain Text Sports; The Sporting Tribune; Silver Screen and Roll). Dončić was back after missing the previous two games (ClutchPoints); it was the Lakers' second straight win (The Sporting Tribune), and the teams meet again Friday in Minneapolis (The Sporting Tribune; Plain Text Sports schedule).",
+  "The play of the game is an original illustration of Dončić's last three of the first quarter: Plain Text Sports' play-by-play has his 27-foot step-back 3-pointer with 4.7 seconds left in the quarter, from 46–30 to 49–30, his seventh three and 31st point of the quarter; Silver Screen and Roll says he capped the quarter with another triple to reach 31, and The Sporting Tribune says his 31 gave the Lakers a 49–30 lead after one. So the board goes from Lakers +16 to Lakers +19. The house step-back drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Luka Dončić's listed 6-foot-8 and 230 pounds (Basketball-Reference) with No. 77, arms scaled to a reported 6-foot-11 wingspan (CraftedNBA), in the Lakers' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Lakers at Timberwolves, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/lal-min",
+   "Final, records, player box, quarter scores, team totals, play-by-play (first-quarter threes, the 4.7-second step-back, the late sequence), lead changes and biggest leads"
+  ],
+  [
+   "Yahoo Sports (Silver Screen and Roll): Luka Dončić, Austin Reaves lead Lakers to huge road win over Wolves",
+   "https://sports.yahoo.com/nba/articles/luka-don-austin-reaves-lead-051448699.html",
+   "31 in the first as the highest-scoring quarter in Lakers history, the triple to reach 31, 20-point lead, late sequence"
+  ],
+  [
+   "Yahoo Sports (The Sporting Tribune): Luka Doncic, Austin Reaves combine for 77 points as Lakers hold off Timberwolves",
+   "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-combine-060245372.html",
+   "Stat lines, seven first-quarter threes, 49–30 after one, 13–0 run, late free throws and Kessler's block, second straight win, Friday rematch"
+  ],
+  [
+   "Yahoo Sports (ClutchPoints): Lakers' Austin Reaves matches career high with bonkers night vs. Timberwolves",
+   "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-matches-career-061120666.html",
+   "Reaves' line (check), Dončić back after missing two games"
+  ],
+  [
+   "Yahoo Sports (Off Day Chatter): Luka's Historic First Quarter Drowns Wolves In Minneapolis",
+   "https://sports.yahoo.com/nba/articles/luka-historic-first-quarter-drowns-121500520.html",
+   "Lakers record of 31 points in one quarter (check), Ball back from an ankle injury"
+  ],
+  [
+   "Yahoo Sports (Canis Hoopus): Lakers 121, Wolves 118: Couldn't Get It Done",
+   "https://sports.yahoo.com/nba/articles/lakers-121-wolves-118-couldn-063142719.html",
+   "Minnesota's side: Ball's 22 and 17, halftime deficit of 10, Gobert's 18 minutes"
+  ],
+  [
+   "Basketball-Reference: Luka Dončić",
+   "https://www.basketball-reference.com/players/d/doncilu01.html",
+   "Height, weight, number"
+  ],
+  [
+   "CraftedNBA: Luka Dončić",
+   "https://craftednba.com/players/luka-doncic",
+   "Wingspan"
+  ]
+ ]
+}

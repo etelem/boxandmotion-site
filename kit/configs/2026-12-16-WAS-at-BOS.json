@@ -1,0 +1,256 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 119, them: 114, record: '19–8', usName: 'Celtics', themName: 'Wizards',\n    quarters: [[35, 32], [33, 30], [23, 28], [28, 24]],\n    leadUs: 12, leadThem: 6,\n    star: {name: 'Jayson Tatum', stats: [['Points', 36, 40], ['Rebounds', 7, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 36, note: '12 of 27 · 14 in the fourth'},\n      {name: 'Neemias Queta', pts: 18, note: '11 rebounds · 4 blocks'},\n      {name: 'Baylor Scheierman', pts: 14, note: 'off the bench · 7 rebounds'},\n      {name: 'Sam Hauser', pts: 13, note: '3 threes · layup with 5 left'},\n      {name: 'Mike Conley', pts: 12, note: 'off the bench · 8 assists'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 33, them: 19},\n      {label: 'Threes made', us: 12, them: 7},\n      {label: 'Blocks', us: 8, them: 3},\n      {label: 'Assists', us: 27, them: 24},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 37, them: 44},\n    ],\n    next: {opp: 'vs. Jazz', when: 'Fri, Dec 18, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's 27-foot 3-pointer off Mike Conley's steal and pass with 22.7 seconds left that turned a 114–112 Wizards lead into 115–114 Celtics and started Boston's game-ending 7–0 run. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Tatum for the lead",
+  "subP": "Tatum from 27 feet, 22.7 left",
+  "subL": "Jayson Tatum off Conley's steal, Wizards up 114–112 with 23.7 seconds left",
+  "m0": "Wizards +2",
+  "m1": "Celtics +1",
+  "num": "0",
+  "cap1": "Tatum’s three. Celtics by 1.",
+  "cap2": "115–114 with 22.7 left. Boston scored the last 7.",
+  "clock": [
+   23.7,
+   22.7
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Wizards at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 119, Wizards 114 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Wizards at', 'Celtics'] : ['Wizards at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Tatum’s 36, then the', 'go-ahead three at 22.7.'] : ['Jayson Tatum scored 36, hit the go-ahead three with 22.7 seconds left, and Boston closed on a 7–0 run.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Eight straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics down 2 with 52 left,', 'then a 7–0 run to finish'] : ['Celtics led 68–62 at the half, trailed 114–112 with 52 seconds left, then closed on a 7–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Wizards ${D.leadThem}; 18 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin underneath. Up 68–62 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 36 points,', '7 rebounds, 6 assists'] : ['Jayson Tatum: 36 points, 7 rebounds and 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 27, 8 of 10 at the line.', '14 in the fourth quarter.'] : ['12 of 27 and 8 of 10 at the line, with 14 of his 36 in the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and Queta:', '54 of the 119'] : ['Jayson Tatum and Neemias Queta combined for 54 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and from three'] : ['Won it at the line and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in gray. Boston made 33 free', 'throws to Washington’s 19.'] : ['Wizards in gray. Boston made 33 free throws to Washington’s 19 and 12 threes to 7.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '7–21';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Boston also won Monday’s', 'meeting, 134–103.'] : ['Boston also beat Washington 134–103 on Monday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 119 · Wizards 114 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum for the lead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 119 to 114 home win over the Wizards: Jayson Tatum's 27-foot three off Mike Conley's steal with 22.7 seconds left that turned a 114 to 112 Washington lead into 115 to 114 Boston, quarter-by-quarter scoring, Tatum's 36 points with 14 in the fourth, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (RealGM; StatMuse); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Anthony Davis",
+   31,
+   "19 rebounds · 12 of 26"
+  ],
+  [
+   "AJ Dybantsa",
+   19,
+   "7 of 16 · 4 assists"
+  ],
+  [
+   "Trae Young",
+   17,
+   "12 assists · 7 of 9 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Celtics' 119–114 win over Washington on Dec 16, 2026. All 119 Boston points and all 114 Washington points add up from the player lines, and the quarter scores (35–33–23–28 to 32–30–28–24) add up to the final; team field goals (37–79 and 44–98), threes (12–37 and 7–25), free throws (33–40 and 19–24), rebounds (47–44) and assists (27–24) are the sums of the player lines. Blocks 8–3, steals 11–12, turnovers 21–17, 18 lead changes, 7 ties and the largest leads (Boston 12, Washington 6) are Plain Text Sports' team figures. Jayson Tatum's 36 points (12 of 27, 4 of 13 from three, 8 of 10 FT, 7 rebounds, 6 assists), Neemias Queta's 18 and 11, Baylor Scheierman's 14, Anthony Davis' 31 and 19 and AJ Dybantsa's 19 match the AP story (CBS Sports, The Banner, Yahoo Sports). Tatum's 14 fourth-quarter points are the sum of his fourth-quarter scoring plays in the Plain Text Sports play-by-play and match Heavy's report. Records and conference ranks are from Basketball-Reference's standings after Wednesday's games (Celtics 19–8, first in the East; Jazz 7–21).",
+  "Boston led 68–62 at the half and 91–90 after three (Plain Text Sports line score). Washington went up 110–106 on Davis' 16-foot step-back at 3:02 of the fourth; Tatum's pull-up (110–108) and Queta's layup (110–110) tied it, Tatum's driving layup at 1:39 put Boston up 112–110, Davis' tip dunk at 1:23 tied it and his 15-foot jumper at 0:52 made it 114–112 Wizards (Plain Text Sports play-by-play; AP). Tatum missed a 3 at 34.9, Davis rebounded, and Mike Conley stole Trae Young's pass at 23.7; Tatum's 27-footer off Conley's pass at 22.7 put Boston ahead 115–114, the start of a game-ending 7–0 run: Sam Hauser's running layup off Scheierman's pass at 5.0 (117–114) and Scheierman's two free throws at 1.0 (119–114) (Plain Text Sports; AP on The Banner). It was Boston's eighth straight win by AP's count (Celtics Wire counts seven; the difference is the NBA Cup final on Dec 11, which the Plain Text Sports schedule shows Boston won 94–84 and which does not count in the standings). The Wizards have lost three in a row (AP). Boston also beat Washington 134–103 on Monday, Dec 14 (AP; Plain Text Sports). Boston was without Paul George (left knee stiffness), Derrick White (rest) and Payton Pritchard (personal reasons) (AP). Next: the Celtics host the Jazz and the Wizards host the Knicks on Friday (AP; Plain Text Sports schedule for the times).",
+  "The play of the game is an original illustration of Jayson Tatum's go-ahead three: Plain Text Sports' play-by-play has Conley's steal of Young's pass at 23.7 and Tatum's 27-foot 3-pointer, assisted by Conley, at 22.7 of the fourth, from 114–112 Wizards to 115–114 Celtics; AP (The Banner) describes the ball pinballing around after Tatum's miss until Conley corralled it and fed Tatum, and the Boston Globe calls it a go-ahead 3 for a 115–114 lead with 22.7 seconds left after a scramble for a loose ball. So the board goes from Wizards +2 to Celtics +1. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 229 pounds (RealGM; StatMuse) with No. 0, arms scaled to the 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' home kit with his look from our looks file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Wizards at Celtics, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/was-bos",
+   "Player box, quarter scores, team totals, records, lead changes, play-by-play (late fourth, the 22.7 three, the 7–0 run)"
+  ],
+  [
+   "CBS Sports (AP): Jayson Tatum hits late 3 as Celtics top Wizards for 8th straight win",
+   "https://www.cbssports.com/nba/news/jayson-tatum-hits-late-3-as-celtics-top-wizards-for-8th-straight-win/",
+   "Final (check), stat lines, go-ahead 3 at 22.7, 7–0 run, streaks, absences, next games"
+  ],
+  [
+   "The Banner (AP): Wizards can’t hold late lead in 119-114 loss to Celtics",
+   "https://www.thebanner.com/sports/wizards-nba/wizards-celtics-jayson-tatum-anthony-davis-ESKDBOOL6RCBBDISGENIKRDACA/",
+   "Davis' jumper at 52 seconds, Conley's loose ball and pass to Tatum, Monday's 134–103 meeting"
+  ],
+  [
+   "Yahoo Sports (AP): Tatum scores 36 including the go-ahead 3-pointer as the Celtics beat the Wizards 119-114",
+   "https://sports.yahoo.com/nba/articles/tatum-scores-36-including-ahead-031908111.html",
+   "Stat lines, the go-ahead three (check)"
+  ],
+  [
+   "The Boston Globe: The true grit of Mike Conley Jr., Jayson Tatum helps the Celtics stave off the revenge-minded Wizards",
+   "https://www.bostonglobe.com/2026/12/16/sports/celtics-wizards-nba-basketball/",
+   "Loose-ball scramble before the 22.7 three, halftime score (check)"
+  ],
+  [
+   "Heavy: 'It Started With Jayson Tatum': Boston Celtics Rally to Defeat Washington Wizards 119-114",
+   "https://heavy.com/sports/nba/boston-celtics/jayson-tatum-boston-celtics/",
+   "Tatum's 14 fourth-quarter points (check)"
+  ],
+  [
+   "Yahoo Sports (Celtics Wire): Boston Celtics escape with seventh straight win with 119-114 victory vs. Washington Wizards",
+   "https://sports.yahoo.com/nba/articles/boston-celtics-escape-seventh-straight-030826146.html",
+   "Streak count cross-check (seven, not counting the Cup final)"
+  ],
+  [
+   "Plain Text Sports: Wizards at Celtics, Dec 14, 2026",
+   "https://plaintextsports.com/nba/2026-12-14/was-bos",
+   "Monday's 134–103 meeting"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Celtics' win streak (Nov 30 to Dec 14), next game times"
+  ],
+  [
+   "Basketball-Reference: NBA Games Played on December 16, 2026",
+   "https://www.basketball-reference.com/boxscores/index.cgi?month=12&day=16&year=2026",
+   "Conference standings and records after Wednesday"
+  ],
+  [
+   "RealGM: Jayson Tatum",
+   "https://basketball.realgm.com/player/Jayson-Tatum/Timeline/52034",
+   "Height, weight, number"
+  ],
+  [
+   "DraftExpress: 2016 Nike Hoop Summit USA Junior National Select Team Measurements",
+   "https://www.draftexpress.com/amp/article/2016-Nike-Hoop-Summit-USA-Junior-National-Select-Team-Measurements-5428/",
+   "Wingspan"
+  ]
+ ]
+}

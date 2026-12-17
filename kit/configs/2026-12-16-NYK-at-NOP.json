@@ -1,0 +1,230 @@
+{
+ "team": "NYK",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 114, them: 113, record: '15–12', usName: 'Knicks', themName: 'Pelicans',\n    quarters: [[35, 23], [22, 25], [31, 44], [26, 21]],\n    leadUs: 13, leadThem: 6,\n    star: {name: 'Jalen Brunson', stats: [['Points', 25, 30], ['Rebounds', 1, 5], ['Assists', 12, 15]]},\n    scorers: [\n      {name: 'Jalen Brunson', pts: 25, note: '12 assists · 8 of 16 · 8 of 9 at the line'},\n      {name: 'OG Anunoby', pts: 20, note: '10 rebounds · 4 of 4 at the line'},\n      {name: 'Josh Hart', pts: 18, note: '5 of 6 from three'},\n      {name: 'Landry Shamet', pts: 17, note: 'off the bench · 4 of 9 from three'},\n      {name: 'Karl-Anthony Towns', pts: 16, note: '11 rebounds · 4 assists'},\n    ],\n    edges: [\n      {label: 'Assists', us: 27, them: 19},\n      {label: 'Three-pointers made', us: 15, them: 12},\n      {label: 'Rebounds', us: 37, them: 35},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 21, them: 25},\n      {label: 'Steals', us: 3, them: 8},\n    ],\n    next: {opp: 'at Wizards', when: 'Fri, Dec 18, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jalen Brunson's 13-foot pull-up with 29.1 seconds left that turned a 113–112 Pelicans lead into 114–113 Knicks, the last points of the game. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Brunson for the lead",
+  "subP": "Brunson pulls up, 29.1 left",
+  "subL": "Jalen Brunson with the ball, Pelicans up 113–112 with 29.1 seconds left",
+  "m0": "Pelicans +1",
+  "m1": "Knicks +1",
+  "num": "11",
+  "cap1": "Brunson’s pull-up. Knicks by 1.",
+  "cap2": "114–113 with 29.1 left. Nobody scored again.",
+  "clock": [
+   31,
+   29.1
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Knicks 114, Pelicans 113 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Pelicans'] : ['Knicks at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Brunson scored 5 in', 'the last 1:08.'] : ['Jalen Brunson scored five of his 25 in the last 1:08, the last two on a 13-foot pull-up with 29.1 seconds left, and New York won by one in New Orleans.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Knicks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Knicks up 9 at the half,', 'closed on a 7–2 run'] : ['Knicks led 57–48 at the half, gave up 44 in the third, trailed 111–107 with 2:31 left, then closed on a 7–2 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Knicks ${D.leadUs}, Pelicans ${D.leadThem}; 18 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Knicks’ margin underneath. Up 35–23 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Brunson: 25', 'and 12 assists'] : ['Jalen Brunson: 25 points and 12 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 16, 8 of 9 at the line.', '5 points in the last 1:08.'] : ['8 of 16 and 8 of 9 at the line, with five of his 25 in the last 1:08.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Brunson and Anunoby:', '45 of the 114'] : ['Jalen Brunson and OG Anunoby combined for 45 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it passing', 'and from three'] : ['Won it passing and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. New York had 27', 'assists to 19.'] : ['Pelicans in gray. New York had 27 assists to 19 and made 15 threes to 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The Knicks have won five', 'in a row over the Pelicans.'] : ['The Knicks have now won five in a row against the Pelicans.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Knicks 114 · Pelicans 113 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brunson for the lead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Brunson'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 45;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 200 : 240) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Knicks' 114 to 113 road win over the Pelicans: Jalen Brunson's 13-foot pull-up with 29.1 seconds left that turned a 113 to 112 New Orleans lead into 114 to 113 New York, quarter-by-quarter scoring, Brunson's 25 points and 12 assists, the top scorers, how the Knicks won, and the next game.",
+ "figure": {
+  "player": "Jalen Brunson",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.027,
+  "mass": 0.9651,
+  "label": "Jalen Brunson, listed 6-2, 190 lb (Wikipedia), No. 11; 6-4 wingspan at the 2018 draft combine (NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Zion Williamson",
+   28,
+   "9 of 16 · 10 of 12 at the line"
+  ],
+  [
+   "Jalen Green",
+   18,
+   "6 assists · 3 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Knicks' 114–113 win at New Orleans on Dec 16, 2026, checked against Digest Sports. All 114 New York points (Brunson 25, Anunoby 20, Hart 18, Shamet 17, Towns 16, Knecht 7, Bridges 5, Wiseman 4, Kolek 2) and all 113 New Orleans points (Williamson 28, Green 18, Porter Jr. 15, Bey 15, Fears 12, Jones 9, Queen 6, Watford 6, Missi 4) add up from the player lines, and the quarter scores (35–22–31–26 to 23–25–44–21) add up to the final. Team totals from both box scores: field goals 39–81 and 38–80, threes 15–41 and 12–34, free throws 21–28 and 25–31, rebounds 37–35, assists 27–19, steals 3–8. Brunson's 25 points and 12 assists (8 of 16, 8 of 9 FT), Anunoby's 20 and 10, Hart's 18 on 5 of 6 from three, Towns' 16 and 11 and Williamson's 28 match the AP story and the New York Daily News. Records (Knicks 15–12, Pelicans 8–20) and the Knicks' sixth place in the East are from Plain Text Sports after Wednesday's games.",
+  "New York led 35–23 after one and 57–48 at the half (line score); its biggest lead was 13 and New Orleans' was 6, with 18 lead changes and 13 ties (Plain Text Sports). The Pelicans outscored the Knicks 44–31 in the third and led 92–88 after three (line score; New York Daily News). Herbert Jones' two free throws made it 111–107 Pelicans with 2:31 left; the Knicks closed on a 7–2 run: OG Anunoby's two free throws at 1:36, Brunson's driving layup and free throw at 1:08 (112–111), Zion Williamson's two free throws at 45.2 (112–113), and Brunson's 13-foot pull-up at 29.1 (114–113) (Plain Text Sports and Digest Sports play-by-play). New Orleans turned it over on the next possession, Williamson blocked Anunoby's layup at 6.1, Mikal Bridges threw the inbounds pass out of bounds at 5.6, and Jalen Green missed a 22-foot three from the left corner with 1.1 seconds left (play-by-play; AP). The Knicks have won five in a row against the Pelicans (New York Daily News) and two straight overall (Yardbarker). Next: the Knicks visit Washington (9–18) on Friday at 7:00 PM ET (Plain Text Sports schedule; New York Daily News).",
+  "The play of the game is an original illustration of Jalen Brunson's go-ahead jumper: Plain Text Sports' and Digest Sports' play-by-play both have his 13-foot pull-up jump shot at 29.1 seconds of the fourth, from 113–112 Pelicans to 114–113 Knicks; the AP story has the 13-foot pull-up with 29 seconds left, the New York Daily News calls it a go-ahead stop-and-pop with 29.1 left, and the New York Post says he beat Williamson off the dribble for it. So the board goes from Pelicans +1 to Knicks +1. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New York Knicks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jalen Brunson's listed 6-foot-2 and 190 pounds with No. 11 (Wikipedia), arms scaled to the 6-foot-4 wingspan measured at the 2018 draft combine (NBADraft.net), in New York's road kit with his look from the look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Knicks at Pelicans, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/nyk-nop",
+   "Player box, line score, team totals, records, lead changes, biggest leads, fourth-quarter play-by-play (the 29.1 pull-up)"
+  ],
+  [
+   "Digest Sports: Knicks vs Pelicans NBA Box Score, Dec 16, 2026",
+   "https://digestsports.com/nba/games/knicks-vs-pelicans-2026-12-16/",
+   "Box score and play-by-play check, last-minute sequence"
+  ],
+  [
+   "ABC News (AP): Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+   "https://abcnews.com/Sports/wireStory/jalen-brunsons-25-points-clutch-play-lift-knicks-138995290",
+   "Final, five points in the last 1:08, the 13-foot pull-up with 29 seconds left, Green's last shot, stat lines, next game"
+  ],
+  [
+   "Yahoo Sports (New York Daily News): Jalen Brunson logs double-double as Knicks escape Pelicans, 114-113",
+   "https://sports.yahoo.com/nba/articles/jalen-brunson-logs-double-double-042500086.html",
+   "Go-ahead stop-and-pop at 29.1, 44–31 third quarter, 13-point lead, five straight over the Pelicans, Wizards' record"
+  ],
+  [
+   "Yahoo Sports (New York Post): Jalen Brunson's clutch gene returns to deliver thrilling Knicks win over Pelicans",
+   "https://sports.yahoo.com/nba/articles/jalen-brunson-clutch-gene-returns-041800466.html",
+   "Brunson's last two minutes, beating Williamson off the dribble"
+  ],
+  [
+   "Yardbarker: Watch: Knicks survive a frantic final minute to edge the Pelicans",
+   "https://yardbarker.com/nba/articles/watch_knicks_survive_a_frantic_final_minute_to_edge_the_pelicans/s1_17668_44724289",
+   "13-foot pull-up at 29.1, two straight wins"
+  ],
+  [
+   "TalkBasket: Jalen Brunson delivers late as Knicks escape Pelicans",
+   "https://www.talkbasket.net/234655-jalen-brunson-delivers-late-as-knicks-escape-pelicans",
+   "Final possession, Shamet off the bench, next games"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Next game time, Wizards' record"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Standings",
+   "https://plaintextsports.com/nba/2026-2027/standings",
+   "Knicks sixth in the East"
+  ],
+  [
+   "Wikipedia: Jalen Brunson",
+   "https://en.wikipedia.org/wiki/Jalen_Brunson",
+   "Height, weight, number"
+  ],
+  [
+   "NBADraft.net: Jalen Brunson",
+   "https://www.nbadraft.net/players/jalen-brunson/",
+   "2018 combine wingspan"
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-16-LAL-MIN.html",
+  "team": "LAL",
+  "home": false,
+  "number": "77",
+  "player": "Luka Dončić",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0375,
+    "mass": 1.0213
+  },
+  "build_note": "Listed 6-8, 230 lb, No. 77 (Basketball-Reference); reported 6-11 wingspan (CraftedNBA)",
+  "kicker": "LAKERS 121 · TIMBERWOLVES 118 · DEC 16",
+  "hook": [
+    "Luka Dončić: 31 points",
+    "in one quarter."
+  ],
+  "clock": "Q1 · 0:04.7",
+  "us": "LAL",
+  "them": "MIN",
+  "score_before": [
+    46,
+    30
+  ],
+  "score_make": [
+    49,
+    30
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "His 7th three of the quarter.",
+    "31 in the first. A Lakers record."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Lakers",
+    "them": "Timberwolves",
+    "us_pts": 121,
+    "them_pts": 118
+  },
+  "star": {
+    "name": "Luka Dončić",
+    "big": 42,
+    "big_label": "points, 8 threes",
+    "lines": [
+      "31 of them in the first quarter",
+      "Austin Reaves added 35"
+    ]
+  },
+  "story": "Luka Dončić scored 31 of his 42 in the first quarter, a Lakers record, and L.A. held on 121–118 when Walker Kessler blocked LaMelo Ball's last three.",
+  "aria": "Animated Short: Luka Dončić's 27-foot step-back three with 4.7 seconds left in the first quarter, his seventh three and 31st point of the quarter, a Lakers record, making it 49 to 30. The Lakers won 121 to 118 at Minnesota; Dončić had 42 and Austin Reaves 35. An original illustration, not traced from footage, not to scale."
+}

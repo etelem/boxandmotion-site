@@ -1,0 +1,103 @@
+{
+ "headline": "Brunson's late pull-up edges New Orleans",
+ "dek": "Jalen Brunson scored five of his 25 in the last 1:08, the last two on a 13-foot pull-up with 29.1 seconds left, and New York won by one in New Orleans.",
+ "three": [
+  [
+   "Jalen Brunson: 25 points and 12 assists",
+   "8 of 16 and 8 of 9 at the line, with five of his 25 in the last 1:08."
+  ],
+  [
+   "Knicks led 57–48 at the half, gave up 44 in the third, trailed 111–107 with 2:31 left, then closed on a 7–2 run",
+   "Jalen Brunson and OG Anunoby combined for 45 of 114."
+  ],
+  [
+   "Won it passing and from three",
+   "Assists 27–19; three-pointers made 15–12. New York had 27 assists to 19 and made 15 threes to 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   27,
+   19
+  ],
+  [
+   "Three-pointers made",
+   15,
+   12
+  ],
+  [
+   "Rebounds",
+   37,
+   35
+  ],
+  [
+   "Free throws made",
+   21,
+   25
+  ]
+ ],
+ "battle_labels": [
+  "NYK",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Jalen Brunson",
+   "NYK",
+   "12 assists, 8 of 16, 8 of 9 at the line",
+   25
+  ],
+  [
+   "OG Anunoby",
+   "NYK",
+   "10 rebounds, 4 of 4 at the line",
+   20
+  ],
+  [
+   "Josh Hart",
+   "NYK",
+   "5 of 6 from three",
+   18
+  ],
+  [
+   "Landry Shamet",
+   "NYK",
+   "off the bench, 4 of 9 from three",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   35,
+   22,
+   31,
+   26
+  ],
+  "home": [
+   23,
+   25,
+   44,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-NYK-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Zion Williamson",
+    "NOP",
+    "9 of 16 · 10 of 12 at the line",
+    28
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "6 assists · 3 of 7 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
