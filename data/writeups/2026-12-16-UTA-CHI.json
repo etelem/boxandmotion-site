@@ -1,0 +1,109 @@
+{
+ "headline": "Buzelis and the bench rout the Jazz by 35",
+ "dek": "Matas Buzelis scored 19 and the bench 62 in Chicago’s biggest win since 2023.",
+ "three": [
+  [
+   "Matas Buzelis: 19 points, 4 assists, 3 rebounds",
+   "6 of 12 from the field, 3 of 7 from three and 4 of 4 at the line."
+  ],
+  [
+   "Bulls up 21 at the half after a 34–21 second quarter, then led by as many as 38",
+   "Seven Bulls in double figures; the bench scored 62 of the 131."
+  ],
+  [
+   "Won it in transition and off the bench",
+   "Bench points 62–45; assists 37–22. Chicago scored 23 points off 17 Utah turnovers and 32 on the fast break."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   62,
+   45
+  ],
+  [
+   "Assists",
+   37,
+   22
+  ],
+  [
+   "Fast-break points",
+   32,
+   6
+  ],
+  [
+   "Rebounds",
+   52,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Matas Buzelis",
+   "CHI",
+   "6 of 12, 3 of 7 from three",
+   19
+  ],
+  [
+   "Buddy Hield",
+   "CHI",
+   "off the bench, 4 of 5 from three",
+   16
+  ],
+  [
+   "Isaac Okoro",
+   "CHI",
+   "6 of 7, 4 steals",
+   15
+  ],
+  [
+   "Norman Powell",
+   "CHI",
+   "5 of 12, 2 of 5 from three",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   21,
+   20,
+   25
+  ],
+  "home": [
+   38,
+   34,
+   26,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-UTA-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Keyonte George",
+    "UTA",
+    "5 of 12 · 4 of 7 from three",
+    17
+   ],
+   [
+    "Ace Bailey",
+    "UTA",
+    "6 of 12",
+    14
+   ],
+   [
+    "Brice Sensabaugh",
+    "UTA",
+    "off the bench · 13 rebounds",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

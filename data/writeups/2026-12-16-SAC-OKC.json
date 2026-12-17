@@ -1,0 +1,109 @@
+{
+ "headline": "Gilgeous-Alexander and Mara pull the Thunder clear",
+ "dek": "Shai Gilgeous-Alexander scored 27 in three quarters and Aday Mara had 21 with 5 blocks as the Thunder won a third straight.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 27 points in three quarters",
+   "13 of 16 at the line, 5 rebounds and 5 assists, then sat out the fourth."
+  ],
+  [
+   "Thunder up 56–47 at the half, then a 13–0 run in the third",
+   "Shai Gilgeous-Alexander and Aday Mara combined for 48 of 113."
+  ],
+  [
+   "Won it in the paint and at the line",
+   "Points in the paint 60–44; assists 26–20. Oklahoma City scored 60 in the paint to 44 and made 19 free throws to 14."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   44
+  ],
+  [
+   "Assists",
+   26,
+   20
+  ],
+  [
+   "Free throws made",
+   19,
+   14
+  ],
+  [
+   "Field goals made",
+   43,
+   38
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "13 of 16 at the line, sat out the 4th",
+   27
+  ],
+  [
+   "Aday Mara",
+   "OKC",
+   "10 of 13, 8 rebounds, 5 blocks",
+   21
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "6 of 9, the three that made it 21",
+   16
+  ],
+  [
+   "Ajay Mitchell",
+   "OKC",
+   "7 of 13, 5 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   22,
+   22,
+   33
+  ],
+  "home": [
+   26,
+   30,
+   33,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-SAC-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "De'Andre Hunter",
+    "SAC",
+    "4 of 7 from three · 7 rebounds",
+    14
+   ],
+   [
+    "Zach LaVine",
+    "SAC",
+    "4 of 7 from three",
+    14
+   ],
+   [
+    "Domantas Sabonis",
+    "SAC",
+    "10 rebounds in 21 minutes",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

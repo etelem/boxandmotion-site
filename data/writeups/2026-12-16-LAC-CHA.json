@@ -1,0 +1,109 @@
+{
+ "headline": "Miller leads Charlotte past the Clippers, ending a 17-game skid",
+ "dek": "Brandon Miller had 23 points and 13 rebounds as Charlotte ended a 17-game losing streak to the Clippers.",
+ "three": [
+  [
+   "Brandon Miller: 23 points, 13 rebounds, 6 assists",
+   "14 in the third quarter and 8 of 9 at the line."
+  ],
+  [
+   "Hornets up 48–47 at the half, then a 10–0 run to open the third",
+   "Brandon Miller and Coby White combined for 44 of 109."
+  ],
+  [
+   "Won it on the glass and inside",
+   "Rebounds 58–40; points in the paint 46–28. Charlotte out-rebounded L.A. 58–40, with 16 offensive rebounds."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   58,
+   40
+  ],
+  [
+   "Points in the paint",
+   46,
+   28
+  ],
+  [
+   "Field goals made",
+   39,
+   30
+  ],
+  [
+   "Offensive rebounds",
+   16,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Brandon Miller",
+   "CHA",
+   "13 rebounds, 6 assists, 8 of 9 at the line",
+   23
+  ],
+  [
+   "Coby White",
+   "CHA",
+   "8 of 13, 3 of 5 from three",
+   21
+  ],
+  [
+   "Christian Anderson",
+   "CHA",
+   "off the bench, 4 of 7 from three",
+   14
+  ],
+  [
+   "Moussa Diabaté",
+   "CHA",
+   "double-double",
+   10
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   20,
+   16,
+   23
+  ],
+  "home": [
+   35,
+   13,
+   32,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-LAC-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Keaton Wagler",
+    "LAC",
+    "off the bench · 5 of 13",
+    14
+   ],
+   [
+    "Brandon Ingram",
+    "LAC",
+    "4 of 9 · 4 turnovers",
+    12
+   ],
+   [
+    "Darius Garland",
+    "LAC",
+    "6 assists · 3 steals",
+    10
+   ]
+  ],
+  "source": "box score"
+ }
+}
