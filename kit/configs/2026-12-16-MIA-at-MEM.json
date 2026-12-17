@@ -1,0 +1,230 @@
+{
+ "team": "MEM",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 113, them: 106, record: '19–9', usName: 'Grizzlies', themName: 'Heat',\n    quarters: [[29, 36], [28, 23], [23, 16], [33, 31]],\n    leadUs: 8, leadThem: 10,\n    star: {name: 'Cedric Coward', stats: [['Points', 27, 30], ['Rebounds', 10, 15], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Cedric Coward', pts: 27, note: '10 rebounds · 17 in the fourth'},\n      {name: 'Cam Spencer', pts: 20, note: '11 assists · 3 steals'},\n      {name: 'Javon Small', pts: 11, note: 'off the bench · 3 of 3 from three'},\n      {name: 'Isaiah Stewart', pts: 11, note: 'off the bench · 2 blocks'},\n      {name: 'Jerami Grant', pts: 11, note: 'off the bench · 3 assists'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 42, them: 29},\n      {label: 'Points in the paint', us: 46, them: 34},\n      {label: 'Assists', us: 31, them: 28},\n      {label: 'Steals', us: 9, them: 7},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 15, them: 17},\n    ],\n    next: {opp: 'vs Rockets', when: 'Fri, Dec 18, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cedric Coward's 25-foot three off Cam Spencer's pass with 3:44 left that broke a 100–100 tie and put Memphis ahead to stay. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Coward for the lead",
+  "subP": "Coward from three, 3:44 left",
+  "subL": "Cedric Coward off Spencer's pass, tied 100–100 with 3:44 left",
+  "m0": "Tied",
+  "m1": "Grizzlies +3",
+  "num": "23",
+  "cap1": "Coward’s three. Grizzlies by 3.",
+  "cap2": "103–100 with 3:44 left. They never trailed again.",
+  "clock": [
+   226,
+   224
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Grizzlies 113, Heat 106 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Grizzlies'] : ['Heat at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['17 of Coward’s 27', 'came in the fourth.'] : ['Cedric Coward scored 17 of his 27 in the fourth quarter, and Memphis beat Miami at home.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Grizzlies improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Grizzlies down 7 after one,', 'ahead to stay at 3:44'] : ['Grizzlies down 36–29 after one and up 80–75 after three, tied 100–100 late, then ahead to stay from 3:44']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Grizzlies ${D.leadUs}, Heat ${D.leadThem}; 8 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Grizzlies’ margin underneath. Heat up 59–57 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Coward: 27 points', 'and 10 rebounds'] : ['Cedric Coward: 27 points and 10 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 22 from the field.', '17 in the fourth quarter.'] : ['12 of 22 from the field, with 17 in the fourth quarter, his most in a quarter this season.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Coward and Spencer:', '47 of the 113'] : ['Cedric Coward and Cam Spencer combined for 47 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and in the paint'] : ['Won it off the bench and in the paint']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. The Memphis bench', 'outscored Miami’s 42–29.'] : ['Heat in gray. The Memphis bench outscored Miami’s 42–29, and the Grizzlies won the paint 46–34.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Rockets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Ended Miami’s three-game', 'winning streak.'] : ['Memphis ended Miami’s three-game winning streak and its run of nine straight wins in clutch games.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Grizzlies 113 · Heat 106 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Coward for the lead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Coward'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 192, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 224, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Grizzlies' 113 to 106 home win over the Heat: Cedric Coward's three off Cam Spencer's pass with 3:44 left that broke a 100 to 100 tie and put Memphis ahead to stay, quarter-by-quarter scoring, Coward's 27 points and 10 rebounds with 17 in the fourth, the top scorers, how the Grizzlies won, and the next game.",
+ "figure": {
+  "player": "Cedric Coward",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.1169,
+  "mass": 0.9852,
+  "label": "Cedric Coward, listed 6-5, 206 lb (Wikipedia; Basketball-Reference), No. 23; 7-2 wingspan at the 2025 draft combine (RealGM)"
+ },
+ "loser_top": [
+  [
+   "Bam Adebayo",
+   30,
+   "10 of 19 · 8 of 8 FT"
+  ],
+  [
+   "Davion Mitchell",
+   16,
+   "10 assists · 7 of 14"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Grizzlies' 113–106 win over Miami on Dec 16, 2026, checked against Digest Sports. All 113 Memphis points and all 106 Miami points add up from the player lines, and the quarter scores (29–28–23–33 to 36–23–16–31) add up to the final. Team field goals (42–94 and 39–90), threes (15–43 and 17–45), assists (31–28) and steals (9–7) are from the box. Bench points 42–29 are from the Miami Herald and NerdSports and match the box; points in the paint 46–34 are from NerdSports (the Herald also gives Miami's 34). Cedric Coward's 27 points and 10 rebounds (12 of 22) are from the box; the AP story gives 11 rebounds and has Spencer and Mitchell two points low, so its stat lines aren't used. Coward's 17 fourth-quarter points are from AP, KNBR and On SI and match the play-by-play; Hot Hot Hoops calls it his most in a quarter this season. Giannis Antetokounmpo's rebounds (19 or 20) and Cam Spencer's free throws (7 of 7 or 7 of 8) differ between sources, so neither is shown. Records and ranks are from the site's standings after Wednesday's games.",
+  "Miami led 36–29 after one, with a 14–0 run and leads of up to 10 in the first quarter (Plain Text Sports play-by-play), and 59–57 at the half. Memphis led 80–75 after three, Miami tied it at 90 and then at 100 on Ryan Conwell's three at 3:53 (Miami Herald; play-by-play), and Coward's three at 3:44 put the Grizzlies ahead to stay (AP). Jaylen Wells' three at 1:21 made it 110–104 (On SI; play-by-play). Memphis's biggest lead was 8; there were 8 lead changes and 3 ties (Plain Text Sports). The Grizzlies have won three straight (Roundtable; ClutchPoints); Miami's three-game winning streak and its run of nine straight wins in clutch games ended (AP; Miami Herald). Next: the Grizzlies host Houston and the Heat host the Clippers on Friday (AP; Hoops Nightly; the site's schedule).",
+  "The play of the game is an original illustration of Cedric Coward's go-ahead three: the Plain Text Sports play-by-play has his 25-foot three-point jump shot, assisted by Cam Spencer, at 3:44 of the fourth, from 100–100 to 103–100; AP writes that Coward \"answered with a 3-pointer\" to put Memphis \"ahead to stay\" (AP gives 3:43, KNBR 3:44), and Roundtable has \"Coward's 3 off a Spencer assist made it 103-100.\" So the board goes from tied to Grizzlies +3. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Memphis Grizzlies or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Cedric Coward's listed 6-foot-5 and 206 pounds (Wikipedia; Basketball-Reference) with No. 23, arms scaled to the 7-foot-2 wingspan measured at the 2025 draft combine (RealGM draft report), in the Grizzlies' home kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Heat at Grizzlies, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/mia-mem",
+   "Player box, quarter scores, team totals, play-by-play (Coward's three at 3:44, the runs), biggest leads, lead changes and ties"
+  ],
+  [
+   "Digest Sports: Heat vs Grizzlies NBA Box Score, Dec 16, 2026",
+   "https://digestsports.com/nba/games/heat-vs-grizzlies-2026-12-16/",
+   "Box check"
+  ],
+  [
+   "ABC News (AP): Coward scores 27 points to help the Grizzlies beat the Heat 113-106",
+   "https://abcnews.com/Sports/wireStory/coward-scores-27-points-grizzlies-beat-heat-113-138994919",
+   "Final, the go-ahead three, 17 in the fourth, streaks, next games"
+  ],
+  [
+   "Yahoo Sports (Miami Herald): Heat falls to Grizzlies in Memphis, ending clutch game winning streak at nine",
+   "https://sports.yahoo.com/nba/articles/heat-falls-grizzlies-memphis-ending-034840435.html",
+   "Bench and paint points, late runs, clutch streak"
+  ],
+  [
+   "Yahoo Sports (Roundtable): Grizzlies Beat Heat 113-106 as Cedric Coward Scores 17 in Fourth",
+   "https://sports.yahoo.com/nba/articles/grizzlies-beat-heat-113-106-034447208.html",
+   "Spencer's assist on the go-ahead three, three straight wins"
+  ],
+  [
+   "KNBR: Cedric Coward's fourth-quarter surge lifts Grizzlies past Heat",
+   "https://www.thesportsleader.com/2026/12/16/cedric-cowards-fourth-quarter-surge-lifts-grizzlies-past-heat/",
+   "Go-ahead three at 3:44 (check)"
+  ],
+  [
+   "Hot Hot Hoops: Heat cannot mount late surge, lose 113-106 to shorthanded Grizzlies",
+   "https://hothothoops.com/2026/12/17/miami-heat-lose-113-106-shorthanded-grizzlies/",
+   "Coward's most points in a quarter this season"
+  ],
+  [
+   "NerdSports: Grizzlies Beat Heat 113-106 Behind Cedric Coward",
+   "https://nerdsports.com/2026/12/16/grizzlies-heat-recap-coward/",
+   "Paint and bench points"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games and finals"
+  ],
+  [
+   "Wikipedia: Cedric Coward",
+   "https://en.wikipedia.org/wiki/Cedric_Coward",
+   "Height, weight, number"
+  ],
+  [
+   "RealGM: NBA Draft Report, Cedric Coward of Washington State",
+   "https://basketball.realgm.com/analysis/280620/NBA-Draft-Report-Cedric-Coward-Of-Washington-State",
+   "Wingspan"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 40 carries Phoenix in Detroit",
+ "dek": "Devin Booker scored 40, 18 of them in the first quarter, and Phoenix led by as many as 26 in Detroit.",
+ "three": [
+  [
+   "Devin Booker: 40 points in Detroit",
+   "13 of 29 from the field and 12 of 13 at the line, with 18 in the first quarter, his most in a first quarter this season."
+  ],
+  [
+   "Suns up 64–48 at the half after a 23–6 start to the second quarter, then by as many as 26",
+   "Devin Booker and Dillon Brooks combined for 68 of 120."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Points in the paint 48–36; fast-break points 18–7. Phoenix outscored Detroit 48–36 in the paint and 18–7 on the break."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   48,
+   36
+  ],
+  [
+   "Fast-break points",
+   18,
+   7
+  ],
+  [
+   "Free throws made",
+   24,
+   18
+  ],
+  [
+   "Rebounds",
+   45,
+   43
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "DET"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "13 of 29, 12 of 13 FT, 18 in the first",
+   40
+  ],
+  [
+   "Dillon Brooks",
+   "PHX",
+   "9 of 21, 8 of 8 FT",
+   28
+  ],
+  [
+   "Khaman Maluach",
+   "PHX",
+   "6 of 6, 7 rebounds",
+   15
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "3 of 5 from three",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   33,
+   32,
+   24
+  ],
+  "home": [
+   27,
+   21,
+   30,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-PHX-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Duncan Robinson",
+    "DET",
+    "3 of 8 from three · 6 of 8 FT",
+    17
+   ],
+   [
+    "John Collins",
+    "DET",
+    "5 of 9 · 3 of 5 from three",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

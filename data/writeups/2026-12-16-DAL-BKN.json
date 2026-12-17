@@ -1,0 +1,109 @@
+{
+ "headline": "Flagg's 35 and 13 assists hold off Brooklyn",
+ "dek": "Cooper Flagg had 35 points and a career-high 13 assists, and Dallas closed the third on a 20–7 run to win in Brooklyn.",
+ "three": [
+  [
+   "Cooper Flagg: 35 points and a career-high 13 assists",
+   "8 of 16 from the field and a career-best 18 of 20 at the line, with 16 in the third quarter."
+  ],
+  [
+   "Mavericks down 61–58 at the half and 78–68 in the third, then closed the quarter on a 20–7 run",
+   "Cooper Flagg and Naji Marshall combined for 59 of 124."
+  ],
+  [
+   "Won it in the paint and at the line",
+   "Points in the paint 54–32; free throws made 34–18. Dallas outscored Brooklyn 54–32 in the paint and made 34 free throws to 18."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   32
+  ],
+  [
+   "Free throws made",
+   34,
+   18
+  ],
+  [
+   "Bench points",
+   52,
+   31
+  ],
+  [
+   "Steals",
+   11,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "career-high 13 assists, 18 of 20 FT",
+   35
+  ],
+  [
+   "Naji Marshall",
+   "DAL",
+   "off the bench, season high",
+   24
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "off the bench, 5 of 6",
+   13
+  ],
+  [
+   "Morez Johnson Jr.",
+   "DAL",
+   "first career start, 9 rebounds",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   35,
+   23,
+   30,
+   36
+  ],
+  "home": [
+   17,
+   44,
+   24,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-DAL-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "9 of 14 · 8 of 8 FT",
+    28
+   ],
+   [
+    "Mikel Brown Jr.",
+    "BKN",
+    "5 of 8 from three",
+    21
+   ],
+   [
+    "Trey Murphy III",
+    "BKN",
+    "4 of 11 from three",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

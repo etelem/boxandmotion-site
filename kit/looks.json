@@ -352,5 +352,12 @@
  "Jake LaRavia": {
   "status": "proposed",
   "skin": "#f0d2b6"
+ },
+ "Zaccharie Risacher": {
+  "status": "proposed",
+  "skin": "#f0d2b6",
+  "hair": "crop",
+  "hairColor": "#4a3424",
+  "beard": false
  }
 }

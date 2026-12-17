@@ -1,0 +1,235 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 124, them: 118, record: '15–10', usName: 'Mavericks', themName: 'Nets',\n    quarters: [[35, 17], [23, 44], [30, 24], [36, 33]],\n    leadUs: 18, leadThem: 10,\n    star: {name: 'Cooper Flagg', stats: [['Points', 35, 40], ['Rebounds', 7, 10], ['Assists', 13, 15]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 35, note: 'career-high 13 assists · 18 of 20 FT'},\n      {name: 'Naji Marshall', pts: 24, note: 'off the bench · season high'},\n      {name: 'Zaccharie Risacher', pts: 13, note: 'off the bench · 5 of 6'},\n      {name: 'Morez Johnson Jr.', pts: 12, note: 'first career start · 9 rebounds'},\n      {name: 'Caleb Martin', pts: 11, note: '2 of 4 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 54, them: 32},\n      {label: 'Free throws made', us: 34, them: 18},\n      {label: 'Bench points', us: 52, them: 31},\n      {label: 'Steals', us: 11, them: 6},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 10, them: 20},\n    ],\n    next: {opp: 'at 76ers', when: 'Thu, Dec 17, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Zaccharie Risacher's three off Cooper Flagg's pass with 2:20 left that made it 113–104, right after Trey Murphy III's four-point play had cut Brooklyn's deficit to six. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Risacher's three",
+  "subP": "Risacher from three, 2:20 left",
+  "subL": "Zaccharie Risacher off Flagg's pass, Mavericks up 110–104 with 2:20 left",
+  "m0": "Mavericks +6",
+  "m1": "Mavericks +9",
+  "num": "10",
+  "cap1": "Risacher’s three. Mavericks by 9.",
+  "cap2": "113–104 with 2:20 left. Brooklyn had cut it to 6.",
+  "clock": [
+   142,
+   140
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Mavericks at Nets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 124, Nets 118 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Mavericks at', 'Nets'] : ['Mavericks at Nets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 35 and 13 assists.', 'Dallas holds on.'] : ['Cooper Flagg had 35 points and a career-high 13 assists, and Dallas closed the third on a 20–7 run to win in Brooklyn.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks down 3 at the half,', 'then closed the third 20–7'] : ['Mavericks down 61–58 at the half and 78–68 in the third, then closed the quarter on a 20–7 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}, Nets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin underneath. Up 35–17 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 35 points', 'and 13 assists'] : ['Cooper Flagg: 35 points and a career-high 13 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['18 of 20 at the line.', '16 in the third quarter.'] : ['8 of 16 from the field and a career-best 18 of 20 at the line, with 16 in the third quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Marshall:', '59 of the 124'] : ['Cooper Flagg and Naji Marshall combined for 59 of 124']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and at the line'] : ['Won it in the paint and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in gray. Dallas won the', 'paint 54–32 and made 34 FTs to 18.'] : ['Nets in gray. Dallas outscored Brooklyn 54–32 in the paint and made 34 free throws to 18.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'76ers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '18–9';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Three straight road wins.', 'Dallas beat Brooklyn 130–93 Nov. 8.'] : ['Three straight road wins. Dallas also beat Brooklyn 130–93 at home on Nov. 8.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 124 · Nets 118 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Risacher’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 208, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 240, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 124 to 118 road win over the Nets: Zaccharie Risacher's three off Cooper Flagg's pass with 2:20 left that made it 113 to 104, quarter-by-quarter scoring, Flagg's 35 points and career-high 13 assists, the top scorers, how the Mavericks won, and the next game.",
+ "figure": {
+  "player": "Zaccharie Risacher",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 0.9524,
+  "label": "Zaccharie Risacher, listed 6-8, 200 lb (Wikipedia), No. 10; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Julius Randle",
+   28,
+   "9 of 14 · 8 of 8 FT"
+  ],
+  [
+   "Mikel Brown Jr.",
+   21,
+   "5 of 8 from three"
+  ],
+  [
+   "Trey Murphy III",
+   19,
+   "4 of 11 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Mavericks' 124–118 win at Brooklyn on Dec 16, 2026, checked against Plain Text Sports (same quarter scores and team totals). All 124 Dallas points and all 118 Brooklyn points add up from the player lines, and the quarter scores (35–23–30–36 to 17–44–24–33) add up to the final. Team field goals (40–75 and 40–87), threes (10–29 and 20–48), free throws (34–42 and 18–18), steals (11–6) and bench points (52–31, also Mavs Moneyball's Stats Rundown) are from the box. Points in the paint 54–32 are from the AP story. Cooper Flagg's 35 points, 7 rebounds and 13 assists (8 of 16, 18 of 20 FT) are from the box; the AP headline's \"13 rebounds\" is a mix-up (the box has 7 rebounds and 13 assists), and the 13 assists are a career high and the 18 made free throws a career best (The Ticket; Roundtable). His 16 third-quarter points are from The Ticket and match the play-by-play. Naji Marshall's 24 is a season high (The Ticket); Morez Johnson Jr. made his first career start (The Ticket; Dallas Sports Journal). Records and ranks are from the site's standings after Wednesday's games.",
+  "Brooklyn led 61–58 at the half after a 44–23 second quarter (the AP story's quarter scores don't match the box; the box is used). Flagg scored eight straight early in the third to tie it 66–66 (play-by-play; Roundtable), Brooklyn went up 78–68, its biggest lead, and Dallas closed the quarter on a 20–7 run for an 88–85 lead (AP; The Ticket; play-by-play). Dallas's biggest lead was 18; there were two lead changes and two ties (Plain Text Sports). Kyrie Irving left with left knee soreness and did not play the second half (AP; The Ticket). Dallas has won three straight, all on the road (AP), and beat Brooklyn 130–93 at home on Nov. 8 (AP). Next: the Mavericks play at Philadelphia on Thursday and the Nets host Orlando on Friday (Hoops Nightly; the site's schedule).",
+  "The play of the game is an original illustration of Zaccharie Risacher's three: Digest Sports' play-by-play has his 24-foot three-point jumper, assisted by Cooper Flagg, at 2:20 of the fourth, from 110–104 to 113–104; Dallas Sports Journal writes \"Flagg answered by setting up Risacher's 3-pointer, which made it 113-104 with 2:20 to play,\" after Brooklyn \"got within six on Trey Murphy III's four-point play.\" So the board goes from Mavericks +6 to Mavericks +9. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Zaccharie Risacher's listed 6-foot-8 and 200 pounds (Wikipedia) with No. 10, arms at body proportion (no wingspan found in a named source), in the Mavericks' road kit with a proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Mavericks vs Nets NBA Box Score, Dec 16, 2026",
+   "https://digestsports.com/nba/games/mavericks-vs-nets-2026-12-16/",
+   "Player box, quarter scores, team totals, bench points, play-by-play (Risacher's three at 2:20, the runs)"
+  ],
+  [
+   "Plain Text Sports: Mavericks at Nets, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/dal-bkn",
+   "Box check, biggest leads, lead changes and ties"
+  ],
+  [
+   "WRAL (AP): Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118",
+   "https://www.wral.com/news/ap/8a3f2-flagg-has-35-points-and-13-rebounds-as-the-mavericks-beat-the-nets-124-118/",
+   "Final, paint points, 20–7 run, streaks, Irving"
+  ],
+  [
+   "The Ticket: Cooper Flagg excels as torrid Mavericks slide past Nets",
+   "https://www.theticket.com/2026/12/16/cooper-flagg-excels-as-torrid-mavericks-slide-past-nets/",
+   "Career highs, 16 in the third, Marshall's season high, first start"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks Beat Nets Behind Flagg's 35 as Kyrie Irving Exits",
+   "https://dallassportsjournal.com/mavericks-beat-nets-cooper-flagg-kyrie-irving-knee-soreness/",
+   "Risacher's three at 2:20, Murphy's four-point play"
+  ],
+  [
+   "Yahoo Sports (Roundtable): Cooper Flagg's Big Night Lifts Mavericks Past Nets",
+   "https://sports.yahoo.com/nba/articles/cooper-flaggs-big-night-lifts-035015566.html",
+   "Flagg's eight straight in the third, career-high assists"
+  ],
+  [
+   "Yahoo Sports (Mavs Moneyball): Stats Rundown: 6 numbers to know",
+   "https://sports.yahoo.com/nba/articles/stats-rundown-6-numbers-know-040000928.html",
+   "Bench points (check)"
+  ],
+  [
+   "Yahoo Sports (AP): Cooper Flagg has 25 points, career-best 12 assists as Mavericks beat Nets 130-93",
+   "https://sports.yahoo.com/articles/cooper-flagg-25-points-career-032148751.html",
+   "Last meeting"
+  ],
+  [
+   "Hoops Nightly: Mavericks at 76ers, Dec 17",
+   "https://hoopsnightly.com/games/2026-12-17-dal-at-phi",
+   "Next game"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games and finals"
+  ],
+  [
+   "Wikipedia: Zaccharie Risacher",
+   "https://en.wikipedia.org/wiki/Zaccharie_Risacher",
+   "Height, weight, number"
+  ]
+ ]
+}

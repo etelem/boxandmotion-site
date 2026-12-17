@@ -1,0 +1,215 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Wed, Dec 16, 2026',\n    us: 122, them: 111, record: '20–7', usName: 'Rockets', themName: 'Bucks',\n    quarters: [[35, 18], [34, 25], [33, 23], [20, 45]],\n    leadUs: 36, leadThem: 0,\n    star: {name: 'Kevin Durant', stats: [['Points', 21, 25], ['Rebounds', 1, 5], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Kevin Durant', pts: 21, note: '7 of 14 · 7 of 8 FT'},\n      {name: 'Alperen Sengun', pts: 15, note: '6 of 9 · 5 assists · 3 steals'},\n      {name: 'Tari Eason', pts: 15, note: 'off the bench · 6 of 7'},\n      {name: 'Jabari Smith Jr.', pts: 14, note: '10 rebounds'},\n      {name: 'Reed Sheppard', pts: 13, note: 'off the bench · 4 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 64, them: 32},\n      {label: 'Rebounds', us: 46, them: 42},\n      {label: 'Blocks', us: 8, them: 5},\n      {label: 'Steals', us: 12, them: 11},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 10, them: 16},\n      {label: 'Bench points', us: 51, them: 61},\n    ],\n    next: {opp: 'at Grizzlies', when: 'Fri, Dec 18, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kevin Durant's 13-foot step-back jumper with 8.5 seconds left in the first half that made it 69–43 at the break, answering Ryan Rollins' basket. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Durant before the half",
+  "subP": "Durant steps back, 8.5 left in the half",
+  "subL": "Kevin Durant steps back, Rockets up 67–43 with 8.5 left in the half",
+  "m0": "Rockets +24",
+  "m1": "Rockets +26",
+  "num": "7",
+  "cap1": "Durant’s jumper. Rockets by 26.",
+  "cap2": "69–43 at the half. The Bucks never led.",
+  "clock": [
+   11,
+   8.5
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 122, Bucks 111 · Dec 16, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Rockets'] : ['Bucks at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Rockets up 36,', 'then hang on.'] : ['Houston led wire to wire, by as many as 36, and held off a 45-point Milwaukee fourth quarter.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended a two-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets up 26 at the half,', 'by 36 after three'] : ['Rockets up 69–43 at the half and 102–66 after three, then the Bucks won the fourth 45–20']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}; the Bucks never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin underneath. Up 35–18 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Durant: 21 points', 'in under 30 minutes'] : ['Kevin Durant: 21 points in under 30 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 of 14, 7 of 8 at the line.', 'Sat out the fourth quarter.'] : ['7 of 14 from the field and 7 of 8 at the line; he sat out the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Eight Rockets', 'in double figures'] : ['Eight Rockets scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint,', '64 to 32'] : ['Won it in the paint, 64 to 32']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Houston doubled', 'Milwaukee in the paint, 64–32.'] : ['Bucks in gray. Houston doubled Milwaukee in the paint, 64–32, and blocked 8 shots to 5.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Grizzlies’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '19–9';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston is 14–2 at home.', 'Milwaukee has lost five straight.'] : ['Houston is 14–2 at home; Milwaukee has lost five straight.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 122 · Bucks 111 · Dec 16'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Durant before the half'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Durant'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 200 : 230) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 122 to 111 home win over the Bucks: Kevin Durant's step-back jumper with 8.5 seconds left in the first half for a 69 to 43 lead, quarter-by-quarter scoring, Durant's 21 points in under 30 minutes, the top scorers, how the Rockets won, and the next game.",
+ "figure": {
+  "player": "Kevin Durant",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0602,
+  "mass": 1.0113,
+  "label": "Kevin Durant, listed 6-11, 234 lb (Wikipedia; Basketball-Reference lists 240), No. 7; reported 7-4 wingspan (Wikipedia)"
+ },
+ "loser_top": [
+  [
+   "Brayden Burries",
+   18,
+   "off the bench · 7 of 14 · 3 steals"
+  ],
+  [
+   "Ryan Rollins",
+   16,
+   "6 of 10"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Rockets' 122–111 win over Milwaukee on Dec 16, 2026, checked against Plain Text Sports (the two agree on every line except Ryan Rollins' assists, 4 or 5, so Milwaukee's assists aren't shown). All 122 Houston points and all 111 Milwaukee points add up from the player lines, and the quarter scores (35–34–33–20 to 18–25–23–45) add up to the final. Team field goals (45–85 and 36–92), threes (10–28 and 16–44), rebounds (46–42), blocks (8–5), steals (12–11) and bench points (51–61) are from the box. Points in the paint 64–32 are from Plain Text Sports and the AP story. Kevin Durant's 21 points (7 of 14, 7 of 8 FT) in 29:39 are from the box; he sat out the fourth quarter (Field Level Media; play-by-play). Alperen Sengun's 15 points are from both box scores and Field Level Media (the AP story says 16; 15 is what adds up to 122). Eight Rockets scored in double figures (AP). Records and ranks are from the site's standings after Wednesday's games.",
+  "Houston led 35–18 after one, 69–43 at the half and 102–66 after three, its biggest lead, on Tari Eason's three at the third-quarter buzzer (AP; Digest play-by-play; Plain Text Sports). The Bucks never led and there were no ties (Plain Text Sports). Milwaukee won the fourth 45–20, including a 14–0 run to 107–88 after Houston cleared its bench (Field Level Media; Digest play-by-play). The Rockets ended a two-game losing streak and are 14–2 at home; the Bucks have lost five straight (AP; Plain Text Sports). Next: the Rockets play at Memphis and the Bucks host Phoenix on Friday (AP; Hoops Nightly; the site's schedule).",
+  "The play of the game is an original illustration of Kevin Durant's jumper before the half: Digest Sports' play-by-play has his 13-foot step-back jumper, unassisted, with 8.5 seconds left in the second quarter, from 67–43 to 69–43, answering Ryan Rollins' basket at 26.5; VAVEL's live blog has Durant answering Rollins \"with a midrange jumper right before the horn,\" Houston up 69-43 at the half. So the board goes from Rockets +24 to Rockets +26. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Kevin Durant's listed 6-foot-11 and 234 pounds (Wikipedia; Basketball-Reference lists 240) with No. 7, arms scaled to a reported 7-foot-4 wingspan (Wikipedia), in the Rockets' home kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Bucks vs Rockets NBA Box Score, Dec 16, 2026",
+   "https://digestsports.com/nba/games/bucks-vs-rockets-2026-12-16/",
+   "Player box, quarter scores, team totals, play-by-play (Durant's jumper at 8.5, the 14–0 run)"
+  ],
+  [
+   "Plain Text Sports: Bucks at Rockets, Dec 16, 2026",
+   "https://plaintextsports.com/nba/2026-12-16/mil-hou",
+   "Box check, paint and bench points, biggest lead, no lead changes, records"
+  ],
+  [
+   "Yahoo Sports (AP): Rockets beat Bucks 122-111 to bounce back after losing 2 straight games",
+   "https://sports.yahoo.com/nba/articles/rockets-beat-bucks-122-111-041335960.html",
+   "Final, paint points, eight in double figures, Eason's buzzer three, streaks, next games"
+  ],
+  [
+   "Field Level Media: Rockets extend Bucks' losing streak to five games",
+   "https://fieldlevelmedia.com/nba/rockets-extend-bucks-losing-streak-to-five-games/",
+   "14–0 run, Durant sat the fourth, Sengun's 15"
+  ],
+  [
+   "VAVEL: Bucks vs Rockets live score updates and play-by-play",
+   "https://www.vavel.com/en-us/nba/2026/12/16/1284043-bucks-vs-rockets-live-score-updates-stats-and-nba-play-by-play.html",
+   "Durant's jumper before the half"
+  ],
+  [
+   "Hoops Nightly: Rockets at Grizzlies, Dec 18",
+   "https://hoopsnightly.com/games/2026-12-18-hou-at-mem",
+   "Next game"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games and finals"
+  ],
+  [
+   "Wikipedia: Kevin Durant",
+   "https://en.wikipedia.org/wiki/Kevin_Durant",
+   "Height, weight, wingspan, number"
+  ]
+ ]
+}

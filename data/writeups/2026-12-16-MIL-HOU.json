@@ -1,0 +1,103 @@
+{
+ "headline": "Rockets build a 36-point lead, then hold on",
+ "dek": "Houston led wire to wire, by as many as 36, and held off a 45-point Milwaukee fourth quarter.",
+ "three": [
+  [
+   "Kevin Durant: 21 points in under 30 minutes",
+   "7 of 14 from the field and 7 of 8 at the line; he sat out the fourth quarter."
+  ],
+  [
+   "Rockets up 69–43 at the half and 102–66 after three, then the Bucks won the fourth 45–20",
+   "Eight Rockets scored in double figures."
+  ],
+  [
+   "Won it in the paint, 64 to 32",
+   "Points in the paint 64–32; rebounds 46–42. Houston doubled Milwaukee in the paint, 64–32, and blocked 8 shots to 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   64,
+   32
+  ],
+  [
+   "Rebounds",
+   46,
+   42
+  ],
+  [
+   "Blocks",
+   8,
+   5
+  ],
+  [
+   "Steals",
+   12,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Kevin Durant",
+   "HOU",
+   "7 of 14, 7 of 8 FT",
+   21
+  ],
+  [
+   "Alperen Sengun",
+   "HOU",
+   "6 of 9, 5 assists, 3 steals",
+   15
+  ],
+  [
+   "Tari Eason",
+   "HOU",
+   "off the bench, 6 of 7",
+   15
+  ],
+  [
+   "Jabari Smith Jr.",
+   "HOU",
+   "10 rebounds",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   18,
+   25,
+   23,
+   45
+  ],
+  "home": [
+   35,
+   34,
+   33,
+   20
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-MIL-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Brayden Burries",
+    "MIL",
+    "off the bench · 7 of 14 · 3 steals",
+    18
+   ],
+   [
+    "Ryan Rollins",
+    "MIL",
+    "6 of 10",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

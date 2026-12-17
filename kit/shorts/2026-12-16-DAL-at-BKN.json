@@ -1,0 +1,48 @@
+{
+  "out": "short-2026-12-16-DAL-BKN.html",
+  "team": "DAL",
+  "home": false,
+  "number": "10",
+  "player": "Zaccharie Risacher",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0,
+    "mass": 0.9524
+  },
+  "build_note": "Listed 6-8, 200 lb, No. 10 (Wikipedia); no sourced wingspan",
+  "kicker": "MAVERICKS 124 · NETS 118 · DEC 16",
+  "hook": [
+    "Cooper Flagg finds",
+    "Zaccharie Risacher for three"
+  ],
+  "clock": "Q4 · 2:20",
+  "us": "DAL",
+  "them": "BKN",
+  "score_before": [110, 104],
+  "score_make": [113, 104],
+  "stamp": "THREE",
+  "beat": [
+    "From 24 feet, 2:20 left.",
+    "Mavericks by 9."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Mavericks",
+    "them": "Nets",
+    "us_pts": 124,
+    "them_pts": 118
+  },
+  "star": {
+    "name": "Cooper Flagg",
+    "big": 35,
+    "big_label": "points, career-high 13 assists",
+    "lines": [
+      "18 of 20 at the line",
+      "16 in the third quarter"
+    ]
+  },
+  "story": "Brooklyn got within six on Trey Murphy III's four-point play. Cooper Flagg answered by setting up Zaccharie Risacher's three, and Dallas won 124–118.",
+  "aria": "Animated Short: Zaccharie Risacher's 24-foot 3-pointer off Cooper Flagg's pass with 2:20 left that made it 113–104 Mavericks. Dallas beats Brooklyn 124–118; Flagg had 35 points and a career-high 13 assists. An original illustration, not traced from footage, not to scale."
+}

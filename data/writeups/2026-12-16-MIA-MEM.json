@@ -1,0 +1,103 @@
+{
+ "headline": "Coward's fourth quarter sinks Miami",
+ "dek": "Cedric Coward scored 17 of his 27 in the fourth quarter, and Memphis beat Miami at home.",
+ "three": [
+  [
+   "Cedric Coward: 27 points and 10 rebounds",
+   "12 of 22 from the field, with 17 in the fourth quarter, his most in a quarter this season."
+  ],
+  [
+   "Grizzlies down 36–29 after one and up 80–75 after three, tied 100–100 late, then ahead to stay from 3:44",
+   "Cedric Coward and Cam Spencer combined for 47 of 113."
+  ],
+  [
+   "Won it off the bench and in the paint",
+   "Bench points 42–29; points in the paint 46–34. The Memphis bench outscored Miami’s 42–29, and the Grizzlies won the paint 46–34."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   42,
+   29
+  ],
+  [
+   "Points in the paint",
+   46,
+   34
+  ],
+  [
+   "Assists",
+   31,
+   28
+  ],
+  [
+   "Steals",
+   9,
+   7
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Cedric Coward",
+   "MEM",
+   "10 rebounds, 17 in the fourth",
+   27
+  ],
+  [
+   "Cam Spencer",
+   "MEM",
+   "11 assists, 3 steals",
+   20
+  ],
+  [
+   "Javon Small",
+   "MEM",
+   "off the bench, 3 of 3 from three",
+   11
+  ],
+  [
+   "Isaiah Stewart",
+   "MEM",
+   "off the bench, 2 blocks",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   23,
+   16,
+   31
+  ],
+  "home": [
+   29,
+   28,
+   23,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-16-MIA-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Bam Adebayo",
+    "MIA",
+    "10 of 19 · 8 of 8 FT",
+    30
+   ],
+   [
+    "Davion Mitchell",
+    "MIA",
+    "10 assists · 7 of 14",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}
