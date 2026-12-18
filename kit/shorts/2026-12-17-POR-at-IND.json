@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-17-POR-IND.html",
+  "team": "POR",
+  "home": false,
+  "number": "33",
+  "player": "Toumani Camara",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0128,
+    "ape": 1.0,
+    "mass": 1.0277
+  },
+  "build_note": "Listed 6-7, 230 lb, No. 33 (Wikipedia); no sourced wingspan",
+  "kicker": "BLAZERS 108 · PACERS 100 · DEC 17",
+  "hook": [
+    "Ja Morant finds",
+    "Toumani Camara for three"
+  ],
+  "clock": "Q4 · 7:54",
+  "us": "POR",
+  "them": "IND",
+  "score_before": [
+    88,
+    84
+  ],
+  "score_make": [
+    91,
+    84
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "His sixth three, 7:54 left.",
+    "Indiana's 10–0 run, over."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Blazers",
+    "them": "Pacers",
+    "us_pts": 108,
+    "them_pts": 100
+  },
+  "star": {
+    "name": "Deni Avdija",
+    "big": 22,
+    "big_label": "points, 10 rebounds, 7 assists",
+    "lines": [
+      "Ja Morant: 21 and 13 assists",
+      "Portland never trailed"
+    ]
+  },
+  "story": "Indiana's 10–0 run cut it to 88–84. Toumani Camara answered with his sixth three, off Ja Morant's pass, and Portland won 108–100 to end a four-game skid.",
+  "aria": "Animated Short: Toumani Camara's 23-foot 3-pointer off Ja Morant's pass with 7:54 left that made it 91–84 Blazers, his sixth three, after Indiana's 10–0 run. Portland beats Indiana 108–100; Deni Avdija had 22 points, 10 rebounds and 7 assists. An original illustration, not traced from footage, not to scale."
+}

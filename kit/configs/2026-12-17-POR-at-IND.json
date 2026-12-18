@@ -1,0 +1,215 @@
+{
+ "team": "POR",
+ "D": "  const D = {\n    date: 'Thu, Dec 17, 2026',\n    us: 108, them: 100, record: '16–11', usName: 'Blazers', themName: 'Pacers',\n    quarters: [[27, 16], [35, 31], [21, 25], [25, 28]],\n    leadUs: 15, leadThem: 0,\n    star: {name: 'Deni Avdija', stats: [['Points', 22, 25], ['Rebounds', 10, 15], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Deni Avdija', pts: 22, note: '10 rebounds · 7 assists'},\n      {name: 'Ja Morant', pts: 21, note: '13 assists · 10 of 17'},\n      {name: 'Toumani Camara', pts: 18, note: '6 of 10 from three'},\n      {name: 'Jayson Kent', pts: 14, note: '4 of 10 from three'},\n      {name: 'Robert Williams III', pts: 10, note: 'off the bench · 5 of 6'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 16, them: 10},\n      {label: 'Rebounds', us: 46, them: 35},\n      {label: 'Assists', us: 29, them: 26},\n      {label: 'Blocks', us: 6, them: 3},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 12, them: 16},\n      {label: 'Steals', us: 6, them: 9},\n    ],\n    next: {opp: 'at Hornets', when: 'Sat, Dec 19, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Toumani Camara's 23-foot three off Ja Morant's pass with 7:54 left that made it 91–84, his sixth three of the night, right after Indiana's 10–0 run had cut Portland's lead to four. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Camara’s sixth three",
+  "subP": "Camara from 23 feet, 7:54 left",
+  "subL": "Toumani Camara off Ja Morant’s pass, Blazers up 88–84 with 7:54 left",
+  "m0": "Blazers +4",
+  "m1": "Blazers +7",
+  "num": "33",
+  "cap1": "Camara’s sixth three. Blazers by 7.",
+  "cap2": "91–84 with 7:54 left. Indiana’s 10–0 run was over.",
+  "clock": [
+   477,
+   474
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Blazers at Pacers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Blazers 108, Pacers 100 · Dec 17, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Blazers at', 'Pacers'] : ['Blazers at Pacers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Avdija 22 and 10, Morant 13', 'assists. Portland never trailed.'] : ['Deni Avdija had 22 points and 10 rebounds, Ja Morant added 21 points and 13 assists, and Portland never trailed.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Blazers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Four-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Blazers up 15 at the half,', 'never trailed all night'] : ['Blazers up 62–47 at the half and never trailed; Indiana got within 4 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Blazers ${D.leadUs}, Pacers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Blazers’ margin underneath. Up 27–16 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Avdija: 22 points', 'and 10 rebounds'] : ['Deni Avdija: 22 points, 10 rebounds, 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 in the fourth quarter,', 'five straight to seal it.'] : ['9 in the fourth quarter, including Portland’s last five points to seal it.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Avdija and Morant:', '43 of the 108'] : ['Deni Avdija and Ja Morant combined for 43 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the glass'] : ['Won it from three and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pacers in gray. Portland made 16', 'threes to 10, won the boards 46–35.'] : ['Pacers in gray. Portland made 16 threes to 10 and outrebounded Indiana 46–35.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Never trailed; the only tie', 'was 2–2. Indiana had won 5 of 6.'] : ['Portland never trailed; the only tie was 2–2. Indiana had won five of its last six.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Blazers 108 · Pacers 100 · Dec 17'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Camara’s sixth three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Avdija'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 350 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 180, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 212, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Blazers' 108 to 100 road win over the Pacers: Toumani Camara's 23-foot three off Ja Morant's pass with 7 minutes 54 seconds left that made it 91 to 84, quarter-by-quarter scoring, Deni Avdija's 22 points, 10 rebounds and 7 assists, the top scorers, how the Blazers won from three and on the glass, and the next game.",
+ "figure": {
+  "player": "Toumani Camara",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.0277,
+  "label": "Toumani Camara, listed 6-7, 230 lb, No. 33 (Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Aaron Nesmith",
+   22,
+   "7 of 11 · 3 of 4 from three"
+  ],
+  [
+   "Pascal Siakam",
+   18,
+   "7 of 16"
+  ],
+  [
+   "Ivica Zubac",
+   16,
+   "10 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Blazers' 108–100 win at Indiana on Dec 17, 2026. All 108 Portland points and all 100 Indiana points add up from the player lines, and the quarter scores (27–35–21–25 to 16–31–25–28) add up to the final. Team shooting (40 of 84, 16 of 45 from three, 12 of 17 FT for Portland; 37 of 84, 10 of 35, 16 of 23 for Indiana), rebounds (46–35), assists (29–26), steals (6–9), blocks (6–3) and turnovers (18–12) are from the box; Fastbreak Journal (via Yardbarker) has the same shooting lines and turnovers, and the AP story has Indiana's 10 of 35 from three and Portland's 11-rebound edge. Portland's biggest lead was 15 (62–47 at the half) and Indiana never led (Digest Sports; Field Level Media). Records and ranks are from the site's standings after Thursday's games.",
+  "Deni Avdija had 22 points, 10 rebounds and 7 assists (8 of 20), 9 of them in the fourth quarter (box; play-by-play; Fastbreak Journal), and scored Portland's next five points after Obi Toppin's three cut it to 103–95 with 2:42 left (Field Level Media; play-by-play). Ja Morant had 21 points and 13 assists on 10 of 17 (box; AP). Toumani Camara scored all 18 of his points on six threes in 10 tries (box; Fastbreak Journal). Jayson Kent's three at the halftime buzzer made it 62–47 (Field Level Media; Fastbreak Journal). Portland ended a four-game losing streak, never trailed, and the only tie was 2–2 (AP; Field Level Media; Fastbreak Journal); Indiana had won five of its last six (Field Level Media). Indiana was without Tyrese Haliburton (hamstring) and Portland without Jrue Holiday and Damian Lillard (AP; Fastbreak Journal). Next: Portland plays at Charlotte on Saturday and Indiana at the LA Clippers on Sunday (AP; Fastbreak Journal).",
+  "The play of the game is an original illustration of Toumani Camara's three: Digest Sports' play-by-play has his 23-foot three-pointer, assisted by Ja Morant, at 7:54 of the fourth, from 88–84 to 91–84, right after Pascal Siakam's 26-foot three at 8:16 finished Indiana's 10–0 run; Fastbreak Journal writes that Camara \"hit his sixth 3 on a Morant assist at 7:54\" after Siakam's three made it 88–84, and Field Level Media that Camara and Scoot Henderson \"each hit a 3 to bookend an 8-0 Portland run\" that pushed the lead to 12 with 6:21 left. So the board goes from Blazers +4 to Blazers +7. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Portland Trail Blazers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Toumani Camara's listed 6-foot-7 and 230 pounds (Wikipedia) with No. 33, arms at body proportion (no wingspan found in a named source), in the Blazers' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Trail Blazers vs Pacers NBA Box Score, Dec 17, 2026",
+   "https://digestsports.com/nba/games/trail-blazers-vs-pacers-2026-12-17/",
+   "Player box, quarter scores, team totals, biggest lead, play-by-play (Camara's three at 7:54, the runs)"
+  ],
+  [
+   "ABC News (AP): Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
+   "https://abcnews.com/Sports/wireStory/trail-blazers-beat-pacers-108-100-end-4-139026473",
+   "Final, star lines, Indiana's 10 of 35, rebound edge, streak, injuries, next games"
+  ],
+  [
+   "GMA News (Field Level Media/Reuters): Blazers never trail vs. Pacers, end 4-game slide",
+   "https://gmanetwork.com/news/sports/basketball/1013051/nba-blazers-never-trail-vs-pacers-end-4-game-slide/story",
+   "Runs, halftime, the 10–0 and 8–0 runs, Avdija's closing five, Indiana's 5 of 6"
+  ],
+  [
+   "Yardbarker (Fastbreak Journal): Portland Trail Blazers Beat Pacers As Ja Morant Dishes 13 Assists",
+   "https://yardbarker.com/nba/articles/portland_trail_blazers_beat_pacers_as_ja_morant_dishes_13_assists/s1_17908_44728502",
+   "Camara's sixth three at 7:54, only tie 2–2, Avdija's 9 in the fourth, next games"
+  ],
+  [
+   "CBS Sports: Trail Blazers vs. Pacers gametracker, Dec 17, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261217_POR@IND/",
+   "Final and quarter check"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games and finals"
+  ],
+  [
+   "Wikipedia: Toumani Camara",
+   "https://en.wikipedia.org/wiki/Toumani_Camara",
+   "Height, weight, number"
+  ]
+ ]
+}

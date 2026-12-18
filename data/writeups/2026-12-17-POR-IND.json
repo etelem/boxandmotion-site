@@ -1,0 +1,109 @@
+{
+ "headline": "Camara's six threes help Portland end the skid",
+ "dek": "Deni Avdija had 22 points and 10 rebounds, Ja Morant added 21 points and 13 assists, and Portland never trailed.",
+ "three": [
+  [
+   "Deni Avdija: 22 points, 10 rebounds, 7 assists",
+   "9 in the fourth quarter, including Portland’s last five points to seal it."
+  ],
+  [
+   "Blazers up 62–47 at the half and never trailed; Indiana got within 4 in the fourth",
+   "Deni Avdija and Ja Morant combined for 43 of 108."
+  ],
+  [
+   "Won it from three and on the glass",
+   "Threes made 16–10; rebounds 46–35. Portland made 16 threes to 10 and outrebounded Indiana 46–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   16,
+   10
+  ],
+  [
+   "Rebounds",
+   46,
+   35
+  ],
+  [
+   "Assists",
+   29,
+   26
+  ],
+  [
+   "Blocks",
+   6,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "POR",
+  "IND"
+ ],
+ "top": [
+  [
+   "Deni Avdija",
+   "POR",
+   "10 rebounds, 7 assists",
+   22
+  ],
+  [
+   "Ja Morant",
+   "POR",
+   "13 assists, 10 of 17",
+   21
+  ],
+  [
+   "Toumani Camara",
+   "POR",
+   "6 of 10 from three",
+   18
+  ],
+  [
+   "Jayson Kent",
+   "POR",
+   "4 of 10 from three",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   35,
+   21,
+   25
+  ],
+  "home": [
+   16,
+   31,
+   25,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-17-POR-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Aaron Nesmith",
+    "IND",
+    "7 of 11 · 3 of 4 from three",
+    22
+   ],
+   [
+    "Pascal Siakam",
+    "IND",
+    "7 of 16",
+    18
+   ],
+   [
+    "Ivica Zubac",
+    "IND",
+    "10 rebounds",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}
