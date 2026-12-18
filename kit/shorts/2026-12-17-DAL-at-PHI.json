@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-17-DAL-PHI.html",
+  "team": "PHI",
+  "home": true,
+  "number": "0",
+  "player": "Tyrese Maxey",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.0541,
+    "mass": 0.9902
+  },
+  "build_note": "Listed 6-2, 200 lb, No. 0 (Wikipedia); 6-6 wingspan at the 2020 draft combine (Sportskeeda)",
+  "kicker": "76ERS 111 · MAVERICKS 108 · DEC 17",
+  "hook": [
+    "Tyrese Maxey, up one,",
+    "shot clock running out."
+  ],
+  "clock": "Q4 · 0:53.5",
+  "us": "PHI",
+  "them": "DAL",
+  "score_before": [
+    105,
+    104
+  ],
+  "score_make": [
+    108,
+    104
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "His 5th three of the night.",
+    "Up 4 with 53.5 left."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "76ers",
+    "them": "Mavericks",
+    "us_pts": 111,
+    "them_pts": 108
+  },
+  "star": {
+    "name": "Tyrese Maxey",
+    "big": 31,
+    "big_label": "points, 5 threes",
+    "lines": [
+      "8 of 8 at the line",
+      "Joel Embiid added 30"
+    ]
+  },
+  "story": "Tyrese Maxey scored 31 and hit the three that made it 108–104 with 53.5 seconds left, and the 76ers snapped a four-game skid, spoiling Cooper Flagg's first career triple-double.",
+  "aria": "Animated Short: Tyrese Maxey's three off Dean Wade's kick-out with 53.5 seconds left, as the shot clock ran out, making it 108 to 104. The 76ers beat the Mavericks 111 to 108; Maxey had 31 and Joel Embiid 30. An original illustration, not traced from footage, not to scale."
+}

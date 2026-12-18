@@ -1,0 +1,109 @@
+{
+ "headline": "Maxey and Embiid end the 76ers' skid",
+ "dek": "Tyrese Maxey scored 31 and Joel Embiid 30 as the 76ers ended a four-game skid, spoiling Cooper Flagg’s first triple-double.",
+ "three": [
+  [
+   "Tyrese Maxey: 31 points, 5 of 8 from three, 8 of 8 at the line",
+   "11 in the third quarter, then the three that made it 108–104 with 53.5 left."
+  ],
+  [
+   "76ers trailed 98–93 with 5:50 left, then went on a 12–2 run to lead 105–100",
+   "Tyrese Maxey and Joel Embiid combined for 61 of 111."
+  ],
+  [
+   "Won it on turnovers and at the line",
+   "Turnovers forced 18–8; free throws made 20–13. Dallas turned it over 18 times to Philadelphia’s 8, and the 76ers made 20 free throws to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Turnovers forced",
+   18,
+   8
+  ],
+  [
+   "Free throws made",
+   20,
+   13
+  ],
+  [
+   "Steals",
+   10,
+   5
+  ],
+  [
+   "Threes made",
+   13,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "DAL"
+ ],
+ "top": [
+  [
+   "Tyrese Maxey",
+   "PHI",
+   "5 of 8 from three, 8 of 8 FT",
+   31
+  ],
+  [
+   "Joel Embiid",
+   "PHI",
+   "11 of 19, 3 steals",
+   30
+  ],
+  [
+   "LeBron James",
+   "PHI",
+   "7 rebounds, 6 assists",
+   21
+  ],
+  [
+   "VJ Edgecombe",
+   "PHI",
+   "4 steals, go-ahead three",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   28,
+   30,
+   23
+  ],
+  "home": [
+   25,
+   34,
+   29,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-17-DAL-at-PHI.json",
+ "loser": {
+  "top": [
+   [
+    "Santi Aldama",
+    "DAL",
+    "10 of 15 · 3 of 6 from three",
+    23
+   ],
+   [
+    "Cooper Flagg",
+    "DAL",
+    "13 rebounds · 13 assists · 10 turnovers",
+    19
+   ],
+   [
+    "Daniel Gafford",
+    "DAL",
+    "8 of 9 · 8 rebounds",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
