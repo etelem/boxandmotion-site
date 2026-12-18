@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-17-ATL-DEN.html",
+  "team": "ATL",
+  "home": false,
+  "number": "7",
+  "player": "Nickeil Alexander-Walker",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0,
+    "mass": 0.9828
+  },
+  "build_note": "Listed 6-5, 205 lb, No. 7 (RealGM); no sourced wingspan",
+  "kicker": "HAWKS 122 · NUGGETS 115 · DEC 17",
+  "hook": [
+    "Dyson Daniels steals it.",
+    "Nickeil Alexander-Walker steps back"
+  ],
+  "clock": "Q4 · 1:11",
+  "us": "ATL",
+  "them": "DEN",
+  "score_before": [
+    118,
+    112
+  ],
+  "score_make": [
+    120,
+    112
+  ],
+  "stamp": "DAGGER",
+  "beat": [
+    "Step-back, 1:11 left.",
+    "Hawks by 8."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Hawks",
+    "them": "Nuggets",
+    "us_pts": 122,
+    "them_pts": 115
+  },
+  "star": {
+    "name": "Nickeil Alexander-Walker",
+    "big": 32,
+    "big_label": "points, 5 threes",
+    "lines": [
+      "7 of 7 at the line",
+      "Atlanta came back from 19 down"
+    ]
+  },
+  "story": "Denver led by 19 in the second quarter. Atlanta tied it after three, and Nickeil Alexander-Walker's step-back with 1:11 left sealed a 122–115 win.",
+  "aria": "Animated Short: Nickeil Alexander-Walker's step-back jumper with 1:11 left, after Dyson Daniels' steal, that made it 120–112 Hawks. Atlanta beats Denver 122–115 after trailing by 19; Alexander-Walker had 32 points. An original illustration, not traced from footage, not to scale."
+}

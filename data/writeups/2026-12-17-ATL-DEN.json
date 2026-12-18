@@ -1,0 +1,103 @@
+{
+ "headline": "Alexander-Walker's 32 brings Atlanta back from 19 down",
+ "dek": "Atlanta came back from 19 down in Denver, and Nickeil Alexander-Walker scored 32.",
+ "three": [
+  [
+   "Nickeil Alexander-Walker: 32 points",
+   "5 of 12 from three and 7 of 7 at the line, with a four-point play at 4:44 of the fourth."
+  ],
+  [
+   "Hawks trailed 62–43 in the second, tied it 91–91 after three and led the whole fourth",
+   "Nickeil Alexander-Walker and Kingston Flemings combined for 51 of 122."
+  ],
+  [
+   "Won it on the offensive glass and with steals",
+   "Offensive rebounds 18–8; steals 14–9. Atlanta grabbed 18 offensive rebounds to 8 and had 14 steals to 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Offensive rebounds",
+   18,
+   8
+  ],
+  [
+   "Steals",
+   14,
+   9
+  ],
+  [
+   "Threes made",
+   14,
+   11
+  ],
+  [
+   "Free throws made",
+   22,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "DEN"
+ ],
+ "top": [
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "5 of 12 from three, 7 of 7 FT",
+   32
+  ],
+  [
+   "Kingston Flemings",
+   "ATL",
+   "rookie, 8 of 13",
+   19
+  ],
+  [
+   "Onyeka Okongwu",
+   "ATL",
+   "3 threes, 3 blocks",
+   17
+  ],
+  [
+   "Corey Kispert",
+   "ATL",
+   "off the bench, 4 of 4 FT",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   34,
+   35,
+   31
+  ],
+  "home": [
+   36,
+   30,
+   25,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-17-ATL-at-DEN.json",
+ "loser": {
+  "top": [
+   [
+    "Jamal Murray",
+    "DEN",
+    "10 assists · 7 of 7 FT",
+    33
+   ],
+   [
+    "Nikola Jokić",
+    "DEN",
+    "11 rebounds, 9 assists · 10 turnovers",
+    29
+   ]
+  ],
+  "source": "box score"
+ }
+}
