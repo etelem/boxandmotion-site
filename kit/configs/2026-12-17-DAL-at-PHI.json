@@ -1,0 +1,230 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Thu, Dec 17, 2026',\n    us: 111, them: 108, record: '19–9', usName: '76ers', themName: 'Mavericks',\n    quarters: [[25, 27], [34, 28], [29, 30], [23, 23]],\n    leadUs: 10, leadThem: 6,\n    star: {name: 'Tyrese Maxey', stats: [['Points', 31, 35], ['Threes', 5, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Tyrese Maxey', pts: 31, note: '5 of 8 from three · 8 of 8 FT'},\n      {name: 'Joel Embiid', pts: 30, note: '11 of 19 · 3 steals'},\n      {name: 'LeBron James', pts: 21, note: '7 rebounds · 6 assists'},\n      {name: 'VJ Edgecombe', pts: 16, note: '4 steals · go-ahead three'},\n      {name: 'Jaylen Brown', pts: 6, note: 'back after eight games out'},\n    ],\n    edges: [\n      {label: 'Turnovers forced', us: 18, them: 8},\n      {label: 'Free throws made', us: 20, them: 13},\n      {label: 'Steals', us: 10, them: 5},\n      {label: 'Threes made', us: 13, them: 11},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 31, them: 53},\n      {label: 'Offensive rebounds', us: 7, them: 19},\n    ],\n    next: {opp: 'at Hornets', when: 'Mon, Dec 21, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tyrese Maxey's three off Dean Wade's kick-out with 53.5 seconds left, as the shot clock ran out, that made it 108–104 after Dallas had cut the lead to one. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Maxey’s late three",
+  "subP": "Maxey from deep, 53.5 left",
+  "subL": "Tyrese Maxey off Dean Wade’s kick-out, 76ers up 105–104 with 53.5 left",
+  "m0": "76ers +1",
+  "m1": "76ers +4",
+  "num": "0",
+  "cap1": "Maxey’s three. 76ers by 4.",
+  "cap2": "108–104 with 53.5 left, at the shot-clock buzzer.",
+  "clock": [
+   56.0,
+   53.5
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Mavericks at 76ers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 111, Mavericks 108 · Dec 17, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Mavericks at', '76ers'] : ['Mavericks at 76ers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Maxey 31, Embiid 30.', 'Skid over in Philly.'] : ['Tyrese Maxey scored 31 and Joel Embiid 30 as the 76ers ended a four-game skid, spoiling Cooper Flagg’s first triple-double.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Four-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers down 98–93 late,', 'then a 12–2 run'] : ['76ers trailed 98–93 with 5:50 left, then went on a 12–2 run to lead 105–100']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "76ers ${D.leadUs}, Mavericks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin underneath. Up 59–55 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Maxey: 31 points,', '5 threes, 8 of 8 FTs'] : ['Tyrese Maxey: 31 points, 5 of 8 from three, 8 of 8 at the line']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 in the third quarter,', 'then the late three.'] : ['11 in the third quarter, then the three that made it 108–104 with 53.5 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Maxey and Embiid:', '61 of the 111'] : ['Tyrese Maxey and Joel Embiid combined for 61 of 111']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on turnovers', 'and at the line'] : ['Won it on turnovers and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in gray. Dallas had 18', 'turnovers, Philly 8. FTs: 20 to 13.'] : ['Mavericks in gray. Dallas turned it over 18 times to Philadelphia’s 8, and the 76ers made 20 free throws to 13.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Snapped a four-game skid,', 'with Brown and Wade back.'] : ['Snapped a four-game skid in Jaylen Brown and Dean Wade’s first game back from hamstring injuries.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 111 · Mavericks 108 · Dec 17'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Maxey’s late three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Maxey'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 400 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 111 to 108 home win over the Mavericks: Tyrese Maxey's three off Dean Wade's kick-out with 53.5 seconds left that made it 108 to 104, quarter-by-quarter scoring, Maxey's 31 points, the top scorers, how the 76ers won, and the next game.",
+ "figure": {
+  "player": "Tyrese Maxey",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.0541,
+  "mass": 0.9902,
+  "label": "Tyrese Maxey, listed 6-2, 200 lb (Wikipedia), No. 0; 6-6 wingspan at the 2020 draft combine (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Santi Aldama",
+   23,
+   "10 of 15 · 3 of 6 from three"
+  ],
+  [
+   "Cooper Flagg",
+   19,
+   "13 rebounds · 13 assists · 10 turnovers"
+  ],
+  [
+   "Daniel Gafford",
+   18,
+   "8 of 9 · 8 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the 76ers' 111–108 home win over Dallas on Dec 17, 2026. All 111 Philadelphia points and all 108 Dallas points add up from the player lines, and the quarter scores (25–34–29–23 to 27–28–30–23) add up to the final and match the play-by-play. Team field goals (39–81 and 42–93), threes (13–34 and 11–33), free throws (20–23 and 13–14), rebounds (31–53), offensive rebounds (7–19), turnovers (8–18) and steals (10–5) are from the box (Dallas Sports Journal has 42–91 and 11–32 for Dallas; the box is used). Adem Bona appears in the play-by-play (a goaltending call) but not in the box's player list; he scored no points, so the totals are unaffected. Tyrese Maxey's 31 points (9 of 16, 5 of 8 from three, 8 of 8 FT), 2 rebounds and 4 assists are from the box; his five threes tie his season high (NBC Sports Philadelphia), and his 11 third-quarter points match the play-by-play (also Dallas Sports Journal). Cooper Flagg's 19 points, 13 rebounds, 13 assists and 10 turnovers are his first career triple-double (AP; Dallas Sports Journal). Records and ranks are from the site's standings after Thursday's games: 76ers 19–9, 2nd in the East; Hornets 8–17.",
+  "Dallas led 27–25 after one; Philadelphia led 59–55 at the half (box; play-by-play). Dallas's biggest lead was 6, at 72–66 on Zaccharie Risacher's three with 7:23 left in the third; the 76ers answered with a 19–4 run to 88–78, their biggest lead, 10 (play-by-play; Dallas Sports Journal; AP: \"The Sixers stretched the lead to 10\"). Dallas led 98–93 after Moussa Cisse's alley-oop with 5:50 left; LeBron James's three, two Maxey free throws, VJ Edgecombe's go-ahead three at 3:50 (101–100), two more Maxey free throws and his jumper at 2:29 made it 105–100, a 12–2 run (play-by-play; AP). Snapped a four-game losing streak (AP; NBC Sports Philadelphia); Jaylen Brown and Dean Wade returned from hamstring injuries (AP; NBC Sports Philadelphia). Next: the 76ers play at Charlotte on Monday (AP; Plain Text Sports, 7:00 PM ET) and Dallas hosts Chicago on Saturday (AP).",
+  "The play of the game is an original illustration of Tyrese Maxey's three: Digest Sports' play-by-play has his three-pointer, assisted by Dean Wade, at 0:53.5 of the fourth, from 105–104 to 108–104; Dallas Sports Journal writes \"With 53.5 seconds left, Maxey hit a 3-pointer off a pass from Dean Wade to put the 76ers ahead 108-104,\" and AP has \"Maxey added a late 3 for a 108-104 lead.\" ClutchPoints (Yahoo Sports) says Wade got the loose ball and \"quickly kicked the ball out to Maxey,\" who rose up \"with a second left on the shot clock\"; Mavericks On SI says it came after two Philadelphia offensive rebounds with the shot clock near zero. The distance differs between sources (26 feet in the play-by-play, \"near the logo\" per ClutchPoints), so none is given on screen. So the board goes from 76ers +1 to 76ers +4. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Tyrese Maxey's listed 6-foot-2 and 200 pounds (Wikipedia) with No. 0, arms scaled to the 6-foot-6 wingspan measured at the 2020 draft combine (Sportskeeda), in the 76ers' home kit with a proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Mavericks vs 76ers NBA Box Score, Dec 17, 2026",
+   "https://digestsports.com/nba/games/mavericks-vs-76ers-2026-12-17/",
+   "Player box, quarter scores, team totals, play-by-play (Maxey's three at 0:53.5, the runs, biggest leads)"
+  ],
+  [
+   "ABC News (AP): Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+   "https://abcnews.com/Sports/wireStory/maxey-scores-31-embiid-30-76ers-top-mavs-139026121",
+   "Final, Maxey's late three for 108-104, the 10-point lead, skid snapped, Brown and Wade back, next games"
+  ],
+  [
+   "News4JAX (AP): Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108",
+   "https://www.news4jax.com/sports/2026/12/18/maxey-scores-31-embiid-30-as-76ers-top-mavs-111-108-spoil-cooper-flaggs-1st-career-triple-double/",
+   "Late sequence (James's three to 98-96, Edgecombe's go-ahead three)"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks Fall To 76ers As Cooper Flagg Posts Triple-Double",
+   "https://dallassportsjournal.com/mavericks-76ers-cooper-flagg-triple-double/",
+   "Maxey's three off Wade at 53.5, 19-4 third-quarter run, Maxey's 11 in the third, Dallas's largest lead"
+  ],
+  [
+   "NBC Sports Philadelphia: Recap as Sixers snap losing streak with win over Mavericks",
+   "https://nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-mavericks-live-updates-lebron-james-jaylen-brown/774869",
+   "Streak, returns, Maxey's season-high-tying five threes, offensive rebounds before the three"
+  ],
+  [
+   "Yahoo Sports (ClutchPoints): 76ers' Tyrese Maxey dooms Cooper Flagg, Mavericks with absolutely wild logo 3",
+   "https://sports.yahoo.com/nba/articles/76ers-tyrese-maxey-dooms-cooper-034335340.html",
+   "How the three happened (Wade's kick-out, shot clock)"
+  ],
+  [
+   "Yahoo Sports (Mavericks On SI): 3 Eye-Catching Numbers From Mavs' Loss to 76ers",
+   "https://sports.yahoo.com/nba/articles/3-eye-catching-numbers-mavs-023914035.html",
+   "Two offensive rebounds before the three; Flagg's triple-double"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Last night's games and finals"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Philadelphia 76ers",
+   "https://plaintextsports.com/nba/2026-2027/teams/philadelphia-76ers",
+   "Next game time"
+  ],
+  [
+   "Wikipedia: Tyrese Maxey",
+   "https://en.wikipedia.org/wiki/Tyrese_Maxey",
+   "Height, weight, number"
+  ]
+ ]
+}
