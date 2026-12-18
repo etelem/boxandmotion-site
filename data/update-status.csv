@@ -51,3 +51,4 @@ games_date,check,result,reason
 2026-12-15,06:40,done,2 games (fallback: Covers+PTS team pages/schedule); FOX main+CBS stale (DEN-POR missing); FOX team pages current 10:29-11:54Z; Thu TV DAL-PHI NBA TV (SMW+TV Insider); no highlight ids verified
 2026-12-16,07:15,done,13 games (fallback: PTS schedule+Covers matchup/team pages; no check-1 run found); FOX main current 12:33Z; Fri TV GSW-TOR Prime Video (SMW+PTS); highlight ids not checked
 2026-12-16,06:40,done,check 1 fired late (07:38 ET); 7:15 check pushed first; own copy discarded, all 13 scores matched
+2026-12-17,06:40,done,3 games (fallback: PTS schedule+Covers matchup POR-IND ATL-DEN; DAL-PHI PTS+CBS gametracker, Covers pages old); FOX main stale (cached 12:43Z Dec 17); CBS current; Sat TV LAL-DEN NBA TV (SMW+PTS); highlight ids not verified
