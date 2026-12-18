@@ -1,0 +1,220 @@
+{
+ "team": "ATL",
+ "D": "  const D = {\n    date: 'Thu, Dec 17, 2026',\n    us: 122, them: 115, record: '16–10', usName: 'Hawks', themName: 'Nuggets',\n    quarters: [[22, 36], [34, 30], [35, 25], [31, 24]],\n    leadUs: 10, leadThem: 19,\n    star: {name: 'Nickeil Alexander-Walker', stats: [['Points', 32, 35], ['Threes', 5, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Nickeil Alexander-Walker', pts: 32, note: '5 of 12 from three · 7 of 7 FT'},\n      {name: 'Kingston Flemings', pts: 19, note: 'rookie · 8 of 13'},\n      {name: 'Onyeka Okongwu', pts: 17, note: '3 threes · 3 blocks'},\n      {name: 'Corey Kispert', pts: 16, note: 'off the bench · 4 of 4 FT'},\n      {name: 'Dyson Daniels', pts: 12, note: '11 rebounds · 8 assists · 5 steals'},\n    ],\n    edges: [\n      {label: 'Offensive rebounds', us: 18, them: 8},\n      {label: 'Steals', us: 14, them: 9},\n      {label: 'Threes made', us: 14, them: 11},\n      {label: 'Free throws made', us: 22, them: 18},\n    ],\n    gaps: [\n      {label: 'Assists', us: 26, them: 31},\n    ],\n    next: {opp: 'vs Magic', when: 'Sat, Dec 19, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Nickeil Alexander-Walker's step-back jumper with 1:11 left that made it 120–112, right after Dyson Daniels stole Christian Braun's transition pass with Denver down six. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Alexander-Walker's step-back",
+  "subP": "Alexander-Walker steps back, 1:11 left",
+  "subL": "Nickeil Alexander-Walker after Daniels' steal, Hawks up 118–112 with 1:11 left",
+  "m0": "Hawks +6",
+  "m1": "Hawks +8",
+  "num": "7",
+  "cap1": "Alexander-Walker’s step-back. Hawks by 8.",
+  "cap2": "120–112 with 1:11 left. Denver had led by 19.",
+  "clock": [
+   73,
+   71
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hawks at Nuggets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hawks 122, Nuggets 115 · Dec 17, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hawks at', 'Nuggets'] : ['Hawks at Nuggets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 19, Atlanta came back.', 'Alexander-Walker scored 32.'] : ['Atlanta came back from 19 down in Denver, and Nickeil Alexander-Walker scored 32.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hawks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'10–5 on the road'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hawks down 19, tied it after', 'three, led the whole fourth'] : ['Hawks trailed 62–43 in the second, tied it 91–91 after three and led the whole fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hawks ${D.leadUs}, Nuggets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hawks’ margin underneath. Won the last three quarters 100–79."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Alexander-Walker:', '32 points'] : ['Nickeil Alexander-Walker: 32 points']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['5 threes, 7 of 7 at the line.', 'A four-point play at 4:44.'] : ['5 of 12 from three and 7 of 7 at the line, with a four-point play at 4:44 of the fourth.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Alexander-Walker and Flemings:', '51 of the 122'] : ['Nickeil Alexander-Walker and Kingston Flemings combined for 51 of 122']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and with steals'] : ['Won it on the offensive glass and with steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nuggets in gray. Atlanta had 18', 'offensive boards and 14 steals.'] : ['Nuggets in gray. Atlanta grabbed 18 offensive rebounds to 8 and had 14 steals to 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Magic’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Won 2 of 3 on the trip.', 'Denver had led by 19.'] : ['Won 2 of 3 on the road trip, after trailing Denver by 19.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hawks 122 · Nuggets 115 · Dec 17'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'The step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Alexander-Walker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 30;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 300 : 360) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 208, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 240, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hawks' 122 to 115 road win over the Nuggets: Nickeil Alexander-Walker's step-back jumper with 1:11 left that made it 120 to 112, quarter-by-quarter scoring as Atlanta came back from 19 down, Alexander-Walker's 32 points, the top scorers, how the Hawks won, and the next game.",
+ "figure": {
+  "player": "Nickeil Alexander-Walker",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9828,
+  "label": "Nickeil Alexander-Walker, listed 6-5, 205 lb (RealGM), No. 7; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Jamal Murray",
+   33,
+   "10 assists · 7 of 7 FT"
+  ],
+  [
+   "Nikola Jokić",
+   29,
+   "11 rebounds, 9 assists · 10 turnovers"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers for the Hawks' 122–115 win at Denver on Dec 17, 2026. All 122 Atlanta points and all 115 Denver points add up from the player lines, and the quarter scores (22–34–35–31 to 36–30–25–24) add up to the final; the same quarter scores are in IBTimes' recap. Team field goals (43–98 and 43–90), threes (14–47 and 11–36), free throws (22–28 and 18–21), offensive rebounds (18–8), total rebounds (51–43), steals (14–9) and assists (26–31) are from the box; the 18 offensive rebounds, 51–43 on the glass and Denver's 18 turnovers are also in the AP and Denver Sports stories. Nickeil Alexander-Walker's 32 points (10 of 23, 5 of 12 from three, 7 of 7 FT, 4 rebounds, 4 assists) are from the box. Kingston Flemings is a rookie (AP). Nikola Jokić's 11 rebounds are from the box (the AP story says 10; Field Level Media, Denver Sports and TalkBasket say 11); his 10 turnovers tied his career high (AP; Field Level Media). Records and ranks are from the site's standings after Thursday's games.",
+  "Denver led 36–22 after one and 62–43 in the second quarter, its biggest lead at 19 (AP; TalkBasket); it was 66–56 at the half and the Nuggets led by 17 early in the third (AP; Field Level Media). Atlanta won the third 35–25 and it was 91–91 after three; the Hawks scored first in the fourth (93–91 at 11:41) and led the rest of the way, by as many as 10 (114–104 after Alexander-Walker's four-point play at 4:44) (sportbusy play-by-play; TalkBasket). Atlanta outscored Denver 100–79 over the last three quarters (TalkBasket; the line score). Denver was without Kris Dunn, Derrick Jones Jr. and Rui Hachimura, acquired the day before from the Clippers for Aaron Gordon, Zeke Nnaji and two draft picks (AP; Field Level Media). The win was Atlanta's 10th on the road (TalkBasket; 9–5 on the road before the game, VAVEL) and its second in three games on the trip after 121–114 at Portland and 124–106 at Phoenix (IBTimes; the site's results). Next: the Hawks host Orlando at 7:00 PM ET and the Nuggets host the Lakers on Saturday (AP; Denver Sports; the site's schedule). Atlanta is 4th in the East at 16–10, Orlando 13–12 and Denver 14–11, 8th in the West (the site's standings after Thursday's games).",
+  "The play of the game is an original illustration of Nickeil Alexander-Walker's step-back jumper: AP writes that his step-back jumper gave Atlanta a 120–112 lead with 1:11 left; Denver Sports writes that, down six with 1:24 left, Christian Braun's transition pass went to a teammate who wasn't there, Dyson Daniels stole it and Alexander-Walker hit a step-back on the other end; TalkBasket also has it at 1:11 for 120–112. sportbusy's play-by-play (team and score only, no names) has an Atlanta two-pointer from 118–112 to 120–112 at 1:12. So the board goes from Hawks +6 to Hawks +8. No source gives the shot's distance, so the house pull-up drawing places it as a mid-range jumper; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Atlanta Hawks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Nickeil Alexander-Walker's listed 6-foot-5 and 205 pounds (RealGM) with No. 7, arms at body proportion (no wingspan found in a named source), in the Hawks' road kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Hawks vs Nuggets Game Overview, Match Player Stats, Dec 17, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388869",
+   "Player box, quarter scores, team totals"
+  ],
+  [
+   "ABC News (AP): Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
+   "https://abcnews.com/Sports/wireStory/alexander-walker-scores-32-hawks-rally-beat-nuggets-139028254",
+   "Final, 19-point comeback, step-back at 1:11 for 120–112, Jokić's turnovers, Denver's trade, next games"
+  ],
+  [
+   "Denver Sports: Nuggets blow biggest lead of the season, get pounded on the glass in loss to Hawks",
+   "https://denversports.com/nba/denver-nuggets/blow-lead-glass-hawks",
+   "Daniels' steal and the step-back with 1:24 left, rebounding, turnovers, Denver's next game"
+  ],
+  [
+   "TalkBasket: Alexander-Walker delivers as Hawks stun Nuggets",
+   "https://www.talkbasket.net/234864-alexander-walker-delivers-as-hawks-stun-nuggets",
+   "Four-point play at 4:44, 120–112 at 1:11, 100–79 over the last three quarters, records, 10th road win"
+  ],
+  [
+   "Field Level Media (Yardbarker): Hawks rally from 17 down in second half to beat Nuggets",
+   "https://www.yardbarker.com/nba/articles/hawks_rally_from_17_down_in_second_half_to_beat_nuggets/s1_17045_44728713",
+   "Halftime margin, 17-point lead in the third, Jokić's turnovers"
+  ],
+  [
+   "IBTimes: Nickeil Alexander-Walker Scores 32 as Hawks Rally From 19 Down to Stun Nuggets 122-115",
+   "https://www.ibtimes.com.au/hawks-rally-past-nuggets-after-19-point-deficit-1880907",
+   "Quarter scores (check), road trip"
+  ],
+  [
+   "sportbusy: Atlanta Hawks at Denver Nuggets, Dec 17, 2026",
+   "https://www.sportbusy.com/games/nba/14330402-atlanta-hawks-at-denver-nuggets-2026-12-17/",
+   "Play-by-play scores and clock (fourth quarter, biggest Atlanta lead)"
+  ],
+  [
+   "VAVEL: Hawks vs Nuggets live updates",
+   "https://www.vavel.com/en-us/nba/2026/12/17/1284194-hawks-vs-nuggets-live-score-updates-stats-and-nba-play-by-play.html",
+   "Road record before the game"
+  ],
+  [
+   "RealGM: Nickeil Alexander-Walker",
+   "https://basketball.realgm.com/player/Nickeil-Alexander-Walker/FAQ/95702",
+   "Height, weight, number"
+  ]
+ ]
+}
