@@ -1,0 +1,109 @@
+{
+ "headline": "Allen's 28 and 23 threes sink the Thunder",
+ "dek": "Grayson Allen scored 28 and Charlotte hit 23 threes to come back from 15 down.",
+ "three": [
+  [
+   "Grayson Allen: a season-high 28 points",
+   "10 of 16 from the field, 5 of 11 from three, 3 of 3 at the line."
+  ],
+  [
+   "Hornets down 15 in the first quarter, won the third 38–29",
+   "Charlotte’s bench scored 59 of its 121, a season high."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 23–12; rebounds 44–30. Charlotte made 23 of 50 threes to 12, and its bench outscored OKC’s 59–31."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   23,
+   12
+  ],
+  [
+   "Rebounds",
+   44,
+   30
+  ],
+  [
+   "Assists",
+   30,
+   23
+  ],
+  [
+   "Bench points",
+   59,
+   31
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "OKC"
+ ],
+ "top": [
+  [
+   "Grayson Allen",
+   "CHA",
+   "10 of 16, 5 of 11 from three",
+   28
+  ],
+  [
+   "Ryan Kalkbrenner",
+   "CHA",
+   "off the bench, 13 rebounds",
+   16
+  ],
+  [
+   "Christian Anderson",
+   "CHA",
+   "off the bench, 4 of 8 from three",
+   16
+  ],
+  [
+   "Naz Reid",
+   "CHA",
+   "8 rebounds, 6 assists",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   26,
+   29,
+   23
+  ],
+  "home": [
+   25,
+   33,
+   38,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-OKC-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Jared McCain",
+    "OKC",
+    "8 of 16 · 4 of 10 from three",
+    23
+   ],
+   [
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "5 of 21 · 8 of 8 at the line",
+    20
+   ],
+   [
+    "Nikola Topic",
+    "OKC",
+    "7 of 9 off the bench",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-18-ORL-BKN.html",
+ "team": "ORL",
+ "home": false,
+ "number": "4",
+ "player": "Jalen Suggs",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9876
+ },
+ "build_note": "Listed 6-5, 207 lb, No. 4 (Wikipedia; RealGM); no sourced wingspan",
+ "kicker": "MAGIC 101 · NETS 97 · DEC 18",
+ "hook": [
+  "Jalen Suggs",
+  "breaks the tie, 50.2 left"
+ ],
+ "clock": "Q4 · 0:50.2",
+ "us": "ORL",
+ "them": "BKN",
+ "score_before": [
+  95,
+  95
+ ],
+ "score_make": [
+  97,
+  95
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Magic by 2, 50.2 seconds left.",
+  "He made the last four free throws."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Magic",
+  "them": "Nets",
+  "us_pts": 101,
+  "them_pts": 97
+ },
+ "star": {
+  "name": "Jalen Suggs",
+  "big": 45,
+  "big_label": "points, a career high",
+  "lines": [
+   "17 of 28 from the field",
+   "19 in the 2nd, 17 in the 4th"
+  ]
+ },
+ "story": "Brooklyn sent two at Desmond Bane. Bane found Jalen Suggs in the lane, and his floater broke a 95–95 tie with 50.2 seconds left. Suggs finished with a career-high 45.",
+ "aria": "Animated Short: Jalen Suggs' one-legged floater off Desmond Bane's pass with 50.2 seconds left that broke a 95–95 tie. Magic beat the Nets 101–97; Suggs scored a career-high 45. An original illustration, not traced from footage, not to scale."
+}

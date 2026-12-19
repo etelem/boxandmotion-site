@@ -1,0 +1,230 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 131, them: 116, record: '21–6', usName: 'Lakers', themName: 'Timberwolves',\n    quarters: [[30, 34], [36, 26], [33, 34], [32, 22]],\n    leadUs: 15, leadThem: 10,\n    star: {name: 'Luka Dončić', stats: [['Points', 42, 45], ['Rebounds', 7, 10], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 42, note: '14 of 27 · 11 assists · 16 in the fourth'},\n      {name: 'Austin Reaves', pts: 35, note: '11 of 21 · 8 assists · 7 of 7 at the line'},\n      {name: 'Walker Kessler', pts: 12, note: '6 of 8 · 8 rebounds'},\n      {name: 'Jake LaRavia', pts: 11, note: '4 of 6 · 2 of 2 from three'},\n      {name: 'Adou Thiero', pts: 11, note: 'off the bench · a career high'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 19, them: 10},\n      {label: 'Free throws made', us: 22, them: 12},\n      {label: 'Assists', us: 32, them: 30},\n      {label: 'Bench points', us: 31, them: 15},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 33, them: 41},\n      {label: 'Points in the paint', us: 44, them: 62},\n    ],\n    next: {opp: 'at Nuggets', when: 'Sat, Dec 19, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Luka Dončić's 25-foot pull-up three with 4:00 left that made it 119–112, right after LaMelo Ball's drive had cut the Lakers' lead to four; Minnesota never got closer than seven again. Drawn with the house pull-up template: an original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Luka answers",
+  "subP": "Luka pulls up, 4:00 left",
+  "subL": "Luka Dončić pulls up from 25 feet, Lakers up 116–112 with 4:00 left",
+  "m0": "Lakers +4",
+  "m1": "Lakers +7",
+  "num": "77",
+  "cap1": "Luka from 25. Lakers by 7.",
+  "cap2": "119–112 with 4:00 left. Minnesota never got closer.",
+  "clock": [
+   243,
+   240
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Timberwolves Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 131, Timberwolves 116 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Timberwolves'] : ['Lakers at Timberwolves']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Luka 42, Reaves 35,', 'same as Wednesday.'] : ['Luka Dončić scored 42 and Austin Reaves 35, the same totals as in Wednesday’s win in Minnesota.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five wins in their last six'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers up 6 at the half,', 'won the fourth 32–22'] : ['Lakers up 66–60 at the half, won the fourth 32–22']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Wolves ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin underneath. Down 4 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Luka: 42 points,', '11 assists'] : ['Luka Dončić: 42 points, 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['16 in the fourth quarter,', 'through a calf bruise.'] : ['16 in the fourth quarter, playing through a right calf contusion.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Luka and Reaves:', '77 of the 131'] : ['Luka and Reaves combined for 77 of 131']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wolves in gray. L.A. made 19 threes', 'to 10, 22 free throws to 12.'] : ['Timberwolves in gray. L.A. made 19 threes to 10 and 22 free throws to 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second win in Minnesota this week;', 'they won 121–118 on Wednesday.'] : ['Second win in Minnesota this week; the Lakers won 121–118 there on Wednesday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 131 · Timberwolves 116 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Luka answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Luka'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 131 to 116 road win over the Timberwolves: Luka Dončić's 25-foot pull-up three with 4 minutes left that made it 119 to 112, quarter-by-quarter scoring, Dončić's 42 points and 11 assists, the top scorers, how the Lakers won from three and at the line, and the next game.",
+ "figure": {
+  "player": "Luka Dončić",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 1.0213,
+  "label": "Luka Dončić, listed 6-8, 230 lb, No. 77 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "LaMelo Ball",
+   28,
+   "11 of 22 · 8 assists"
+  ],
+  [
+   "Jaden McDaniels",
+   24,
+   "11 of 20 · 8 rebounds"
+  ],
+  [
+   "Jonathan Kuminga",
+   20,
+   "8 of 12 · 3 of 3 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports and Covers for the Lakers' 131–116 win at Minnesota on Dec 18, 2026; the two agree on every player line except Dončić's and Reaves' rebounds (7 each here; Covers has 8 and 6, same team total). All 131 Los Angeles points and all 116 Minnesota points add up from the player lines, and the quarter scores (30–36–33–32 to 34–26–34–22) add up to the final. Team shooting (45 of 82, 19 of 41 from three, 22 of 30 FT for the Lakers; 47 of 97, 10 of 33, 12 of 17 for Minnesota), rebounds (33–41), assists (32–30), steals (8–6) and blocks (5–5) are from the box; points in the paint (44–62) and the biggest leads (Lakers 15, Minnesota 10) are from Covers; bench points (31–15) are added up from the box. Records and ranks are from the site's standings after Friday's games.",
+  "Luka Dončić had 42 points, 11 assists and 7 rebounds on 14 of 27 with six threes, 16 of them in the fourth quarter, playing through a right calf contusion (AP via CBS Sports; Field Level Media). Austin Reaves had 35 points, 7 rebounds and 8 assists (Field Level Media; Lakers Nation), the same 42 and 35 the pair scored in Wednesday's 121–118 win in Minnesota (Respect My Region; the site's Dec 16 recap). Adou Thiero scored a career-high 11 off the bench (AP; Lakers Nation). The Lakers closed the first quarter on a 6–0 run and the half on a 16–7 run for a 66–60 lead (Field Level Media), Minnesota went ahead in the third (play-by-play: 89–88 at 3:40), and the Lakers outscored the Timberwolves 32–22 in the fourth (Field Level Media). LaMelo Ball led Minnesota with 28 and 8 assists, Jaden McDaniels had 24 and Jonathan Kuminga 20 (Field Level Media; box); Anthony Edwards is still out after knee surgery (AP). The Lakers are 21–6 and have won five of six (AP). Next: the Lakers play at Denver on Saturday, Minnesota hosts Phoenix on Monday (AP).",
+  "The play of the game is an original illustration of Dončić's three: the CBS Sports play-by-play has 'Luka Doncic makes three point pullup jump shot' at 4:00 of the fourth, from 116–112 to 119–112, and Digest Sports' play-by-play has the same clock and score with the distance, 25 feet, both unassisted. It came right after Ball's driving layup at 4:15 cut the lead to four, and Minnesota did not get within seven again (play-by-play). So the board goes from Lakers +4 to Lakers +7. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Luka Dončić's listed 6-foot-8 and 230 pounds with No. 77 (RealGM), arms at body proportion (no wingspan from a named measurement), in the Lakers' road kit, with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports (AP): Luka Doncic scores 42 to lead Lakers past Timberwolves, 131-116",
+   "https://www.cbssports.com/nba/gametracker/live/NBA_20261218_LAL@MIN/",
+   "Final, line score, AP recap facts, Q1-Q3 PBP and Q4 PBP (clocks, shot types, assists), injuries, records, next games"
+  ],
+  [
+   "Digest Sports: Lakers vs Timberwolves NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/lakers-vs-timberwolves-2026-12-18/",
+   "Full player box score, team totals, DNPs, play-by-play with shot distances, runs, biggest leads, timeouts"
+  ],
+  [
+   "Covers: Lakers vs Timberwolves Game Overview, Match Player Stats - Dec 18, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388878",
+   "Second full box score, paint/fast-break points, biggest leads"
+  ],
+  [
+   "Field Level Media: Luka Doncic (42), Austin Reaves (35) carry Lakers past Timberwolves",
+   "https://fieldlevelmedia.com/nba/luka-doncic-42-austin-reaves-35-carry-lakers-past-timberwolves/",
+   "Star lines, runs (6-0 end of Q1, 16-7 end of half), 1:13 three quote, injuries"
+  ],
+  [
+   "KMJ News Talk 580 (FLM text): Luka Doncic (42), Austin Reaves (35) carry Lakers past Timberwolves",
+   "https://www.kmjnow.com/2026/12/18/luka-doncic-42-austin-reaves-35-carry-lakers-past-timberwolves/",
+   "Doncic 16 in Q4, halftime, 8-0 run ending Q3, injuries"
+  ],
+  [
+   "Respect My Region: RMR Overtime: Doncic Drops 42 Again",
+   "https://respectmyregion.com/rmr-overtime-december-18-2026/",
+   "Final confirmation, quarter progression, 21-6 record, next game"
+  ],
+  [
+   "Lakers Nation: Recap: Luka Doncic Takes Over Late To Lead Lakers To Another Win Over Timberwolves",
+   "https://lakersnation.com/recap-luka-doncic-takes-over-late-to-lead-lakers-to-another-win-over-timberwolves/",
+   "Reaves 7 reb/8 ast, Thiero career high, Kessler foul trouble, next game"
+  ],
+  [
+   "Sportbusy: Los Angeles Lakers at Minnesota Timberwolves 2026-12-18",
+   "https://www.sportbusy.com/games/nba/14330412-los-angeles-lakers-at-minnesota-timberwolves-2026-12-18/",
+   "Final, quarters, tip time 8:00 PM ET, venue"
+  ],
+  [
+   "VAVEL USA: Minnesota Timberwolves 116-131 Los Angeles Lakers, Highlights and points",
+   "https://www.vavel.com/en-us/nba/2026/12/18/1284263-timberwolves-vs-lakers-live-score-nba.html",
+   "Team shooting cross-check only (live-blog notes unreliable)"
+  ],
+  [
+   "RealGM: Luka Doncic Bio",
+   "https://basketball.realgm.com/player/Luka-Doncic/Bio/54148",
+   "Height, weight, jersey #77"
+  ]
+ ]
+}

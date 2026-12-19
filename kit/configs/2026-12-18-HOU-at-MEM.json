@@ -1,0 +1,240 @@
+{
+ "team": "HOU",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 131, them: 104, record: '21–7', usName: 'Rockets', themName: 'Grizzlies',\n    quarters: [[35, 19], [32, 30], [36, 27], [28, 28]],\n    leadUs: 32, leadThem: 0,\n    star: {name: 'Alperen Şengün', stats: [['Points', 25, 30], ['Rebounds', 5, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Alperen Şengün', pts: 25, note: '10 of 17 · 7 assists · no turnovers'},\n      {name: 'Marcus Smart', pts: 22, note: 'off the bench · 4 of 7 from three'},\n      {name: 'Kevin Durant', pts: 16, note: '6 of 8 from the field'},\n      {name: 'Amen Thompson', pts: 16, note: '5 rebounds · 4 assists'},\n      {name: 'Tari Eason', pts: 15, note: 'off the bench · 7 rebounds · 3 blocks'},\n    ],\n    edges: [\n      {label: 'Assists', us: 29, them: 14},\n      {label: 'Steals', us: 14, them: 5},\n      {label: 'Blocks', us: 8, them: 6},\n      {label: 'Threes made', us: 12, them: 11},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 23, them: 31},\n    ],\n    next: {opp: 'at Raptors', when: 'Sun, Dec 20, 3:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Marcus Smart's 29-foot three off Tari Eason's pass with 2:26 left in the third quarter that made it 96–72 against his former team, the longest of his four threes; Memphis called timeout. Drawn with the house pull-up template: an original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Smart from 29",
+  "subP": "Smart from 29 feet, 2:26 left in the 3rd",
+  "subL": "Marcus Smart off Tari Eason’s pass, Rockets up 93–72 with 2:26 left in the third",
+  "m0": "Rockets +21",
+  "m1": "Rockets +24",
+  "num": "36",
+  "cap1": "Smart from 29. Rockets by 24.",
+  "cap2": "96–72 against his old team. Memphis called timeout.",
+  "clock": [
+   149,
+   146
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Rockets at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Rockets 131, Grizzlies 104 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Rockets at', 'Grizzlies'] : ['Rockets at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Şengün 25, Smart 22.', 'Houston led wire to wire.'] : ['Alperen Şengün scored 25, Marcus Smart added 22 off the bench, and Houston led wire to wire.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Rockets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Nine wins in their last 11'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Rockets up 18 at the half,', 'by as many as 32'] : ['Rockets up 67–49 at the half and by as many as 32 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Rockets ${D.leadUs}, Grizzlies ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Rockets’ margin underneath. Up 16 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Şengün: 25 points,', 'no turnovers'] : ['Alperen Şengün: 25 points, 7 assists, no turnovers']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 17 from the field', 'in 34 minutes.'] : ['10 of 17 from the field in 34 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Seven Rockets in', 'double figures'] : ['Seven Rockets scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on defense:', '14 steals'] : ['Won it on defense: 14 steals, 21 Memphis turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Grizzlies in gray. Memphis’ 21', 'turnovers led to 34 Houston points.'] : ['Grizzlies in gray. Memphis’ 21 turnovers led to 34 Houston points.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Raptors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Memphis missed 16 of its first', '17 shots. Its 3-game streak is over.'] : ['Memphis missed 16 of its first 17 shots, and its three-game winning streak is over.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Rockets 131 · Grizzlies 104 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Smart from 29'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Şengün'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 390 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 180, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 212, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Rockets' 131 to 104 road win over the Grizzlies: Marcus Smart's 29-foot three off Tari Eason's pass with 2 minutes 26 seconds left in the third quarter that made it 96 to 72, quarter-by-quarter scoring, Alperen Şengün's 25 points and 7 assists, the top scorers, how Houston won it on defense, and the next game.",
+ "figure": {
+  "player": "Marcus Smart",
+  "home": false,
+  "tall": 0.9615,
+  "ape": 1.0833,
+  "mass": 1.0316,
+  "label": "Marcus Smart, listed 6-3, 220 lb, No. 36 (RealGM); 6-9¼ wingspan (2014 combine, theScore)"
+ },
+ "loser_top": [
+  [
+   "Cam Spencer",
+   25,
+   "6 of 8 · 11 of 11 at the line"
+  ],
+  [
+   "Taylor Hendricks",
+   13,
+   "off the bench · 2 of 5 from three"
+  ],
+  [
+   "Jerami Grant",
+   12,
+   "off the bench · 4 of 8"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Rockets' 131–104 win at Memphis on Dec 18, 2026; Yahoo Sports' box has the same Houston lines and Memphis leaders. All 131 Houston points and all 104 Memphis points add up from the player lines, and the quarter scores (35–32–36–28 to 19–30–27–28) add up to the final. Team shooting (48 of 89, 12 of 33 from three, 23 of 27 FT for Houston; 31 of 76, 11 of 36, 31 of 33 for Memphis), rebounds (37–36), assists (29–14), steals (14–5), blocks (8–6) and turnovers (9–21) are from the box. Memphis' 21 turnovers led to 34 Houston points (AP; Houston Chronicle). Houston led wire to wire, by as many as 32 (AP; Houston Chronicle; play-by-play: 110–78 with 9:54 left). Records and ranks are from the site's standings after Friday's games.",
+  "Alperen Şengün had 25 points, 7 assists and 5 rebounds on 10 of 17 with no turnovers (AP; box). Marcus Smart scored 22 off the bench on 7 of 10 and 4 of 7 from three, his most since Halloween (Houston Chronicle), against his former team (KTOP). Kevin Durant and Amen Thompson had 16 each and Tari Eason 15 (AP; box). Houston led 35–19 after one and 67–49 at the half (AP). Memphis missed 16 of its first 17 shots (AP; KTOP), and the loss ended its three-game winning streak (AP). Cam Spencer led Memphis with 25, 11 of 11 at the line, 22 of them in the first half (box; TalkBasket); Cedric Coward was held to 11 after three straight games of 25 or more (AP). Houston has won two straight and nine of 11 (AP; KTOP). Next: Houston plays at Toronto on Sunday, Memphis hosts Phoenix on Sunday (AP).",
+  "The play of the game is an original illustration of Marcus Smart's three: Digest Sports' play-by-play has his 29-foot three-pointer, assisted by Tari Eason, at 2:26 of the third quarter, from 93–72 to 96–72, followed by a Memphis timeout at 2:24; the running score matches the 103–76 at the end of the third. No written story describes this basket, so it is drawn from the play-by-play alone, and the game had no late go-ahead shot (Houston led all the way). So the board goes from Rockets +21 to Rockets +24. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Houston Rockets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Marcus Smart's listed 6-foot-3 and 220 pounds with No. 36 (RealGM), arms scaled to the 6-foot-9¼ wingspan measured at the 2014 draft combine (theScore; DraftExpress has the same +7¼ inches), in the Rockets' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Rockets vs Grizzlies NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/rockets-vs-grizzlies-2026-12-18/",
+   "Full box both teams, team totals, line score, play-by-play (runs, leads, play of game)"
+  ],
+  [
+   "Yahoo Sports: Houston Rockets 131 - Memphis Grizzlies 104: Final score, results, recap, box score, stats",
+   "https://sports.yahoo.com/nba/houston-rockets-memphis-grizzlies-2026121829/",
+   "Second final-score source, line score, HOU box cross-check, MEM leaders"
+  ],
+  [
+   "ABC News (AP, Clay Bailey): Sengun has 25 points, seven assists as Rockets rout Grizzlies 131-104",
+   "https://abcnews.com/Sports/wireStory/sengun-25-points-assists-rockets-rout-grizzlies-131-139055039",
+   "Story facts, halftime, biggest lead, streaks, next games"
+  ],
+  [
+   "Fox Sports (AP): Sengun has 25 points, seven assists as Rockets rout Grizzlies 131-104",
+   "https://www.foxsports.com/articles/nba/sengun-has-25-points-seven-assists-as-rockets-rout-grizzlies-131104",
+   "AP cross-check, Up next"
+  ],
+  [
+   "KTOP-AM: Rockets overwhelm cold-shooting Grizzlies for ninth win in 11 games",
+   "https://www.ktop1490.com/2026/12/18/rockets-overwhelm-cold-shooting-grizzlies-for-ninth-win-in-11-games/",
+   "Story facts: 1-of-17 start, Spencer 17 in Q2, bench 59, injuries, first-half D"
+  ],
+  [
+   "Yahoo Sports (Houston Chronicle, Varun Shankar): Marcus Smart bounces back and sights and sounds from a courtside view as Rockets beat the Grizzlies",
+   "https://sports.yahoo.com/nba/articles/marcus-smart-bounces-back-sights-074636745.html",
+   "Smart context/quote, quotes, turnovers, defensive scheme"
+  ],
+  [
+   "TalkBasket.net: Alperen Sengun leads Rockets' wire-to-wire rout of Grizzlies",
+   "https://www.talkbasket.net/235094-alperen-sengun-leads-rockets-wire-to-wire-rout-of-grizzlies",
+   "Final confirmation, Spencer 22 in 1st half, next games"
+  ],
+  [
+   "Sports Illustrated (On SI, Landon Speck): Takeaways from Grizzlies' meek effort against Sengun, Durant and the Rockets",
+   "https://www.si.com/nba/grizzlies/onsi/takeaways-from-grizzlies-meek-effort-against-sengun-durant-and-the-rockets-01ma5yxjgy60",
+   "Spencer 11-11 FT, Coward streak, Boozer absence"
+  ],
+  [
+   "VAVEL USA: Houston Rockets 131-104 Memphis Grizzlies, Kevin Durant fuels road statement",
+   "https://www.vavel.com/en-us/nba/2026/12/18/1284332-rockets-vs-grizzlies-live-score-updates-stats-and-nba-play-by-play.html",
+   "Starting lineups only (live blog, inconsistent scores)"
+  ],
+  [
+   "RealGM: Marcus Smart player page",
+   "https://basketball.realgm.com/player/Marcus-Smart/Timeline/24275",
+   "Smart height, weight, jersey #36, current team"
+  ],
+  [
+   "theScore: NBA Draft Combine: Pre-draft measurements for 59 prospects",
+   "https://www.thescore.com/nba/news/502954",
+   "Smart wingspan 6-9.25 (2014 combine)"
+  ],
+  [
+   "DraftExpress: 2014 NBA Draft Combine Measurements",
+   "https://www.draftexpress.com/article/2014-NBA-Draft-Combine-Measurements-4520/",
+   "Wingspan-minus-height +7.25 cross-check"
+  ]
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Luka and Reaves do it again in Minnesota",
+ "dek": "Luka Dončić scored 42 and Austin Reaves 35, the same totals as in Wednesday’s win in Minnesota.",
+ "three": [
+  [
+   "Luka Dončić: 42 points, 11 assists",
+   "16 in the fourth quarter, playing through a right calf contusion."
+  ],
+  [
+   "Lakers up 66–60 at the half, won the fourth 32–22",
+   "Luka and Reaves combined for 77 of 131."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 19–10; free throws made 22–12. L.A. made 19 threes to 10 and 22 free throws to 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   10
+  ],
+  [
+   "Free throws made",
+   22,
+   12
+  ],
+  [
+   "Assists",
+   32,
+   30
+  ],
+  [
+   "Bench points",
+   31,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "14 of 27, 11 assists, 16 in the fourth",
+   42
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "11 of 21, 8 assists, 7 of 7 at the line",
+   35
+  ],
+  [
+   "Walker Kessler",
+   "LAL",
+   "6 of 8, 8 rebounds",
+   12
+  ],
+  [
+   "Jake LaRavia",
+   "LAL",
+   "4 of 6, 2 of 2 from three",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   36,
+   33,
+   32
+  ],
+  "home": [
+   34,
+   26,
+   34,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-LAL-at-MIN.json",
+ "loser": {
+  "top": [
+   [
+    "LaMelo Ball",
+    "MIN",
+    "11 of 22 · 8 assists",
+    28
+   ],
+   [
+    "Jaden McDaniels",
+    "MIN",
+    "11 of 20 · 8 rebounds",
+    24
+   ],
+   [
+    "Jonathan Kuminga",
+    "MIN",
+    "8 of 12 · 3 of 3 from three",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

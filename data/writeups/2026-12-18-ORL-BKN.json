@@ -1,0 +1,109 @@
+{
+ "headline": "Suggs' career-high 45 takes Brooklyn",
+ "dek": "Jalen Suggs scored a career-high 45, including the go-ahead floater with 50.2 seconds left.",
+ "three": [
+  [
+   "Jalen Suggs: a career-high 45 points",
+   "19 in the second quarter and 17 in the fourth, on 17 of 28 shooting."
+  ],
+  [
+   "Magic down 11 in the second quarter, won the second half 48–41",
+   "Jalen Suggs scored 45 of Orlando’s 101."
+  ],
+  [
+   "Won it in the paint and at the line",
+   "Points in the paint 46–24; free throws made 20–14. Orlando outscored Brooklyn 46–24 in the paint; Brooklyn made 17 threes to 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   46,
+   24
+  ],
+  [
+   "Free throws made",
+   20,
+   14
+  ],
+  [
+   "Steals",
+   7,
+   4
+  ],
+  [
+   "Rebounds",
+   45,
+   51
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Jalen Suggs",
+   "ORL",
+   "17 of 28, 8 of 11 at the line",
+   45
+  ],
+  [
+   "Desmond Bane",
+   "ORL",
+   "5 rebounds, 4 assists",
+   12
+  ],
+  [
+   "Tristan da Silva",
+   "ORL",
+   "3 of 9 from three",
+   12
+  ],
+  [
+   "Goga Bitadze",
+   "ORL",
+   "12 rebounds, 4 of 5",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   18,
+   35,
+   22,
+   26
+  ],
+  "home": [
+   27,
+   29,
+   17,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-ORL-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "9 rebounds · 9 of 19",
+    24
+   ],
+   [
+    "Mikel Brown Jr.",
+    "BKN",
+    "4 of 10 from three",
+    20
+   ],
+   [
+    "Trey Murphy III",
+    "BKN",
+    "3 of 9 from three",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

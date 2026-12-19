@@ -1,0 +1,109 @@
+{
+ "headline": "Houston leads wire to wire in Memphis",
+ "dek": "Alperen Şengün scored 25, Marcus Smart added 22 off the bench, and Houston led wire to wire.",
+ "three": [
+  [
+   "Alperen Şengün: 25 points, 7 assists, no turnovers",
+   "10 of 17 from the field in 34 minutes."
+  ],
+  [
+   "Rockets up 67–49 at the half and by as many as 32 in the fourth",
+   "Seven Rockets scored in double figures."
+  ],
+  [
+   "Won it on defense: 14 steals, 21 Memphis turnovers",
+   "Assists 29–14; steals 14–5. Memphis’ 21 turnovers led to 34 Houston points."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   29,
+   14
+  ],
+  [
+   "Steals",
+   14,
+   5
+  ],
+  [
+   "Blocks",
+   8,
+   6
+  ],
+  [
+   "Threes made",
+   12,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Alperen Şengün",
+   "HOU",
+   "10 of 17, 7 assists, no turnovers",
+   25
+  ],
+  [
+   "Marcus Smart",
+   "HOU",
+   "off the bench, 4 of 7 from three",
+   22
+  ],
+  [
+   "Kevin Durant",
+   "HOU",
+   "6 of 8 from the field",
+   16
+  ],
+  [
+   "Amen Thompson",
+   "HOU",
+   "5 rebounds, 4 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   35,
+   32,
+   36,
+   28
+  ],
+  "home": [
+   19,
+   30,
+   27,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-HOU-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Cam Spencer",
+    "MEM",
+    "6 of 8 · 11 of 11 at the line",
+    25
+   ],
+   [
+    "Taylor Hendricks",
+    "MEM",
+    "off the bench · 2 of 5 from three",
+    13
+   ],
+   [
+    "Jerami Grant",
+    "MEM",
+    "off the bench · 4 of 8",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

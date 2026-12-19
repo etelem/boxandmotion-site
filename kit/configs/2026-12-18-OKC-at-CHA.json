@@ -1,0 +1,255 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 121, them: 109, record: '9–17', usName: 'Hornets', themName: 'Thunder',\n    quarters: [[25, 31], [33, 26], [38, 29], [25, 23]],\n    leadUs: 13, leadThem: 15,\n    star: {name: 'Grayson Allen', stats: [['Points', 28, 30], ['Threes', 5, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Grayson Allen', pts: 28, note: '10 of 16 · 5 of 11 from three'},\n      {name: 'Ryan Kalkbrenner', pts: 16, note: 'off the bench · 13 rebounds'},\n      {name: 'Christian Anderson', pts: 16, note: 'off the bench · 4 of 8 from three'},\n      {name: 'Naz Reid', pts: 14, note: '8 rebounds · 6 assists'},\n      {name: 'Tidjane Salaun', pts: 12, note: 'off the bench · 4 of 4 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 23, them: 12},\n      {label: 'Rebounds', us: 44, them: 30},\n      {label: 'Assists', us: 30, them: 23},\n      {label: 'Bench points', us: 59, them: 31},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 38, them: 54},\n      {label: 'Steals', us: 6, them: 7},\n    ],\n    next: {opp: 'vs Blazers', when: 'Sat, Dec 19, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Grayson Allen's 25-foot pull-up three off Christian Anderson's pass with 3:05 left that made it 116–104, after Oklahoma City had cut the lead to nine. Drawn with the house pull-up template: an original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Allen pulls up",
+  "subP": "Allen from 25 feet, 3:05 left",
+  "subL": "Grayson Allen off Christian Anderson’s pass, Hornets up 113–104 with 3:05 left",
+  "m0": "Hornets +9",
+  "m1": "Hornets +12",
+  "num": "8",
+  "cap1": "Allen from 25. Hornets by 12.",
+  "cap2": "116–104. OKC scored 2 points in the last 2:45.",
+  "clock": [
+   188,
+   185
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Thunder at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 121, Thunder 109 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Thunder at', 'Hornets'] : ['Thunder at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Allen 28, Charlotte 23 threes.', 'Down 15, won by 12.'] : ['Grayson Allen scored 28 and Charlotte hit 23 threes to come back from 15 down.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Four straight wins, a season first'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets down 15 in the first,', 'won the third 38–29'] : ['Hornets down 15 in the first quarter, won the third 38–29']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hornets ${D.leadUs}, Thunder ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin underneath. Down 6 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Allen: a season-high', '28 points'] : ['Grayson Allen: a season-high 28 points']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 16 shooting,', '5 of 11 from three.'] : ['10 of 16 from the field, 5 of 11 from three, 3 of 3 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['The bench: 59', 'of the 121'] : ['Charlotte’s bench scored 59 of its 121, a season high']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off the bench'] : ['Won it from three and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Thunder in gray. Charlotte made 23', 'threes to 12; bench 59–31.'] : ['Thunder in gray. Charlotte made 23 of 50 threes to 12, and its bench outscored OKC’s 59–31.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First four-game win streak of the', 'season. OKC had led 26–11.'] : ['First four-game win streak of the season. Oklahoma City had led 26–11 in the first quarter.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 121 · Thunder 109 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Allen pulls up'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Allen'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 180, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 212, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 121 to 109 home win over the Thunder: Grayson Allen's 25-foot pull-up three off Christian Anderson's pass with 3 minutes 5 seconds left that made it 116 to 104, quarter-by-quarter scoring, Allen's season-high 28 points with five threes, the top scorers, how Charlotte won from three and off the bench, and the next game.",
+ "figure": {
+  "player": "Grayson Allen",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0428,
+  "mass": 0.9722,
+  "label": "Grayson Allen, listed 6-4, 198 lb, No. 8 (Wikipedia); 6-7¼ wingspan (2018 combine, Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Jared McCain",
+   23,
+   "8 of 16 · 4 of 10 from three"
+  ],
+  [
+   "Shai Gilgeous-Alexander",
+   20,
+   "5 of 21 · 8 of 8 at the line"
+  ],
+  [
+   "Nikola Topic",
+   15,
+   "7 of 9 off the bench"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports and the CBS Sports gametracker for the Hornets' 121–109 home win over Oklahoma City on Dec 18, 2026; the two agree on every player line. All 121 Charlotte points and all 109 Oklahoma City points add up from the player lines, and the quarter scores (25–33–38–25 to 31–26–29–23) add up to the final. Team shooting (44 of 82, 23 of 50 from three, 10 of 13 FT for Charlotte; 42 of 88, 12 of 39, 13 of 17 for OKC), rebounds (44–30, the player totals; CBS's team line also counts team rebounds), assists (30–23), steals (6–7) and blocks (2–2) are from the box; points in the paint (38–54) and the biggest leads (Charlotte 13, Oklahoma City 15) are from Covers. Bench points are added up from the box (59–31); AP and Field Level Media also have Charlotte's 59, AP calls it a season high. Records and ranks are from the site's standings after Friday's games.",
+  "Grayson Allen scored a season-high 28 on 10 of 16, 5 of 11 from three and 3 of 3 at the line, and led Charlotte in scoring for the first time since Nov. 9 (box; Field Level Media; Rotowire). Ryan Kalkbrenner had 16 points and 13 rebounds off the bench (AP; box). Charlotte made 23 threes (AP: a season high) and won its fourth straight, its first four-game winning streak of the season (AP; Field Level Media). Oklahoma City led 26–11 in the first quarter after a 16–0 run (Covers; CBS play-by-play; AP: trailed by 15), Charlotte led 58–57 at the half (AP) and won the third quarter 38–29 (line score). Gilgeous-Alexander had 20 on 5 of 21, ending a nine-game run as OKC's top scorer, and Jared McCain led the Thunder with 23 (AP). Ajay Mitchell left in the second quarter with a left leg injury and Brandon Miller sat out the second half with concussion-like symptoms (AP). Next: Charlotte hosts Portland on Saturday, Oklahoma City plays at Atlanta on Sunday (AP).",
+  "The play of the game is an original illustration of Grayson Allen's three: the CBS Sports play-by-play has 'Grayson Allen makes three point pullup jump shot (Christian Anderson assists)' at 3:05 of the fourth, from 113–104 to 116–104, and Digest Sports' play-by-play has the same clock, score and assist with the distance, 25 feet. It came after two Gilgeous-Alexander free throws at 4:02 had cut the lead to nine. Field Level Media writes that the Thunder 'managed only two points in the final 2:45.' So the board goes from Hornets +9 to Hornets +12. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Grayson Allen's listed 6-foot-4 and 198 pounds (Wikipedia; Basketball-Reference lists 6-3) with No. 8 (Wikipedia; Charlotte Hornets On SI), arms scaled to the 6-foot-7¼ wingspan measured at the 2018 draft combine (Bleacher Report), in the Hornets' home kit. He has no approved look yet, so he is drawn with a proposed lighter skin tone and default hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Thunder vs Hornets NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/thunder-vs-hornets-2026-12-18/",
+   "full box (minutes to the second), team totals, line score, PBP shot distances"
+  ],
+  [
+   "CBS Sports: Oklahoma City Thunder vs. Charlotte Hornets Gametracker (box score)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261218_OKC@CHA/",
+   "second box source, line score, full play-by-play with clocks/scores/timeouts, records"
+  ],
+  [
+   "Covers: Thunder vs Hornets Game Overview",
+   "https://www.covers.com/sport/basketball/nba/matchup/388872",
+   "line score, paint and fast-break points, biggest leads"
+  ],
+  [
+   "AP (ABC News): Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win",
+   "https://abcnews.com/Sports/wireStory/hornets-hit-23-3-pointers-beat-thunder-121-139053097",
+   "story facts, injuries, season highs, next games"
+  ],
+  [
+   "Field Level Media: Hornets get huge game from bench, top Thunder to extend streak",
+   "https://fieldlevelmedia.com/nba/hornets-get-huge-game-from-bench-top-thunder-to-extend-streak/",
+   "streak, Allen milestone, final 2:45, White absence"
+  ],
+  [
+   "Daily Thunder: Scoreboard: Thunder fall to Hornets",
+   "https://www.dailythunder.com/scoreboard-0022600384-thunder-hornets/",
+   "final, OKC streak snapped, Mitchell injury, OKC next game time"
+  ],
+  [
+   "OKC Thunder Wire (Yahoo): Player grades: Ajay Mitchell's injury shadows Thunder's 121-109 loss to Hornets",
+   "https://sports.yahoo.com/nba/articles/player-grades-ajay-mitchells-injury-034116897.html",
+   "Stirtz floater 102-95 quote, Mitchell injury"
+  ],
+  [
+   "Heavy (Yahoo): Thunder Suffer 2 Major Injury Blows in Loss to Hornets",
+   "https://sports.yahoo.com/nba/articles/thunder-suffer-2-major-injury-054944021.html",
+   "Mitchell left knee, Jaylin Williams back"
+  ],
+  [
+   "Charlotte Hornets On SI (Yahoo): Hornets Extend Win Streak, Defeat Shai, Thunder Behind Big Grayson Allen Night",
+   "https://sports.yahoo.com/nba/articles/hornets-extend-win-streak-defeat-024739302.html",
+   "streak, Hornets next game"
+  ],
+  [
+   "At The Hive: Hornets bench dominates in win over the Thunder",
+   "https://atthehive.com/charlotte-hornets-vs-oklahoma-city-thunder-game-27-recap-and-analysis/",
+   "Q3 9-0 run, Mitchell injury timing, Kalkbrenner FTs"
+  ],
+  [
+   "Rotowire: Grayson Allen News: Leads Hornets over OKC",
+   "https://www.rotowire.com/basketball/headlines/grayson-allen-news-leads-hornets-over-okc-544377",
+   "Allen season high, first 20-pt game since Nov. 9"
+  ],
+  [
+   "Wikipedia: Grayson Allen",
+   "https://en.wikipedia.org/wiki/Grayson_Allen",
+   "height 6-4, weight 198, No. 8, current team"
+  ],
+  [
+   "Basketball-Reference: Grayson Allen",
+   "https://www.basketball-reference.com/players/a/allengr01.html",
+   "height 6-3 (conflict), weight 198"
+  ],
+  [
+   "Bleacher Report: Grayson Allen NBA Combine 2018: Measurements, Analysis and Draft Projection",
+   "https://bleacherreport.com/articles/2776543-grayson-allen-nba-combine-2018-measurements-analysis-and-draft-projection",
+   "wingspan 6-7 1/4, 6-4 1/2 in shoes"
+  ],
+  [
+   "Charlotte Hornets On SI: Naz Reid, Grayson Allen, Other Hornets Newcomers Pick Jersey Numbers",
+   "https://www.si.com/nba/hornets/onsi/naz-reid-grayson-allen-other-hornets-newcomers-pick-jersey-numbers",
+   "jersey No. 8"
+  ]
+ ]
+}

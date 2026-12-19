@@ -1,0 +1,315 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 101, them: 97, record: '14–12', usName: 'Magic', themName: 'Nets',\n    quarters: [[18, 27], [35, 29], [22, 17], [26, 24]],\n    leadThem: 11,\n    star: {name: 'Jalen Suggs', stats: [['Points', 45, 50], ['Rebounds', 7, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Jalen Suggs', pts: 45, note: '17 of 28 · 8 of 11 at the line'},\n      {name: 'Desmond Bane', pts: 12, note: '5 rebounds · 4 assists'},\n      {name: 'Tristan da Silva', pts: 12, note: '3 of 9 from three'},\n      {name: 'Goga Bitadze', pts: 11, note: '12 rebounds · 4 of 5'},\n      {name: 'Anthony Black', pts: 9, note: '4 steals · 5 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 46, them: 24},\n      {label: 'Free throws made', us: 20, them: 14},\n      {label: 'Steals', us: 7, them: 4},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 45, them: 51},\n      {label: 'Threes made', us: 9, them: 17},\n    ],\n    next: {opp: 'at Hawks', when: 'Sat, Dec 19, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jalen Suggs' one-legged floater from about 11 feet off Desmond Bane's pass with 50.2 seconds left that broke a 95–95 tie, after Brooklyn sent two defenders at Bane. Drawn with the house template as a floater in the lane: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Suggs breaks the tie",
+  "subP": "Suggs in the lane, 50.2 left",
+  "subL": "Jalen Suggs in the lane off Desmond Bane’s pass, tied 95–95 with 50.2 seconds left",
+  "m0": "Tied",
+  "m1": "Magic +2",
+  "num": "4",
+  "cap1": "Suggs’ floater. Magic by 2.",
+  "cap2": "97–95. He also made the last four free throws.",
+  "clock": [
+   53.2,
+   50.2
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Magic at Nets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 101, Nets 97 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Magic at', 'Nets'] : ['Magic at Nets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Suggs scored a career-high 45,', 'the go-ahead with 50 seconds left.'] : ['Jalen Suggs scored a career-high 45, including the go-ahead floater with 50.2 seconds left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six straight road wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic down 11 in the second,', 'won the second half 48–41'] : ['Magic down 11 in the second quarter, won the second half 48–41']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’s margin underneath. Down 9 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Suggs: a career-high', '45 points'] : ['Jalen Suggs: a career-high 45 points']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['19 in the second quarter,', '17 in the fourth.'] : ['19 in the second quarter and 17 in the fourth, on 17 of 28 shooting.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Suggs: 45 of', 'the 101'] : ['Jalen Suggs scored 45 of Orlando’s 101']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 50;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and at the line'] : ['Won it in the paint and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in gray. Orlando outscored', 'Brooklyn 46–24 in the paint.'] : ['Nets in gray. Orlando outscored Brooklyn 46–24 in the paint; Brooklyn made 17 threes to 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Without Banchero, Franz Wagner', 'and Carter Jr. 11 straight over BKN.'] : ['Without Paolo Banchero, Franz Wagner and Wendell Carter Jr. Orlando has won 11 straight over Brooklyn.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 101 · Nets 97 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Suggs breaks the tie'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Suggs'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 101 to 97 road win over the Nets: Jalen Suggs' floater off Desmond Bane's pass with 50.2 seconds left that broke a 95 to 95 tie, quarter-by-quarter scoring, Suggs' career-high 45 points with 7 rebounds and 7 assists, the top scorers, how Orlando won in the paint and at the line, and the next game.",
+ "figure": {
+  "player": "Jalen Suggs",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9876,
+  "label": "Jalen Suggs, listed 6-5, 207 lb, No. 4 (Wikipedia; RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Julius Randle",
+   24,
+   "9 rebounds · 9 of 19"
+  ],
+  [
+   "Mikel Brown Jr.",
+   20,
+   "4 of 10 from three"
+  ],
+  [
+   "Trey Murphy III",
+   13,
+   "3 of 9 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Fantasy Team Advice's final box (Magic 101, Nets 97, Dec 18, 2026). All 101 Orlando points and all 97 Brooklyn points add up from the player lines, and the quarter scores (18–35–22–26 to 27–29–17–24) add up to the final; Roundtable Sports and WFTV have the 27–18, 56–53 and 75–73 scores after each quarter. Team shooting from the player lines (36 of 91, 9 of 34 from three, 20 of 26 FT for Orlando; 33 of 90, 17 of 54, 14 of 22 for Brooklyn) matches Field Level Media and Sportando, and rebounds (45–51), steals (7–4) and blocks (5–7) are added up from the player lines. Points in the paint (46–24) are from the New York Daily News and Field Level Media. Brooklyn's biggest lead was 11, 50–39 with 3:55 left in the second quarter (New York Post; Daily News; Field Level Media); no source gives Orlando's biggest lead, so the game-flow scene shows only Brooklyn's. The final score is also on StatChasers and StatMuse. Records and ranks are from the site's standings after Friday's games.",
+  "Jalen Suggs scored a career-high 45 on 17 of 28, 3 of 9 from three and 8 of 11 at the line, with 7 rebounds and 7 assists (AP; Field Level Media; box); his previous high was 32 (AP). He had 19 in the second quarter and 17 in the fourth (Orlando Sentinel; Field Level Media), scored Orlando's last six points (New York Daily News) and is the Magic's first 40-point scorer since Paolo Banchero's 43 on March 14, 2025 (Field Level Media). Goga Bitadze had 11 points and 12 rebounds (box; Orlando Sentinel). Orlando played without Banchero, Franz Wagner and Wendell Carter Jr. (AP), won its sixth straight road game and has beaten Brooklyn 11 straight times (AP; Field Level Media). Julius Randle had 24 points and 9 rebounds and Mikel Brown Jr. 20 for Brooklyn (box; Daily News). Next: Orlando plays at Atlanta on Saturday, Brooklyn hosts Washington on Sunday (AP; WFTV; NetsDaily).",
+  "The play of the game is an original illustration of Suggs' go-ahead basket: Field Level Media writes that Suggs 'snapped a 95-95 tie' with 'a one-legged 11-foot floater after the Nets left him unguarded in the lane' with 50.2 seconds left; the New York Daily News has the same clock and that Desmond Bane found him inside after Brooklyn sent two defenders at Bane; the New York Post: 'Suggs then untied it on a floater with 50 seconds to go'; the Orlando Sentinel has it as a 10-foot floater. No play-by-play could be opened; the score follows from the 99–95 (29.4 seconds) and 101–97 (14.5 seconds) free throws in the Orlando Sentinel. So the board goes from tied to Magic +2. The house template is drawn as a floater in the lane; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jalen Suggs' listed 6-foot-5 and 207 pounds with No. 4 (Wikipedia; RealGM), arms at body proportion (no wingspan found in a named source), in the Magic's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Fantasy Team Advice: Orlando Magic vs Brooklyn Nets Live Score & Player Stats - Dec 18, 2026",
+   "https://fantasyteamadvice.com/nba/scores/fanduel/magic-vs-nets-december-18-2026",
+   "Full player box (final), quarter scores"
+  ],
+  [
+   "StatChasers: Magic vs Nets Final Score (Dec 18, 2026)",
+   "https://statchasers.com/nba/brooklyn-nets-vs-orlando-magic/2026-12-18/",
+   "Final score 101-97 (confirmation 1)"
+  ],
+  [
+   "StatMuse: Brooklyn Nets Vs Orlando Magic Stats",
+   "https://www.statmuse.com/nba/ask/brooklyn-nets-vs-orlando-magic-stats",
+   "Final 101-97 and post-game records (confirmation 2)"
+  ],
+  [
+   "AP via Yahoo Sports: Jalen Suggs scores a career-high 45 as the Magic beat the Nets 101-97",
+   "https://sports.yahoo.com/nba/articles/jalen-suggs-scores-career-high-032939447.html",
+   "Final, go-ahead basket at about 50 sec, injuries, six straight road wins, next games"
+  ],
+  [
+   "Field Level Media: Jalen Suggs' career-high 45 points help Magic edge Nets",
+   "https://fieldlevelmedia.com/nba/jalen-suggs-career-high-45-points-help-magic-edge-nets/",
+   "Late-game clocks (3:42, 2:52, 1:29, 50.2), floater quote, player lines, Nets team shooting, streaks"
+  ],
+  [
+   "Orlando Sentinel via Yahoo: Beede's Breakdown: Magic escape Brooklyn with win behind Jalen Suggs' 45",
+   "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-escape-brooklyn-031200994.html",
+   "10-ft floater, FT clocks 29.4 and 14.5, paint 46-24, Bitadze, Vucevic, injuries, records"
+  ],
+  [
+   "Orlando Sentinel via Yahoo: Magic escape Nets with win behind Jalen Suggs' 45 points",
+   "https://sports.yahoo.com/nba/articles/magic-escape-nets-win-behind-033800808.html",
+   "Final-minute sequence (99-95 at 29.4, 99-97, 101-97 at 14.5)"
+  ],
+  [
+   "New York Daily News via Yahoo: Nets have no answer for Jalen Suggs in 101-97 loss to shorthanded Magic",
+   "https://sports.yahoo.com/nba/articles/nets-no-answer-jalen-suggs-033600028.html",
+   "Bane assist and double-team, 2:24 Murphy 3, Sharpe FTs at 1:29, Nets 2PT/second-chance, Sharpe and Wagner lines, streaks, Demin out"
+  ],
+  [
+   "New York Post via Yahoo: Nets start strong but fizzle in second half in disappointing loss to Magic",
+   "https://sports.yahoo.com/nba/articles/nets-start-strong-fizzle-second-033831654.html",
+   "Floater quote, 50-39 biggest Nets lead at 3:55 Q2, Sharpe FTs tie, 11 straight vs BKN"
+  ],
+  [
+   "SB Nation NetsDaily via Yahoo: Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
+   "https://sports.yahoo.com/nba/articles/jalen-suggs-drops-career-high-035243270.html",
+   "Halftime, Q3 flow, Bane-assisted floater, Fernandez quote, Brown TOs, Nets absences, Nets next game 3 PM Sunday"
+  ],
+  [
+   "Roundtable Sports via Yahoo: Nets Can't Slow Down Jalen Suggs in Loss to Magic",
+   "https://sports.yahoo.com/nba/articles/nets-cant-slow-down-jalen-033023362.html",
+   "Quarter scores, runs (7-0, 12-2, 8-0), Bitadze/Bane blocks, Nets FT 14-22, Nets next game"
+  ],
+  [
+   "Roundtable Sports via Yahoo: Jalen Suggs Paces Magic With Career High 45 Points in Win Over Nets",
+   "https://sports.yahoo.com/nba/articles/jalen-suggs-paces-magic-career-033814519.html",
+   "27-18 after Q1, Suggs half splits, Anthony Black 9 on 4-14, 11 of final 13"
+  ],
+  [
+   "WFTV via Yahoo: Orlando Magic defeat Brooklyn Nets behind Jalen Suggs career-high 45 points",
+   "https://sports.yahoo.com/nba/articles/orlando-magic-defeat-brooklyn-nets-032434722.html",
+   "12-4 run to end Q2, 75-73 after Q3, 87-86 with about 4 min left, Magic next game 7 PM at ATL"
+  ],
+  [
+   "SI (Magic On SI): How Jalen Suggs' career night propelled Magic over Nets",
+   "https://www.si.com/nba/magic/onsi/how-jalen-suggs-career-night-propelled-magic-nets",
+   "Left-corner 3s, Bitadze alley-oops, team FG%, road-win tie with SAS"
+  ],
+  [
+   "Sportando: Orlando comes back to beat Brooklyn 101-97 as Suggs explodes for 45 points",
+   "https://sportando.basketball/en/orlando-comes-back-to-beat-brooklyn-101-97-as-suggs-explodes-for-45-points/",
+   "Suggs splits, Magic 39.6%/26.5%/20 FTM, Sharpe 9/13"
+  ],
+  [
+   "ClutchPoints via Yahoo: Magic's Jalen Suggs sets new career-high in dominant win over Nets",
+   "https://sports.yahoo.com/nba/articles/magic-jalen-suggs-sets-career-055758527.html",
+   "Bane line 12/5/4/2 blk/1 stl, previous career high"
+  ],
+  [
+   "ClutchPoints via Yahoo: Magic's Jalen Suggs talks 'ultimate feeling' of career night vs. Nets",
+   "https://sports.yahoo.com/nba/articles/magic-jalen-suggs-talks-ultimate-053553398.html",
+   "Suggs quote"
+  ],
+  [
+   "Rotowire: Jalen Suggs News: Drops 45 in narrow victory",
+   "https://www.rotowire.com/basketball/headlines/jalen-suggs-news-drops-45-in-narrow-victory-544380",
+   "Suggs full line (35 min)"
+  ],
+  [
+   "NBC Sports: Jalen Suggs scores career-high 45 points vs. Nets",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/jalen-suggs-scores-career-high-45-points-vs-nets",
+   "Suggs line confirmation"
+  ],
+  [
+   "NBC Sports: Goga Bitadze drops double-double in 34 minutes",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/goga-bitadze-drops-double-double-in-34-minutes",
+   "Bitadze line"
+  ],
+  [
+   "NBC Sports: Nikola Vucevic scores six points in start vs. Nets",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/nikola-vucevic-scores-six-points-in-start-vs-nets",
+   "Vucevic line"
+  ],
+  [
+   "NBC Sports: Julius Randle scores team-high 24 points vs. ORL",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/julius-randle-scores-team-high-24-points-vs-orl",
+   "Randle line"
+  ],
+  [
+   "NBC Sports: Mikel Brown Jr. posts 20 points, four triples",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/mikel-brown-jr-posts-20-points-four-triples",
+   "Brown line"
+  ],
+  [
+   "NBC Sports: Trey Murphy hits three triples, scores 13 points",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/trey-murphy-hits-three-triples-scores-13-points",
+   "Murphy line"
+  ],
+  [
+   "NBC Sports: Day'Ron Sharpe grabs game-high 13 rebounds vs. ORL",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/dayron-sharpe-grabs-game-high-13-rebounds-vs-orl",
+   "Sharpe line"
+  ],
+  [
+   "Wikipedia: Jalen Suggs",
+   "https://en.wikipedia.org/wiki/Jalen_Suggs",
+   "Height 6-5, weight 207, #4"
+  ],
+  [
+   "RealGM: Jalen Suggs Bio",
+   "https://basketball.realgm.com/player/Jalen-Suggs/Bio/117344",
+   "Height/weight/number confirmation"
+  ]
+ ]
+}
