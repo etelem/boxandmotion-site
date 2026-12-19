@@ -1,6 +1,14 @@
 {
  "boards": [
   {
+   "config": "kit/boards/2026-12-14-BKN-at-DET.json",
+   "anim": "nets-randle-fadeaway-ato.html",
+   "published": "2026-12-19",
+   "coach_slug": "jordi-fernandez",
+   "since": "2024",
+   "dek": "Tied with 1.8 seconds left, out of a timeout: the lob to Randle in the post and the fadeaway at the horn, drawn on the board."
+  },
+  {
    "config": "kit/boards/2026-12-06-LAC-at-MIN.json",
    "anim": "timberwolves-kuminga-baseline-ato.html",
    "published": "2026-12-12",
