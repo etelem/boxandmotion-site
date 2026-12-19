@@ -1,0 +1,109 @@
+{
+ "headline": "Giannis scores 30 as Heat win 11th straight at home",
+ "dek": "Giannis Antetokounmpo had 30 points and 14 rebounds as the Heat pulled away in the third for their 11th straight home win.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 30 points, 14 rebounds, 6 assists",
+   "13 of 18 from the floor, his 10th 30-point game this season."
+  ],
+  [
+   "Heat trailed by 10 in the first, then won the third 36–23",
+   "Giannis Antetokounmpo and Bam Adebayo combined for 48 of 117."
+  ],
+  [
+   "Won it on the glass and in the third quarter",
+   "Rebounds 49–35; offensive rebounds 11–5. Miami out-rebounded L.A. 49–35, 11–5 on the offensive glass."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   49,
+   35
+  ],
+  [
+   "Offensive rebounds",
+   11,
+   5
+  ],
+  [
+   "Free throws made",
+   19,
+   13
+  ],
+  [
+   "Steals",
+   9,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "13 of 18, 14 rebounds",
+   30
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "10 rebounds, 4 assists",
+   18
+  ],
+  [
+   "Pelle Larsson",
+   "MIA",
+   "6 of 9, 5 of 5 FT",
+   18
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "4 of 8 from three",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   20,
+   23,
+   30
+  ],
+  "home": [
+   30,
+   28,
+   36,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-LAC-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Keaton Wagler",
+    "LAC",
+    "6 of 13 · 5 of 5 FT off the bench",
+    20
+   ],
+   [
+    "Darius Garland",
+    "LAC",
+    "7 of 13 · 7 assists",
+    16
+   ],
+   [
+    "Brook Lopez",
+    "LAC",
+    "3 of 3 from three",
+    9
+   ]
+  ],
+  "source": "box score"
+ }
+}

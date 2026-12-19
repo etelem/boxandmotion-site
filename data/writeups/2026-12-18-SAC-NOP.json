@@ -1,0 +1,109 @@
+{
+ "headline": "LaVine and Sabonis lead Kings past Pelicans",
+ "dek": "Zach LaVine scored 24 and Domantas Sabonis had 22 points and 18 rebounds as the Kings pulled away late in New Orleans.",
+ "three": [
+  [
+   "Domantas Sabonis: 22 points, 18 rebounds",
+   "10 of 17 from the floor, his 17th double-double this season."
+  ],
+  [
+   "Kings led the whole second half, then hit four threes in 2:51 to pull away",
+   "Zach LaVine and Domantas Sabonis combined for 46 of 123."
+  ],
+  [
+   "Won it on the boards and from the floor",
+   "Rebounds 55–38; offensive rebounds 17–12. Sacramento out-rebounded New Orleans 55–38 and made 47 shots to 34."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   55,
+   38
+  ],
+  [
+   "Offensive rebounds",
+   17,
+   12
+  ],
+  [
+   "Field goals made",
+   47,
+   34
+  ],
+  [
+   "Assists",
+   27,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "SAC",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Zach LaVine",
+   "SAC",
+   "5 of 9 from three",
+   24
+  ],
+  [
+   "Domantas Sabonis",
+   "SAC",
+   "18 rebounds",
+   22
+  ],
+  [
+   "Precious Achiuwa",
+   "SAC",
+   "7 of 8, 11 rebounds",
+   21
+  ],
+  [
+   "Darius Acuff Jr.",
+   "SAC",
+   "11 assists",
+   20
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   28,
+   30,
+   34
+  ],
+  "home": [
+   24,
+   33,
+   26,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-SAC-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Michael Porter Jr.",
+    "NOP",
+    "8 of 19 · 4 of 14 from three",
+    24
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "8 of 16 · 5 of 5 FT",
+    23
+   ],
+   [
+    "Zion Williamson",
+    "NOP",
+    "4 of 15 · 12 of 12 FT",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

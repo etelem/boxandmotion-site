@@ -1,0 +1,210 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 144, them: 129, record: '20–8', usName: 'Celtics', themName: 'Jazz',\n    quarters: [[29, 23], [42, 28], [44, 34], [29, 44]],\n    leadUs: 39, leadThem: 7,\n    star: {name: 'Jayson Tatum', stats: [['Points', 35, 40], ['Threes', 7, 10], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 35, note: '7 of 11 from three · 11 assists'},\n      {name: 'Paul George', pts: 23, note: '5 of 7 from three · 3 steals'},\n      {name: 'Payton Pritchard', pts: 16, note: 'back after three games out'},\n      {name: 'Hugo González', pts: 15, note: '6 of 16 · 3 rebounds'},\n      {name: 'Sam Hauser', pts: 14, note: '3 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 28, them: 19},\n      {label: 'Assists', us: 35, them: 30},\n      {label: 'Steals', us: 12, them: 5},\n      {label: 'Offensive rebounds', us: 12, them: 4},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 10, them: 28},\n    ],\n    next: {opp: 'vs Pistons', when: 'Sun, Dec 20, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's 25-foot pull-up three with 8:52 left in the third, Boston's sixth three in the first 3:08 of the half, that made it 89–61. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Tatum from 25",
+  "subP": "Tatum from 25 feet, 8:52 left in the 3rd",
+  "subL": "Jayson Tatum pulls up from 25 feet, Celtics up 86–61 with 8:52 left in the 3rd",
+  "m0": "Celtics +25",
+  "m1": "Celtics +28",
+  "num": "0",
+  "cap1": "Tatum’s three. Celtics by 28.",
+  "cap2": "89–61, their sixth three in the first 3:08 of the half.",
+  "clock": [
+   535,
+   532
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Jazz at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 144, Jazz 129 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Jazz at', 'Celtics'] : ['Jazz at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Tatum 35, and Boston', 'makes 28 threes.'] : ['Jayson Tatum scored 35 with 11 assists as the Celtics made a season-high 28 threes in a 144–129 rout of Utah.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Led by as many as 39'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 20 at the half,', 'six threes to open the 3rd'] : ['Celtics up 20 at the half, then six threes in the first 3:08 of the third']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Jazz ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin underneath. Up 71–51 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 35 points,', '7 threes, 11 assists'] : ['Jayson Tatum: 35 points, 7 of 11 from three, 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Three of his threes came', 'in the third’s first 3:08.'] : ['Three of his seven threes came in the first 3:08 of the third quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and George:', '58 of the 144'] : ['Jayson Tatum and Paul George combined for 58 of 144']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three:', '28 made, a season high'] : ['Won it from three: 28 made, a season high']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gray. Boston made 28 of 57', 'from three, Utah 19 of 42.'] : ['Jazz in gray. Boston made 28 of 57 from three, Utah 19 of 42.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['28 threes, a season high,', 'one shy of the NBA record.'] : ['28 threes: a season high, one shy of the NBA record of 29.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 144 · Jazz 129 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum from 25'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 144 to 129 home win over the Jazz: Jayson Tatum's 25-foot three with 8:52 left in the third that made it 89 to 61, quarter-by-quarter scoring, Tatum's 35 points and 11 assists, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (RealGM); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Brice Sensabaugh",
+   20,
+   "7 of 10 off the bench"
+  ],
+  [
+   "Cam Thomas",
+   19,
+   "3 of 4 from three · 6 of 7 FT"
+  ],
+  [
+   "Ace Bailey",
+   18,
+   "6 of 10 · 5 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Celtics' 144–129 home win over Utah on Dec 18, 2026. All 144 Boston points and all 129 Utah points add up from the player lines, and the quarter scores (29–42–44–29 to 23–28–34–44) add up to the final; sportbusy has the same final and period scores. Team field goals (53–104 and 41–75), threes (28–57 and 19–42), free throws (10–15 and 28–41), rebounds (40–38), offensive rebounds (12–4), assists (35–30) and steals (12–5) are from the box. Turnovers are left off the page: the box has 19 for Utah, AP has 20. Jayson Tatum's 35 points (11 of 21, 7 of 11 from three, 6 of 6 FT), 6 rebounds and 11 assists are from the box. The 28 threes are a season high (AP) and one short of the NBA single-game record of 29 (Boston Globe). The Celtics' winning streak is not given on the page: the Globe and AP say eight straight, Plain Text Sports lists nine. Records and ranks are from the site's standings after Friday's games: Celtics 20–8, 1st in the East; Jazz 7–22; Pistons 16–11.",
+  "Boston led 29–23 after one and 71–51 at the half after a 42–28 second quarter (box). The third opened with six Boston threes in 3:08: Derrick White at 11:44, Tatum at 11:09 and 10:19, Jordan Walsh at 9:52, Paul George at 9:25 and Tatum again at 8:52, from 71–51 to 89–61 (Plain Text Sports play-by-play; the Boston Globe: \"six more 3-pointers in the first three minutes\"). Biggest leads: Boston 39, at 106–67 in the third (Plain Text Sports; Boston Globe), Utah 7. Utah won a fourth quarter of reserves 44–29. Payton Pritchard returned after missing three games for the birth of his child; Neemias Queta left in the third with a bruised right knee (AP; Boston Globe). Utah has lost four straight (AP). Next: Boston hosts Detroit on Sunday and Utah plays at Cleveland on Sunday (AP; Plain Text Sports for times).",
+  "The play of the game is an original illustration of Jayson Tatum's three: Plain Text Sports' play-by-play has his 25-foot pull-up three at 8:52 of the third, from 86–61 to 89–61, the sixth Boston three of the half; sportbusy's scoring log has the Boston three for 89–61 at 8:51. The Boston Globe and AP describe the third-quarter barrage and Tatum's 7 of 11 from deep. Plain Text Sports also lists Derrick White with an assist on it, so no pass is drawn. So the board goes from Celtics +25 to Celtics +28. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 229 pounds with No. 0 (RealGM), arms scaled to the 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' home kit with a proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: UTA @ BOS, Dec 18, 2026",
+   "https://plaintextsports.com/nba/2026-12-18/uta-bos",
+   "Player box, quarter scores, team totals, play-by-play (Tatum's three at 8:52, the third-quarter threes, biggest leads)"
+  ],
+  [
+   "sportbusy: Utah Jazz at Boston Celtics 2026-12-18",
+   "https://www.sportbusy.com/games/nba/14330406-utah-jazz-at-boston-celtics-2026-12-18/",
+   "Final, period scores, scoring log check (89-61 at 8:51)"
+  ],
+  [
+   "ABC News (AP): Tatum scores 35, Celtics hit season-high 28 3-pointers in 144-129 rout of Jazz",
+   "https://abcnews.com/Sports/wireStory/tatum-scores-35-celtics-hit-season-high-28-139054306",
+   "Season-high 28 threes, Pritchard's return, Queta's injury, Jazz skid, next games"
+  ],
+  [
+   "Boston Globe: Jayson Tatum, Celtics pour it on Jazz",
+   "https://www.bostonglobe.com/2026/12/18/sports/celtics-jazz-td-garden-nba-basketball/",
+   "Six threes to open the third, the 39-point lead, one short of the record 29"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Boston Celtics",
+   "https://plaintextsports.com/nba/2026-2027/teams/boston-celtics",
+   "Next game time"
+  ],
+  [
+   "RealGM: Jayson Tatum bio",
+   "https://basketball.realgm.com/player/Jayson-Tatum/Bio/52034",
+   "Height, weight, number"
+  ]
+ ]
+}

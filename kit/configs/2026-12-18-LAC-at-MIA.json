@@ -1,0 +1,225 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 117, them: 106, record: '18–9', usName: 'Heat', themName: 'Clippers',\n    quarters: [[30, 33], [28, 20], [36, 23], [23, 30]],\n    leadUs: 23, leadThem: 10,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 30, 35], ['Rebounds', 14, 15], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 30, note: '13 of 18 · 14 rebounds'},\n      {name: 'Bam Adebayo', pts: 18, note: '10 rebounds · 4 assists'},\n      {name: 'Pelle Larsson', pts: 18, note: '6 of 9 · 5 of 5 FT'},\n      {name: 'Klay Thompson', pts: 14, note: '4 of 8 from three'},\n      {name: 'Tim Hardaway Jr.', pts: 14, note: 'ties his season high'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 49, them: 35},\n      {label: 'Offensive rebounds', us: 11, them: 5},\n      {label: 'Free throws made', us: 19, them: 13},\n      {label: 'Steals', us: 9, them: 5},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 14, them: 15},\n    ],\n    next: {opp: 'vs Kings', when: 'Sun, Dec 20, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Giannis Antetokounmpo's 16-foot pull-up with 9:28 left in the third that made it 69–55 and capped Miami's 11–2 start to the second half. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Giannis pulls up",
+  "subP": "Giannis from 16 feet, 9:28 left in the 3rd",
+  "subL": "Giannis Antetokounmpo pulls up, Heat up 67–55 with 9:28 left in the 3rd",
+  "m0": "Heat +12",
+  "m1": "Heat +14",
+  "num": "7",
+  "cap1": "Giannis from 16. Heat by 14.",
+  "cap2": "69–55, capping an 11–2 start to the half.",
+  "clock": [
+   571,
+   568
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 117, Clippers 106 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Heat'] : ['Clippers at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Giannis 30 and 14.', '11 straight at home.'] : ['Giannis Antetokounmpo had 30 points and 14 rebounds as the Heat pulled away in the third for their 11th straight home win.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'11th straight home win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat down 10 early,', 'then 36–23 in the 3rd'] : ['Heat trailed by 10 in the first, then won the third 36–23']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin underneath. Up 58–53 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 30 points,', '14 rebounds, 6 assists'] : ['Giannis Antetokounmpo: 30 points, 14 rebounds, 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['13 of 18 from the floor,', 'his 10th 30-point game.'] : ['13 of 18 from the floor, his 10th 30-point game this season.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis and Bam:', '48 of the 117'] : ['Giannis Antetokounmpo and Bam Adebayo combined for 48 of 117']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and in the third'] : ['Won it on the glass and in the third quarter']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Miami won the boards', '49–35, the offensive glass 11–5.'] : ['Clippers in gray. Miami out-rebounded L.A. 49–35, 11–5 on the offensive glass.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '4–22';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Clippers have lost six straight,', '13 of their last 14.'] : ['The Clippers have lost six straight and 13 of their last 14.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 117 · Clippers 106 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Giannis pulls up'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 230 : 270) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 117 to 106 home win over the Clippers: Giannis Antetokounmpo's 16-foot pull-up with 9:28 left in the third that made it 69 to 55, quarter-by-quarter scoring, Antetokounmpo's 30 points and 14 rebounds, the top scorers, how the Heat won, and the next game.",
+ "figure": {
+  "player": "Giannis Antetokounmpo",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0454,
+  "label": "Giannis Antetokounmpo, listed 6-11, 250 lb, No. 7 (RealGM; Yahoo Sports); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Keaton Wagler",
+   20,
+   "6 of 13 · 5 of 5 FT off the bench"
+  ],
+  [
+   "Darius Garland",
+   16,
+   "7 of 13 · 7 assists"
+  ],
+  [
+   "Brook Lopez",
+   9,
+   "3 of 3 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Heat's 117–106 home win over the Clippers on Dec 18, 2026. All 117 Miami points and all 106 Clippers points add up from the player lines, and the quarter scores (30–28–36–23 to 33–20–23–30) add up to the final and match Yahoo Sports' scoreboard. Team field goals (42–89 and 39–87), threes (14–43 and 15–40), free throws (19–29 and 13–17), rebounds (49–35), offensive rebounds (11–5), assists (29–26), turnovers (18–18) and steals (9–5) are from the box. Giannis Antetokounmpo's 30 points (13 of 18, 4 of 12 FT), 14 rebounds and 6 assists are from the box; it was his 10th 30-point game this season (AP). Tim Hardaway Jr.'s 14 tie his season high in his first game since Nov 29 (South Florida Sun-Sentinel; CBS Miami). Records and ranks are from the site's standings after Friday's games: Heat 18–9, 3rd in the East; Clippers 5–21; Kings 4–22.",
+  "The Clippers led by 10, 33–23, on Darius Garland's step-back three with 1:34 left in the first (play-by-play; AP: \"as many as 10\"); Miami closed the quarter on a 7–0 run and took its first lead at 41–39 on Myron Gardner's three in the second (play-by-play; the syndicated \"Heat extend hot streak\" story). Miami led 58–53 at the half, opened the third 11–2 to lead 69–55 and won the quarter 36–23; the biggest lead was 23, at 92–69 on an Antetokounmpo free throw with 1:23 left in the third (Digest play-by-play; AP). The Heat won their 11th straight at home (Sun-Sentinel); the Clippers have lost six straight and 13 of their last 14 (Plain Text Sports results; the syndicated story), and Brandon Ingram and Isaiah Jackson left with head contusions (CBS Miami; AP). Next: Miami hosts Sacramento on Sunday and the Clippers host Indiana on Sunday (Plain Text Sports; AP).",
+  "The play of the game is an original illustration of Giannis Antetokounmpo's pull-up: Digest Sports' play-by-play has his 16-foot pull-up jump shot at 9:28 of the third, from 67–55 to 69–55, followed by a Clippers timeout; the syndicated game story writes that \"Miami came out of the locker room with an 11-2 run, taking a 69-55 lead on Antetokounmpo's jumper.\" So the board goes from Heat +12 to Heat +14. The house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Giannis Antetokounmpo's listed 6-foot-11 and 250 pounds with No. 7 (RealGM; Yahoo Sports), in the Heat's home kit with a proposed look (no wingspan from a named source, so arms are at the default length). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Clippers vs Heat NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/clippers-vs-heat-2026-12-18/",
+   "Player box, quarter scores, team totals, play-by-play (Giannis's pull-up at 9:28 of the third, the runs, biggest leads)"
+  ],
+  [
+   "Yahoo Sports: Los Angeles Clippers 106 - Miami Heat 117",
+   "https://sports.yahoo.com/nba/la-clippers-miami-heat-2026121814/",
+   "Line score check"
+  ],
+  [
+   "Yahoo Sports (AP): Antetokounmpo scores 30, Heat ease past banged-up Clippers 117-106",
+   "https://sports.yahoo.com/nba/articles/antetokounmpo-scores-30-heat-ease-033734996.html",
+   "Biggest leads (10 and 23), Giannis's 10th 30-point game, injuries, next games"
+  ],
+  [
+   "CBS Miami: Antetokounmpo scores 30, Heat rally past Clippers 117-106",
+   "https://www.cbsnews.com/miami/news/heat-clippers-117-106-antetokounmpo-30-points-thompson-3000-three-pointers-ingram-jackson-hurt/",
+   "Injuries, Hardaway's return"
+  ],
+  [
+   "Yahoo Sports (South Florida Sun-Sentinel): Heat blows past Clippers to win 11th straight at home",
+   "https://sports.yahoo.com/nba/articles/heat-blows-past-clippers-win-033807823.html",
+   "Home streak, third-quarter run, Hardaway's season high"
+  ],
+  [
+   "The Sports Leader: Heat extend hot streak, Clippers' long skid with victory",
+   "https://www.thesportsleader.com/2026/12/18/heat-extend-hot-streak-clippers-long-skid-with-victory/",
+   "11-2 run to 69-55 on Giannis's jumper, first lead 41-39, Clippers' skid"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Los Angeles Clippers",
+   "https://plaintextsports.com/nba/2026-2027/teams/los-angeles-clippers",
+   "Clippers' results (six straight losses, 13 of 14), next game"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Miami Heat",
+   "https://plaintextsports.com/nba/2026-2027/teams/miami-heat",
+   "Next game time"
+  ],
+  [
+   "RealGM: Giannis Antetokounmpo",
+   "https://basketball.realgm.com/player/Giannis-Antetokounmpo/FAQ/49629",
+   "Height, weight, number"
+  ]
+ ]
+}

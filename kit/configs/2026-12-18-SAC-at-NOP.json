@@ -1,0 +1,220 @@
+{
+ "team": "SAC",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 123, them: 112, record: '4–22', usName: 'Kings', themName: 'Pelicans',\n    quarters: [[31, 24], [28, 33], [30, 26], [34, 29]],\n    leadUs: 13, leadThem: 7,\n    star: {name: 'Domantas Sabonis', stats: [['Points', 22, 25], ['Rebounds', 18, 20], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Zach LaVine', pts: 24, note: '5 of 9 from three'},\n      {name: 'Domantas Sabonis', pts: 22, note: '18 rebounds'},\n      {name: 'Precious Achiuwa', pts: 21, note: '7 of 8 · 11 rebounds'},\n      {name: 'Darius Acuff Jr.', pts: 20, note: '11 assists'},\n      {name: 'De’Andre Hunter', pts: 12, note: '7 rebounds'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 55, them: 38},\n      {label: 'Offensive rebounds', us: 17, them: 12},\n      {label: 'Field goals made', us: 47, them: 34},\n      {label: 'Assists', us: 27, them: 23},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 18, them: 34},\n    ],\n    next: {opp: 'at Heat', when: 'Sun, Dec 20, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Zach LaVine's 29-foot three off Darius Acuff Jr.'s pass with 1:48 left that made it 119–108, his second 29-footer in 27 seconds. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "LaVine from 29",
+  "subP": "LaVine from 29 feet, 1:48 left",
+  "subL": "Zach LaVine from 29 feet off Acuff’s pass, Kings up 116–108 with 1:48 left",
+  "m0": "Kings +8",
+  "m1": "Kings +11",
+  "num": "8",
+  "cap1": "LaVine from 29. Kings by 11.",
+  "cap2": "119–108 with 1:48 left, his second in 27 seconds.",
+  "clock": [
+   111,
+   108
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Kings at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Kings 123, Pelicans 112 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Kings at', 'Pelicans'] : ['Kings at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['LaVine 24, Sabonis', '22 and 18.'] : ['Zach LaVine scored 24 and Domantas Sabonis had 22 points and 18 rebounds as the Kings pulled away late in New Orleans.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Kings improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Led the whole second half'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Kings led all 2nd half,', 'then four threes in 2:51'] : ['Kings led the whole second half, then hit four threes in 2:51 to pull away']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Kings ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Kings’ margin underneath. Up 59–57 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Sabonis: 22 points,', '18 rebounds'] : ['Domantas Sabonis: 22 points, 18 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 17 from the floor,', 'his 17th double-double.'] : ['10 of 17 from the floor, his 17th double-double this season.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['LaVine and Sabonis:', '46 of the 123'] : ['Zach LaVine and Domantas Sabonis combined for 46 of 123']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the boards', 'and from the floor'] : ['Won it on the boards and from the floor']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. Kings won the boards', '55–38 and made 47 shots to 34.'] : ['Pelicans in gray. Sacramento out-rebounded New Orleans 55–38 and made 47 shots to 34.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'15th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '18–9';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Sabonis, Achiuwa and Acuff', 'each had a double-double.'] : ['Sabonis, Achiuwa and Acuff each had a double-double.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Kings 123 · Pelicans 112 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'LaVine from 29'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Sabonis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 410 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Kings' 123 to 112 road win over the Pelicans: Zach LaVine's 29-foot three with 1:48 left that made it 119 to 108, quarter-by-quarter scoring, Domantas Sabonis's 22 points and 18 rebounds, the top scorers, how the Kings won, and the next game.",
+ "figure": {
+  "player": "Zach LaVine",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0422,
+  "mass": 0.9707,
+  "label": "Zach LaVine, listed 6-5, 200 lb, No. 8 (RealGM); 6-8.25 wingspan at the 2014 draft combine (Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Michael Porter Jr.",
+   24,
+   "8 of 19 · 4 of 14 from three"
+  ],
+  [
+   "Jalen Green",
+   23,
+   "8 of 16 · 5 of 5 FT"
+  ],
+  [
+   "Zion Williamson",
+   20,
+   "4 of 15 · 12 of 12 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Kings' 123–112 win at New Orleans on Dec 18, 2026. All 123 Sacramento points and all 112 New Orleans points add up from the player lines, and the quarter scores (31–28–30–34 to 24–33–26–29) add up to the final and match sportbusy's period scores. Team field goals (47–91 and 34–87), threes (11–34 and 10–35), free throws (18–27 and 34–38), rebounds (55–38), offensive rebounds (17–12), assists (27–23) and turnovers (11–9) are from the box. Domantas Sabonis's 22 points (10 of 17), 18 rebounds and 3 assists are from the box (AP and The Ticket also have 18 rebounds; Sports Radio Service has 19); AP calls it his 17th double-double of the season. Precious Achiuwa (21 and 11) and Darius Acuff Jr. (20 points, 11 assists) had the other two double-doubles (box; Sports Radio Service). Zach LaVine's 24 points (8 of 12, 5 of 9 from three) are from the box. Records and ranks are from the site's standings after Friday's games: Kings 4–22, 15th in the West; Pelicans 8–21; Heat 18–9.",
+  "New Orleans opened 7–0, its biggest lead; Sacramento led 31–24 after one (play-by-play; The Ticket). Michael Porter Jr.'s three-point play tied it 48–48 in the second; Zion Williamson's layup put New Orleans up 57–56 with 47.8 seconds left in the half before Emanuel Sharp's three made it 59–57 at the break, and the Kings led the rest of the way (Digest play-by-play; AP). Late: Sacramento led 105–101 after Porter's four-point play at 5:47, then De'Andre Hunter (4:39) and LaVine (4:01) hit threes for 113–103; Porter answered from deep (113–106 at 3:08), and LaVine hit from 29 feet at 2:15 (116–106) and again at 1:48 (119–108). Acuff's layup at 1:18 made it 121–108, the biggest lead, 13 (play-by-play; Sports Radio Service). Next: Sacramento plays at Miami on Sunday and New Orleans hosts San Antonio on Sunday (AP; Plain Text Sports for times).",
+  "The play of the game is an original illustration of Zach LaVine's three: Digest Sports' play-by-play has his 29-foot three, assisted by Darius Acuff Jr., at 1:48 of the fourth, from 116–108 to 119–108; The Ticket says LaVine hit \"a triple with 1:48 left\" for an 11-point lead, and Sports Radio Service writes that \"LaVine hit two more from 29 feet within 27 seconds, stretching the advantage to 119-108.\" Whether he shot off the catch or the dribble isn't described, so the house pull-up drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale. So the board goes from Kings +8 to Kings +11.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Sacramento Kings or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Zach LaVine's listed 6-foot-5 and 200 pounds with No. 8 (RealGM), arms scaled to the 6-foot-8.25 wingspan measured at the 2014 draft combine (Tankathon), in the Kings' road kit with the default build (no approved look on file yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Kings vs Pelicans NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/kings-vs-pelicans-2026-12-18/",
+   "Player box, quarter scores, team totals, play-by-play (LaVine's three at 1:48, the late threes, biggest leads)"
+  ],
+  [
+   "sportbusy: Sacramento Kings at New Orleans Pelicans 2026-12-18",
+   "https://www.sportbusy.com/games/nba/14330413-sacramento-kings-at-new-orleans-pelicans-2026-12-18/",
+   "Final and period scores check"
+  ],
+  [
+   "CBS Sacramento (AP): Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
+   "https://www.cbsnews.com/sacramento/news/kings-123-112-win-over-pelicans/",
+   "Sabonis's 17th double-double, led the rest of the way, next games"
+  ],
+  [
+   "Sports Radio Service: Kings ride three double-doubles to 123-112 victory over Pelicans",
+   "https://sportsradioservice.com/2026/12/18/sacramento-kings-game-wrap-kings-ride-three-double-doubles-to-123-112-victory-over-pelicans/",
+   "Runs, LaVine's two 29-footers in 27 seconds, biggest lead 13, three double-doubles"
+  ],
+  [
+   "The Ticket: Led by Zach LaVine's 24 points, Kings defeat Pelicans for rare win",
+   "https://www.theticket.com/2026/12/18/led-by-zach-lavines-24-points-kings-defeat-pelicans-for-rare-win/",
+   "LaVine's three with 1:48 left, first-quarter run"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Sacramento Kings",
+   "https://plaintextsports.com/nba/2026-2027/teams/sacramento-kings",
+   "Next game time"
+  ],
+  [
+   "RealGM: Zach LaVine bio",
+   "https://basketball.realgm.com/player/Zach-LaVine/Bio/41396",
+   "Height, weight, number"
+  ],
+  [
+   "Tankathon: Zach LaVine",
+   "https://www.tankathon.com/players/zach-lavine",
+   "2014 combine wingspan"
+  ]
+ ]
+}

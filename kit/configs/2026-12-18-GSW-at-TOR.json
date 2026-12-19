@@ -1,0 +1,220 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 115, them: 112, record: '11–16', usName: 'Raptors', themName: 'Warriors',\n    quarters: [[33, 20], [21, 29], [32, 35], [29, 28]],\n    leadUs: 15, leadThem: 7,\n    star: {name: 'Immanuel Quickley', stats: [['Points', 30, 35], ['Rebounds', 1, 5], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Immanuel Quickley', pts: 30, note: '9 of 19 · 8 of 8 FT'},\n      {name: 'RJ Barrett', pts: 19, note: '8 rebounds · go-ahead layup'},\n      {name: 'Collin Murray-Boyles', pts: 17, note: '10 of 10 FT · 5 steals'},\n      {name: 'Ja’Kobe Walter', pts: 16, note: '8 rebounds · 3 of 5 from three'},\n      {name: 'Allen Graves', pts: 12, note: '9 rebounds'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 31, them: 11},\n      {label: 'Offensive rebounds', us: 15, them: 8},\n      {label: 'Turnovers forced', us: 17, them: 11},\n      {label: 'Steals', us: 10, them: 6},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 37, them: 44},\n      {label: 'Threes made', us: 10, them: 13},\n    ],\n    next: {opp: 'vs Rockets', when: 'Sun, Dec 20, 3:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "RJ Barrett's layup off Immanuel Quickley's pass with 51.4 seconds left that turned a 112–111 Warriors lead into 113–112 Raptors, a lead Toronto never gave back. Drawn with the house pull-up template moved in to the rim: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Barrett goes ahead",
+  "subP": "Barrett’s layup, 51.4 left",
+  "subL": "RJ Barrett behind the defense, Warriors up 112–111 with 51.4 left",
+  "m0": "Warriors +1",
+  "m1": "Raptors +1",
+  "num": "9",
+  "cap1": "Barrett’s layup. Raptors by 1.",
+  "cap2": "113–112 with 51.4 left. Never trailed again.",
+  "clock": [
+   54.0,
+   51.4
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Warriors at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 115, Warriors 112 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Warriors at', 'Raptors'] : ['Warriors at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Quickley scores 30.', 'Three-game skid over.'] : ['Immanuel Quickley scored a season-high 30 and RJ Barrett’s layup with 51.4 seconds left put the Raptors ahead for good.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors led by 15, then', 'trailed by 7 in the 4th'] : ['Raptors led by as many as 15, trailed by 7 in the fourth, and went ahead for good with 51.4 left']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Warriors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin underneath. Up 54–49 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Quickley: 30 points,', 'a season high'] : ['Immanuel Quickley: 30 points, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 8 at the line, then', 'the two that sealed it.'] : ['8 of 8 at the line, the last two for 115–112 with 5.9 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Quickley and Barrett:', '49 of the 115'] : ['Immanuel Quickley and RJ Barrett combined for 49 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the glass'] : ['Won it at the line and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Warriors in gray. Toronto made 31', 'free throws to 11. O-boards 15–8.'] : ['Warriors in gray. Toronto made 31 free throws to Golden State’s 11 and had 15 offensive rebounds to 8.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Rockets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '21–7';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Snapped a three-game skid', 'without Barnes and Leonard.'] : ['Snapped a three-game skid without Scottie Barnes and Kawhi Leonard.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 115 · Warriors 112 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Barrett goes ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Quickley'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 115 to 112 home win over the Warriors: RJ Barrett's layup off Immanuel Quickley's pass with 51.4 seconds left that made it 113 to 112, quarter-by-quarter scoring, Quickley's season-high 30 points, the top scorers, how the Raptors won, and the next game.",
+ "figure": {
+  "player": "RJ Barrett",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 0.9977,
+  "label": "RJ Barrett, listed 6-6, 214 lb, No. 9 (Basketball-Reference; RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Stephen Curry",
+   19,
+   "7 rebounds · 7 assists · all 19 after halftime"
+  ],
+  [
+   "Gary Payton II",
+   18,
+   "8 of 11 · 3 steals"
+  ],
+  [
+   "Brandin Podziemski",
+   14,
+   "6 of 15 · 6 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Raptors' 115–112 home win over Golden State on Dec 18, 2026. All 115 Toronto points and all 112 Golden State points add up from the player lines, and the quarter scores (33–21–32–29 to 20–29–35–28) add up to the final and match Covers. Team field goals (37–85 and 44–84), threes (10–33 and 13–34), free throws (31–35 and 11–12), rebounds (43–34), offensive rebounds (15–8), turnovers (11–17) and steals (10–6) are from the box; Covers has 7 Golden State blocks to Digest's 8 (not used on screen). Immanuel Quickley's 30 points (9 of 19, 4 of 12 from three, 8 of 8 FT), 1 rebound and 6 assists are from the box; AP calls the 30 a season high. Records and ranks are from the site's standings after Friday's games: Raptors 11–16, 9th in the East; Warriors 14–13; Rockets 21–7.",
+  "Toronto led 33–20 after one; Golden State opened the second on a 17–2 spurt (AP) and led 37–35 midway through the quarter (Yahoo Sports); Toronto led 54–49 at the half and 86–84 after three (box; AP). Biggest leads: Toronto 15, Golden State 7 (Digest Sports; Covers); Yahoo Sports has the Warriors up 97–90 with 9:14 left. Late: Gary Payton II's layup at 1:05 put the Warriors up 112–111 before Barrett's go-ahead layup at 0:51.4; Payton's bad pass was stolen by Collin Murray-Boyles at 0:33.4, Quickley made two free throws at 0:05.9 for 115–112, and Brandin Podziemski missed a three at 0:02.4 (Digest play-by-play; Field Level Media via Yardbarker; AP). The Raptors snapped a three-game losing streak without Scottie Barnes (right knee bone bruise) and Kawhi Leonard (left knee surgery); Jakob Poeltl started and left at halftime with a strained right oblique (AP). Stephen Curry, back from an inflamed right elbow, scored all 19 of his points after halftime, 14 in the third, and passed Hakeem Olajuwon for 15th on the career scoring list (AP). Next: Toronto hosts Houston on Sunday (AP; 3:30 PM ET per sportbusy and TeamRankings) and Golden State plays at Milwaukee on Sunday (AP).",
+  "The play of the game is an original illustration of RJ Barrett's go-ahead layup: Digest Sports' play-by-play has his 1-foot layup, assisted by Immanuel Quickley, at 0:51.4 of the fourth, from 112–111 Warriors to 113–112 Raptors; Field Level Media (via Yardbarker) writes that Barrett \"got behind the defense for a go-ahead layup with 51.4 seconds remaining,\" converting Quickley's assist, and AP says Barrett \"scored the go-ahead basket with 51 seconds remaining.\" So the board goes from Warriors +1 to Raptors +1. The house pull-up drawing is moved in to the rim for it; it is a stylized illustration, not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to RJ Barrett's listed 6-foot-6 and 214 pounds with No. 9 (Basketball-Reference; RealGM), in the Raptors' home kit with the default build (no wingspan from a named source, and no approved look on file yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Warriors vs Raptors NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/warriors-vs-raptors-2026-12-18/",
+   "Player box, quarter scores, team totals, biggest leads, play-by-play (Barrett's layup at 0:51.4, the last minute)"
+  ],
+  [
+   "Covers: Warriors vs Raptors Game Overview",
+   "https://www.covers.com/sport/basketball/nba/matchup/388874",
+   "Line score and team stats check, biggest leads"
+  ],
+  [
+   "CBS Sports (AP): Immanuel Quickley scores 30 as Raptors hold off Warriors, 115-112",
+   "https://www.cbssports.com/nba/news/immanuel-quickley-scores-30-as-raptors-hold-off-warriors-115-112/",
+   "Go-ahead basket at 51 seconds, 17-2 spurt, streaks, injuries, Curry's milestone, next games"
+  ],
+  [
+   "ABC News (AP): Quickley scores season-high 30 points as Raptors snap 3-game skid, beat Warriors 115-112",
+   "https://abcnews.com/Sports/wireStory/quickley-scores-season-high-30-points-raptors-snap-139054134",
+   "Season high, skid snapped"
+  ],
+  [
+   "Yardbarker (Field Level Media): Raptors clutch up late to beat Warriors, end losing streak",
+   "https://www.yardbarker.com/nba/articles/raptors_clutch_up_late_to_beat_warriors_end_losing_streak/s1_17045_44733083",
+   "How the go-ahead layup happened, the last shot"
+  ],
+  [
+   "Yahoo Sports: Warriors come up short against Raptors in Steph Curry's return",
+   "https://sports.yahoo.com/nba/articles/warriors-come-short-against-raptors-032248397.html",
+   "Second-quarter lead, 97-90 Warriors lead in the fourth"
+  ],
+  [
+   "sportbusy: Houston Rockets at Toronto Raptors 2026-12-20",
+   "https://www.sportbusy.com/games/nba/14330420-houston-rockets-at-toronto-raptors-2026-12-20/",
+   "Next game time"
+  ],
+  [
+   "Basketball-Reference: RJ Barrett",
+   "https://www.basketball-reference.com/players/b/barrerj01.html",
+   "Height, weight, number"
+  ]
+ ]
+}

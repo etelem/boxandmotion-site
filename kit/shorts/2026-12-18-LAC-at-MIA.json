@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-18-LAC-MIA.html",
+  "team": "MIA",
+  "home": true,
+  "number": "7",
+  "player": "Giannis Antetokounmpo",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 1.0641,
+    "ape": 1.0,
+    "mass": 1.0454
+  },
+  "build_note": "Listed 6-11, 250 lb, No. 7 (RealGM; Yahoo Sports); no wingspan from a named source",
+  "kicker": "HEAT 117 · CLIPPERS 106 · DEC 18",
+  "hook": [
+    "Giannis Antetokounmpo,",
+    "Heat up 12 in the 3rd."
+  ],
+  "clock": "Q3 · 9:28",
+  "us": "MIA",
+  "them": "LAC",
+  "score_before": [
+    67,
+    55
+  ],
+  "score_make": [
+    69,
+    55
+  ],
+  "stamp": "PULL-UP",
+  "beat": [
+    "Caps an 11–2 start to the half.",
+    "Heat up 14."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Heat",
+    "them": "Clippers",
+    "us_pts": 117,
+    "them_pts": 106
+  },
+  "star": {
+    "name": "Giannis Antetokounmpo",
+    "big": 30,
+    "big_label": "points, 14 rebounds",
+    "lines": [
+      "13 of 18 from the floor",
+      "11th straight home win"
+    ]
+  },
+  "story": "Giannis Antetokounmpo's 16-foot pull-up made it 69–55 early in the third, capping an 11–2 start to the half, and the Heat beat the Clippers 117–106 for their 11th straight home win. He had 30 points and 14 rebounds.",
+  "aria": "Animated Short: Giannis Antetokounmpo's 16-foot pull-up jumper with 9:28 left in the third, making it 69 to 55 and capping an 11 to 2 start to the second half. The Heat beat the Clippers 117 to 106; Antetokounmpo had 30 points and 14 rebounds. An original illustration, not traced from footage, not to scale."
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum 35, Celtics hit a season-high 28 threes",
+ "dek": "Jayson Tatum scored 35 with 11 assists as the Celtics made a season-high 28 threes in a 144–129 rout of Utah.",
+ "three": [
+  [
+   "Jayson Tatum: 35 points, 7 of 11 from three, 11 assists",
+   "Three of his seven threes came in the first 3:08 of the third quarter."
+  ],
+  [
+   "Celtics up 20 at the half, then six threes in the first 3:08 of the third",
+   "Jayson Tatum and Paul George combined for 58 of 144."
+  ],
+  [
+   "Won it from three: 28 made, a season high",
+   "Threes made 28–19; assists 35–30. Boston made 28 of 57 from three, Utah 19 of 42."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   28,
+   19
+  ],
+  [
+   "Assists",
+   35,
+   30
+  ],
+  [
+   "Steals",
+   12,
+   5
+  ],
+  [
+   "Offensive rebounds",
+   12,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "7 of 11 from three, 11 assists",
+   35
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "5 of 7 from three, 3 steals",
+   23
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "back after three games out",
+   16
+  ],
+  [
+   "Hugo González",
+   "BOS",
+   "6 of 16, 3 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   28,
+   34,
+   44
+  ],
+  "home": [
+   29,
+   42,
+   44,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-UTA-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Brice Sensabaugh",
+    "UTA",
+    "7 of 10 off the bench",
+    20
+   ],
+   [
+    "Cam Thomas",
+    "UTA",
+    "3 of 4 from three · 6 of 7 FT",
+    19
+   ],
+   [
+    "Ace Bailey",
+    "UTA",
+    "6 of 10 · 5 assists",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Quickley's season-high 30 ends Raptors' skid",
+ "dek": "Immanuel Quickley scored a season-high 30 and RJ Barrett’s layup with 51.4 seconds left put the Raptors ahead for good.",
+ "three": [
+  [
+   "Immanuel Quickley: 30 points, a season high",
+   "8 of 8 at the line, the last two for 115–112 with 5.9 left."
+  ],
+  [
+   "Raptors led by as many as 15, trailed by 7 in the fourth, and went ahead for good with 51.4 left",
+   "Immanuel Quickley and RJ Barrett combined for 49 of 115."
+  ],
+  [
+   "Won it at the line and on the glass",
+   "Free throws made 31–11; offensive rebounds 15–8. Toronto made 31 free throws to Golden State’s 11 and had 15 offensive rebounds to 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   31,
+   11
+  ],
+  [
+   "Offensive rebounds",
+   15,
+   8
+  ],
+  [
+   "Turnovers forced",
+   17,
+   11
+  ],
+  [
+   "Steals",
+   10,
+   6
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Immanuel Quickley",
+   "TOR",
+   "9 of 19, 8 of 8 FT",
+   30
+  ],
+  [
+   "RJ Barrett",
+   "TOR",
+   "8 rebounds, go-ahead layup",
+   19
+  ],
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "10 of 10 FT, 5 steals",
+   17
+  ],
+  [
+   "Ja’Kobe Walter",
+   "TOR",
+   "8 rebounds, 3 of 5 from three",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   20,
+   29,
+   35,
+   28
+  ],
+  "home": [
+   33,
+   21,
+   32,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-GSW-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Stephen Curry",
+    "GSW",
+    "7 rebounds · 7 assists · all 19 after halftime",
+    19
+   ],
+   [
+    "Gary Payton II",
+    "GSW",
+    "8 of 11 · 3 steals",
+    18
+   ],
+   [
+    "Brandin Podziemski",
+    "GSW",
+    "6 of 15 · 6 rebounds",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}
