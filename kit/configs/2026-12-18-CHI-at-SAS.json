@@ -1,0 +1,240 @@
+{
+ "team": "CHI",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 111, them: 107, record: '12–15', usName: 'Bulls', themName: 'Spurs',\n    quarters: [[22, 20], [24, 30], [29, 31], [36, 26]],\n    leadUs: 7, leadThem: 8,\n    star: {name: 'Norman Powell', stats: [['Points', 24, 25], ['Threes', 4, 5], ['Fourth-quarter points', 13, 15]]},\n    scorers: [\n      {name: 'Norman Powell', pts: 24, note: '4 of 8 from three · 8 of 10 FT'},\n      {name: 'Tre Jones', pts: 15, note: 'off the bench · 6 of 10'},\n      {name: 'Isaac Okoro', pts: 14, note: '3 of 4 from three · 3 steals'},\n      {name: 'Josh Giddey', pts: 13, note: '10 rebounds · 10 assists'},\n      {name: 'Jalen Smith', pts: 13, note: '6 of 9 · 5 rebounds'},\n    ],\n    edges: [\n      {label: 'Fast-break points', us: 24, them: 12},\n      {label: 'Points in the paint', us: 52, them: 46},\n      {label: 'Assists', us: 29, them: 22},\n      {label: 'Threes made', us: 14, them: 11},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 34, them: 46},\n      {label: 'Offensive rebounds', us: 4, them: 13},\n    ],\n    next: {opp: 'at Mavericks', when: 'Sat, Dec 19, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Norman Powell's pull-up three over Victor Wembanyama with 48.5 seconds left that broke a 105–105 tie and made it 108–105, after Dylan Harper's three had tied it. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Powell over Wembanyama",
+  "subP": "Powell from deep, 48.5 left",
+  "subL": "Norman Powell over Wembanyama, tied 105–105 with 48.5 left",
+  "m0": "Tied",
+  "m1": "Bulls +3",
+  "num": "24",
+  "cap1": "Powell over Wembanyama. Bulls by 3.",
+  "cap2": "108–105 with 48.5 left. The go-ahead three.",
+  "clock": [
+   51.0,
+   48.5
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bulls at Spurs Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Bulls 111, Spurs 107 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bulls at', 'Spurs'] : ['Bulls at Spurs']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Powell’s late three', 'beat the NBA’s best.'] : ['Norman Powell’s late three over Victor Wembanyama beat the NBA’s best team in San Antonio.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Bulls improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'8 wins in their last 11'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Bulls down 81–75 after three,', 'won the fourth 36–26'] : ['Bulls trailed 81–75 after three, then won the fourth 36–26 with a 10–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bulls ${D.leadUs}, Spurs ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Bulls’ margin underneath. Down 50–46 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Powell: 24 points,', '13 in the fourth'] : ['Norman Powell: 24 points, 13 in the fourth quarter']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 in the last 2:27, with', 'the go-ahead three.'] : ['10 in the last 2:27, including the go-ahead three over Wembanyama.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Bulls in', 'double figures'] : ['Six Bulls scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in transition', 'and in the paint'] : ['Won it in transition and in the paint']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Spurs in gray. Chicago had 24', 'fast-break points to 12.'] : ['Spurs in gray. Chicago scored 24 fast-break points to 12 and 52 in the paint to 46.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Mavericks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Ended the Spurs’ 6-game streak.', '8 of 11 after a 1–9 start.'] : ['Ended the Spurs’ six-game streak. Chicago has won 8 of 11 after a 1–9 start.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Bulls 111 · Spurs 107 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Powell over Wembanyama'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Powell'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 400 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Bulls' 111 to 107 road win over the Spurs: Norman Powell's pull-up three over Victor Wembanyama with 48.5 seconds left that broke a 105 to 105 tie, quarter-by-quarter scoring as Chicago came from 81 to 75 down after three, Powell's 24 points, the top scorers, how the Bulls won, and the next game.",
+ "figure": {
+  "player": "Norman Powell",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0888,
+  "mass": 1.0131,
+  "label": "Norman Powell, listed 6-4, 215 lb (RealGM), No. 24; 6-10¾ wingspan at the 2015 draft combine (Tankathon; Inside SoCal)"
+ },
+ "loser_top": [
+  [
+   "Victor Wembanyama",
+   28,
+   "13 rebounds · 5 blocks"
+  ],
+  [
+   "Dylan Harper",
+   25,
+   "10 of 23 · 4 of 4 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers for the Bulls' 111–107 win at San Antonio on Dec 18, 2026. All 111 Chicago points (Powell 24, Jones 15, Okoro 14, Smith 13, Giddey 13, Buzelis 12, Claxton 8, Hield 7, Williams 5, Hawkins 0) and all 107 San Antonio points add up from the player lines, and the quarter scores (22–24–29–36 to 20–30–31–26) add up to the final. Team field goals (41–79 and 38–90), threes (14–29 and 11–36), free throws (15–22 and 20–25), rebounds (34–46), offensive rebounds (4–13), assists (29–22), steals (10–12), blocks (4–6), turnovers (16–14), fast-break points (24–12) and points in the paint (52–46) are from Covers; the 24–12 fast-break edge is also in the AP story. Norman Powell's 24 points (6 of 16, 4 of 8 from three, 8 of 10 FT) are from the box; his 13 fourth-quarter points and 10 in the last 2:27 are from the Chicago Tribune, and AP has him scoring Chicago's final six. Josh Giddey's 13 points, 10 rebounds and 10 assists are from the box (a triple-double, ByteWire; NerdSports). Tre Jones came off the bench (AP). Six Bulls scored in double figures (box; Bleacher Nation). Victor Wembanyama had 28 points, 13 rebounds and 5 blocks, Dylan Harper 25 and Stephon Castle 15 with 10 assists (box; AP).",
+  "Chicago led 22–20 after one; San Antonio led 50–46 at the half after the Bulls turned it over on five straight trips late in the second quarter (Bleacher Nation; Yahoo Sports/Roundtable). Chicago made its first threes of the third to retake the lead 54–52 at 9:05 (Bleacher Nation; sportbusy play-by-play), but the Spurs led by as many as 8 (81–73 late in the third) and 81–75 after three (sportbusy; Covers). In the fourth the Bulls scored 19 points in the first 5:15 (Yahoo Sports/Roundtable) and went on a 10–0 run from 87–92 to 97–92 (sportbusy; Sport News Africa). Chicago's biggest lead was 7, at 103–96 and 105–98 (sportbusy; Covers; Yahoo Sports/Roundtable); the Tribune writes that the Bulls never led by more than five, and we went with the play-by-play and the box. Harper scored seven straight to tie it 105–105 with about a minute left (AP; Bleacher Nation). The win ended San Antonio's six-game winning streak, its first loss since Nov. 30 (AP), and Chicago has won 8 of 11 after a 1–9 start (AP; Chicago Tribune). Records: Bulls 12–15 (Chicago Tribune; Yahoo Sports/Roundtable), 8th in the East, and Dallas 15–11 from the site's standings after Friday's games. Next: the Bulls play at Dallas on Saturday at 8:00 PM ET, the second night of a back-to-back (AP; Yahoo Sports/Roundtable; the site's schedule); the Spurs play at New Orleans on Sunday (AP).",
+  "The play of the game is an original illustration of Norman Powell's go-ahead three: Yahoo Sports (Roundtable) writes that after Harper's tying three, Powell used a screen to switch onto Wembanyama and pulled up from downtown over his outstretched arm with 48.5 seconds left; ByteWire also has 48.5; Sports Illustrated (On SI) and ClutchPoints have it making it 108–105, ClutchPoints after a few dribbles with Wembanyama guarding him; AP calls it Powell's fourth three. sportbusy's play-by-play has a Bulls three from 105–105 to 108–105 at 0:49. So the board goes from tied to Bulls +3. No source names a passer; Sport News Africa gives about eight metres, which we did not use, and the house pull-up drawing places it as a deep three; the figures are stylized and not traced from footage, and the spacing is not to scale. Afterward San Antonio made two free throws at 0:34 (108–107), Powell made two with about 10 seconds left (110–107), Wembanyama missed two, and Powell made one more for 111–107, 3 of 4 at the line in the closing seconds (sportbusy; AP; Chicago Tribune; Yahoo Sports/Roundtable).",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Chicago Bulls or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Norman Powell's listed 6-foot-4 and 215 pounds (RealGM) with No. 24, arms scaled to his 6-foot-10¾ wingspan measured at the 2015 draft combine (Tankathon; Inside SoCal), in the Bulls' road kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Bulls vs Spurs Game Overview, Stats, Dec 18, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388881",
+   "Player box, quarter scores, team totals, fast-break and paint points, biggest leads"
+  ],
+  [
+   "Fox Sports (AP): Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak",
+   "https://www.foxsports.com/articles/nba/powells-24-points-helps-bulls-hold-off-wembanyama-harper-for-111107-victory-to-snap-spurs-streak",
+   "Final, Powell's final six and fourth three, Harper's tying run, Spurs' streak, 8 of 11, next games"
+  ],
+  [
+   "Chicago Tribune (Yahoo Sports): Chicago Bulls stun NBA-best San Antonio Spurs for 8th win in 11 games",
+   "https://sports.yahoo.com/nba/articles/chicago-bulls-stun-nba-best-060100142.html",
+   "Powell's 13 in the fourth and 10 in the last 2:27, late free throws, record"
+  ],
+  [
+   "Yahoo Sports (Roundtable): Chicago Bulls Upset Top-Ranked Spurs On Road, Powell Hits Winning Three",
+   "https://sports.yahoo.com/nba/articles/chicago-bulls-upset-top-ranked-044500798.html",
+   "Pull-up three over Wembanyama at 48.5, halftime, 19 points in the first 5:15 of the fourth, record, next game"
+  ],
+  [
+   "sportbusy: Chicago Bulls at San Antonio Spurs, Dec 18, 2026",
+   "https://www.sportbusy.com/games/nba/14330414-chicago-bulls-at-san-antonio-spurs-2026-12-18/",
+   "Play-by-play scores and clock (third and fourth quarters, biggest leads, 105–105 to 108–105 at 0:49)"
+  ],
+  [
+   "Bleacher Nation: Bulls 111-107 Spurs: Chicago STUNS Wemby's #1-Seed Spurs!",
+   "https://www.bleachernation.com/bulls/2026/12/18/bulls-upset-spurs/",
+   "Halftime, third-quarter threes, Harper's run, six double-figure scorers"
+  ],
+  [
+   "Sports Illustrated (On SI): What the Box Score Won't Tell You After Bulls Stun Spurs",
+   "https://www.si.com/nba/bulls/onsi/what-the-box-score-won-t-tell-you-after-bulls-stun-spurs-with-late-game-heroics-18",
+   "Powell's three for 108–105"
+  ],
+  [
+   "ClutchPoints: Norman Powell describes 'mindset' that led to big win over Spurs",
+   "https://clutchpoints.com/nba/chicago-bulls/bulls-news-norman-powell-mindset-big-win-spurs",
+   "Powell's three over Wembanyama for 108–105"
+  ],
+  [
+   "ByteWire News: Bulls Stun NBA-Leading Spurs 111-107 Behind Powell's Late Three Over Wembanyama",
+   "https://bytewire.news/bulls-stun-nba-leading-spurs-111-107-behind-powells-late-three-over-wembanyama/",
+   "48.5 seconds (check), Giddey's triple-double"
+  ],
+  [
+   "Sport News Africa: Powell has final say as Bulls beat Spurs 111-107",
+   "https://sportnewsafrica.com/en/news/nba-powell-has-final-say-as-bulls-beat-spurs-111-107/",
+   "10–0 run to 97–92 (check)"
+  ],
+  [
+   "RealGM: Norman Powell",
+   "https://basketball.realgm.com/player/Norman-Powell/Summary/24195",
+   "Height, weight, number"
+  ],
+  [
+   "Tankathon: Norman Powell",
+   "https://www.tankathon.com/players/norman-powell",
+   "Wingspan (2015 combine)"
+  ],
+  [
+   "Inside SoCal: NBA combine: Looney, Powell measure out with long wingspans",
+   "http://www.insidesocal.com/ucla/2015/05/13/nba-combine-looney-powell-measure-out-with-long-wingspans/",
+   "Wingspan (check)"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "headline": "George's free throws and block hold off the Knicks",
+ "dek": "Without Anthony Davis, Kyshawn George, AJ Dybantsa and Alex Sarr scored 18 each, and George blocked the last shot.",
+ "three": [
+  [
+   "Kyshawn George: 18 points and the last stop",
+   "6 rebounds, 6 assists and 3 blocks; two free throws with 2.2 seconds left, then he blocked Brunson’s last shot."
+  ],
+  [
+   "Wizards up 56–52 at the half and 85–75 after three, and never trailed",
+   "Kyshawn George, AJ Dybantsa and Alex Sarr combined for 54 of 108."
+  ],
+  [
+   "Won it at the line and off the bench",
+   "Free throws made 26–18; bench points 31–21. Washington made 26 of 30 free throws to New York’s 18 of 24 and blocked 8 shots to 2."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   26,
+   18
+  ],
+  [
+   "Bench points",
+   31,
+   21
+  ],
+  [
+   "Points off turnovers",
+   18,
+   9
+  ],
+  [
+   "Blocks",
+   8,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "WAS",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Kyshawn George",
+   "WAS",
+   "6 rebounds, 6 assists, 3 blocks",
+   18
+  ],
+  [
+   "AJ Dybantsa",
+   "WAS",
+   "rookie, 3 of 6 from three, 6 rebounds",
+   18
+  ],
+  [
+   "Alex Sarr",
+   "WAS",
+   "3 of 5 from three, 2 blocks",
+   18
+  ],
+  [
+   "Trae Young",
+   "WAS",
+   "10 assists, 7 of 7 FT",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   26,
+   23,
+   30
+  ],
+  "home": [
+   35,
+   21,
+   29,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-NYK-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "10 of 22 · 6 of 10 FT",
+    28
+   ],
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "15 rebounds · 7 of 10",
+    23
+   ]
+  ],
+  "source": "box score"
+ }
+}

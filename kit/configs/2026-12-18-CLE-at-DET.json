@@ -1,0 +1,230 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 118, them: 109, record: '16–11', usName: 'Pistons', themName: 'Cavaliers',\n    quarters: [[33, 26], [27, 27], [30, 27], [28, 29]],\n    leadUs: 15, leadThem: 5,\n    star: {name: 'Ausar Thompson', stats: [['Points', 18, 20], ['Rebounds', 13, 15], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Ausar Thompson', pts: 18, note: '13 rebounds · 6 of 9 · 6 of 8 FT'},\n      {name: 'Kevin Huerter', pts: 17, note: 'off the bench · 3 of 3 from three'},\n      {name: 'Daniss Jenkins', pts: 15, note: '3 threes · 5 assists'},\n      {name: 'John Collins', pts: 13, note: '13 rebounds'},\n      {name: 'Isaiah Joe', pts: 13, note: '3 threes · 4 of 4 FT'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 48, them: 40},\n      {label: 'Assists', us: 28, them: 25},\n      {label: 'Threes made', us: 16, them: 12},\n      {label: 'Rebounds', us: 38, them: 36},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 18, them: 21},\n      {label: 'Blocks', us: 2, them: 6},\n    ],\n    next: {opp: 'at Celtics', when: 'Sun, Dec 20, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kevin Huerter's 26-foot three off Ausar Thompson's pass with 3:00 left that made it 114–99, right after Cleveland had cut a 15-point deficit to 12. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Huerter’s third three",
+  "subP": "Huerter from 26, 3:00 left",
+  "subL": "Kevin Huerter off Ausar Thompson’s pass, Pistons up 111–99 with 3:00 left",
+  "m0": "Pistons +12",
+  "m1": "Pistons +15",
+  "num": "27",
+  "cap1": "Huerter’s three. Pistons by 15.",
+  "cap2": "114–99 with 3:00 left. 3 of 3 from deep.",
+  "clock": [
+   183,
+   180
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Cavaliers at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 118, Cavaliers 109 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Cavaliers at', 'Pistons'] : ['Cavaliers at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Thompson 18 and 13.', 'Skid over in Detroit.'] : ['Ausar Thompson had 18 points and 13 rebounds and Kevin Huerter went 3 of 3 from three as the Pistons snapped a three-game skid.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three-game skid snapped'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 60–53 at the half,', '90–80 after three'] : ['Pistons led 60–53 at the half and 90–80 after three; Cleveland got no closer than three in the second half']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, Cavaliers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin underneath. Up 60–53 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Thompson: 18 points,', '13 rebounds'] : ['Ausar Thompson: 18 points and 13 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 9 from the field,', '6 of 8 at the line.'] : ['6 of 9 from the field and 6 of 8 at the line, with 4 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Seven Pistons in', 'double figures'] : ['Seven Pistons scored in double figures, led by Ausar Thompson’s 18']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 20;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and from three'] : ['Won it off the bench and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gray. Detroit’s bench', 'scored 48 to 40; threes 16 to 12.'] : ['Cavaliers in gray. Detroit’s bench outscored Cleveland’s 48–40, and the Pistons made 16 threes to 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Celtics’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Boston won the first meeting', '117–103 in Detroit on Dec 5.'] : ['Snapped a three-game skid. Boston won the first meeting 117–103 in Detroit on Dec 5.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 118 · Cavaliers 109 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Huerter’s third three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Thompson'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 55;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 118 to 109 home win over the Cavaliers: Kevin Huerter's three off Ausar Thompson's pass with 3:00 left that made it 114 to 99, quarter-by-quarter scoring, Thompson's 18 points and 13 rebounds, the top scorers, how the Pistons won, and the next game.",
+ "figure": {
+  "player": "Kevin Huerter",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0192,
+  "mass": 0.9401,
+  "label": "Kevin Huerter, listed 6-6, 190 lb (Wikipedia; RealGM), No. 27; 6-7½ wingspan at the 2018 draft combine (NBC Sports)"
+ },
+ "loser_top": [
+  [
+   "Donovan Mitchell",
+   26,
+   "10 of 19 · 2 of 7 from three"
+  ],
+  [
+   "Peyton Watson",
+   17,
+   "off the bench · 7 of 11"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers for the Pistons' 118–109 home win over Cleveland on Dec 18, 2026; the same lines and team totals are on Digest Sports. All 118 Detroit points and all 109 Cleveland points add up from the player lines, and the quarter scores (33–27–30–28 to 26–27–27–29) add up to the final and match Digest Sports' play-by-play. Team field goals (42–84 and 38–75), threes (16–33 and 12–29), free throws (18–22 and 21–34), rebounds (38–36), offensive rebounds (9–10), assists (28–25), steals (7–7), blocks (2–6), turnovers (14–13) and points in the paint (48–50) are from the box. Bench points (48–40) are added up from the box's player lines with the box's first five as starters; Kevin Huerter, Peyton Watson and Meleek Thomas coming off the bench is also in AP and Field Level Media. Ausar Thompson's 18 points (6 of 9, 6 of 8 FT), 13 rebounds and 4 assists and Huerter's 17 (7 of 10, 3 of 3 from three, 6 assists) are from the box and match AP, Field Level Media and Dallas Sports Journal. AP's summary line reading Daniss Jenkins as 6 of 6 does not match the box (6 of 16); the box is used. Records and ranks are from the site's standings after Friday's games: Pistons 16–11, 5th in the East (Plain Text Sports; NerdSports and Dallas Sports Journal also have 16–11); Celtics 20–8 after beating Utah on Friday (Plain Text Sports).",
+  "Detroit led 33–26 after one; a 13–3 second-quarter run made it 49–34 on Duncan Robinson's layup with 6:52 left in the half, Detroit's biggest lead at 15 (Field Level Media; AP; Dallas Sports Journal; Covers). It was 60–53 at the half. Donovan Mitchell's three early in the third made it 66–63, the closest Cleveland got (AP; play-by-play at 9:35); Huerter scored 10 in the third (a driving layup, threes at 3:10 and 2:08 and a step-back at 0:46.6) and it was 90–80 after three (Digest Sports play-by-play; Field Level Media). Cleveland's biggest lead was 5, in the first quarter (Covers). Detroit snapped a three-game losing streak (AP; the site's results); Cleveland has lost nine of its last 11 (AP; Field Level Media). Cade Cunningham missed another game with a right knee injury (AP: patellar tendon irritation; Dallas Sports Journal: tendinopathy) and Jalen Duren was a late scratch with a sore hamstring (Field Level Media). Boston won the first meeting 117–103 in Detroit on Dec 5 (the site's results). Next: the Pistons play at Boston on Sunday at 8:00 PM ET (AP; Plain Text Sports; Dallas Sports Journal has 7 p.m. CT) and the Cavaliers host Utah on Sunday (AP; Yahoo Sports).",
+  "The play of the game is an original illustration of Kevin Huerter's three: Digest Sports' play-by-play has his 26-foot three-pointer, assisted by Ausar Thompson, at 3:00 of the fourth, from 111–99 to 114–99, right after Cleveland had cut the lead from 15 to 12 (Peyton Watson's three at 4:17 made it 109–99 before John Collins' alley-oop at 4:00); Field Level Media (on Yardbarker and in the Akron Beacon Journal) writes \"Huerter nailed a 3-pointer with three minutes left for a 114-99 Pistons lead.\" It was his third three in three tries (box). So the board goes from Pistons +12 to Pistons +15. No source describes the move, so the house pull-up drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Kevin Huerter's listed 6-foot-6 and 190 pounds (Wikipedia; RealGM) with No. 27, arms scaled to the 6-foot-7½ wingspan measured at the 2018 draft combine (NBC Sports), in the Pistons' home kit with a proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Cavaliers vs Pistons Game Overview, Match Player Stats, Dec 18, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388876",
+   "Player box, quarter scores, team totals, biggest leads"
+  ],
+  [
+   "Digest Sports: Cavaliers vs Pistons NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/cavaliers-vs-pistons-2026-12-18/",
+   "Play-by-play (Huerter's three at 3:00, third-quarter scoring, closest margin), box check"
+  ],
+  [
+   "ABC News (AP): Pistons snap 3-game skid with 118-109 win over Cavaliers",
+   "https://abcnews.com/Sports/wireStory/pistons-snap-3-game-skid-118-109-win-139055222",
+   "Final, 49-34 at 6:52 of the second, closest at 66-63, Cunningham, skids, next games"
+  ],
+  [
+   "Field Level Media (Yardbarker): Pistons snap skid, take control against Cavaliers",
+   "https://www.yardbarker.com/nba/articles/pistons_snap_skid_take_control_against_cavaliers/s1_17045_44733082",
+   "Halftime, 13-3 run, Huerter's three for 114-99 with three minutes left, Duren"
+  ],
+  [
+   "Yahoo Sports (Akron Beacon Journal / Field Level Media): Cavs struggle again. Balanced Pistons snap losing streak at their expense",
+   "https://sports.yahoo.com/nba/articles/cavs-struggle-again-balanced-pistons-051537359.html",
+   "Huerter's three for 114-99 (check), Merrill's three for 69-66"
+  ],
+  [
+   "Dallas Sports Journal: Pistons Snap Skid Against Cavaliers Without Cunningham",
+   "https://dallassportsjournal.com/detroit-pistons-cleveland-cavaliers-cade-cunningham-ron-holland/",
+   "49-34 at 6:52, Cunningham's injury, records, next games"
+  ],
+  [
+   "Yahoo Sports: Shorthanded Pistons dispatch Cavs 118-109",
+   "https://sports.yahoo.com/nba/articles/shorthanded-pistons-dispatch-cavs-118-031152880.html",
+   "Third-quarter flow, Cavaliers' next game"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Detroit Pistons",
+   "https://plaintextsports.com/nba/2026-2027/teams/detroit-pistons",
+   "Record, East rank, next game time, Celtics' record"
+  ],
+  [
+   "Wikipedia: Kevin Huerter",
+   "https://en.wikipedia.org/wiki/Kevin_Huerter",
+   "Height, weight, number"
+  ],
+  [
+   "RealGM: Kevin Huerter",
+   "https://basketball.realgm.com/player/Kevin-Huerter/Summary/89387",
+   "Height, weight, number (check)"
+  ],
+  [
+   "NBC Sports: NBA Combine measurements (May 18, 2018)",
+   "https://www.nbcsports.com/fantasy/basketball/news/article-draft-preview-nba-combine-measurements-may-18-2018",
+   "Wingspan"
+  ]
+ ]
+}

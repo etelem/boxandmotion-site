@@ -1,0 +1,230 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 119, them: 113, record: '13–14', usName: 'Suns', themName: 'Bucks',\n    quarters: [[24, 24], [36, 21], [29, 32], [30, 36]],\n    leadUs: 19, leadThem: 3,\n    star: {name: 'Devin Booker', stats: [['Points', 34, 35], ['Rebounds', 7, 10], ['Threes', 6, 10]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 34, note: '6 of 9 from three · 19 in the third'},\n      {name: 'Miles Bridges', pts: 26, note: '9 of 9 FT · ties his season high'},\n      {name: 'Khaman Maluach', pts: 14, note: '7 of 7 · 12 rebounds'},\n      {name: 'Jamaree Bouyea', pts: 10, note: 'off the bench · 5 assists'},\n      {name: 'Dejounte Murray', pts: 9, note: '4 rebounds · 3 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 46, them: 34},\n      {label: 'Free throws made', us: 20, them: 14},\n      {label: 'Offensive rebounds', us: 13, them: 11},\n      {label: 'Threes made', us: 13, them: 11},\n    ],\n    gaps: [\n      {label: 'Assists', us: 21, them: 26},\n      {label: 'Bench points', us: 30, them: 32},\n    ],\n    next: {opp: 'at Grizzlies', when: 'Sun, Dec 20, 4:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Miles Bridges' 23-foot three off Dejounte Murray's pass with 1:44 left that made it 113–99, his third three of the night, before Milwaukee's late 14–4 run. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Bridges’ third three",
+  "subP": "Bridges from 23, 1:44 left",
+  "subL": "Miles Bridges off Dejounte Murray’s pass, Suns up 110–99 with 1:44 left",
+  "m0": "Suns +11",
+  "m1": "Suns +14",
+  "num": "22",
+  "cap1": "Bridges’ three. Suns by 14.",
+  "cap2": "113–99, 1:44 left. Bucks got no closer than 4.",
+  "clock": [
+   107,
+   104
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Suns at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 119, Bucks 113 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Suns at', 'Bucks'] : ['Suns at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 34, Bridges 26.', 'Third straight win.'] : ['Devin Booker scored 34 and Miles Bridges 26 as Phoenix won its third straight, in Milwaukee.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Third straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns up 15 at the half,', 'held off a late 14–4 run'] : ['Suns up 60–45 at the half and by 19 in the third, then held off a late 14–4 Milwaukee run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin underneath. Won the second quarter 36–21."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 34 points', 'in Milwaukee'] : ['Devin Booker: 34 points in Milwaukee']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['19 in the third quarter,', '5 of 6 from three in it.'] : ['19 points in the third quarter on 5 of 6 from three, and 6 of 9 from deep for the night.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Bridges:', '60 of the 119'] : ['Devin Booker and Miles Bridges combined for 60 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and at the line'] : ['Won it on the glass and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Phoenix won the boards', '46–34 and made 20 FTs to 14.'] : ['Bucks in gray. Phoenix out-rebounded Milwaukee 46–34 and made 20 free throws to 14.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Grizzlies’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '19–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Third straight win, and 5–0', 'against the East this season.'] : ['Third straight win, and 5–0 against the Eastern Conference this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 119 · Bucks 113 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bridges from 23'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 119 to 113 road win over the Bucks: Miles Bridges' 23-foot three with 1:44 left that made it 113 to 99, quarter-by-quarter scoring as Phoenix led by 15 at the half and by 19 in the third, Devin Booker's 34 points, the top scorers, how the Suns won, and the next game.",
+ "figure": {
+  "player": "Miles Bridges",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0316,
+  "mass": 1.0165,
+  "label": "Miles Bridges, listed 6-7, 225 lb (RealGM), No. 22; 6-9½ wingspan at the 2018 draft combine (NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Kel'el Ware",
+   27,
+   "11 of 18 · 8 rebounds"
+  ],
+  [
+   "Ryan Rollins",
+   19,
+   "7 assists · 3 of 8 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Suns' 119–113 win at Milwaukee on Dec 18, 2026 (Covers' matchup page still showed the preview). All 119 Phoenix points and all 113 Milwaukee points add up from the player lines, and the quarter scores (24–36–29–30 to 24–21–32–36) add up to the final; the 24–24 first quarter, 60–45 half and 89–77 after three are also in AP, Bright Side of the Sun, Brew Hoop (Yahoo) and NerdSports. Team field goals (43–85 and 44–94), threes (13–28 and 11–38), free throws (20–24 and 14–16), rebounds (46–34), offensive rebounds (13–11) and assists (21–26) are from the box and add up from the player lines; 46–34 on the glass is also in Bright Side of the Sun, and Milwaukee's 11 of 38 from three in Brew Hoop. Bench points (30–32) are summed from the box. Devin Booker's 34 points (11 of 26, 6 of 9 from three, 6 of 10 FT, 7 rebounds, 6 assists) are from the box and Field Level Media; his 19 in the third quarter on 5 of 6 from three are from AP and Bright Side of the Sun. Bridges' 26 tied his season high and Khaman Maluach's 12 rebounds were a season high (AP; TalkBasket). Turnovers are left out: the player lines add up to 21 for Phoenix, while Bright Side of the Sun counts 22, a season high.",
+  "Phoenix led 60–45 at the half after winning the second quarter 36–21 (AP; Bright Side of the Sun). The Suns' biggest lead was 19, at 73–54 on Dejounte Murray's floater at 8:07 of the third (AP; Field Level Media; Digest Sports and sportbusy play-by-play); Brew Hoop and Bright Side of the Sun count 18. Milwaukee's biggest lead was 3, at 5–2 and 8–5 in the first quarter, and its last lead was 12–11 (sportbusy play-by-play; Field Level Media). The Bucks cut it to 79–71 late in the third (Field Level Media) and to 108–96 late in the fourth (Digest Sports play-by-play), then went on a 14–4 run after Bridges' three, to 117–113 on AJ Green's three with 10.3 seconds left (Field Level Media; Digest Sports has 0:10.3, AP and TalkBasket 9.5 seconds); Bridges' two free throws with 7.8 seconds left sealed it (AP; Bright Side of the Sun). Dillon Brooks left after eight minutes with a left knee injury (AP; TalkBasket). Milwaukee was without Tyler Herro, Jaime Jaquez Jr., Nate Ament, Caris LeVert and Myles Turner (AP). It was Phoenix's third straight win and Milwaukee's sixth straight loss (AP); the Suns are 5–0 against the East this season (Bright Side of the Sun). Next: the Suns play at Memphis on Sunday at 4:00 PM ET and the Bucks host Golden State on Sunday (AP; TalkBasket; times from Channel Tonight's schedules). Phoenix is 13–14 (Digest Sports; Bright Side of the Sun; TalkBasket), 11th in the West, and Memphis 19–10 after losing 131–104 to Houston on Friday (the site's standings after Friday's games).",
+  "The play of the game is an original illustration of Miles Bridges' three: Digest Sports' play-by-play has \"Miles Bridges makes 23-foot three point jumper (Dejounte Murray assists)\" at 1:44 of the fourth, from 110–99 to 113–99, and sportbusy's play-by-play has the same Phoenix three from 110–99 to 113–99 at 1:46. Bright Side of the Sun writes that Bridges hit his third three of the night with under two minutes left and that it felt like the nail in the coffin. So the board goes from Suns +11 to Suns +14. The play-by-play gives no move beyond a jumper, so the house pull-up drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Miles Bridges' listed 6-foot-7 and 225 pounds (RealGM) with No. 22, arms scaled to the 6-foot-9½ wingspan measured at the 2018 draft combine (NBADraft.net), in the Suns' road kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Suns vs Bucks NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/suns-vs-bucks-2026-12-18/",
+   "Player box, quarter scores, team totals, play-by-play (Bridges' three at 1:44, 73–54, late run)"
+  ],
+  [
+   "sportbusy: Phoenix Suns at Milwaukee Bucks, Dec 18, 2026",
+   "https://www.sportbusy.com/games/nba/14330411-phoenix-suns-at-milwaukee-bucks-2026-12-18/",
+   "Play-by-play check: 110–99 to 113–99, Milwaukee's biggest lead"
+  ],
+  [
+   "ABC News (AP): Devin Booker scores 34 as the Suns beat short-handed Bucks 119-113 for third straight win",
+   "https://abcnews.com/Sports/wireStory/devin-booker-scores-34-suns-beat-short-handed-139055041",
+   "Final, Booker's third quarter, biggest lead, Green's three, Bridges' free throws, injuries, streaks, next games"
+  ],
+  [
+   "Bright Side of the Sun (Yahoo Sports): Game Recap: Suns overcome 22 turnovers to secure 119-113 road victory over Milwaukee",
+   "https://sports.yahoo.com/nba/articles/game-recap-suns-overcome-22-034029453.html",
+   "Halftime, Bridges' third three under two minutes, late sequence, 5–0 vs the East, record"
+  ],
+  [
+   "Field Level Media (GMA News): Devin Booker, Suns handle shorthanded Bucks",
+   "https://www.gmanetwork.com/news/sports/basketball/1013134/nba-devin-booker-suns-handle-shorthanded-bucks/story/",
+   "73–54 biggest lead, Milwaukee's last lead, the 14–4 run, Booker's line"
+  ],
+  [
+   "Brew Hoop (Yahoo Sports): Suns 119, Bucks 113: “Signs of fight, at least”",
+   "https://sports.yahoo.com/nba/articles/suns-119-bucks-113-signs-035149538.html",
+   "Halftime and after-three scores, Milwaukee's 11 of 38 from three"
+  ],
+  [
+   "TalkBasket: Devin Booker erupts for 34 as Suns hand Bucks sixth straight loss",
+   "https://talkbasket.net/235098-devin-booker-erupts-for-34-as-suns-hand-bucks-sixth-straight-loss",
+   "Records, Brooks' injury, season highs, next games"
+  ],
+  [
+   "Lethbridge Herald (AP): Sengun has 25 points, seven assists as Rockets rout Grizzlies 131-104",
+   "https://lethbridgeherald.com/sports/national-sports/2026/12/18/sengun-has-25-points-seven-assists-as-rockets-rout-grizzlies-131-104/",
+   "Memphis' Friday loss (next opponent's record), Memphis hosts Phoenix Sunday"
+  ],
+  [
+   "Channel Tonight: Phoenix Suns schedule 2026-27",
+   "https://www.channeltonight.com/nba/phoenix-suns/schedule",
+   "Next game time"
+  ],
+  [
+   "RealGM: Miles Bridges",
+   "https://basketball.realgm.com/player/Miles-Bridges/Summary/74071",
+   "Height, weight, number"
+  ],
+  [
+   "NBADraft.net: Miles Bridges",
+   "https://www.nbadraft.net/players/miles-bridges/",
+   "Wingspan (2018 draft combine)"
+  ]
+ ]
+}

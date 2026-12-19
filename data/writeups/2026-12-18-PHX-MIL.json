@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 34 wins it in Milwaukee",
+ "dek": "Devin Booker scored 34 and Miles Bridges 26 as Phoenix won its third straight, in Milwaukee.",
+ "three": [
+  [
+   "Devin Booker: 34 points in Milwaukee",
+   "19 points in the third quarter on 5 of 6 from three, and 6 of 9 from deep for the night."
+  ],
+  [
+   "Suns up 60–45 at the half and by 19 in the third, then held off a late 14–4 Milwaukee run",
+   "Devin Booker and Miles Bridges combined for 60 of 119."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 46–34; free throws made 20–14. Phoenix out-rebounded Milwaukee 46–34 and made 20 free throws to 14."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   46,
+   34
+  ],
+  [
+   "Free throws made",
+   20,
+   14
+  ],
+  [
+   "Offensive rebounds",
+   13,
+   11
+  ],
+  [
+   "Threes made",
+   13,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "6 of 9 from three, 19 in the third",
+   34
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "9 of 9 FT, ties his season high",
+   26
+  ],
+  [
+   "Khaman Maluach",
+   "PHX",
+   "7 of 7, 12 rebounds",
+   14
+  ],
+  [
+   "Jamaree Bouyea",
+   "PHX",
+   "off the bench, 5 assists",
+   10
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   36,
+   29,
+   30
+  ],
+  "home": [
+   24,
+   21,
+   32,
+   36
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-PHX-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Kel'el Ware",
+    "MIL",
+    "11 of 18 · 8 rebounds",
+    27
+   ],
+   [
+    "Ryan Rollins",
+    "MIL",
+    "7 assists · 3 of 8 from three",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

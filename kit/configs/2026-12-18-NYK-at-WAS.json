@@ -1,0 +1,230 @@
+{
+ "team": "WAS",
+ "D": "  const D = {\n    date: 'Fri, Dec 18, 2026',\n    us: 108, them: 105, record: '10–18', usName: 'Wizards', themName: 'Knicks',\n    quarters: [[35, 26], [21, 26], [29, 23], [23, 30]],\n    leadUs: 14, leadThem: 0,\n    star: {name: 'Kyshawn George', stats: [['Points', 18, 20], ['Rebounds', 6, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Kyshawn George', pts: 18, note: '6 rebounds · 6 assists · 3 blocks'},\n      {name: 'AJ Dybantsa', pts: 18, note: 'rookie · 3 of 6 from three · 6 rebounds'},\n      {name: 'Alex Sarr', pts: 18, note: '3 of 5 from three · 2 blocks'},\n      {name: 'Trae Young', pts: 13, note: '10 assists · 7 of 7 FT'},\n      {name: 'Will Riley', pts: 10, note: 'first start of the season · 2 threes'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 26, them: 18},\n      {label: 'Bench points', us: 31, them: 21},\n      {label: 'Points off turnovers', us: 18, them: 9},\n      {label: 'Blocks', us: 8, them: 2},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 28, them: 38},\n      {label: 'Rebounds', us: 40, them: 44},\n    ],\n    next: {opp: 'at Nets', when: 'Sun, Dec 20, 3:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "AJ Dybantsa's driving layup with 4:24 left that made it 100–92, after Bilal Coulibaly's steal and right after Alex Sarr's corner three had pushed the lead back to seven. Drawn with the house drive-and-layup template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Dybantsa’s drive",
+  "subP": "Dybantsa drives, 4:24 left",
+  "subL": "AJ Dybantsa after Coulibaly’s steal, Wizards up 98–92 with 4:24 left",
+  "m0": "Wizards +6",
+  "m1": "Wizards +8",
+  "num": "4",
+  "cap1": "Dybantsa’s layup. Wizards by 8.",
+  "cap2": "100–92 with 4:24 left. New York got within 1.",
+  "clock": [
+   266,
+   264
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Wizards Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Wizards 108, Knicks 105 · Dec 18, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Wizards'] : ['Knicks at Wizards']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['No Davis, three 18s,', 'then George’s last block.'] : ['Without Anthony Davis, Kyshawn George, AJ Dybantsa and Alex Sarr scored 18 each, and George blocked the last shot.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Wizards improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a three-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Wizards up 4 at the half,', 'never trailed'] : ['Wizards up 56–52 at the half and 85–75 after three, and never trailed']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Wizards ${D.leadUs}; the Knicks never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Wizards’ margin underneath. Knicks won the fourth 30–23."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['George: 18 points,', 'and the last stop'] : ['Kyshawn George: 18 points and the last stop']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 rebounds, 6 assists, 3 blocks.', '2 FTs at 2.2, then the block.'] : ['6 rebounds, 6 assists and 3 blocks; two free throws with 2.2 seconds left, then he blocked Brunson’s last shot.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['George, Dybantsa and Sarr:', '54 of the 108'] : ['Kyshawn George, AJ Dybantsa and Alex Sarr combined for 54 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and off the bench'] : ['Won it at the line and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Knicks in gray. Washington made 26', 'of 30 FTs and blocked 8 shots to 2.'] : ['Knicks in gray. Washington made 26 of 30 free throws to New York’s 18 of 24 and blocked 8 shots to 2.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'12th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Beat New York by 3 on Dec 6', 'too, when Davis scored 37.'] : ['Their second three-point win over New York this month; Anthony Davis scored 37 in the first, on Dec 6.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Wizards 108 · Knicks 105 · Dec 18'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Dybantsa’s drive'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'George'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Wizards' 108 to 105 home win over the Knicks: AJ Dybantsa's driving layup with 4:24 left that made it 100 to 92, quarter-by-quarter scoring as Washington led all night, Kyshawn George's 18 points, 6 rebounds, 6 assists and closing block, the top scorers, how the Wizards won, and the next game.",
+ "figure": {
+  "player": "AJ Dybantsa",
+  "home": true,
+  "tall": 1.0385,
+  "ape": 1.037,
+  "mass": 0.9698,
+  "label": "AJ Dybantsa, listed 6-9, 210 lb (Wikipedia; Yahoo Sports), No. 4; 7-0 wingspan at the 2026 draft combine (Yahoo Sports)"
+ },
+ "loser_top": [
+  [
+   "Jalen Brunson",
+   28,
+   "10 of 22 · 6 of 10 FT"
+  ],
+  [
+   "Karl-Anthony Towns",
+   23,
+   "15 rebounds · 7 of 10"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers for the Wizards' 108–105 home win over the Knicks on Dec 18, 2026; Digest Sports has the same player lines. All 108 Washington points and all 105 New York points add up from the player lines, and the quarter scores (35–21–29–23 to 26–26–23–30) add up to the final; the same quarter scores are in NerdSports' recap. Team free throws (26–30 and 18–24), threes (16–40 and 15–37), rebounds (40–44), points in the paint (28–38) and blocks (8–2) are from the Covers box; bench points (31–21) are worked out from its starters and are also in IBTimes' recap; points off turnovers (18–9) are from IBTimes and NerdSports. Kyshawn George's line (18 points, 5 of 13, 6 rebounds, 6 assists, 3 blocks) is from the Covers box and NerdSports; Digest Sports lists him with 2 blocks and Washington with 7, but Covers (8, with George 3), IBTimes (8) and NerdSports (George 3) agree, so 3 and 8 are used. AJ Dybantsa is a rookie, the 2026 No. 1 pick (Wikipedia). Will Riley made his first start of the season (Yahoo Sports). Anthony Davis sat out with a back issue (AP).",
+  "Washington led 35–26 after one and by 14 at 48–34 in the second quarter (sportbusy play-by-play; AP: led by 14 in the second); New York closed the half on a 13–4 run (The Sports Leader) and it was 56–52 at the break. The Knicks tied it at 61, 66 and 68 in the third but never led (sportbusy; AP: Washington never trailed); from 68–68 the Wizards went on a 17–7 run to lead 85–75 after three (The Sports Leader; the line score). Sarr's three early in the fourth made it 89–75, the 14-point lead again (AP; sportbusy at 11:40), then New York's 13–4 run cut it to 93–88 (sportbusy) and Tyler Kolek's three made it 95–91 at 6:40 (Digest Sports). Down 104–101, Jalen Brunson was fouled by Trae Young on a three with 9.5 seconds left and made 1 of 3; Young made two free throws, Brunson's three with 4.2 seconds left made it 106–105, and George made two free throws with 2.2 seconds left, then blocked Brunson's last shot from the corner (AP; The Sports Leader; Digest Sports). The win snapped a three-game losing streak (The Sports Leader; the site's results). Washington also beat New York by three on Dec 6, when Davis scored 37 (AP; CBS Sports). Next: the Wizards play at Brooklyn on Sunday at 3:00 PM ET (Yahoo Sports; AP), the Knicks at Cleveland on Monday (AP). Washington is 10–18, 12th in the East, Brooklyn 9–18 (the site's standings after Friday's games).",
+  "The play of the game is an original illustration of AJ Dybantsa's drive: Digest Sports' play-by-play has his layup at 4:24 of the fourth, from 98–92 to 100–92 (sportbusy, team and score only, has a Washington two-pointer to 92–100 at 4:23); the AP story says Dybantsa scored over Karl-Anthony Towns to make it 100–92; Yahoo Sports writes that a Bilal Coulibaly steal set up a strong drive from Dybantsa for an eight-point lead with four minutes left. It came right after Alex Sarr's corner three at 5:24 (98–91) and a Knicks free throw. So the board goes from Wizards +6 to Wizards +8. No source gives a passer or the finish beyond a layup; the house drive-and-layup drawing is used, the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Washington Wizards or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to AJ Dybantsa's listed 6-foot-9 and 210 pounds (Wikipedia; Yahoo Sports) with No. 4, arms scaled to the 7-foot wingspan he measured at the 2026 draft combine (Yahoo Sports; Tankathon lists 7-0½), in the Wizards' home kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: New York vs Washington Matchups, Results & Stats, Dec 18, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388870",
+   "Player box, quarter scores, team totals, blocks, paint points, biggest lead"
+  ],
+  [
+   "Digest Sports: Knicks vs Wizards NBA Box Score, Dec 18, 2026",
+   "https://digestsports.com/nba/games/knicks-vs-wizards-2026-12-18/",
+   "Player box (check), fourth-quarter play-by-play with names: Dybantsa's layup at 4:24"
+  ],
+  [
+   "sportbusy: New York Knicks at Washington Wizards, Dec 18, 2026",
+   "https://www.sportbusy.com/games/nba/14330405-new-york-knicks-at-washington-wizards-2026-12-18/",
+   "Play-by-play scores and clock: ties, 14-point leads, the Knicks' fourth-quarter run, the finish"
+  ],
+  [
+   "ABC News (AP): Brunson misfires at the line and the Wizards hold on for a 108-105 win over the Knicks",
+   "https://abcnews.com/Sports/wireStory/brunson-misfires-line-wizards-hold-108-105-win-139053731",
+   "Dybantsa over Towns for 100–92, the finish, Davis out, Dec 6 meeting, next games"
+  ],
+  [
+   "Yahoo Sports: Washington Wizards Hold Off New York Knicks, End Losing Streak",
+   "https://sports.yahoo.com/nba/articles/washington-wizards-hold-off-york-025454794.html",
+   "Coulibaly's steal and Dybantsa's drive, Riley's first start, Sarr's corner three, next game time"
+  ],
+  [
+   "The Sports Leader: Wizards eke out win over Knicks to snap 3-game skid",
+   "https://www.thesportsleader.com/2026/12/18/wizards-eke-out-win-over-knicks-to-snap-3-game-skid/",
+   "Runs (13–4 to close the half, 17–7 in the third), Brunson's free throws at 9.5, the last block, losing streak"
+  ],
+  [
+   "IBTimes: Wizards Edge Knicks 108-105 as AJ Dybantsa and Alex Sarr Lead Balanced Attack",
+   "https://www.ibtimes.com.au/wizards-beat-knicks-dybantsa-sarr-george-1881002",
+   "Points off turnovers, bench points, blocks (check)"
+  ],
+  [
+   "NerdSports: Wizards Hold Off Knicks 108-105 Behind Kyshawn George",
+   "https://nerdsports.com/2026/12/18/wizards-knicks-game-recap-december-2026/",
+   "Quarter scores (check), George's 3 blocks, points off turnovers, records"
+  ],
+  [
+   "GMA News: NBA scores today, Dec 18, 2026",
+   "https://www.gmanetwork.com/news/sports/basketball/1013146/nba-scores-today-raptors-vs-warriors-spurs-vs-bulls-and-other-games/story/",
+   "Friday's other results (standings check)"
+  ],
+  [
+   "Wikipedia: AJ Dybantsa",
+   "https://en.wikipedia.org/wiki/AJ_Dybantsa",
+   "Height, weight, number, No. 1 pick"
+  ],
+  [
+   "Yahoo Sports: 2026 NBA Draft Combine measurements",
+   "https://sports.yahoo.com/articles/2026-nba-draft-combine-measurements-172321619.html",
+   "Wingspan"
+  ]
+ ]
+}

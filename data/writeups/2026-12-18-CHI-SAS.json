@@ -1,0 +1,103 @@
+{
+ "headline": "Powell's late three ends the Spurs' streak",
+ "dek": "Norman Powell’s late three over Victor Wembanyama beat the NBA’s best team in San Antonio.",
+ "three": [
+  [
+   "Norman Powell: 24 points, 13 in the fourth quarter",
+   "10 in the last 2:27, including the go-ahead three over Wembanyama."
+  ],
+  [
+   "Bulls trailed 81–75 after three, then won the fourth 36–26 with a 10–0 run",
+   "Six Bulls scored in double figures."
+  ],
+  [
+   "Won it in transition and in the paint",
+   "Fast-break points 24–12; points in the paint 52–46. Chicago scored 24 fast-break points to 12 and 52 in the paint to 46."
+  ]
+ ],
+ "battle": [
+  [
+   "Fast-break points",
+   24,
+   12
+  ],
+  [
+   "Points in the paint",
+   52,
+   46
+  ],
+  [
+   "Assists",
+   29,
+   22
+  ],
+  [
+   "Threes made",
+   14,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "SAS"
+ ],
+ "top": [
+  [
+   "Norman Powell",
+   "CHI",
+   "4 of 8 from three, 8 of 10 FT",
+   24
+  ],
+  [
+   "Tre Jones",
+   "CHI",
+   "off the bench, 6 of 10",
+   15
+  ],
+  [
+   "Isaac Okoro",
+   "CHI",
+   "3 of 4 from three, 3 steals",
+   14
+  ],
+  [
+   "Josh Giddey",
+   "CHI",
+   "10 rebounds, 10 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   24,
+   29,
+   36
+  ],
+  "home": [
+   20,
+   30,
+   31,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-CHI-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Victor Wembanyama",
+    "SAS",
+    "13 rebounds · 5 blocks",
+    28
+   ],
+   [
+    "Dylan Harper",
+    "SAS",
+    "10 of 23 · 4 of 4 FT",
+    25
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-18-CHI-SAS.html",
+  "team": "CHI",
+  "home": false,
+  "number": "24",
+  "player": "Norman Powell",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9744,
+    "ape": 1.0888,
+    "mass": 1.0131
+  },
+  "build_note": "Listed 6-4, 215 lb, No. 24 (RealGM); 6-10¾ wingspan at the 2015 draft combine (Tankathon; Inside SoCal)",
+  "kicker": "BULLS 111 · SPURS 107 · DEC 18",
+  "hook": [
+    "Norman Powell, tied 105–105,",
+    "Wembanyama on him."
+  ],
+  "clock": "Q4 · 0:48.5",
+  "us": "CHI",
+  "them": "SAS",
+  "score_before": [
+    105,
+    105
+  ],
+  "score_make": [
+    108,
+    105
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "His 4th three of the night.",
+    "Bulls up 3 with 48.5 left."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Bulls",
+    "them": "Spurs",
+    "us_pts": 111,
+    "them_pts": 107
+  },
+  "star": {
+    "name": "Norman Powell",
+    "big": 24,
+    "big_label": "points, 13 in the 4th",
+    "lines": [
+      "4 of 8 from three",
+      "Josh Giddey: 13-10-10"
+    ]
+  },
+  "story": "Norman Powell scored 24, 13 of them in the fourth, and hit the go-ahead three over Victor Wembanyama with 48.5 seconds left as the Bulls ended the Spurs' six-game winning streak.",
+  "aria": "Animated Short: Norman Powell's pull-up three over Victor Wembanyama with 48.5 seconds left, breaking a 105 to 105 tie. The Bulls beat the Spurs 111 to 107; Powell had 24 and Josh Giddey a triple-double. An original illustration, not traced from footage, not to scale."
+}

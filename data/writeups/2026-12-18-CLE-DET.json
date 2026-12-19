@@ -1,0 +1,103 @@
+{
+ "headline": "Pistons snap their skid without Cunningham",
+ "dek": "Ausar Thompson had 18 points and 13 rebounds and Kevin Huerter went 3 of 3 from three as the Pistons snapped a three-game skid.",
+ "three": [
+  [
+   "Ausar Thompson: 18 points and 13 rebounds",
+   "6 of 9 from the field and 6 of 8 at the line, with 4 assists."
+  ],
+  [
+   "Pistons led 60–53 at the half and 90–80 after three; Cleveland got no closer than three in the second half",
+   "Seven Pistons scored in double figures, led by Ausar Thompson’s 18."
+  ],
+  [
+   "Won it off the bench and from three",
+   "Bench points 48–40; assists 28–25. Detroit’s bench outscored Cleveland’s 48–40, and the Pistons made 16 threes to 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   48,
+   40
+  ],
+  [
+   "Assists",
+   28,
+   25
+  ],
+  [
+   "Threes made",
+   16,
+   12
+  ],
+  [
+   "Rebounds",
+   38,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Ausar Thompson",
+   "DET",
+   "13 rebounds, 6 of 9, 6 of 8 FT",
+   18
+  ],
+  [
+   "Kevin Huerter",
+   "DET",
+   "off the bench, 3 of 3 from three",
+   17
+  ],
+  [
+   "Daniss Jenkins",
+   "DET",
+   "3 threes, 5 assists",
+   15
+  ],
+  [
+   "John Collins",
+   "DET",
+   "13 rebounds",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   27,
+   27,
+   29
+  ],
+  "home": [
+   33,
+   27,
+   30,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-18-CLE-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "10 of 19 · 2 of 7 from three",
+    26
+   ],
+   [
+    "Peyton Watson",
+    "CLE",
+    "off the bench · 7 of 11",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}
