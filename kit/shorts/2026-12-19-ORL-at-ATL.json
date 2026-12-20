@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-19-ORL-ATL.html",
+ "team": "ATL",
+ "home": true,
+ "number": "7",
+ "player": "Nickeil Alexander-Walker",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0584,
+  "mass": 0.9828
+ },
+ "build_note": "Listed 6-5, 205 lb (Basketball-Reference; Wikipedia); 6-9½ wingspan at the 2019 draft combine (NBADraft.net); No. 7 (Basketball-Reference)",
+ "kicker": "HAWKS 99 · MAGIC 91 · DEC 19",
+ "hook": [
+  "Nickeil Alexander-Walker,",
+  "Magic within 89–87."
+ ],
+ "clock": "Q4 · 5:09",
+ "us": "ATL",
+ "them": "ORL",
+ "score_before": [
+  89,
+  87
+ ],
+ "score_make": [
+  92,
+  87
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Hawks by 5 with 5:09 left.",
+  "Orlando never got within a basket again."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hawks",
+  "them": "Magic",
+  "us_pts": 99,
+  "them_pts": 91
+ },
+ "star": {
+  "name": "Nickeil Alexander-Walker",
+  "big": 24,
+  "big_label": "points, 7 in the 4th",
+  "lines": [
+   "7 rebounds · 6 assists",
+   "Corey Kispert: 15 off the bench"
+  ]
+ },
+ "story": "Nickeil Alexander-Walker scored 24 and answered Orlando's push with a three at 5:09 as the Hawks beat the Magic for the seventh straight time.",
+ "aria": "Animated Short: Nickeil Alexander-Walker's 3-pointer with 5:09 left, right after Orlando had cut the Hawks' lead to 89 to 87. The Hawks beat the Magic 99 to 91; Alexander-Walker had 24. An original illustration, not traced from footage, not to scale."
+}

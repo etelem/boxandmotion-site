@@ -1,0 +1,103 @@
+{
+ "headline": "Alexander-Walker's 24 holds off the Magic",
+ "dek": "Nickeil Alexander-Walker scored 24 and the Hawks beat Orlando for the seventh straight time.",
+ "three": [
+  [
+   "Nickeil Alexander-Walker: 24 points, 7 rebounds, 6 assists",
+   "7 in the fourth quarter, including the three that answered Orlando’s cut to 89–87."
+  ],
+  [
+   "Hawks won the second quarter 39–28, led by 12 in the third and held on when Orlando got within 2 in the fourth",
+   "Nickeil Alexander-Walker and Corey Kispert combined for 39 of 99."
+  ],
+  [
+   "Won it passing and off the bench",
+   "Assists 33–23; bench points 40–20. Atlanta assisted 33 of its 38 baskets and its bench outscored Orlando’s 40–20."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   33,
+   23
+  ],
+  [
+   "Bench points",
+   40,
+   20
+  ],
+  [
+   "Turnovers forced",
+   15,
+   7
+  ],
+  [
+   "Steals",
+   7,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "ORL"
+ ],
+ "top": [
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "7 of 9 FT, 7 rebounds, 6 assists",
+   24
+  ],
+  [
+   "Corey Kispert",
+   "ATL",
+   "off the bench, 5 assists",
+   15
+  ],
+  [
+   "Kingston Flemings",
+   "ATL",
+   "5 of 8, 6 assists",
+   12
+  ],
+  [
+   "Onyeka Okongwu",
+   "ATL",
+   "8 rebounds",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   28,
+   21,
+   20
+  ],
+  "home": [
+   18,
+   39,
+   20,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-19-ORL-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Desmond Bane",
+    "ORL",
+    "7 of 15 · 5 of 11 from three",
+    22
+   ],
+   [
+    "Jalen Suggs",
+    "ORL",
+    "9 rebounds · 8 of 17",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
