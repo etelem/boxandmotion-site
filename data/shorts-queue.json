@@ -13,6 +13,32 @@
    "description": "Down 104-103 with 17.1 seconds left, Minnesota took a timeout: Hyland to Gobert at the arc, Lopez steps up, Kuminga cuts along the baseline, and Gobert's bounce pass sets up the winning dunk with 6.4 left. Timberwolves 105, Clippers 104.",
    "x_text": "Down 104-103, 17.1 left, out of a timeout: Gobert at the arc, Kuminga's baseline cut, a bounce pass and the winning dunk with 6.4 left. Timberwolves 105, Clippers 104.",
    "hashtags": "#NBA #Shorts #Timberwolves #Kuminga"
+  },
+  {
+   "kind": "scouting report",
+   "added": "2026-12-20",
+   "mp4": "https://boxandmotion.com/anim/luka-doncic-floater.mp4",
+   "mp4_path": "src/anim/luka-doncic-floater.mp4",
+   "page": "boxandmotion.com/players/luka-doncic-december/",
+   "id_file": "data/players/luka-doncic-december.json",
+   "id_field": "move.youtube",
+   "title": "Luka Dončić's change of pace, explained | Box & Motion scouting report",
+   "description": "Luka Dončić scored 42.0 points a game from Dec 12 to 18, with a Lakers-record 31 in one quarter. How he sets it up: full speed downhill, the brakes, then a slow, soft floater over the big who dropped back.",
+   "x_text": "Luka Dončić averaged 42.0 points from Dec 12 to 18, with a Lakers-record 31 in one quarter. His change of pace: full speed, the brakes, then the float, in motion.",
+   "hashtags": "#NBA #Shorts #Lakers #LukaDoncic"
+  },
+  {
+   "kind": "coach's board",
+   "added": "2026-12-20",
+   "mp4": "https://boxandmotion.com/anim/nets-randle-fadeaway-ato.mp4",
+   "mp4_path": "src/anim/nets-randle-fadeaway-ato.mp4",
+   "page": "boxandmotion.com/coaches/jordi-fernandez/",
+   "id_file": "data/deepdives.json",
+   "id_field": "boards[anim=nets-randle-fadeaway-ato.html].youtube",
+   "title": "Jordi Fernández's buzzer-beater play, on the board | Nets vs Pistons",
+   "description": "Tied 106-106 at Detroit with 1.8 seconds left, Brooklyn took a timeout: Julius Randle posts up John Collins in the lane, Egor Demin lofts the inbound in to him, and Randle turns and fades toward the corner for a 15-footer at the horn. Nets 108, Pistons 106.",
+   "x_text": "Tied 106-106, 1.8 left, out of a timeout: Demin's lob to Randle in the post, and the fadeaway at the horn. Nets 108, Pistons 106.",
+   "hashtags": "#NBA #Shorts #Nets #JuliusRandle"
   }
  ]
 }

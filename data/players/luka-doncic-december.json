@@ -1,0 +1,40 @@
+{
+ "slug": "luka-doncic-december",
+ "name": "Luka Dončić",
+ "team": "LAL",
+ "published": "2026-12-19",
+ "week": "Week of Dec 12",
+ "lede": "Back after missing two games, he scored 31 in the first quarter at Minnesota, the most the Lakers have ever scored in a quarter, and finished with 42. Two nights later, in the same building, he scored 42 again with 11 assists and 16 in the fourth.",
+ "dek": "42 a night, and the change of pace: full speed, the brakes, then the float.",
+ "bio": "No. 77 · Lakers · 6-8 · 9th NBA season",
+ "card": "42.0 points a game this week",
+ "stats": [["42.0", "points per game"], ["2", "games, both wins"], ["31", "points in one quarter, a Lakers record"], ["14", "threes"]],
+ "move": {
+  "kicker": "How he sets it up",
+  "title": "The brakes",
+  "text": "He beats bigger, faster defenders with timing. He “stops on a dime and slowly elevates into his floater,” Will Gottlieb wrote for Bleacher Report, and The Ringer's Rob Mahoney pointed to “the way he slams on the brakes and shifts gears.” NBA Underground's Noah Leeman calls the floaters “an important part of his arsenal against suffocating defenders.” This week the damage came mostly from deep: 14 threes in two games.",
+  "anim": "luka-doncic-floater.html",
+  "steps": [["Full speed", "Downhill. The big drops back to the rim."], ["The brakes", "He stops on a dime. The big stops too."], ["The float", "A slow rise, high and soft, over the reach."]]
+ },
+ "log": [
+  ["Dec 18", "at Timberwolves", "W 131–116", 42, 7, 11, "14–27", null],
+  ["Dec 16", "at Timberwolves", "W 121–118", 42, 4, 4, "13–28", "8–16"]
+ ],
+ "note": "The Lakers played three times this week; he missed Dec 14 against New Orleans (calf). Free throws: 8 of 10 both nights. He made six threes on Dec 18; the attempts aren't confirmed by two sources, so that cell shows a dash. One box score has 8 rebounds on Dec 18; AP, NBC Sports and Lakers Nation have 7.",
+ "sources": [
+  ["FantasyData: Lakers vs Timberwolves box score, Dec 16, 2026", "https://fantasydata.com/nba/boxscore/24257-los-angeles-lakers-vs-minnesota-timberwolves-dec-16-2026", "Dec 16 line: 42 pts, 4 reb, 4 ast, 13–28 FG, 8–16 3PT, 8–10 FT; 121–118 final"],
+  ["Plain Text Sports: Lakers at Timberwolves, Dec 16, 2026", "https://plaintextsports.com/nba/2026-12-16/lal-min", "Dec 16 box and play-by-play check (from our recap): 13 of 28, 8 of 16 from three, 31 in the first quarter"],
+  ["Yahoo Sports: Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win", "https://sports.yahoo.com/nba/article/luka-doncic-breaks-kobe-bryants-lakers-record-with-31-point-first-quarter-finishes-with-42-in-win-052120250.html", "Written check: 42 points, 4 rebounds, 4 assists, 13 of 28; 31 passes Kobe Bryant's 30 as the Lakers' most in a quarter"],
+  ["ABC News (AP): Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense", "https://abcnews.com/Sports/wireStory/lakers-hold-off-timberwolves-121-118-luka-doncics-138997176", "Written check: 42 points, the 31-point first quarter as the most in team history, back from injury"],
+  ["Yahoo Sports (ClutchPoints): Lakers' Austin Reaves matches career high with bonkers night vs. Timberwolves", "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-matches-career-061120666.html", "Back after missing the previous two games"],
+  ["NBC Sports: Luka Dončić goes off for 31-point first quarter (player news)", "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/luka-doncic-goes-off-for-31-point-first-quarter", "Dec 16: 8 of 10 FT, eight threes; Dec 18: 42 pts, 14–27 FG, six threes, 8–10 FT, 7 reb, 11 ast; the calf injury"],
+  ["Yahoo Sports (AP): Luka Doncic scores 42 as Lakers beat Timberwolves 131-116", "https://sports.yahoo.com/nba/articles/luka-doncic-scores-42-lakers-045459835.html", "Dec 18 written check: 42 points, 11 assists, 7 rebounds; 131–116 final"],
+  ["Lakers Nation: Recap: Luka Doncic Takes Over Late To Lead Lakers To Another Win Over Timberwolves", "https://lakersnation.com/recap-luka-doncic-takes-over-late-to-lead-lakers-to-another-win-over-timberwolves/", "Dec 18 check: 42 points, 7 rebounds, 11 assists"],
+  ["Field Level Media: Luka Doncic (42), Austin Reaves (35) carry Lakers past Timberwolves", "https://fieldlevelmedia.com/nba/luka-doncic-42-austin-reaves-35-carry-lakers-past-timberwolves/", "Dec 18: 16 points in the fourth (from our recap)"],
+  ["Bleacher Report (Will Gottlieb, Jan 2020): How Luka Doncic Gets Buckets Where NBA Giants Usually Dominate", "https://bleacherreport.com/articles/2871415-how-luka-doncic-gets-buckets-where-nba-giants-usually-dominate", "The move: staccato hesitations; stops on a dime and slowly elevates into his floater"],
+  ["The Ringer (Rob Mahoney, Apr 2020): What We Learned by Watching Every Shot Luka Doncic Has Taken This Season", "https://www.theringer.com/2020/04/07/nba/nba-every-shot-luka-doncic-dallas-mavericks", "The move: slams on the brakes and shifts gears; a slight hesitation opens the lane"],
+  ["The NBA Underground (Noah Leeman): Luka's Scoring", "https://thenbaunderground.com/player-breakdowns/lukas-scoring", "The move: deceleration as a weapon; floaters against suffocating defenders"],
+  ["Basketball-Reference: Luka Dončić", "https://www.basketball-reference.com/players/d/doncilu01.html", "Height, weight, number"],
+  ["CraftedNBA: Luka Dončić", "https://craftednba.com/players/luka-doncic", "Wingspan (figure build)"]
+ ]
+}

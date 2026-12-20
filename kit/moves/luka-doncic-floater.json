@@ -1,0 +1,30 @@
+{
+  "out": "luka-doncic-floater.html",
+  "team": "LAL",
+  "number": "77",
+  "name": "Luka Dončić",
+  "title": "The brakes",
+  "sub": "42.0 points a game, Dec 12–18",
+  "kicker": "Scouting report · Luka Dončić",
+  "build": {
+    "tall": 1.025641,
+    "ape": 1.0375,
+    "mass": 1.021325,
+    "skin": "#e9c3a2",
+    "hairColor": "#86603d",
+    "hair": "tousled",
+    "wristband": "#552583",
+    "legSleeve": "#ece9e2"
+  },
+  "build_note": "Listed 6-8, 230 lb (Basketball-Reference, RealGM); reported 6-11 wingspan (CraftedNBA). Look from kit/looks.json (approved).",
+  "kit": {
+    "jersey": "#552583",
+    "number": "#FDB927"
+  },
+  "steps": [
+    ["1", "Full speed", "Downhill. The big drops back to the rim."],
+    ["2", "The brakes", "He stops on a dime. The big stops too."],
+    ["3", "The float", "A slow rise, high and soft, over the reach."]
+  ],
+  "aria": "Animated illustration of Luka Dončić's change of pace: he drives downhill at full speed while the opposing big man backpedals toward the rim, slams on the brakes and stops on a dime, then rises slowly off one foot and lofts a high, soft one-handed floater over the big's late reach. Afterimages show his speed and bunch up as he stops, skid marks mark the stop and a pace meter drops from full speed to brakes. An original drawing, not traced from footage, not to scale."
+}
