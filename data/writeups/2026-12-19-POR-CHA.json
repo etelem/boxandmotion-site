@@ -1,0 +1,111 @@
+{
+ "headline": "Camara's tying three and Morant's season-high 31 beat Charlotte",
+ "dek": "Toumani Camara tied it with 3.3 seconds left in regulation and scored eight in overtime; Ja Morant had a season-high 31.",
+ "three": [
+  [
+   "Ja Morant: a season-high 31 points",
+   "He scored all nine in Portland’s 9–1 run to end the third quarter, on 11 of 19 shooting."
+  ],
+  [
+   "Blazers down 56–49 at the half, won overtime 13–2",
+   "Ja Morant and Toumani Camara combined for 54 of 119."
+  ],
+  [
+   "Won it on the glass and from three",
+   "Rebounds 56–36; threes made 18–13. Portland out-rebounded Charlotte 56–36 and made 18 threes to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   56,
+   36
+  ],
+  [
+   "Threes made",
+   18,
+   13
+  ],
+  [
+   "Assists",
+   31,
+   23
+  ],
+  [
+   "Steals",
+   7,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "POR",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Ja Morant",
+   "POR",
+   "11 of 19, 7 assists, a season high",
+   31
+  ],
+  [
+   "Toumani Camara",
+   "POR",
+   "7 of 14 from three, 8 in overtime",
+   23
+  ],
+  [
+   "Scoot Henderson",
+   "POR",
+   "6 of 11, 2 of 3 from three",
+   18
+  ],
+  [
+   "Deni Avdija",
+   "POR",
+   "12 rebounds, 9 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   23,
+   32,
+   25,
+   13
+  ],
+  "home": [
+   20,
+   36,
+   27,
+   23,
+   2
+  ],
+  "ot": true
+ },
+ "source": "kit/configs/2026-12-19-POR-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Coby White",
+    "CHA",
+    "6 of 9 from three · 8 of 8 at the line",
+    30
+   ],
+   [
+    "Naz Reid",
+    "CHA",
+    "12 of 23 · 8 rebounds · 3 steals",
+    28
+   ],
+   [
+    "Brandon Miller",
+    "CHA",
+    "6 of 18 · 4 assists",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

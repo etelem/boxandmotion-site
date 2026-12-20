@@ -1,0 +1,109 @@
+{
+ "headline": "Reaves and Grimes win a fourth straight without Dončić",
+ "dek": "Austin Reaves scored 27 and Quentin Grimes 25 as the Lakers won without Luka Dončić.",
+ "three": [
+  [
+   "Austin Reaves: 27 points, 8 assists",
+   "He set up Ziaire Williams’ go-ahead three and Quentin Grimes’ clinching three-point play."
+  ],
+  [
+   "Lakers down 86–84 after three, won the fourth 30–20",
+   "Austin Reaves and Quentin Grimes combined for 52 of 114."
+  ],
+  [
+   "Won it at the line and on defense",
+   "Free throws made 28–18; rebounds 43–39. L.A. made 28 free throws to 18 and blocked 6 shots to 1."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   28,
+   18
+  ],
+  [
+   "Rebounds",
+   43,
+   39
+  ],
+  [
+   "Steals",
+   13,
+   11
+  ],
+  [
+   "Blocks",
+   6,
+   1
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "DEN"
+ ],
+ "top": [
+  [
+   "Austin Reaves",
+   "LAL",
+   "8 of 21, 8 assists, 7 of 9 at the line",
+   27
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "8 of 15, 7 assists",
+   25
+  ],
+  [
+   "Ziaire Williams",
+   "LAL",
+   "5 of 7, 3 of 4 from three",
+   14
+  ],
+  [
+   "Collin Sexton",
+   "LAL",
+   "5 of 11, 4 of 4 at the line",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   35,
+   23,
+   30
+  ],
+  "home": [
+   34,
+   26,
+   26,
+   20
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-19-LAL-at-DEN.json",
+ "loser": {
+  "top": [
+   [
+    "Jamal Murray",
+    "DEN",
+    "10 of 19 · 10 assists · 7 rebounds",
+    29
+   ],
+   [
+    "Nikola Jokić",
+    "DEN",
+    "5 of 12 · 7 assists",
+    18
+   ],
+   [
+    "Cameron Johnson",
+    "DEN",
+    "5 of 11 · 2 of 4 from three",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

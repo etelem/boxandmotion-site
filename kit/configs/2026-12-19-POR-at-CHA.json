@@ -1,0 +1,226 @@
+{
+ "team": "POR",
+ "D": "  const D = {\n    date: 'Sat, Dec 19, 2026',\n    us: 119, them: 108, record: '17–11', usName: 'Blazers', themName: 'Hornets',\n    quarters: [[26, 20], [23, 36], [32, 27], [25, 23]],\n    leadThem: 12,\n    star: {name: 'Ja Morant', stats: [['Points', 31, 35], ['Rebounds', 3, 5], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Ja Morant', pts: 31, note: '11 of 19 · 7 assists · a season high'},\n      {name: 'Toumani Camara', pts: 23, note: '7 of 14 from three · 8 in overtime'},\n      {name: 'Scoot Henderson', pts: 18, note: '6 of 11 · 2 of 3 from three'},\n      {name: 'Deni Avdija', pts: 16, note: '12 rebounds · 9 assists'},\n      {name: 'Robert Williams III', pts: 10, note: '5 of 6 · 10 rebounds'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 56, them: 36},\n      {label: 'Threes made', us: 18, them: 13},\n      {label: 'Assists', us: 31, them: 23},\n    ],\n    gaps: [\n      {label: 'Steals', us: 7, them: 14},\n      {label: 'Blocks', us: 2, them: 10},\n    ],\n    next: {opp: 'at Nets', when: 'Mon, Dec 21, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Toumani Camara's corner 3-pointer with 3.3 seconds left in regulation that tied it 106–106. Naz Reid's two free throws with 7.6 seconds left had put Charlotte up 106–103; on the inbound the ball found Camara in the corner (Yahoo Sports / Hornets coverage), set up by Ja Morant (AP). Brandon Miller's leaner at the buzzer hit the front rim, and Portland won overtime 13–2. Drawn with the house jumper template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Camara ties it",
+  "subP": "Camara in the corner, 7.6 left",
+  "subL": "Toumani Camara in the corner, Hornets up 106–103 with 7.6 seconds left",
+  "m0": "Hornets +3",
+  "m1": "Tied",
+  "num": "33",
+  "cap1": "Camara from the corner. Tied 106–106.",
+  "cap2": "3.3 seconds left. Portland won overtime 13–2.",
+  "clock": [
+   7.6,
+   3.3
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Blazers at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Blazers 119, Hornets 108 (OT) · Dec 19, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Blazers at', 'Hornets'] : ['Blazers at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Camara tied it with 3.3 left,', 'then scored 8 in overtime.'] : ['Toumani Camara tied it with 3.3 seconds left in regulation and scored eight in overtime; Ja Morant had a season-high 31.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Blazers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Came back from 12 down'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Blazers down 7 at the half,', 'won overtime 13–2'] : ['Blazers down 56–49 at the half, won overtime 13–2']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Blazers’ margin underneath. Up 6 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Morant: a season-high', '31 points'] : ['Ja Morant: a season-high 31 points']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['All nine in a 9–1 run', 'to end the third.'] : ['He scored all nine in Portland’s 9–1 run to end the third quarter, on 11 of 19 shooting.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Morant and Camara:', '54 of the 119'] : ['Ja Morant and Toumani Camara combined for 54 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and from three'] : ['Won it on the glass and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hornets in gray. Portland out-rebounded', 'Charlotte 56–36.'] : ['Hornets in gray. Portland out-rebounded Charlotte 56–36 and made 18 threes to 13.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Ended Charlotte’s season-best', 'four-game win streak.'] : ['Portland ended Charlotte’s season-best four-game winning streak.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Blazers 119 · Hornets 108 · OT · Dec 19'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Camara ties it'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Morant'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Trail Blazers' 119 to 108 overtime win at Charlotte: Toumani Camara's corner 3-pointer with 3.3 seconds left in regulation that tied it 106 to 106, quarter-by-quarter scoring, Ja Morant's season-high 31 points, the top scorers, how Portland won on the glass and from three, and the next game.",
+ "figure": {
+  "player": "Toumani Camara",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.0277,
+  "label": "Toumani Camara, listed 6-7, 230 lb, No. 33 (Basketball-Reference); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Coby White",
+   30,
+   "6 of 9 from three · 8 of 8 at the line"
+  ],
+  [
+   "Naz Reid",
+   28,
+   "12 of 23 · 8 rebounds · 3 steals"
+  ],
+  [
+   "Brandon Miller",
+   18,
+   "6 of 18 · 4 assists"
+  ]
+ ],
+ "sources": [
+  [
+   "CBS Sports: Portland Trail Blazers vs. Charlotte Hornets, Dec 19, 2026 Gametracker",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261219_POR@CHA/",
+   "Full player box score, line score with OT, play-by-play (Q4 and OT clocks and scores), records, AP recap lines"
+  ],
+  [
+   "AP via ABC News: Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108",
+   "https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929",
+   "Final, tying 3 with 3.3 seconds left (Morant set it up), Miller's leaner, 12-point deficit, Morant season high, streak, Charlotte's next game"
+  ],
+  [
+   "Field Level Media via Yardbarker: Ja Morant scores 31 as Trail Blazers surge past Hornets in OT",
+   "https://www.yardbarker.com/nba/articles/ja_morant_scores_31_as_trail_blazers_surge_past_hornets_in_ot/s1_17045_44736859",
+   "Halftime 56-49, Morant's 9-1 run to end the third, Reid's late run and 7.6-second free throws, 10-0 run to close OT, season-best streak"
+  ],
+  [
+   "Yahoo Sports: Charlotte Hornets Fall to Portland Trail Blazers in OT, Ending Four-Game Win Streak",
+   "https://sports.yahoo.com/nba/articles/charlotte-hornets-fall-portland-trail-020022092.html",
+   "Inbound deflection and Camara in the corner, Miller's floater, Charlotte's next game"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score with OT (second source), Portland's next game"
+  ],
+  [
+   "Basketball-Reference: Toumani Camara",
+   "https://www.basketball-reference.com/players/c/camarto01.html",
+   "Listed height, weight and number for the figure"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker for Portland's 119–108 overtime win at Charlotte on Dec 19, 2026. All 119 Portland points and all 108 Charlotte points add up from the player lines, and the period scores (26–23–32–25–13 to 20–36–27–23–2) add up to the final; the final and the overtime are also on Plain Text Sports and in the AP story. Team shooting (43 of 90, 18 of 41 from three, 15 of 24 FT for Portland; 39 of 93, 13 of 38, 17 of 18 for Charlotte), rebounds (56–36, the same in AP), assists (31–23), steals (7–14), blocks (2–10) and turnovers (20–11) are from the box. Charlotte's 12-point lead late in the third quarter is from AP; no source gives Portland's biggest lead, so the game-flow scene shows only Charlotte's. Records and ranks are from the site's standings after Saturday's games.",
+  "Ja Morant had a season-high 31 points on 11 of 19 with 7 assists (AP; box) and scored all nine points in Portland's 9–1 run to end the third quarter, cutting the deficit to 83–81 (Field Level Media). Toumani Camara scored 23 on 7 of 14 from three, eight of them in overtime (AP; box). Deni Avdija had 16 points, 12 rebounds and 9 assists (AP). Avdija's three made it 103–98 with 3:01 left, then Naz Reid scored Charlotte's next eight points, the last two on free throws with 7.6 seconds to go, for a 106–103 lead (Field Level Media; play-by-play). Portland closed overtime on a 10–0 run and won it 13–2; Moussa Diabaté's putback was Charlotte's only basket in it (Field Level Media; play-by-play). Coby White led Charlotte with 30 and Reid had 28 (AP). The loss ended Charlotte's season-best four-game winning streak (AP; Field Level Media). Next: Portland plays at Brooklyn on Monday (Plain Text Sports), Charlotte hosts Philadelphia on Monday (AP).",
+  "The play of the game is an original illustration of Camara's tying 3-pointer: AP writes that 'Camara made a 3-pointer with 3.3 seconds left in regulation to send the game into overtime' and that Morant set it up; Yahoo Sports' Hornets coverage says Reid deflected the inbound pass and 'the basketball found its way to Toumani Camara in the corner for a game-tying 3-pointer'; the CBS play-by-play has it at 0:03, from 103–106 to 106–106. Field Level Media has Reid's free throws at 7.6 seconds. So the board goes from Hornets +3 to tied, clock 7.6 to 3.3. Brandon Miller's leaner at the end hit the front rim (AP). The house jumper is drawn for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Portland Trail Blazers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Toumani Camara's listed 6-foot-7 and 230 pounds with No. 33 (Basketball-Reference), arms at body proportion (no wingspan from a named measurement), in Portland's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ]
+}

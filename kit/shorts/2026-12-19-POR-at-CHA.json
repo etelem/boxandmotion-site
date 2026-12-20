@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-19-POR-CHA.html",
+  "team": "POR",
+  "home": false,
+  "number": "33",
+  "player": "Toumani Camara",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0128,
+    "ape": 1.0,
+    "mass": 1.0277
+  },
+  "build_note": "Listed 6-7, 230 lb, No. 33 (Basketball-Reference); no sourced wingspan",
+  "kicker": "BLAZERS 119 · HORNETS 108 · OT · DEC 19",
+  "hook": [
+    "Toumani Camara, down 3,",
+    "7.6 seconds left."
+  ],
+  "clock": "Q4 · 0:03.3",
+  "us": "POR",
+  "them": "CHA",
+  "score_before": [
+    103,
+    106
+  ],
+  "score_make": [
+    106,
+    106
+  ],
+  "stamp": "TIES IT",
+  "beat": [
+    "From the corner. Tied 106–106.",
+    "Then 8 of his 23 in overtime."
+  ],
+  "final": {
+    "label": "FINAL · OT",
+    "us": "Blazers",
+    "them": "Hornets",
+    "us_pts": 119,
+    "them_pts": 108
+  },
+  "star": {
+    "name": "Toumani Camara",
+    "big": 23,
+    "big_label": "points, 8 in overtime",
+    "lines": [
+      "7 of 14 from three",
+      "Ja Morant: 31, a season high"
+    ]
+  },
+  "story": "Down 106–103 with 7.6 seconds left, the ball found Toumani Camara in the corner. His three tied it with 3.3 left, and he scored 8 in overtime as Portland won it 13–2.",
+  "aria": "Animated Short: Toumani Camara's corner three with 3.3 seconds left in regulation that tied the Hornets 106 to 106. The Trail Blazers won 119 to 108 in overtime; Camara scored 23, eight in overtime, and Ja Morant had a season-high 31. An original illustration, not traced from footage, not to scale."
+}

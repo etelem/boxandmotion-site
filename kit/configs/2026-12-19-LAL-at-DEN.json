@@ -1,0 +1,217 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Sat, Dec 19, 2026',\n    us: 114, them: 106, record: '22–6', usName: 'Lakers', themName: 'Nuggets',\n    quarters: [[26, 34], [35, 26], [23, 26], [30, 20]],\n    leadUs: 8, leadThem: 10,\n    star: {name: 'Austin Reaves', stats: [['Points', 27, 30], ['Rebounds', 4, 5], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'Austin Reaves', pts: 27, note: '8 of 21 · 8 assists · 7 of 9 at the line'},\n      {name: 'Quentin Grimes', pts: 25, note: '8 of 15 · 7 assists'},\n      {name: 'Ziaire Williams', pts: 14, note: '5 of 7 · 3 of 4 from three'},\n      {name: 'Collin Sexton', pts: 14, note: '5 of 11 · 4 of 4 at the line'},\n      {name: 'Jake LaRavia', pts: 13, note: '4 of 9 · 3 steals'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 28, them: 18},\n      {label: 'Rebounds', us: 43, them: 39},\n      {label: 'Steals', us: 13, them: 11},\n      {label: 'Blocks', us: 6, them: 1},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 37, them: 38},\n    ],\n    next: {opp: 'vs Pacers', when: 'Mon, Dec 21, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ziaire Williams' 3-pointer off Austin Reaves' pass with 1:57 left that put the Lakers ahead 107–105 for good, after Nikola Jokić's free throws had Denver up 105–104; the Lakers closed on a 10–1 run. Drawn with the house jumper template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Williams goes ahead",
+  "subP": "Ziaire Williams, 1:57 left",
+  "subL": "Ziaire Williams off Austin Reaves’ pass, Nuggets up 105–104 with 1:57 left",
+  "m0": "Nuggets +1",
+  "m1": "Lakers +2",
+  "num": "11",
+  "cap1": "Ziaire Williams from three. Lakers by 2.",
+  "cap2": "107–105 with 1:57 left. Ahead for good.",
+  "clock": [
+   120,
+   117
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Nuggets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 114, Nuggets 106 · Dec 19, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Nuggets'] : ['Lakers at Nuggets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Reaves 27, Grimes 25,', 'and no Dončić.'] : ['Austin Reaves scored 27 and Quentin Grimes 25 as the Lakers won without Luka Dončić.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Four straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers down 2 after three,', 'won the fourth 30–20'] : ['Lakers down 86–84 after three, won the fourth 30–20']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Nuggets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin underneath. Down 8 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Reaves: 27 points,', '8 assists'] : ['Austin Reaves: 27 points, 8 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Set up the go-ahead three', 'and the clinching and-one.'] : ['He set up Ziaire Williams’ go-ahead three and Quentin Grimes’ clinching three-point play.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Reaves and Grimes:', '52 of the 114'] : ['Austin Reaves and Quentin Grimes combined for 52 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on defense'] : ['Won it at the line and on defense']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nuggets in gray. L.A. made 28 free', 'throws to 18, blocked 6 shots to 1.'] : ['Nuggets in gray. L.A. made 28 free throws to 18 and blocked 6 shots to 1.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pacers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '11–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['A 3–0 road trip, with', 'Dončić out (calf).'] : ['The Lakers swept a three-game road trip; Luka Dončić sat with a right calf contusion.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 114 · Nuggets 106 · Dec 19'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Williams goes ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Reaves'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 365 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 114 to 106 road win over the Nuggets: Ziaire Williams' 3-pointer off Austin Reaves' pass with 1 minute 57 seconds left that put the Lakers ahead 107 to 105 for good, quarter-by-quarter scoring, Reaves' 27 points and 8 assists, the top scorers, how the Lakers won at the line and on defense, and the next game.",
+ "figure": {
+  "player": "Ziaire Williams",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9103,
+  "label": "Ziaire Williams, listed 6-9, 185 lb, No. 11 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Jamal Murray",
+   29,
+   "10 of 19 · 10 assists · 7 rebounds"
+  ],
+  [
+   "Nikola Jokić",
+   18,
+   "5 of 12 · 7 assists"
+  ],
+  [
+   "Cameron Johnson",
+   14,
+   "5 of 11 · 2 of 4 from three"
+  ]
+ ],
+ "sources": [
+  [
+   "CBS Sports: Los Angeles Lakers vs. Denver Nuggets, Dec 19, 2026 Gametracker",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261219_LAL@DEN/",
+   "Full player box score, line score, fourth-quarter play-by-play (clocks, scores, assists), records"
+  ],
+  [
+   "AP via ABC News: Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
+   "https://abcnews.com/Sports/wireStory/reaves-scores-27-lakers-beat-nuggets-doncic-114-139069529",
+   "Final, Williams' go-ahead three at 1:57, Kessler's dunk and block, Grimes' three-point play, biggest leads (down 10, up 8), halftime, injuries, Denver's trade newcomers, streaks, next games"
+  ],
+  [
+   "The Sporting Tribune: Short-handed Lakers outlast Nuggets behind gritty effort to sweep road trip",
+   "https://thesportingtribune.com/2026/12/19/short-handed-lakers-beat-nuggets-behind-gritty-effort-to-sweep-road-trip",
+   "Go-ahead three at 1:57, 10-1 closing run, 112-106 with 33 seconds left, road-trip sweep, 22-6, quotes"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Final score (second source), Lakers' next game"
+  ],
+  [
+   "RealGM: Ziaire Williams",
+   "https://basketball.realgm.com/player/Ziaire-Williams/Summary/137400",
+   "Listed height, weight and number for the figure"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker for the Lakers' 114–106 win at Denver on Dec 19, 2026. All 114 Los Angeles points and all 106 Denver points add up from the player lines, and the quarter scores (26–35–23–30 to 34–26–26–20) add up to the final; the final is also in the AP story and on Plain Text Sports. Team shooting (37 of 78, 12 of 34 from three, 28 of 35 FT for the Lakers; 38 of 83, 12 of 31, 18 of 24 for Denver), rebounds (43–39, player totals), assists (26–26), steals (13–11), blocks (6–1) and turnovers (15–15) are from the box. The biggest leads (Denver by 10 in the first quarter, the Lakers by 8 in the second) are from AP. Records and ranks are from the site's standings after Saturday's games.",
+  "Austin Reaves had 27 points and 8 assists and Quentin Grimes 25 with 7 assists (AP; box). Luka Dončić sat with a right calf contusion; Matisse Thybulle and Adou Thiero were also out (AP; The Sporting Tribune). The Lakers led 61–60 at the half; Jamal Murray scored 14 in the third quarter as Denver went up by six, and the Nuggets led 86–84 after three (AP; box). Christian Braun's corner three made it 103–100 Denver with 3:53 left; Ziaire Williams' three off Reaves' pass put the Lakers ahead for good with 1:57 left, Walker Kessler dunked for 109–106 and then blocked Murray, and Grimes' three-point play made it 112–106 with 33 seconds left (AP; The Sporting Tribune; play-by-play). The Lakers closed on a 10–1 run (The Sporting Tribune; play-by-play). Kessler had 12 points, 13 rebounds and 3 blocks (AP). Murray had 29 points and 10 assists and Nikola Jokić 18 (AP). Rui Hachimura, Derrick Jones Jr. and Kris Dunn played their first game for Denver after coming from the Clippers in the Aaron Gordon trade (AP). The Lakers have won four straight and swept a three-game road trip (AP; The Sporting Tribune). Next: the Lakers host Indiana on Monday, Denver plays at the Clippers on Monday (AP).",
+  "The play of the game is an original illustration of Ziaire Williams' go-ahead 3-pointer: the CBS Sports play-by-play has 'Ziaire Williams makes three point jump shot' assisted by Reaves at 1:57 of the fourth, from 104–105 to 107–105, right after Jokić's two free throws at 2:52; AP: 'Ziaire Williams' 3-pointer put Los Angeles ahead for good with 1:57 left'; The Sporting Tribune: 'Ziaire Williams buried a go-ahead 3-pointer with 1:57 remaining.' So the board goes from Nuggets +1 to Lakers +2. The house jumper is drawn for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Ziaire Williams' listed 6-foot-9 and 185 pounds with No. 11 (RealGM), arms at body proportion (no wingspan from a named measurement), in the Lakers' road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ]
+}
