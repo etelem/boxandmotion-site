@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-19-CHI-DAL.html",
+  "team": "DAL",
+  "home": true,
+  "number": "32",
+  "player": "Cooper Flagg",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0385,
+    "ape": 1.0,
+    "mass": 0.9582
+  },
+  "build_note": "Listed 6-9, 205 lb, No. 32 (RealGM, Wikipedia); no sourced wingspan",
+  "kicker": "MAVERICKS 128 · BULLS 107 · DEC 19",
+  "hook": [
+    "Cooper Flagg's step-back three",
+    "on his way to 48"
+  ],
+  "clock": "Q3 · 6:35",
+  "us": "DAL",
+  "them": "CHI",
+  "score_before": [
+    70,
+    61
+  ],
+  "score_make": [
+    73,
+    61
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Off Santi Aldama's pass.",
+    "Mavericks by 12. Flagg up to 32."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Mavericks",
+    "them": "Bulls",
+    "us_pts": 128,
+    "them_pts": 107
+  },
+  "star": {
+    "name": "Cooper Flagg",
+    "big": 48,
+    "big_label": "points on 18 of 24",
+    "lines": [
+      "8 assists, 7 rebounds",
+      "His last game as a teenager"
+    ]
+  },
+  "story": "Dallas opened 11–0 and never trailed. Cooper Flagg scored 48 on 18 of 24 in his last game before turning 20, and sat the last 5:05.",
+  "aria": "Animated Short: Cooper Flagg's step-back 3-pointer off Santi Aldama's pass with 6:35 left in the third quarter that made it 73–61 Mavericks. Dallas beats Chicago 128–107; Flagg had 48 points on 18 of 24 with 8 assists and 7 rebounds. An original illustration, not traced from footage, not to scale."
+}

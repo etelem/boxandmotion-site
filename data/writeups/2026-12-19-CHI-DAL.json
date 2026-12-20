@@ -1,0 +1,103 @@
+{
+ "headline": "Flagg's 48 carries Dallas past Chicago",
+ "dek": "Cooper Flagg scored 48 on 18 of 24 in his last game as a teenager. Dallas never trailed.",
+ "three": [
+  [
+   "Cooper Flagg: 48 points on 18 of 24 shooting",
+   "25 by halftime, 36 after three, then sat the last 5:05."
+  ],
+  [
+   "Mavericks opened 11–0, led 60–45 at the half and never trailed",
+   "Cooper Flagg and Zaccharie Risacher combined for 63 of 128."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Paint points 78–42; rebounds 50–35. Dallas outscored Chicago 78–42 in the paint and out-rebounded them 50–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Paint points",
+   78,
+   42
+  ],
+  [
+   "Rebounds",
+   50,
+   35
+  ],
+  [
+   "Assists",
+   29,
+   24
+  ],
+  [
+   "Threes made",
+   8,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "18 of 24, 10 of 12 FT",
+   48
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "7 of 10",
+   15
+  ],
+  [
+   "Morez Johnson Jr.",
+   "DAL",
+   "9 rebounds, 3 blocks",
+   14
+  ],
+  [
+   "Walter Clayton Jr.",
+   "DAL",
+   "off the bench, 6 of 6 FT",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   19,
+   26,
+   31,
+   31
+  ],
+  "home": [
+   33,
+   27,
+   30,
+   38
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-19-CHI-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Tre Jones",
+    "CHI",
+    "off the bench · 7 of 9 · 8 of 10 FT",
+    23
+   ],
+   [
+    "Matas Buzelis",
+    "CHI",
+    "3 of 4 from three · 6 of 6 FT",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

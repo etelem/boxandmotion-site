@@ -1,0 +1,227 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Sat, Dec 19, 2026',\n    us: 128, them: 107, record: '16–11', usName: 'Mavericks', themName: 'Bulls',\n    quarters: [[33, 19], [27, 26], [30, 31], [38, 31]],\n    leadUs: 27, leadThem: 0,\n    star: {name: 'Cooper Flagg', stats: [['Points', 48, 50], ['Rebounds', 7, 10], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 48, note: '18 of 24 · 10 of 12 FT'},\n      {name: 'Zaccharie Risacher', pts: 15, note: '7 of 10'},\n      {name: 'Morez Johnson Jr.', pts: 14, note: '9 rebounds · 3 blocks'},\n      {name: 'Walter Clayton Jr.', pts: 14, note: 'off the bench · 6 of 6 FT'},\n      {name: 'Naji Marshall', pts: 10, note: 'off the bench · 5 of 10'},\n    ],\n    edges: [\n      {label: 'Paint points', us: 78, them: 42},\n      {label: 'Rebounds', us: 50, them: 35},\n      {label: 'Assists', us: 29, them: 24},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 8, them: 12},\n      {label: 'Bench points', us: 37, them: 62},\n    ],\n    next: {opp: 'at Warriors', when: 'Tue, Dec 22, 10:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cooper Flagg's step-back three off Santi Aldama's pass with 6:35 left in the third quarter that made it 73–61, right after Norman Powell's floater had cut it to nine. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Flagg's step-back three",
+  "subP": "Flagg from deep, 6:35 left in the 3rd",
+  "subL": "Cooper Flagg off Santi Aldama's pass, Mavericks up 70–61 with 6:35 left in the third",
+  "m0": "Mavericks +9",
+  "m1": "Mavericks +12",
+  "num": "32",
+  "cap1": "Flagg's step-back three. Mavericks by 12.",
+  "cap2": "73–61 with 6:35 left in the third. Flagg up to 32.",
+  "clock": [
+   398,
+   395
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bulls at Mavericks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 128, Bulls 107 · Dec 19, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bulls at', 'Mavericks'] : ['Bulls at Mavericks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 48 on 18 of 24.', 'Dallas never trailed.'] : ['Cooper Flagg scored 48 on 18 of 24 in his last game as a teenager. Dallas never trailed.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 wins in their last 5'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 15 at the half,', 'never trailed after 11–0'] : ['Mavericks opened 11–0, led 60–45 at the half and never trailed']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}. Bulls never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 48 points', 'on 18 of 24'] : ['Cooper Flagg: 48 points on 18 of 24 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['25 by halftime, 36 after', 'three. Sat the last 5:05.'] : ['25 by halftime, 36 after three, then sat the last 5:05.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Risacher:', '63 of the 128'] : ['Cooper Flagg and Zaccharie Risacher combined for 63 of 128']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 50;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in silver, Bulls in gray.', 'Paint points: 78 to 42.'] : ['Mavericks in silver, Bulls in gray. Dallas outscored Chicago 78–42 in the paint and out-rebounded them 50–35.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Warriors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['At Golden State on Tuesday.', 'Flagg turns 20 on Monday.'] : ['At Golden State on Tuesday. Flagg turns 20 on Monday, Dec 21.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 128 · Bulls 107 · Dec 19'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Flagg’s step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 80;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 140 * k, shotX + 85 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 128 to 107 home win over the Bulls: Cooper Flagg's step-back three off Santi Aldama's pass with 6 minutes 35 seconds left in the third quarter that made it 73 to 61, quarter-by-quarter scoring as Dallas led wire to wire, Flagg's 48 points on 18 of 24, the top scorers, how Dallas won in the paint and on the glass, and the next game.",
+ "figure": {
+  "player": "Cooper Flagg",
+  "home": true,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9582,
+  "label": "Cooper Flagg, listed 6-9, 205 lb, No. 32 (RealGM, Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Tre Jones",
+   23,
+   "off the bench · 7 of 9 · 8 of 10 FT"
+  ],
+  [
+   "Matas Buzelis",
+   19,
+   "3 of 4 from three · 6 of 6 FT"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from CBS Sports' gametracker for the Mavericks' 128–107 win over Chicago at Dallas on Dec 19, 2026; Dallas's player lines checked against StatChasers. All 128 Dallas points (Flagg 48, Risacher 15, Johnson 14, Clayton 14, Marshall 10, Martin 7, Gafford 7, Aldama 7, Christie 3, Cisse 3, Sasser 0) and all 107 Chicago points (Jones 23, Buzelis 19, Powell 16, Miller 15, Williams 8, Claxton 6, Collins 6, Hawkins 4, Hield 3, Swain 3, Giddey 2, Okoro 2) add up from the player lines. The quarter scores (Dallas 33–27–30–38, Chicago 19–26–31–31) add up to the final and match Fox Sports, StatChasers and On Tap Sports Net. Field goals (49 of 91 and 36 of 82), threes (8 of 25 and 12 of 37), free throws (22 of 28 and 23 of 27), rebounds (50–35) and assists (29–24) are from the box score and match StatChasers. Paint points 78–42 are from AP (via CBS Sports), Yahoo Sports/Roundtable and Dallas Sports Journal; bench points 62–37 from AP and Dallas Sports Journal. Turnovers are left off: the player lines add to 13 and 14, StatChasers' team totals say 15 and 16.",
+  "Cooper Flagg had 48 points on 18 of 24 (2 of 5 from three, 10 of 12 FT) with 7 rebounds, 8 assists, 3 steals and 2 blocks in 33 minutes (box score). He scored 13, 12, 11 and 12 by quarter (On Tap Sports Net), had 25 at halftime and 36 after three (Dallas Sports Journal), and checked out with 5:05 left (107.5 The Game; Yahoo Sports/Roundtable). It was his last game as a teenager; he turns 20 on Monday, Dec 21 (Mavericks On SI; 107.5 The Game). Dallas scored the first 11 points (On Tap; Mavericks On SI), led 60–45 at the half (box; 107.5 The Game), never trailed (On Tap; Dallas Sports Journal) and led by as many as 27 (Yahoo Sports/Roundtable; Dallas Sports Journal; On Tap). Dallas has won four of its last five (107.5 The Game; the site's results). Chicago lost a night after winning at San Antonio; Tre Jones scored 23 off the bench and Matas Buzelis 19 (box; AP). Next: Dallas plays at Golden State on Tuesday, Dec 22, 10:30 PM ET (Covers schedule; SB Nation via Yahoo: 9:30 p.m. Central).",
+  "The play of the game is an original illustration of Flagg's three with 6:35 left in the third: after Norman Powell's driving floater cut it to 70–61 at 6:57, CBS Sports' play-by-play has Flagg's step-back three off Santi Aldama's assist at 6:35 for 73–61, and Dallas Sports Journal describes the same play ('At 6:35 of the third, Santi Aldama found Flagg for the step-back 3-pointer', taking him from 29 to 32 points). So the board goes from Mavericks +9 to Mavericks +12. No source gives the distance, so it is drawn from about 25 feet with the template's pull-up (the step-back itself isn't animated); the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Flagg's listed 6-foot-9 and 205 pounds with No. 32 (RealGM; Wikipedia), in the Mavericks' home kit; no wingspan from a named source was found, so his arms are drawn to the standard proportion. His look is the proposed one in the house look file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Chicago Bulls vs. Dallas Mavericks gametracker, Dec 19, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261219_CHI@DAL/",
+   "Player box, team totals, play-by-play (Flagg's step-back three at 6:35 Q3, 70–61 to 73–61), AP recap (paint 78–42, bench 62–37)"
+  ],
+  [
+   "StatChasers: Bulls vs Mavericks Player Stats & Box Score (Dec 19, 2026)",
+   "https://statchasers.com/nba/chicago-bulls-vs-dallas-mavericks/2026-12-19/",
+   "Dallas player lines, team shooting, line score (check)"
+  ],
+  [
+   "Fox Sports: Bulls vs. Mavericks final score, Dec 19, 2026",
+   "https://www.foxsports.com/nba/chicago-bulls-vs-dallas-mavericks-dec-19-2026-game-boxscore-106914",
+   "Line score (check)"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks rout Bulls as Cooper Flagg pours in 48 points",
+   "https://dallassportsjournal.com/dallas-mavericks-chicago-bulls-cooper-flagg-48-points-recap/",
+   "The play (6:35 Q3, Aldama to Flagg, step-back, 29 to 32 points), 25 at half, 36 after three, 27-point lead, paint and bench"
+  ],
+  [
+   "On Tap Sports Net: Bulls vs. Mavericks: Flagg's 48 powers Dallas to 128-107 win",
+   "https://ontapsportsnet.com/nba/chicago-bulls/bulls-mavericks-recap-december-19-2026/",
+   "Quarter scores, Flagg by quarter, 11–0 start, never trailed, 27-point lead, Powell's floater to 70–61"
+  ],
+  [
+   "Yahoo Sports (Roundtable): Cooper Flagg drops 48 as Mavericks thrash Bulls",
+   "https://sports.yahoo.com/nba/articles/cooper-flagg-drops-48-mavericks-034226861.html",
+   "Paint points, 27-point lead, checked out with 5:05 left"
+  ],
+  [
+   "Mavericks On SI: Cooper Flagg lights up Bulls for 48 in final game as a teenager",
+   "https://www.si.com/nba/mavericks/onsi/dallas-mavericks-cooper-flagg-lights-chicago-bulls-48-points-final-game-teenager-",
+   "Turns 20 on Dec 21, 11–0 start"
+  ],
+  [
+   "107.5 The Game: Mavericks cruise past Bulls behind Cooper Flagg's 48 points",
+   "https://www.1075thegame.com/2026/12/19/mavericks-cruise-past-bulls-behind-cooper-flaggs-48-points/",
+   "Four wins in last five, halftime score, checked out with 5:05 left, turns 20 Monday"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Stats Rundown, Mavericks thump the Bulls 128-107",
+   "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-043000986.html",
+   "Next game: at Golden State Tuesday"
+  ],
+  [
+   "Covers: Dallas Mavericks schedule and results",
+   "https://www.covers.com/sport/basketball/nba/teams/main/dallas-mavericks",
+   "Next game: Dec 22, 10:30 PM ET at Golden State"
+  ],
+  [
+   "RealGM: Cooper Flagg player profile",
+   "https://basketball.realgm.com/player/Cooper-Flagg/Summary/196882",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Wikipedia: Cooper Flagg",
+   "https://en.wikipedia.org/wiki/Cooper_Flagg",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}
