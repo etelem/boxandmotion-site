@@ -1,0 +1,222 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 132, them: 124, record: '12–16', usName: 'Pacers', themName: 'Clippers',\n    quarters: [[38, 35], [29, 32], [38, 31], [27, 26]],\n    leadUs: 12, leadThem: 2,\n    star: {name: 'Pascal Siakam', stats: [['Points', 24, 25], ['Rebounds', 5, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Pascal Siakam', pts: 24, note: '9 of 19 · 11 in the fourth'},\n      {name: 'Andrew Nembhard', pts: 21, note: '10 assists · 3 of 6 from three'},\n      {name: 'Obi Toppin', pts: 16, note: 'off the bench · 4 of 6 from three'},\n      {name: 'Ivica Zubac', pts: 16, note: '7 of 10 · 13 rebounds'},\n      {name: 'Aaron Nesmith', pts: 16, note: '3 of 7 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 58, them: 50},\n      {label: 'Bench points', us: 55, them: 39},\n      {label: 'Second-chance points', us: 27, them: 14},\n      {label: 'Free throws made', us: 19, them: 13},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 15, them: 17},\n    ],\n    next: {opp: 'at Lakers', when: 'Mon, Dec 21, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Obi Toppin's 25-foot pull-up 3-pointer with 0:59 left in the third quarter that made it 100–95 Pacers and started his eight straight points. Drawn with the house pull-up template from the play list and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Toppin pulls up",
+  "subP": "Toppin from 25 feet, 0:59 left in the 3rd",
+  "subL": "Obi Toppin pulls up from 25 feet, Pacers up 97–95 with 59 seconds left in the third",
+  "m0": "Pacers +2",
+  "m1": "Pacers +5",
+  "num": "1",
+  "cap1": "Toppin from 25. Pacers by 5.",
+  "cap2": "100–95, the first of his eight straight points.",
+  "clock": [
+   62,
+   59
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Clippers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 132, Clippers 124 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Clippers'] : ['Pacers at Clippers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Toppin’s eight straight broke it', 'open. Siakam had 24.'] : ['Obi Toppin’s eight straight points late in the third broke it open, and Pascal Siakam scored 11 of his 24 in the fourth.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six wins in eight games'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers level at the half,', 'then won the third 38–31'] : ['Pacers level at 67 at the half, then won the third quarter 38–31']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pacers ${D.leadUs}, Clippers ${D.leadThem}; 12 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin underneath. Up 3 after one, up 7 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Siakam: 24 points,', '11 in the fourth'] : ['Pascal Siakam: 24 points, 11 in the fourth']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Back-to-back baskets made it', '126–114 with 1:35 left.'] : ['His back-to-back baskets made it 126–114 with 1:35 left. He was 9 of 19, with five rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Siakam and Nembhard:', '45 of the 132'] : ['Pascal Siakam and Andrew Nembhard combined for 45 of 132']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside', 'and off the bench'] : ['Won it inside and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Indiana’s bench', 'outscored L.A.’s 55–39.'] : ['Clippers in gray. Indiana’s bench outscored L.A.’s 55–39, and the Pacers won the paint 58–50.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Lakers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '22–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of a back-to-back,', 'game two of a five-game trip.'] : ['Second night of a back-to-back, and game two of a five-game road trip.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 132 · Clippers 124 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Toppin pulls up'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Siakam'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 132 to 124 road win over the Clippers: Obi Toppin's 25-foot pull-up 3-pointer with 59 seconds left in the third quarter that made it 100 to 95 and started his eight straight points, quarter-by-quarter scoring, Pascal Siakam's 24 points, the top scorers, how Indiana won inside and off the bench, and the next game.",
+ "figure": {
+  "player": "Obi Toppin",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9926,
+  "label": "Obi Toppin, listed 6-9, 220 lb, No. 1 (Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Max Strus",
+   25,
+   "season high · 7 of 11 from three"
+  ],
+  [
+   "Brandon Ingram",
+   22,
+   "8 of 14 · 19 by halftime"
+  ],
+  [
+   "Brook Lopez",
+   21,
+   "7 of 11 · 8 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for Indiana's 132–124 win at the Clippers on Sunday, Dec 20, 2026. All 132 Indiana points and all 124 Clippers points add up from the player lines, and the quarter scores (38–29–38–27 to 35–32–31–26) add up to the final, which AP and Field Level Media also have. Team totals: field goals 49 of 95 and 47 of 96, threes 15 of 36 and 17 of 40 (the percentages match Field Level Media), free throws 19 of 25 and 13 of 17, assists 30–27. Points in the paint (58–50), bench points (55–39), second-chance points (27–14), biggest leads (Pacers 12, Clippers 2) and lead changes (12) are from Hoops Nightly; the bench totals add up from the box score, and Yahoo Sports' Clippers coverage has the same second-chance points and two-point Clippers lead. The record and conference rank are from the site's standings after Sunday's games.",
+  "Pascal Siakam scored 24, 11 of them in the fourth quarter, and Andrew Nembhard had 21 points and 10 assists (AP; Field Level Media). Ivica Zubac had 16 points and 13 rebounds in his first game against the Clippers since February's trade (Field Level Media). The game was tied 67–67 at the half. Late in the third, Obi Toppin scored eight straight points on two threes and a fast-break dunk, from 97–95 to 105–95 between 0:59 and 0:19, and Indiana led 105–98 after three (Field Level Media; Yahoo Sports; Hoops Nightly). The Clippers got within 117–114 with 5:23 left; Larry Nance Jr.'s dunk and Aaron Nesmith's three made it 122–114, and Siakam's back-to-back baskets made it 126–114 with 1:35 left. Keaton Wagler's three cut it to 128–124 with 30.5 seconds left, and L.A. got no closer (AP). Max Strus had a season-high 25 for the Clippers, who have lost seven straight (AP). Indiana has won six of eight and opened a five-game road trip (AP). Next: the Pacers visit the Lakers on Monday (AP; Plain Text Sports).",
+  "The play of the game is an original illustration of Obi Toppin's pull-up three: Hoops Nightly's play list has his 25-foot pull-up 3-pointer at 0:59 of the third quarter for 100–95, the start of an 8–0 run from 97–95. Field Level Media and Yahoo Sports both describe his eight straight points on two threes and a fast-break dunk. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Obi Toppin's listed 6-foot-9 and 220 pounds with No. 1 (Wikipedia), arms at body proportion (no wingspan from a named source), in Indiana's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Pacers 132, Clippers 124 box score and recap",
+   "https://hoopsnightly.com/games/2026-12-20-ind-at-lac",
+   "Full player box score, team totals, biggest leads, lead changes, Toppin's three and the 8-0 run"
+  ],
+  [
+   "AP via ABC News: Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+   "https://abcnews.com/Sports/wireStory/pascal-siakam-andrew-nembhard-carry-pacers-past-clippers-139084768",
+   "Fourth-quarter plays and clock times, Siakam's fourth, streaks, next games"
+  ],
+  [
+   "Field Level Media: Ivica Zubac, back in L.A., helps guide Pacers to win over Clippers",
+   "https://fieldlevelmedia.com/nba/ivica-zubac-back-in-l-a-helps-guide-pacers-to-win-over-clippers/",
+   "Toppin's 8-0 run, halftime score, shooting percentages, Strus' season high"
+  ],
+  [
+   "Yahoo Sports: Clippers score 124 and still lose their seventh straight in Zubac's return",
+   "https://sports.yahoo.com/nba/articles/clippers-score-124-still-lose-084357926.html",
+   "Toppin's eight straight points, second-chance points, largest Clippers lead"
+  ],
+  [
+   "Wikipedia: Obi Toppin",
+   "https://en.wikipedia.org/wiki/Obi_Toppin",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Next game time"
+  ]
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Wembanyama's 27 and 12 lead the Spurs in New Orleans",
+ "dek": "Victor Wembanyama had 27 points and 12 rebounds, and San Antonio’s starters scored 101 of the 109.",
+ "three": [
+  [
+   "Victor Wembanyama: 27 points, 12 rebounds, 4 blocks",
+   "He scored the first six points of the second half and went 11 of 12 at the line."
+  ],
+  [
+   "Spurs up 53–47 at the half, then won the third quarter 30–18",
+   "Victor Wembanyama and Julian Champagnie combined for 51 of 109."
+  ],
+  [
+   "Won it at the line and on the break",
+   "Free throws made 24–16; fast-break points 17–9. San Antonio made 24 free throws to 16 and outscored New Orleans 17–9 on the break."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   24,
+   16
+  ],
+  [
+   "Fast-break points",
+   17,
+   9
+  ],
+  [
+   "Threes made",
+   11,
+   8
+  ],
+  [
+   "Assists",
+   27,
+   19
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "12 rebounds, 4 blocks",
+   27
+  ],
+  [
+   "Julian Champagnie",
+   "SAS",
+   "9 rebounds, 4 threes",
+   24
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "8 of 15, 19 by halftime",
+   21
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "9 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   25,
+   30,
+   26
+  ],
+  "home": [
+   28,
+   19,
+   18,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-SAS-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Zion Williamson",
+    "NOP",
+    "7 of 16 · 2 blocks",
+    17
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "5 assists · 3 of 9 from three",
+    15
+   ],
+   [
+    "Bryce McGowens",
+    "NOP",
+    "off the bench · 4 of 7",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

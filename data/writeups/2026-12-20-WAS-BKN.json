@@ -1,0 +1,109 @@
+{
+ "headline": "Murphy's threes and late steal hold off Washington",
+ "dek": "Trey Murphy III scored 22 with five threes and made the steal with 18.6 seconds left that kept Brooklyn in front.",
+ "three": [
+  [
+   "Trey Murphy III: 22 points, five threes",
+   "He scored 14 straight Nets points in the second quarter, with four of his five threes."
+  ],
+  [
+   "Nets up 51–49 at the half, then a 10–0 run early in the third",
+   "Trey Murphy III and Mikel Brown Jr. combined for 42 of 105."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 19–13; bench points 32–19. Brooklyn made 19 threes to Washington’s 13 and got 32 points off the bench to 19."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   13
+  ],
+  [
+   "Bench points",
+   32,
+   19
+  ],
+  [
+   "Assists",
+   27,
+   22
+  ],
+  [
+   "Second-chance points",
+   15,
+   8
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "WAS"
+ ],
+ "top": [
+  [
+   "Trey Murphy III",
+   "BKN",
+   "6 of 9, 5 of 8 from three",
+   22
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "4 of 7 from three, 8 rebounds",
+   20
+  ],
+  [
+   "Egor Demin",
+   "BKN",
+   "off the bench, 5 of 8 from three",
+   17
+  ],
+  [
+   "Julius Randle",
+   "BKN",
+   "8 rebounds, 8 assists",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   16,
+   26,
+   27
+  ],
+  "home": [
+   28,
+   23,
+   28,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-WAS-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Anthony Davis",
+    "WAS",
+    "21 by halftime · 9 rebounds",
+    23
+   ],
+   [
+    "Trae Young",
+    "WAS",
+    "9 assists · 5 of 12 from three",
+    21
+   ],
+   [
+    "Kyshawn George",
+    "WAS",
+    "6 of 13 · 3 of 6 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

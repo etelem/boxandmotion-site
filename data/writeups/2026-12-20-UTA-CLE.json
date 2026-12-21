@@ -1,0 +1,109 @@
+{
+ "headline": "Mobley's late three ends Cleveland's home skid",
+ "dek": "Evan Mobley’s three with 2:38 left put Cleveland ahead for good, and Donovan Mitchell scored 28.",
+ "three": [
+  [
+   "Donovan Mitchell: 28 points, nine in the fourth",
+   "He shot 8 of 17, 5 of 10 from three and 7 of 7 at the line."
+  ],
+  [
+   "Cavaliers up 65–62 at the half, down 11 in the third, then won the fourth 31–25",
+   "Donovan Mitchell and James Harden combined for 50 of 119."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 17–13; free throws made 24–18. Cleveland made 17 threes to Utah’s 13 and 24 free throws to 18."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   13
+  ],
+  [
+   "Free throws made",
+   24,
+   18
+  ],
+  [
+   "Points off turnovers",
+   25,
+   20
+  ],
+  [
+   "Bench points",
+   39,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Donovan Mitchell",
+   "CLE",
+   "8 of 17, 5 of 10 from three",
+   28
+  ],
+  [
+   "James Harden",
+   "CLE",
+   "7 of 13, 8 assists",
+   22
+  ],
+  [
+   "Peyton Watson",
+   "CLE",
+   "off the bench, 7 of 10",
+   16
+  ],
+  [
+   "Evan Mobley",
+   "CLE",
+   "9 rebounds, the go-ahead three",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   29,
+   28,
+   25
+  ],
+  "home": [
+   25,
+   40,
+   23,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-UTA-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Ace Bailey",
+    "UTA",
+    "9 of 13 · 5 of 8 from three",
+    24
+   ],
+   [
+    "Keyonte George",
+    "UTA",
+    "12 assists · 6 rebounds",
+    21
+   ],
+   [
+    "Lauri Markkanen",
+    "UTA",
+    "9 rebounds · 5 of 6 at the line",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

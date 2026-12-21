@@ -1,0 +1,232 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 109, them: 96, record: '24–6', usName: 'Spurs', themName: 'Pelicans',\n    quarters: [[28, 28], [25, 19], [30, 18], [26, 31]],\n    leadUs: 22, leadThem: 3,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 27, 30], ['Rebounds', 12, 15], ['Blocks', 4, 5]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 27, note: '12 rebounds · 4 blocks'},\n      {name: 'Julian Champagnie', pts: 24, note: '9 rebounds · 4 threes'},\n      {name: 'Devin Vassell', pts: 21, note: '8 of 15 · 19 by halftime'},\n      {name: 'Stephon Castle', pts: 16, note: '9 assists'},\n      {name: 'Dylan Harper', pts: 13, note: '7 rebounds · 7 assists'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 24, them: 16},\n      {label: 'Fast-break points', us: 17, them: 9},\n      {label: 'Threes made', us: 11, them: 8},\n      {label: 'Assists', us: 27, them: 19},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 42, them: 50},\n      {label: 'Bench points', us: 8, them: 31},\n    ],\n    next: {opp: 'vs Bucks', when: 'Mon, Dec 21, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Victor Wembanyama's 13-foot turnaround off Julian Champagnie's pass with 10:05 left that ended an 8–0 Pelicans run and made it 85–71 Spurs. Drawn with the house pull-up template from the play-by-play: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Wembanyama answers",
+  "subP": "Wembanyama from 13 feet, 10:05 left",
+  "subL": "Victor Wembanyama off Julian Champagnie's pass, Spurs up 83–71 with 10:05 left",
+  "m0": "Spurs +12",
+  "m1": "Spurs +14",
+  "num": "1",
+  "cap1": "Wembanyama’s turnaround. Spurs by 14.",
+  "cap2": "85–71, ending an 8–0 Pelicans run.",
+  "clock": [
+   607,
+   605
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 109, Pelicans 96 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Pelicans'] : ['Spurs at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama had 27 and 12.', 'The starters scored 101.'] : ['Victor Wembanyama had 27 points and 12 rebounds, and San Antonio’s starters scored 101 of the 109.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Led all of the last three quarters'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 6 at the half,', 'then won the third 30–18'] : ['Spurs up 53–47 at the half, then won the third quarter 30–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin underneath. Tied after one, up 18 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 27 points,', '12 boards, 4 blocks'] : ['Victor Wembanyama: 27 points, 12 rebounds, 4 blocks']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['First six points after halftime,', '11 of 12 at the line.'] : ['He scored the first six points of the second half and went 11 of 12 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Champagnie:', '51 of the 109'] : ['Victor Wembanyama and Julian Champagnie combined for 51 of 109']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the break'] : ['Won it at the line and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. San Antonio made', '24 free throws to 16.'] : ['Pelicans in gray. San Antonio made 24 free throws to 16 and outscored New Orleans 17–9 on the break.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–25';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Milwaukee won the first meeting', '132–125 on Nov. 30.'] : ['Milwaukee won the first meeting 132–125 on Nov. 30.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 109 · Pelicans 96 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wembanyama answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 200 : 235) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 109 to 96 road win over the Pelicans: Victor Wembanyama's 13-foot turnaround with 10 minutes 5 seconds left that ended an 8 to 0 New Orleans run and made it 85 to 71, quarter-by-quarter scoring, Wembanyama's 27 points, 12 rebounds and 4 blocks, the top scorers, how San Antonio won at the line and on the break, and the next game.",
+ "figure": {
+  "player": "Victor Wembanyama",
+  "home": false,
+  "tall": 1.1282,
+  "ape": 1.0909,
+  "mass": 0.9843,
+  "label": "Victor Wembanyama, listed 7-4, 235 lb (Wikipedia), No. 1; reported 8-0 wingspan (Wikipedia, an estimate)"
+ },
+ "loser_top": [
+  [
+   "Zion Williamson",
+   17,
+   "7 of 16 · 2 blocks"
+  ],
+  [
+   "Jalen Green",
+   15,
+   "5 assists · 3 of 9 from three"
+  ],
+  [
+   "Bryce McGowens",
+   13,
+   "off the bench · 4 of 7"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for San Antonio's 109–96 win at New Orleans on Sunday, Dec 20, 2026, checked against Yahoo Sports' box score for the Spurs' totals and leaders. All 109 San Antonio points and all 96 New Orleans points add up from the player lines, and the quarter scores (28–25–30–26 to 28–19–18–31), which FOX Sports also has, add up to the final. Team totals: field goals 37 of 91 and 36 of 90, threes 11 of 40 and 8 of 24, free throws 24 of 27 and 16 of 24, assists 27–19. Points in the paint (42–50), fast-break points (17–9), bench points (8–31) and biggest leads (Spurs 22, Pelicans 3) are from Hoops Nightly; AP also has the 22-point lead and the eight bench points. The record and conference rank are from the site's standings after Sunday's games.",
+  "Victor Wembanyama had 27 points, 12 rebounds and four blocks, his 23rd double-double of the season (AP), on 8 of 17 shooting and 11 of 12 at the line (box score), and scored the first six points of the second half (AP; play-by-play). Julian Champagnie scored 24, Devin Vassell 21 (19 by halftime), Stephon Castle 16 and Dylan Harper 13: the starters had 101 of the 109. A 13–0 run made it 53–34 in the second quarter, then San Antonio went scoreless for the last 5:15 of the half and New Orleans cut it to 53–47 (AP; Hoops Nightly). An 11–0 Spurs run in the third made it 76–54, the biggest lead (Hoops Nightly; SI play-by-play). San Antonio led for all of the last three quarters and has won four of five; New Orleans has lost four straight (AP). Next: Milwaukee visits San Antonio on Monday (AP; Plain Text Sports). The Bucks' 132–125 win on Nov. 30 is from this site's results.",
+  "The play of the game is an original illustration of Wembanyama's fourth-quarter turnaround: the SI play-by-play has a turnaround jumper assisted by Julian Champagnie at 10:05, from 83–71 to 85–71, and Digest Sports lists it at 13 feet. New Orleans had scored the last eight points, from 83–63 to 83–71 (Hoops Nightly). The written stories do not describe the shot, so the house jumper drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Victor Wembanyama's listed 7-foot-4 and 235 pounds (Wikipedia) with No. 1, arms scaled to a reported 8-foot wingspan (Wikipedia, an estimate), in the Spurs' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Spurs 109, Pelicans 96 box score and recap",
+   "https://hoopsnightly.com/games/2026-12-20-sas-at-nop",
+   "Full player box score, team totals, runs, biggest leads"
+  ],
+  [
+   "Sports Illustrated: Spurs vs Pelicans Final Score & Box Score, December 20, 2026",
+   "https://www.si.com/nba/scoreboard/spurs-vs-pelicans-12-20-2026-1881",
+   "Second-half play-by-play (the 10:05 turnaround, the third-quarter run)"
+  ],
+  [
+   "Digest Sports: Spurs vs Pelicans NBA Box Score, Dec 20, 2026",
+   "https://digestsports.com/nba/games/spurs-vs-pelicans-2026-12-20/",
+   "Shot distance and play-by-play check"
+  ],
+  [
+   "AP via ABC News: Wembanyama's 27 points and 12 rebounds lead the Spurs past the struggling Pelicans, 109-96",
+   "https://abcnews.com/Sports/wireStory/wembanyamas-27-points-12-rebounds-lead-spurs-past-139082649",
+   "Halftime, 5:15 drought, 22-point lead, first six of the half, streaks, next games"
+  ],
+  [
+   "Yahoo Sports: San Antonio Spurs 109 - New Orleans Pelicans 96 box score",
+   "https://sports.yahoo.com/nba/san-antonio-spurs-new-orleans-pelicans-2026122003/",
+   "Box score check"
+  ],
+  [
+   "FOX Sports: Spurs vs. Pelicans, December 20, 2026",
+   "https://www.foxsports.com/nba/san-antonio-spurs-vs-new-orleans-pelicans-dec-20-2026-game-boxscore-106922",
+   "Line score check"
+  ],
+  [
+   "Wikipedia: Victor Wembanyama",
+   "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+   "Height, weight, wingspan, number"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 NBA Schedule",
+   "https://plaintextsports.com/nba/2026-2027/schedule",
+   "Next game time"
+  ]
+ ]
+}

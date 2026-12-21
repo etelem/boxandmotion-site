@@ -1,0 +1,109 @@
+{
+ "headline": "Toppin's burst and Siakam's fourth beat the Clippers",
+ "dek": "Obi Toppin’s eight straight points late in the third broke it open, and Pascal Siakam scored 11 of his 24 in the fourth.",
+ "three": [
+  [
+   "Pascal Siakam: 24 points, 11 in the fourth",
+   "His back-to-back baskets made it 126–114 with 1:35 left. He was 9 of 19, with five rebounds."
+  ],
+  [
+   "Pacers level at 67 at the half, then won the third quarter 38–31",
+   "Pascal Siakam and Andrew Nembhard combined for 45 of 132."
+  ],
+  [
+   "Won it inside and off the bench",
+   "Points in the paint 58–50; bench points 55–39. Indiana’s bench outscored L.A.’s 55–39, and the Pacers won the paint 58–50."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   58,
+   50
+  ],
+  [
+   "Bench points",
+   55,
+   39
+  ],
+  [
+   "Second-chance points",
+   27,
+   14
+  ],
+  [
+   "Free throws made",
+   19,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Pascal Siakam",
+   "IND",
+   "9 of 19, 11 in the fourth",
+   24
+  ],
+  [
+   "Andrew Nembhard",
+   "IND",
+   "10 assists, 3 of 6 from three",
+   21
+  ],
+  [
+   "Obi Toppin",
+   "IND",
+   "off the bench, 4 of 6 from three",
+   16
+  ],
+  [
+   "Ivica Zubac",
+   "IND",
+   "7 of 10, 13 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   38,
+   29,
+   38,
+   27
+  ],
+  "home": [
+   35,
+   32,
+   31,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-IND-at-LAC.json",
+ "loser": {
+  "top": [
+   [
+    "Max Strus",
+    "LAC",
+    "season high · 7 of 11 from three",
+    25
+   ],
+   [
+    "Brandon Ingram",
+    "LAC",
+    "8 of 14 · 19 by halftime",
+    22
+   ],
+   [
+    "Brook Lopez",
+    "LAC",
+    "7 of 11 · 8 rebounds",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
