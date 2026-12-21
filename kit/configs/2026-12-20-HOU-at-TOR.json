@@ -1,0 +1,230 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 108, them: 106, record: '12–16', usName: 'Raptors', themName: 'Rockets',\n    quarters: [[29, 32], [22, 27], [31, 20], [26, 27]],\n    leadUs: 6, leadThem: 16,\n    star: {name: 'Collin Murray-Boyles', stats: [['Points', 20, 25], ['Rebounds', 8, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Collin Murray-Boyles', pts: 20, note: '8 rebounds · 6 of 7 FT'},\n      {name: 'Immanuel Quickley', pts: 18, note: '7 assists · 4 threes'},\n      {name: 'Ja’Kobe Walter', pts: 17, note: 'off the bench · 11 in the 4th'},\n      {name: 'RJ Barrett', pts: 16, note: '9 rebounds · passed for the lead'},\n      {name: 'Jamal Shead', pts: 11, note: '5 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 50, them: 38},\n      {label: 'Bench points', us: 39, them: 27},\n      {label: 'Points off turnovers', us: 22, them: 15},\n      {label: 'Free throws made', us: 21, them: 15},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 15},\n    ],\n    next: {opp: 'at Wizards', when: 'Tue, Dec 22, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Collin Murray-Boyles' reverse layup off RJ Barrett's pass with 28.3 seconds left that turned a 103–102 Rockets lead into 104–103 Raptors, a lead Toronto never gave back. Drawn with the house drive-and-layup template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Murray-Boyles goes ahead",
+  "subP": "Murray-Boyles’ layup, 28.3 left",
+  "subL": "Collin Murray-Boyles off Barrett’s pass, Rockets up 103–102 with 28.3 left",
+  "m0": "Rockets +1",
+  "m1": "Raptors +1",
+  "num": "30",
+  "cap1": "Murray-Boyles’ layup. Raptors by 1.",
+  "cap2": "104–103 with 28.3 left. Never trailed again.",
+  "clock": [
+   31.3,
+   28.3
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Rockets at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 108, Rockets 106 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Rockets at', 'Raptors'] : ['Rockets at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 16 in the third.', 'Murray-Boyles put them up.'] : ['Down 16, the Raptors went ahead for good on Collin Murray-Boyles’ layup with 28.3 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended a 5-game skid against Houston'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors down 16 in the 3rd,', 'won the quarter 31–20'] : ['Raptors trailed by 16 early in the third, then won the quarter 31–20 on a 26–6 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Rockets ${D.leadThem}; 10 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin underneath. Down 59–51 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Murray-Boyles: 20 points,', '8 rebounds, 6 assists'] : ['Collin Murray-Boyles: 20 points, 8 rebounds, 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['The go-ahead layup, then two', 'free throws with 3.4 left.'] : ['3 steals, the go-ahead layup, then two free throws with 3.4 seconds left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Murray-Boyles, Quickley and', 'Walter: 55 of the 108'] : ['Collin Murray-Boyles, Immanuel Quickley and Ja’Kobe Walter combined for 55 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off the bench'] : ['Won it in the paint and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in gray. Toronto won the paint', '50–38 and bench points 39–27.'] : ['Rockets in gray. Toronto won the paint 50–38 and bench points 39–27.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Without Scottie Barnes, Kawhi', 'Leonard and Jakob Poeltl.'] : ['Toronto played without Scottie Barnes, Kawhi Leonard and Jakob Poeltl.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 108 · Rockets 106 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Murray-Boyles goes ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Murray-Boyles'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 108 to 106 home win over the Rockets: Collin Murray-Boyles' reverse layup off RJ Barrett's pass with 28.3 seconds left that made it 104 to 103, quarter-by-quarter scoring with a 16-point comeback, Murray-Boyles' 20 points, 8 rebounds and 6 assists, the top scorers, how the Raptors won, and the next game.",
+ "figure": {
+  "player": "Collin Murray-Boyles",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0728,
+  "mass": 1.0607,
+  "label": "Collin Murray-Boyles, listed 6-7, 245 lb, No. 30 (Basketball-Reference); 7-0¾ wingspan at the 2025 draft combine (Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Alperen Şengün",
+   26,
+   "10 rebounds · 7 assists · 12 in the fourth"
+  ],
+  [
+   "Fred VanVleet",
+   22,
+   "6 of 15 from three"
+  ],
+  [
+   "Kevin Durant",
+   21,
+   "8 of 15"
+  ]
+ ],
+ "notes": [
+  "Box score from StatGrades and HoopsNightly for the Raptors' 108–106 home win over Houston on Dec 20, 2026; the Toronto lines also match Raptors Republic's box. All 108 Toronto points and all 106 Houston points add up from the player lines, and the quarter scores (29–22–31–26 to 32–27–20–27) add up to the final and match FOX Sports. Threes (11 and 15) and free throws (21 of 25 and 15 of 19) match on both; points in the paint (50–38), points off turnovers (22–15) and bench points (39–27) are from HoopsNightly, and the bench points match the sum of the bench players' lines. The sources disagree on Murray-Boyles' blocks (4 on StatGrades, 5 on Raptors Republic, HoopsNightly and joxfm.com), so his blocks are left out. Records and ranks are from the site's standings after Sunday's games: Raptors 12–16, Rockets 21–8, Wizards 10–19.",
+  "Houston led 59–51 at the half and by 16, 72–56, on Fred VanVleet's three with 9:12 left in the third (AP via TSN). Toronto answered with a 26–6 run to lead 82–78, with Jamison Battle scoring 8, and led 82–79 after three (joxfm.com; AP). Houston went back up 92–87 on an 11–0 run with 6:52 left; Ja'Kobe Walter's seven straight points made it 96–95 Toronto with 3:11 left; it was tied at 98 with 2:28 left (joxfm.com). Alperen Şengün's layup with 49.5 seconds left made it 103–102 Houston, Murray-Boyles answered with 28.3 left, VanVleet and Kevin Durant missed threes in the last 16 seconds (AP), Walter made two free throws with 12.8 left and Murray-Boyles two with 3.4 left; Şengün's three at the end made it 108–106 (Yardbarker; joxfm.com). Toronto's biggest lead was 6 and there were 10 lead changes (HoopsNightly). The win ended a five-game skid against Houston (AP). Toronto was without Scottie Barnes (right knee), Jakob Poeltl (right oblique) and Kawhi Leonard; Houston without Steven Adams, and Jabari Smith Jr. left in the second quarter with a sprained right ankle (AP; joxfm.com). Next: Toronto plays at Washington on Tuesday (AP; TickPick, 7 PM ET), Houston at Philadelphia on Wednesday (AP).",
+  "The play of the game is an original illustration of Collin Murray-Boyles' go-ahead reverse layup: HoopsNightly's play list has it at 0:28 of the fourth, assisted by RJ Barrett, from 103–102 Rockets to 104–103 Raptors; Yardbarker has 28.3 seconds left; Raptors Republic writes that Barrett drew three defenders and passed to Murray-Boyles, who took the lead. So the board goes from Rockets +1 to Raptors +1. The house drive-and-layup drawing is used for it, so the pass and the reverse finish are not drawn; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Collin Murray-Boyles' listed 6-foot-7 and 245 pounds with No. 30 (Basketball-Reference's 2026-27 Raptors roster), arms scaled to the 7-foot-0¾ wingspan measured at the 2025 draft combine (Bleacher Report), in the Raptors' home kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatGrades: Houston Rockets at Toronto Raptors, Sun, Dec 20 — Box Score",
+   "https://statgrades.com/nba/games/401910150",
+   "Player box for both teams, quarter scores"
+  ],
+  [
+   "HoopsNightly: Raptors Win the Third Quarter 31-20 and Hold Off Rockets, 108-106",
+   "https://hoopsnightly.com/games/2026-12-20-hou-at-tor",
+   "Box cross-check, paint, bench and turnover points, biggest leads, lead changes, the play at 0:28 with Barrett's assist"
+  ],
+  [
+   "TSN (AP): Toronto Raptors use big second half to rally past Houston Rockets",
+   "https://www.tsn.ca/nba/article/raptors-use-big-second-half-to-rally-past-rockets/",
+   "16-point comeback, Şengün's go-ahead basket and the answer, five-game skid against Houston, injuries, next games"
+  ],
+  [
+   "Yardbarker: Collin Murray-Boyles' big night sparks Raptors past Rockets",
+   "https://yardbarker.com/nba/articles/collin_murray_boyles_big_night_sparks_raptors_past_rockets/s1_17045_44740411",
+   "Clock times in the last minute (49.5, 28.3, 12.8, 3.4), runs"
+  ],
+  [
+   "joxfm.com: Collin Murray-Boyles' big night sparks Raptors over Rockets",
+   "https://www.joxfm.com/2026/12/20/collin-murray-boyles-big-night-sparks-raptors-over-rockets/",
+   "26-6 and 11-0 runs, Walter's 11 in the fourth, injuries"
+  ],
+  [
+   "Raptors Republic: Quick Reaction: Rockets 106, Raptors 108",
+   "https://raptorsrepublic.com/2026/12/20/quick-reaction-rockets-106-raptors-108/",
+   "Barrett drawing three defenders on the winner, Toronto box cross-check"
+  ],
+  [
+   "FOX Sports: Rockets vs. Raptors, Final Score, December 20, 2026",
+   "https://www.foxsports.com/nba/houston-rockets-vs-toronto-raptors-dec-20-2026-game-boxscore-106917",
+   "Quarter scores check"
+  ],
+  [
+   "TickPick: Washington Wizards vs. Toronto Raptors, Tuesday, December 22, 2026",
+   "https://www.tickpick.com/buy-tickets/8206041/?quantity=1",
+   "Next game time"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Toronto Raptors Roster and Stats",
+   "https://www.basketball-reference.com/teams/TOR/2027.html",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Bleacher Report: Collin Murray-Boyles 2025 NBA Draft scouting report",
+   "https://bleacherreport.com/articles/25212310-2025-nba-draft-scouting-report-toronto-raptors-no-9-pick-collin-murray-boyles",
+   "Wingspan for the figure"
+  ]
+ ]
+}

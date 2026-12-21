@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-20-HOU-TOR.html",
+ "team": "TOR",
+ "home": true,
+ "number": "30",
+ "player": "Collin Murray-Boyles",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0128,
+  "ape": 1.0728,
+  "mass": 1.0607
+ },
+ "build_note": "Listed 6-7, 245 lb, No. 30 (Basketball-Reference); 7-0¾ wingspan at the 2025 draft combine (Bleacher Report)",
+ "kicker": "RAPTORS 108 · ROCKETS 106 · DEC 20",
+ "hook": [
+  "Collin Murray-Boyles,",
+  "down 1 with 28.3 left"
+ ],
+ "clock": "Q4 · 0:28.3",
+ "us": "TOR",
+ "them": "HOU",
+ "score_before": [
+  102,
+  103
+ ],
+ "score_make": [
+  104,
+  103
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Raptors by 1, 28.3 left.",
+  "They had been down 16."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Raptors",
+  "them": "Rockets",
+  "us_pts": 108,
+  "them_pts": 106
+ },
+ "star": {
+  "name": "Collin Murray-Boyles",
+  "big": 20,
+  "big_label": "points, 8 rebounds",
+  "lines": [
+   "6 assists and 3 steals",
+   "Two free throws with 3.4 left"
+  ]
+ },
+ "story": "RJ Barrett drew three defenders and found Collin Murray-Boyles, whose layup put the Raptors ahead for good with 28.3 seconds left. Toronto had trailed by 16 in the third.",
+ "aria": "Animated Short: Collin Murray-Boyles' layup off RJ Barrett's pass with 28.3 seconds left that turned a 103–102 Rockets lead into 104–103 Raptors. Raptors beat the Rockets 108–106 after trailing by 16; Murray-Boyles had 20 points, 8 rebounds and 6 assists. An original illustration, not traced from footage, not to scale."
+}

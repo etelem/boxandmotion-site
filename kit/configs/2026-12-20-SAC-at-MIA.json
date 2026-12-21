@@ -1,0 +1,220 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 119, them: 107, record: '19–9', usName: 'Heat', themName: 'Kings',\n    quarters: [[36, 23], [30, 34], [29, 25], [24, 25]],\n    leadUs: 18, leadThem: 2,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 33, 35], ['Rebounds', 10, 15], ['Blocks', 6, 10]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 33, note: '12 of 14 FT · 6 blocks'},\n      {name: 'Bam Adebayo', pts: 30, note: '15 rebounds · 10 of 14 FT'},\n      {name: 'Nikola Jović', pts: 15, note: 'off the bench · 6 of 8'},\n      {name: 'Klay Thompson', pts: 11, note: '3 of 6 from three'},\n      {name: 'Davion Mitchell', pts: 9, note: '9 assists'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 29, them: 12},\n      {label: 'Second-chance points', us: 23, them: 4},\n      {label: 'Bench points', us: 28, them: 17},\n      {label: 'Points off turnovers', us: 15, them: 9},\n    ],\n    gaps: [\n      {label: 'Fast-break points', us: 10, them: 19},\n    ],\n    next: {opp: 'vs Bulls', when: 'Mon, Dec 21, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Giannis Antetokounmpo's driving layup off Davion Mitchell's pass with 4:28 left in the third, and the free throw after it, that made it 84–73 right after Sacramento had cut Miami's lead to 8. Drawn with the house drive-and-layup template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Giannis’s and-one",
+  "subP": "Giannis drives, 4:28 left in the 3rd",
+  "subL": "Giannis Antetokounmpo drives, Heat up 81–73 with 4:28 left in the 3rd",
+  "m0": "Heat +8",
+  "m1": "Heat +10",
+  "num": "7",
+  "cap1": "Giannis’s and-one. Heat by 11.",
+  "cap2": "84–73 with the free throw. It started an 11–2 run.",
+  "clock": [
+   271,
+   268
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Kings at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 119, Kings 107 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Kings at', 'Heat'] : ['Kings at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Giannis 33, Bam 30.', '12 straight at home.'] : ['Giannis Antetokounmpo had 33, Bam Adebayo 30, and Miami won its 12th straight at home.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'12th straight home win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat won the 1st 36–23,', 'led by 18 in the third'] : ['Heat won the first quarter 36–23, saw it cut to 8 in the third, then went up 18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin underneath. Up 66–57 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 33 points, 10', 'rebounds and 6 blocks'] : ['Giannis Antetokounmpo: 33 points, 10 rebounds and 6 blocks']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 18, 12 of 14 at the', 'line, and 6 assists.'] : ['10 of 18 from the floor, 12 of 14 at the line, and 6 assists in 33 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis and Bam:', '63 of the 119'] : ['Giannis Antetokounmpo and Bam Adebayo combined for 63 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line and on', 'second chances'] : ['Won it at the line and on second chances']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Miami made 29 free', 'throws to 12. Second chances 23–4.'] : ['Kings in gray. Miami made 29 free throws to Sacramento’s 12 and won second-chance points 23–4.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami has won 16', 'of its last 19.'] : ['Miami has won 16 of its last 19 games.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 119 · Kings 107 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Giannis’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 119 to 107 home win over the Kings: Giannis Antetokounmpo's driving layup and free throw with 4:28 left in the third that made it 84 to 73, quarter-by-quarter scoring, Antetokounmpo's 33 points, 10 rebounds and 6 blocks, the top scorers, how the Heat won, and the next game.",
+ "figure": {
+  "player": "Giannis Antetokounmpo",
+  "home": true,
+  "tall": 1.0641,
+  "ape": 1.0,
+  "mass": 1.0454,
+  "label": "Giannis Antetokounmpo, listed 6-11, 250 lb, No. 7 (RealGM; Yahoo Sports); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   25,
+   "13 assists"
+  ],
+  [
+   "Domantas Sabonis",
+   20,
+   "15 rebounds · 9 of 14"
+  ],
+  [
+   "Zach LaVine",
+   19,
+   "3 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from HoopsNightly for the Heat's 119–107 home win over Sacramento on Dec 20, 2026. All 119 Miami points and all 107 Sacramento points add up from the player lines, and the quarter scores (36–30–29–24 to 23–34–25–25) add up to the final and match CBS Sports' gametracker for the first three quarters and wire.report for all four. The main lines (Giannis Antetokounmpo 33 points, 10 rebounds, 6 assists, 6 blocks; Bam Adebayo 30 and 15; Darius Acuff Jr. 25 and 13 assists; Domantas Sabonis 20 and 15) match AP, and Antetokounmpo's and Adebayo's shooting matches the Miami Herald. Free throws (29 of 37 and 12 of 15) match AP-based reports and Sports Radio Service; second-chance points (23–4) match Sactown Sports; bench points (28–17) match the sum of the bench players' lines; points off turnovers (15–9) and fast-break points (10–19) are from HoopsNightly. Sacramento's field-goal attempts (96 or 97) and the rebound totals differ between sources, so they are left out. Records and ranks are from the site's standings after Sunday's games: Heat 19–9, Kings 4–23, Bulls 12–16.",
+  "Sacramento led only in the first three minutes (Miami Herald), by 2 at most (HoopsNightly); a 10–0 run made it 15–6 Miami (wire.report) and the Heat led 36–23 after one and 66–57 at the half. Acuff's layup with 4:38 left in the third cut it to 81–73; Antetokounmpo answered with the and-one at 4:28, and Miami's 11–2 run reached 92–75 on Nikola Jović's three at 2:31 (CBS Sports play-by-play; Sactown Sports: \"11-2 run\"). The biggest lead was 18, at 95–77 on Antetokounmpo's dunk and free throw with 1:09 left in the third (CBS Sports; Miami Herald: 18 in the third). The Kings got within 8 late (104–112 with 3:45 left, 106–114 with 2:53 left) but no closer (CBS Sports; Miami Herald). It was Miami's 12th straight home win, its longest home streak since 17 straight in 2012-13 (AP), and its 16th win in 19 games (Miami Herald). AP says no Heat player had ever had that many points, rebounds, assists and blocks in one game. Klay Thompson is four threes short of 3,000 (AP). Next: Miami hosts Chicago on Monday and Sacramento plays at Orlando on Monday (AP; site schedule for times).",
+  "The play of the game is an original illustration of Giannis Antetokounmpo's and-one: CBS Sports' play-by-play has his driving layup, assisted by Davion Mitchell, at 4:28 of the third, from 81–73 to 83–73, and his free throw for 84–73. So the board goes from Heat +8 to Heat +10, then 11 with the free throw. The house drive-and-layup drawing is used for it; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Giannis Antetokounmpo's listed 6-foot-11 and 250 pounds with No. 7 (RealGM; Yahoo Sports), in the Heat's home kit with a proposed look (no wingspan from a named source, so arms are at the default length). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "HoopsNightly: Kings 107, Heat 119, box score and recap",
+   "https://hoopsnightly.com/games/2026-12-20-sac-at-mia",
+   "Player box for both teams, quarter scores, team stats, biggest leads"
+  ],
+  [
+   "CBS Sports: Kings vs. Heat gametracker (Dec 20, 2026)",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261220_SAC@MIA/",
+   "Play-by-play: the and-one at 4:28 of the third, the 11-2 run, the 18-point lead, the fourth quarter"
+  ],
+  [
+   "ABC News (AP): Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+   "https://abcnews.com/Sports/wireStory/giannis-antetokounmpo-bam-adebayo-lead-heat-12th-straight-139080987",
+   "Star lines, home streak, next games"
+  ],
+  [
+   "Yahoo Sports (Miami Herald): Giannis and Bam dominate to lead surging Heat to win over Kings",
+   "https://sports.yahoo.com/nba/articles/giannis-bam-dominate-lead-surging-013405653.html",
+   "Shooting lines, 16 of 19, the late Kings run, biggest leads"
+  ],
+  [
+   "Sactown Sports: Giannis, Adebayo too much for Kings in 119-107 loss to Heat",
+   "https://sactownsports.com/nba/sacramento-kings/kings-giannis-bam-loss-miami",
+   "11-2 third-quarter run, second-chance points 23-4"
+  ],
+  [
+   "wire.report: Giannis Antetokounmpo and Bam Adebayo power Heat past Kings, 119-107",
+   "https://wire.report/article/sac-mia-recap-2026-12-21",
+   "Quarter scores, first-quarter 10-0 run"
+  ],
+  [
+   "Sports Radio Service: Kings Waste Acuff's Double-Double as Heat Prevail 119-107",
+   "https://sportsradioservice.com/2026/12/20/sacramento-kings-game-wrap-kings-waste-acuffs-double-double-as-heat-prevail-119-107/",
+   "Free throws 29 of 37 and 12 of 15, within eight at 2:53"
+  ],
+  [
+   "RealGM: Giannis Antetokounmpo",
+   "https://basketball.realgm.com/player/Giannis-Antetokounmpo/FAQ/49629",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

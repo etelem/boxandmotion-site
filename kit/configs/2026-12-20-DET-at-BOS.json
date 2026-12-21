@@ -1,0 +1,236 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 118, them: 115, record: '21–8', usName: 'Celtics', themName: 'Pistons',\n    quarters: [[33, 37], [32, 26], [26, 29], [27, 23]],\n    leadUs: 9, leadThem: 14,\n    star: {name: 'Jayson Tatum', stats: [['Points', 35, 40], ['Rebounds', 9, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 35, note: '9 of 11 FT · 14 in the fourth'},\n      {name: 'Paul George', pts: 30, note: '12 of 18 · 6 threes'},\n      {name: 'Derrick White', pts: 16, note: '7 assists · 5 rebounds'},\n      {name: 'Mitchell Robinson', pts: 12, note: '11 rebounds · 5 blocks'},\n      {name: 'Payton Pritchard', pts: 12, note: 'off the bench · 4 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 52, them: 37},\n      {label: 'Blocks', us: 8, them: 2},\n      {label: 'Free throws made', us: 18, them: 15},\n    ],\n    gaps: [\n      {label: 'Assists', us: 27, them: 32},\n      {label: 'Bench points', us: 29, them: 43},\n    ],\n    next: {opp: 'vs Trail Blazers', when: 'Wed, Dec 23, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's 3-pointer with 13.3 seconds left that took Boston from 113–112 to 116–112, right after Kevin Huerter's layup had cut the lead to one. The written accounts don't describe how he got the shot, so it is drawn with the house pull-up template. An original illustration; not traced from footage, not to scale.\n",
+  "head": "Tatum’s last three",
+  "subP": "Tatum from three, 13.3 left",
+  "subL": "Jayson Tatum from three, Celtics up 113–112 with 13.3 seconds left",
+  "m0": "Celtics +1",
+  "m1": "Celtics +4",
+  "num": "0",
+  "cap1": "Tatum’s three. Celtics by 4.",
+  "cap2": "116–112 with 13.3 left. He had 14 of the last 16.",
+  "clock": [
+   16.3,
+   13.3
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pistons at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 118, Pistons 115 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pistons at', 'Celtics'] : ['Pistons at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Tatum’s 35, with 14 of', 'Boston’s last 16 points.'] : ['Jayson Tatum had 35, with 14 of Boston’s last 16 points, for a ninth straight win.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Nine straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics down 14 in the 1st,', 'then a 14–2 run in the 4th'] : ['Celtics trailed by 14 in the first and by 5 in the fourth, then went on a 14–2 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Pistons ${D.leadThem}; 16 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin underneath. Up 65–63 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 35 points,', '9 rebounds, 4 assists'] : ['Jayson Tatum: 35 points, 9 rebounds and 4 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 in the fourth. His fifth', 'straight 30-point game.'] : ['14 in the fourth quarter. His fifth straight 30-point game.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and George:', '65 of the 118'] : ['Jayson Tatum and Paul George combined for 65 of 118']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and with 8 blocks'] : ['Won it on the glass and with 8 blocks']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pistons in gray. Boston won the boards', '52–37 and blocked 8 shots to 2.'] : ['Pistons in gray. Boston won the boards 52–37 and blocked 8 shots to 2.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Trail Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Detroit played without Cade', 'Cunningham and Jalen Duren.'] : ['Detroit played without Cade Cunningham and Jalen Duren; Boston without Neemias Queta.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 118 · Pistons 115 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum’s last three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 118 to 115 home win over the Pistons: Jayson Tatum's 3-pointer with 13.3 seconds left that made it 116 to 112, quarter-by-quarter scoring, Tatum's 35 points, 9 rebounds and 4 assists, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (RealGM; StatMuse); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Daniss Jenkins",
+   23,
+   "8 of 12 · 4 threes"
+  ],
+  [
+   "John Collins",
+   16,
+   "10 rebounds · 4 assists"
+  ],
+  [
+   "Kevin Huerter",
+   15,
+   "off the bench · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from StatGrades (both teams) for the Celtics' 118–115 home win over Detroit on Dec 20, 2026. All 118 Boston points and all 115 Detroit points add up from the player lines, and the quarter scores (33–32–26–27 to 37–26–29–23) add up to the final and match NerdSports, HoopsNightly and Bleacher Report. Field goals (41 each), threes (18 each), free throws (18 of 24 and 15 of 20) and rebounds (52–37) match Field Level Media and AP; blocks (8–2) match HoopsNightly; assists (27–32) match NerdSports. Bench points (29–43) are summed from the players who didn't start (starters: StatGrades' order; AP has Luka Garza starting for Boston and Detroit's five match the pregame lineup). Records and ranks are from the site's standings after Sunday's games: Celtics 21–8, Pistons 16–12, Trail Blazers 17–11.",
+  "Detroit went on a 16–0 run in the first and led by 14, 33–19, with 2:34 left in the quarter; Boston's biggest lead was 9, 63–54, with 2:38 left in the second (Field Level Media; Razón y Saber; Boston Globe). It was 65–63 Boston at the half and 92–91 Detroit after three. Detroit led 99–94 early in the fourth before a 14–2 Boston run made it 108–101 with 3:53 left; Kevin Huerter's three tied it at 110 with 1:44 left; Jayson Tatum's three made it 113–110; Huerter's layup with 30.4 seconds left made it 113–112; Tatum's next three made it 116–112 with 13.3 left (Field Level Media). Tatum scored 14 of Boston's last 16 points and has five straight 30-point games; Paul George had 30 on 12 of 18; there were 16 lead changes (AP). It was Boston's ninth straight win (AP; Boston Globe). Detroit was without Cade Cunningham and Jalen Duren, Boston without Neemias Queta (AP). Next: Boston hosts Portland on Wednesday (AP; Plain Text Sports, 7:30 PM ET), Detroit plays at Oklahoma City on Tuesday (AP).",
+  "The play of the game is an original illustration of Jayson Tatum's 3-pointer with 13.3 seconds left: Field Level Media writes that \"another Tatum trey extended Boston's lead to 116-112 with 13.3 seconds remaining\"; Razón y Saber has the same clock and the Boston Globe has 12.6 seconds. So the board goes from Celtics +1 to Celtics +4. None of the stories describe how he got the shot or from where, so it is drawn with the house pull-up template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 229 pounds (RealGM; StatMuse) with No. 0, arms scaled to the 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' home kit with his look from our looks file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatGrades: Detroit Pistons at Boston Celtics, Sun, Dec 20 — Box Score",
+   "https://statgrades.com/nba/games/401910156",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "Sports Radio Harrisburg (Field Level Media): Jayson Tatum shines late, leading surging Celtics past Pistons",
+   "https://www.sportsradioharrisburg.com/2026/12/20/jayson-tatum-shines-late-leading-surging-celtics-past-pistons/",
+   "Fourth-quarter clocks and scores, the three at 13.3 seconds, runs, biggest leads"
+  ],
+  [
+   "TSN (AP): Tatum pours in 35 as Celtics survive Pistons for ninth straight win",
+   "https://www.tsn.ca/nba/article/tatum-pours-in-35-as-celtics-survive-pistons-for-ninth-straight-win/",
+   "14 of the last 16 points, five straight 30-point games, lead changes, injuries, next games"
+  ],
+  [
+   "The Boston Globe: Jayson Tatum's late flurry lifts Celtics over Pistons to ninth straight win",
+   "https://www.bostonglobe.com/2026/12/20/sports/celtics-pistons/",
+   "Game flow, late sequence, streak"
+  ],
+  [
+   "Razón y Saber: Celtics 118–115 Pistons: Tatum's late threes settle a night of reversals",
+   "https://www.razonysaber.com/en/2026/nba/pistons-celtics-match-report-december-20-2026/",
+   "Clock of the last three, biggest leads"
+  ],
+  [
+   "NerdSports: Celtics Edge Pistons 118-115 Behind Tatum's 35 Points",
+   "https://nerdsports.com/2026/12/20/celtics-pistons-recap-tatum-35-points/",
+   "Quarter scores, team totals cross-check"
+  ],
+  [
+   "HoopsNightly: Celtics Win the Glass and the Fourth Quarter, Hold Off Pistons 118-115",
+   "https://hoopsnightly.com/games/2026-12-20-det-at-bos/story",
+   "Quarter scores, lead changes, blocks"
+  ],
+  [
+   "Plain Text Sports: 2026-2027 Boston Celtics",
+   "https://plaintextsports.com/nba/2026-2027/teams/boston-celtics",
+   "Next game time"
+  ]
+ ]
+}

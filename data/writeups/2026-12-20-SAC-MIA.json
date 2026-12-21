@@ -1,0 +1,109 @@
+{
+ "headline": "Giannis and Bam lead Heat to 12th straight home win",
+ "dek": "Giannis Antetokounmpo had 33, Bam Adebayo 30, and Miami won its 12th straight at home.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 33 points, 10 rebounds and 6 blocks",
+   "10 of 18 from the floor, 12 of 14 at the line, and 6 assists in 33 minutes."
+  ],
+  [
+   "Heat won the first quarter 36–23, saw it cut to 8 in the third, then went up 18",
+   "Giannis Antetokounmpo and Bam Adebayo combined for 63 of 119."
+  ],
+  [
+   "Won it at the line and on second chances",
+   "Free throws made 29–12; second-chance points 23–4. Miami made 29 free throws to Sacramento’s 12 and won second-chance points 23–4."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   29,
+   12
+  ],
+  [
+   "Second-chance points",
+   23,
+   4
+  ],
+  [
+   "Bench points",
+   28,
+   17
+  ],
+  [
+   "Points off turnovers",
+   15,
+   9
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "12 of 14 FT, 6 blocks",
+   33
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "15 rebounds, 10 of 14 FT",
+   30
+  ],
+  [
+   "Nikola Jović",
+   "MIA",
+   "off the bench, 6 of 8",
+   15
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "3 of 6 from three",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   34,
+   25,
+   25
+  ],
+  "home": [
+   36,
+   30,
+   29,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-SAC-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "13 assists",
+    25
+   ],
+   [
+    "Domantas Sabonis",
+    "SAC",
+    "15 rebounds · 9 of 14",
+    20
+   ],
+   [
+    "Zach LaVine",
+    "SAC",
+    "3 of 7 from three",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

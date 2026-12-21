@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum's late threes make it nine straight for Boston",
+ "dek": "Jayson Tatum had 35, with 14 of Boston’s last 16 points, for a ninth straight win.",
+ "three": [
+  [
+   "Jayson Tatum: 35 points, 9 rebounds and 4 assists",
+   "14 in the fourth quarter. His fifth straight 30-point game."
+  ],
+  [
+   "Celtics trailed by 14 in the first and by 5 in the fourth, then went on a 14–2 run",
+   "Jayson Tatum and Paul George combined for 65 of 118."
+  ],
+  [
+   "Won it on the glass and with 8 blocks",
+   "Rebounds 52–37; blocks 8–2. Boston won the boards 52–37 and blocked 8 shots to 2."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   52,
+   37
+  ],
+  [
+   "Blocks",
+   8,
+   2
+  ],
+  [
+   "Free throws made",
+   18,
+   15
+  ],
+  [
+   "Assists",
+   27,
+   32
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "DET"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "9 of 11 FT, 14 in the fourth",
+   35
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "12 of 18, 6 threes",
+   30
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "7 assists, 5 rebounds",
+   16
+  ],
+  [
+   "Mitchell Robinson",
+   "BOS",
+   "11 rebounds, 5 blocks",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   37,
+   26,
+   29,
+   23
+  ],
+  "home": [
+   33,
+   32,
+   26,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-DET-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Daniss Jenkins",
+    "DET",
+    "8 of 12 · 4 threes",
+    23
+   ],
+   [
+    "John Collins",
+    "DET",
+    "10 rebounds · 4 assists",
+    16
+   ],
+   [
+    "Kevin Huerter",
+    "DET",
+    "off the bench · 6 assists",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

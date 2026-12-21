@@ -1,0 +1,109 @@
+{
+ "headline": "Murray-Boyles caps the Raptors' 16-point comeback",
+ "dek": "Down 16, the Raptors went ahead for good on Collin Murray-Boyles’ layup with 28.3 left.",
+ "three": [
+  [
+   "Collin Murray-Boyles: 20 points, 8 rebounds, 6 assists",
+   "3 steals, the go-ahead layup, then two free throws with 3.4 seconds left."
+  ],
+  [
+   "Raptors trailed by 16 early in the third, then won the quarter 31–20 on a 26–6 run",
+   "Collin Murray-Boyles, Immanuel Quickley and Ja’Kobe Walter combined for 55 of 108."
+  ],
+  [
+   "Won it in the paint and off the bench",
+   "Points in the paint 50–38; bench points 39–27. Toronto won the paint 50–38 and bench points 39–27."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   50,
+   38
+  ],
+  [
+   "Bench points",
+   39,
+   27
+  ],
+  [
+   "Points off turnovers",
+   22,
+   15
+  ],
+  [
+   "Free throws made",
+   21,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "8 rebounds, 6 of 7 FT",
+   20
+  ],
+  [
+   "Immanuel Quickley",
+   "TOR",
+   "7 assists, 4 threes",
+   18
+  ],
+  [
+   "Ja’Kobe Walter",
+   "TOR",
+   "off the bench, 11 in the 4th",
+   17
+  ],
+  [
+   "RJ Barrett",
+   "TOR",
+   "9 rebounds, passed for the lead",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   27,
+   20,
+   27
+  ],
+  "home": [
+   29,
+   22,
+   31,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-HOU-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Alperen Şengün",
+    "HOU",
+    "10 rebounds · 7 assists · 12 in the fourth",
+    26
+   ],
+   [
+    "Fred VanVleet",
+    "HOU",
+    "6 of 15 from three",
+    22
+   ],
+   [
+    "Kevin Durant",
+    "HOU",
+    "8 of 15",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
