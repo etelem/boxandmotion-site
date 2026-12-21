@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-20-PHX-MEM.html",
+  "team": "PHX",
+  "home": false,
+  "number": "15",
+  "player": "Devin Booker",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0422,
+    "mass": 0.9852
+  },
+  "build_note": "Listed 6-5, 206 lb (Wikipedia), 6-8¼ wingspan at the 2015 draft combine (theScore), No. 15",
+  "kicker": "SUNS 105 · GRIZZLIES 96 · DEC 20",
+  "hook": [
+    "Devin Booker takes the lead.",
+    "The Suns were down 10."
+  ],
+  "clock": "Q3 · 3:50",
+  "us": "PHX",
+  "them": "MEM",
+  "score_before": [
+    71,
+    72
+  ],
+  "score_make": [
+    73,
+    72
+  ],
+  "stamp": "GO-AHEAD",
+  "beat": [
+    "Suns by 1,",
+    "in the middle of a 20–2 run."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Suns",
+    "them": "Grizzlies",
+    "us_pts": 105,
+    "them_pts": 96
+  },
+  "star": {
+    "name": "Devin Booker",
+    "big": 35,
+    "big_label": "points",
+    "lines": [
+      "15 in the third quarter",
+      "9 rebounds, 5 assists"
+    ]
+  },
+  "story": "Phoenix trailed 72–62 with 5:39 left in the third, closed the quarter on a 20–2 run and won its fourth straight.",
+  "aria": "Animated Short: Devin Booker's pull-up jumper with 3 minutes 50 seconds left in the third quarter that put Phoenix ahead 73–72 in the Suns' 105–96 win at Memphis. Booker had 35 points, 9 rebounds and 5 assists. An original illustration, not traced from footage, not to scale."
+}

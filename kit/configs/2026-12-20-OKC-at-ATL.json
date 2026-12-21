@@ -1,0 +1,247 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 120, them: 110, record: '15–13', usName: 'Thunder', themName: 'Hawks',\n    quarters: [[29, 24], [25, 28], [37, 31], [29, 27]],\n    leadUs: 15, leadThem: 4,\n    star: {name: 'Shai Gilgeous-Alexander', stats: [['Points', 34, 35], ['Rebounds', 6, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Shai Gilgeous-Alexander', pts: 34, note: '12 of 25 · 10 of 10 FT'},\n      {name: 'Jared McCain', pts: 25, note: 'season high · 5 of 8 from three'},\n      {name: 'Kenrich Williams', pts: 14, note: '5 of 8 · 2 of 3 from three'},\n      {name: 'Bennett Stirtz', pts: 13, note: '3 of 4 from three · 5 assists'},\n      {name: 'Aday Mara', pts: 12, note: 'off the bench · 7 rebounds'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 25, them: 13},\n      {label: 'Rebounds', us: 44, them: 37},\n      {label: 'Second-chance points', us: 19, them: 17},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 15},\n      {label: 'Points off turnovers', us: 15, them: 24},\n    ],\n    next: {opp: 'vs Pistons', when: 'Tue, Dec 22, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Bennett Stirtz's 24-foot 3-pointer off Shai Gilgeous-Alexander's pass with 2:10 left in the third quarter, 19 seconds after Atlanta had gone ahead 81–80, that put Oklahoma City up 83–81 for good. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Stirtz takes it back",
+  "subP": "Stirtz from 24 feet, 2:10 left in the 3rd",
+  "subL": "Bennett Stirtz from 24 feet off Gilgeous-Alexander’s pass, Thunder down 81–80, 2:10 left in the third",
+  "m0": "Hawks +1",
+  "m1": "Thunder +2",
+  "num": "14",
+  "cap1": "Stirtz from three. Thunder by 2.",
+  "cap2": "83–81, and Oklahoma City never trailed again.",
+  "clock": [
+   133,
+   130
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Thunder at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 120, Hawks 110 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Thunder at', 'Hawks'] : ['Thunder at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Gilgeous-Alexander 34,', 'McCain a season-high 25.'] : ['Shai Gilgeous-Alexander scored 34, Jared McCain added a season-high 25, and the Thunder closed the third quarter on a 21–9 run in Atlanta.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'3 wins in their last 4'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder down 4 in the third,', 'then a 21–9 run'] : ['Thunder down 74–70 in the third, then closed it on a 21–9 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Thunder ${D.leadUs}, Hawks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Gilgeous-Alexander: 34,', '10 of 10 at the line'] : ['Shai Gilgeous-Alexander: 34 points, 10 of 10 at the line']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Atlanta got within 5 in the', '4th. He had OKC’s next 6.'] : ['Atlanta got within 101–96 in the fourth, and he scored Oklahoma City’s next six points in 56 seconds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Gilgeous-Alexander and', 'McCain: 59 of 120'] : ['Shai Gilgeous-Alexander and Jared McCain combined for 59 of 120']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the glass'] : ['Won it at the line and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Thunder in blue, Hawks in gray.', 'Free throws: 25 to 13.'] : ['Thunder in blue, Hawks in gray. Oklahoma City made 25 of 28 free throws to Atlanta’s 13 of 16.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Atlanta won the first', 'meeting 117–112 on Nov 18.'] : ['Atlanta won the first meeting 117–112 on Nov 18.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 120 · Hawks 110 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Stirtz takes it back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Gilgeous-Alexander'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 368 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 178, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 210, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 120 to 110 road win over the Hawks: Bennett Stirtz's 24-foot 3-pointer with 2 minutes 10 seconds left in the third quarter that put Oklahoma City ahead 83 to 81 for good, quarter-by-quarter scoring with a 21 to 9 run to close the third, Shai Gilgeous-Alexander's 34 points on 10 of 10 free throws, the top scorers, how the Thunder won, and the next game.",
+ "figure": {
+  "player": "Bennett Stirtz",
+  "home": false,
+  "tall": 0.9615,
+  "ape": 1.04,
+  "mass": 0.9331,
+  "label": "Bennett Stirtz, listed 6-3, 180 lb, No. 14 (RealGM); 6-6 wingspan (Bleacher Report draft scouting report)"
+ },
+ "loser_top": [
+  [
+   "Onyeka Okongwu",
+   28,
+   "6 of 12 from three · 10 rebounds · 5 assists"
+  ],
+  [
+   "Nickeil Alexander-Walker",
+   22,
+   "8 of 19 · 3 threes"
+  ],
+  [
+   "Kingston Flemings",
+   14,
+   "8 assists · 6 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for the Thunder's 120–110 win in Atlanta on Dec 20, 2026, checked against Thunder Wire (via Yahoo Sports). All 120 Oklahoma City points (Gilgeous-Alexander 34, McCain 25, Williams 14, Stirtz 13, Mara 12, Hartenstein 10, Clifford 9, Topić 3, Dix 0, Barnhizer 0) and all 110 Atlanta points (Okongwu 28, Alexander-Walker 22, Dort 15, Flemings 14, Ejiofor 12, Kispert 9, Daniels 6, Dennis 2, Finney-Smith 2, Landale 0) add up from the player lines. The quarter scores (Oklahoma City 29–25–37–29, Atlanta 24–28–31–27) add up to the final and match Daily Thunder. Free throws (25 of 28 and 13 of 16) and threes (11 of 21 and 15 of 48) match Thunder Wire and the Hawks' recap on Yahoo Sports. Rebounds (44–37) add up from the player lines and match NerdSports. Second-chance points (19–17), points off turnovers (15–24) and biggest leads (15 and 4) are from Hoops Nightly. Turnovers are left off: sources have 15 and 16 for Oklahoma City.",
+  "Shai Gilgeous-Alexander had 34 points on 12 of 25, all 10 of his free throws, 6 rebounds and 6 assists (box; Thunder Wire). Jared McCain's 25 are a season high (Daily Thunder; TalkBasket). Oklahoma City opened on a 17–2 run (Thunder Wire; Yahoo Sports Hawks recap), led 54–52 at the half, trailed 74–70 with 6:23 left in the third, and closed the quarter on a 21–9 run to lead 91–83 (Daily Thunder; Thunder Wire). After Alexander-Walker's three made it 101–96 with 6:16 left, Gilgeous-Alexander scored Oklahoma City's next six points in 56 seconds (Yahoo Sports Hawks recap). The Thunder have won three of their last four (the site's results). Next: Detroit visits Oklahoma City on Tuesday, Dec 22, 8:00 PM ET (Sportbusy; TalkBasket). Atlanta won the season's first meeting 117–112 on Nov 18 (the site's results).",
+  "The play of the game is an original illustration of Bennett Stirtz's 3-pointer with 2:10 left in the third: Hoops Nightly's play list has Zuby Ejiofor's three at 2:29 for Atlanta 81–80 and Stirtz's 24-foot three at 2:10 for 83–81; Yahoo Sports has it coming off a Gilgeous-Alexander pass with 2:10 left, giving Oklahoma City the lead; Razón y Saber says it put the Thunder ahead for good. So the board goes from Hawks +1 to Thunder +2. The move before the shot isn't described, so it is the house drawing from about 24 feet; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Bennett Stirtz's listed 6-foot-3 and 180 pounds with No. 14 (RealGM), arms scaled to a 6-foot-6 wingspan (Bleacher Report), in the Thunder's road kit. His look is a proposed one in the house look file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Thunder 120, Hawks 110, box score and recap",
+   "https://hoopsnightly.com/games/2026-12-20-okc-at-atl",
+   "Player box, line score, team stats, Ejiofor's three at 2:29 and Stirtz's 24-foot three at 2:10"
+  ],
+  [
+   "Yahoo Sports: Jared McCain fuels important Thunder win over Hawks",
+   "https://sports.yahoo.com/nba/articles/jared-mccain-fuels-important-thunder-031232753.html",
+   "The play (Stirtz off Gilgeous-Alexander's pass, 2:10 left in the third), next game"
+  ],
+  [
+   "Yahoo Sports: Hawks fall 120-110 to Thunder despite Okongwu's 28",
+   "https://sports.yahoo.com/nba/articles/hawks-fall-120-110-thunder-062632099.html",
+   "74–70 with 6:23 left, 101–96 with 6:16 left, six straight in 56 seconds, team shooting"
+  ],
+  [
+   "Yahoo Sports (Thunder Wire): Player grades, Thunder move on with NBA life in 120-110 win over Hawks",
+   "https://sports.yahoo.com/nba/articles/player-grades-thunder-move-nba-040055978.html",
+   "Oklahoma City player lines, 17–2 start, 21–9 run"
+  ],
+  [
+   "Daily Thunder: Scoreboard, Thunder beat Hawks",
+   "https://www.dailythunder.com/scoreboard-0022600405-thunder-hawks/",
+   "Line score, McCain's season high, 21–9 run"
+  ],
+  [
+   "Razón y Saber: Thunder beat Hawks 120–110",
+   "https://www.razonysaber.com/en/2026/nba/thunder-hawks-match-report-december-20-2026/",
+   "Stirtz's three put Oklahoma City ahead for good"
+  ],
+  [
+   "NerdSports: Thunder beat Hawks 120-110 behind Gilgeous-Alexander",
+   "https://nerdsports.com/2026/12/20/thunder-hawks-recap-gilgeous-alexander-34-points/",
+   "Rebounds, records, next games"
+  ],
+  [
+   "TalkBasket: SGA, McCain lead depleted Thunder past Hawks",
+   "https://www.talkbasket.net/235376-sga-mccain-lead-depleted-thunder-past-hawks",
+   "Stat lines, next game"
+  ],
+  [
+   "Sportbusy: Detroit Pistons at Oklahoma City Thunder, Dec 22, 2026",
+   "https://www.sportbusy.com/games/nba/14330440-detroit-pistons-at-oklahoma-city-thunder-2026-12-22/",
+   "Next game's tip time"
+  ],
+  [
+   "RealGM: Bennett Stirtz player profile",
+   "https://basketball.realgm.com/player/Bennett-Stirtz/NBA/201012",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Bleacher Report: 2026 NBA draft scouting report, Bennett Stirtz",
+   "https://bleacherreport.com/articles/25433188-2026-nba-draft-scouting-report-oklahoma-city-thunders-no-16-pick-bennett-stirtz",
+   "Wingspan for the figure"
+  ]
+ ]
+}

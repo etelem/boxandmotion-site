@@ -1,0 +1,109 @@
+{
+ "headline": "Curry scores 17 in the fourth to finish off the Bucks",
+ "dek": "Stephen Curry scored 17 of his 31 in the fourth quarter, and Yaxel Lendeborg had 21 of his 26 after halftime.",
+ "three": [
+  [
+   "Stephen Curry: 31 points, 17 in the fourth quarter",
+   "He was 4 of 4 in the fourth quarter, 3 of 3 from three, and 6 of 11 from three on the night."
+  ],
+  [
+   "Warriors down 53–47 at the half, then won the second half 69–48",
+   "Stephen Curry and Yaxel Lendeborg combined for 57 of 116."
+  ],
+  [
+   "Won it in the paint and on second chances",
+   "Points in the paint 54–38; second-chance points 20–9. Golden State won the paint 54–38 and had 20 second-chance points to Milwaukee’s 9."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   38
+  ],
+  [
+   "Second-chance points",
+   20,
+   9
+  ],
+  [
+   "Free throws made",
+   21,
+   12
+  ],
+  [
+   "Threes made",
+   13,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Stephen Curry",
+   "GSW",
+   "9 of 16, 17 in the fourth quarter",
+   31
+  ],
+  [
+   "Yaxel Lendeborg",
+   "GSW",
+   "21 after halftime, 10 of 16",
+   26
+  ],
+  [
+   "Brandin Podziemski",
+   "GSW",
+   "6 of 12, 5 rebounds",
+   15
+  ],
+  [
+   "Charles Bassey",
+   "GSW",
+   "13 rebounds",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   26,
+   36,
+   33
+  ],
+  "home": [
+   25,
+   28,
+   22,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-GSW-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Gary Trent Jr.",
+    "MIL",
+    "season high · off the bench · 6 of 10 from three",
+    26
+   ],
+   [
+    "Ryan Rollins",
+    "MIL",
+    "9 of 14 · 4 of 4 from three",
+    24
+   ],
+   [
+    "Kel'el Ware",
+    "MIL",
+    "9 of 16 · 6 rebounds",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

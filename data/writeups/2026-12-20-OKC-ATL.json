@@ -1,0 +1,109 @@
+{
+ "headline": "Gilgeous-Alexander and McCain lift the Thunder in Atlanta",
+ "dek": "Shai Gilgeous-Alexander scored 34, Jared McCain added a season-high 25, and the Thunder closed the third quarter on a 21–9 run in Atlanta.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 34 points, 10 of 10 at the line",
+   "Atlanta got within 101–96 in the fourth, and he scored Oklahoma City’s next six points in 56 seconds."
+  ],
+  [
+   "Thunder down 74–70 in the third, then closed it on a 21–9 run",
+   "Shai Gilgeous-Alexander and Jared McCain combined for 59 of 120."
+  ],
+  [
+   "Won it at the line and on the glass",
+   "Free throws made 25–13; rebounds 44–37. Oklahoma City made 25 of 28 free throws to Atlanta’s 13 of 16."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   25,
+   13
+  ],
+  [
+   "Rebounds",
+   44,
+   37
+  ],
+  [
+   "Second-chance points",
+   19,
+   17
+  ],
+  [
+   "Threes made",
+   11,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "12 of 25, 10 of 10 FT",
+   34
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "season high, 5 of 8 from three",
+   25
+  ],
+  [
+   "Kenrich Williams",
+   "OKC",
+   "5 of 8, 2 of 3 from three",
+   14
+  ],
+  [
+   "Bennett Stirtz",
+   "OKC",
+   "3 of 4 from three, 5 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   25,
+   37,
+   29
+  ],
+  "home": [
+   24,
+   28,
+   31,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-20-OKC-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Onyeka Okongwu",
+    "ATL",
+    "6 of 12 from three · 10 rebounds · 5 assists",
+    28
+   ],
+   [
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "8 of 19 · 3 threes",
+    22
+   ],
+   [
+    "Kingston Flemings",
+    "ATL",
+    "8 assists · 6 rebounds",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

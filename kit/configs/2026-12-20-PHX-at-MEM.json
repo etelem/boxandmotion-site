@@ -1,0 +1,196 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Sun, Dec 20, 2026',\n    us: 105, them: 96, record: '14–14', usName: 'Suns', themName: 'Grizzlies',\n    quarters: [[22, 23], [26, 26], [34, 25], [23, 22]],\n    leadUs: 14, leadThem: 12,\n    star: {name: 'Devin Booker', stats: [['Points', 35, 40], ['Rebounds', 9, 10], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 35, note: '11 of 24 · 12 of 14 FT'},\n      {name: 'Miles Bridges', pts: 19, note: '14 in the third quarter'},\n      {name: 'Dejounte Murray', pts: 15, note: '5 assists'},\n      {name: 'Jordan Goodwin', pts: 12, note: 'off the bench · 4 of 6 from three'},\n      {name: 'Oso Ighodaro', pts: 6, note: 'off the bench · 7 rebounds'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 52, them: 42},\n      {label: 'Points off turnovers', us: 22, them: 11},\n      {label: 'Steals', us: 12, them: 5},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 10, them: 13},\n      {label: 'Second-chance points', us: 15, them: 20},\n    ],\n    next: {opp: 'at Timberwolves', when: 'Mon, Dec 21, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Devin Booker's pull-up jumper with 3:50 left in the third quarter that put Phoenix ahead 73–72, in the middle of a 20–2 run that erased a 10-point deficit. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Booker's go-ahead jumper",
+  "subP": "Booker pulls up, 3:50 left in the 3rd",
+  "subL": "Devin Booker pulls up, Suns down 72–71 with 3:50 left in the third",
+  "m0": "Grizzlies +1",
+  "m1": "Suns +1",
+  "num": "15",
+  "cap1": "Booker’s pull-up. Suns by 1.",
+  "cap2": "73–72, in the middle of a 20–2 run.",
+  "clock": [
+   232,
+   230
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Suns at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 105, Grizzlies 96 · Dec 20, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Suns at', 'Grizzlies'] : ['Suns at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 35. Down 10 in the', 'third, then a 20–2 run.'] : ['Devin Booker scored 35, and a 20–2 run in the third quarter turned a 10-point deficit into a win in Memphis.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fourth straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns down 1 at the half,', 'won the 3rd 34–25'] : ['Suns down 49–48 at the half, then won the third 34–25 with a 20–2 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Grizzlies ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 35 points,', '9 rebounds'] : ['Devin Booker: 35 points, 9 rebounds and 5 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['2 of 11 in the first half,', '9 of 13 after it.'] : ['2 of 11 from the field in the first half, 9 of 13 after it, and 12 of 14 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Bridges:', '54 of the 105'] : ['Devin Booker and Miles Bridges combined for 54 of 105, and 29 of the 34 in the third quarter']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off turnovers'] : ['Won it in the paint and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Grizzlies in gray. Phoenix scored', '22 off turnovers to Memphis’ 11.'] : ['Grizzlies in gray. Phoenix outscored Memphis 52–42 in the paint and 22–11 off turnovers.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Timberwolves’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–9';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Minnesota won the last', 'meeting 131–119 on Dec 12.'] : ['Minnesota won the last meeting 131–119 on Dec 12.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 105 · Grizzlies 96 · Dec 20'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Booker’s go-ahead jumper'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 240 : 280) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 105 to 96 road win over the Grizzlies: Devin Booker's pull-up jumper with 3 minutes 50 seconds left in the third quarter that put Phoenix ahead 73 to 72, quarter-by-quarter scoring with a 20 to 2 run in the third, Booker's 35 points, 9 rebounds and 5 assists, the top scorers, how the Suns won, and the next game.",
+ "figure": {
+  "player": "Devin Booker",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0422,
+  "mass": 0.9852,
+  "label": "Devin Booker, listed 6-5, 206 lb (Wikipedia), No. 15; 6-8¼ wingspan at the 2015 draft combine (theScore combine table)"
+ },
+ "loser_top": [
+  [
+   "Cedric Coward",
+   31,
+   "7 of 14 from three · 18 in the third quarter"
+  ],
+  [
+   "Isaiah Stewart",
+   14,
+   "5 of 9 · 4 of 4 FT"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for the Suns' 105–96 win in Memphis on Dec 20, 2026. All 105 Phoenix points (Booker 35, Bridges 19, Murray 15, Goodwin 12, Ighodaro 6, Bouyea 5, Fleming 5, Maluach 4, Dunn 2, Kennard 2) and all 96 Memphis points (Coward 31, Stewart 14, Spencer 11, Grant 9, Murray 8, Edey 6, Wells 6, Pippen 5, Small 4, Hendricks 2, Mashack 0) add up from the player lines. The quarter scores (Phoenix 22–26–34–23, Memphis 23–26–25–22) add up to the final and match CBS Sports' gametracker through three quarters. Paint points (52–42), points off turnovers (22–11), second-chance points (15–20) and biggest leads (14 and 12) are from Hoops Nightly; steals (12–5) add up from the player lines, and Field Level Media also has 12 for Phoenix. Turnovers and rebounds are left off because the sources count them differently.",
+  "Devin Booker had 35 points on 11 of 24 with 12 of 14 at the line, 9 rebounds and 5 assists (box; Field Level Media). He was 2 of 11 in the first half with 14 points and scored 15 in the third (TSN), so 9 of 13 after halftime. Miles Bridges scored 14 of his 19 in the third (TSN); together that is 29 of Phoenix's 34. Memphis led by as many as 12 in the first half and 72–62 with 5:39 left in the third on Cedric Coward's three (TSN; Field Level Media; CBS Sports), and Phoenix closed the quarter on a 20–2 run to lead 82–74 (TSN; Bright Side of the Sun via Yahoo Sports). It was Phoenix's fourth straight win and its first this season in a game it trailed at halftime (Field Level Media; Bright Side of the Sun). Coward scored 18 of his 31 in the third (Field Level Media). Next: Phoenix is at Minnesota on Monday, Dec 21, 8:00 PM ET; the Timberwolves won the last meeting 131–119 on Dec 12 (the site's results).",
+  "The play of the game is an original illustration of Devin Booker's go-ahead jumper: CBS Sports' play-by-play has Bridges' layup for 71–72 at 4:09, then Booker's pullup two-point jump shot, unassisted, at 3:50 of the third for 73–72; the run reached 20–2 and Phoenix led 82–74 after three. So the board goes from Grizzlies +1 to Suns +1. (VAVEL's live blog credits the lead to a Dejounte Murray three; the play-by-play has Murray's three earlier, at 4:26, for 69–72.) No source gives the distance, so it is the house pull-up drawing from mid-range; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Devin Booker's listed 6-foot-5 and 206 pounds (Wikipedia) with No. 15, arms scaled to the 6-foot-8¼ wingspan measured at the 2015 draft combine (theScore), in the Suns' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Suns 105, Grizzlies 96, box score and recap",
+   "https://hoopsnightly.com/games/2026-12-20-phx-at-mem",
+   "Player box, line score, paint, points off turnovers, second-chance points, biggest leads"
+  ],
+  [
+   "CBS Sports: Suns vs. Grizzlies gametracker, Dec 20, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261220_PHO@MEM/",
+   "Third-quarter play-by-play (Booker's pull-up at 3:50 for 73–72), quarter scores through three"
+  ],
+  [
+   "Field Level Media: Devin Booker outduels Cedric Coward as Suns top Grizzlies",
+   "https://fieldlevelmedia.com/nba/devin-booker-outduels-cedric-coward-as-suns-top-grizzlies/",
+   "Stat lines, 72–62 with 5:39 left, fourth straight win, Coward's 18 in the third"
+  ],
+  [
+   "TSN: Devin Booker leads third-quarter rally as Suns defeat Grizzlies for fourth straight win",
+   "https://www.tsn.ca/nba/article/booker-leads-third-quarter-rally-as-suns-defeat-grizzlies-for-fourth-straight-win/",
+   "20–2 run, Booker's halves and 15 in the third, Bridges' 14 in the third, next games"
+  ],
+  [
+   "Yahoo Sports (Bright Side of the Sun): Suns' winning streak continues in win 105-96 over Grizzlies",
+   "https://sports.yahoo.com/nba/articles/game-recap-suns-winning-streak-234959931.html",
+   "Halftime score, 20–2 run to 82–74, first win when trailing at the half"
+  ]
+ ]
+}
