@@ -1,0 +1,103 @@
+{
+ "headline": "Bane's season-high 30 and seven threes sink the Kings",
+ "dek": "Desmond Bane hit 7 of 9 threes for 30 and Jalen Suggs had 22 points and 11 assists in a 33-point Magic win.",
+ "three": [
+  [
+   "Desmond Bane: 30 points on 7 of 9 from three",
+   "14 points in the first quarter; 9 of 13 from the field and 5 of 5 at the line."
+  ],
+  [
+   "Magic up 70–49 at the half, then led by as many as 37",
+   "Desmond Bane and Jalen Suggs combined for 52 of 136, with 13 assists."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 18–8; assists 32–25. Orlando made 18 of 39 threes to Sacramento’s 8 of 27."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   8
+  ],
+  [
+   "Assists",
+   32,
+   25
+  ],
+  [
+   "Free throws made",
+   30,
+   19
+  ],
+  [
+   "Fast-break points",
+   19,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Desmond Bane",
+   "ORL",
+   "7 of 9 from three, 5 of 5 FT",
+   30
+  ],
+  [
+   "Jalen Suggs",
+   "ORL",
+   "11 assists, 10 of 10 FT",
+   22
+  ],
+  [
+   "Nikola Vučević",
+   "ORL",
+   "7 of 9, 7 rebounds",
+   18
+  ],
+  [
+   "Wendell Carter Jr.",
+   "ORL",
+   "6 of 9, 7 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   25,
+   27,
+   27
+  ],
+  "home": [
+   38,
+   32,
+   41,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-SAC-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "De'Andre Hunter",
+    "SAC",
+    "5 of 6 · 6 of 7 FT",
+    18
+   ],
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "7 of 19 · 6 assists",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

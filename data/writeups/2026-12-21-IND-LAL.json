@@ -1,0 +1,103 @@
+{
+ "headline": "Dončić's 39 holds off Indiana for a fifth straight win",
+ "dek": "Luka Dončić scored 39 and Walker Kessler had 17 points and 20 rebounds as the Lakers held on by one.",
+ "three": [
+  [
+   "Luka Dončić: 39 points, 7 assists and 6 rebounds",
+   "14 of 31 from the field and 5 of 17 from three, after missing Saturday’s game with a bruised right calf."
+  ],
+  [
+   "Lakers tied 55–55 at the half, trailed by 6 in the fourth, then went on a 9–0 run",
+   "Luka Dončić and Walker Kessler combined for 56 of 109."
+  ],
+  [
+   "Won it in the paint and on second chances",
+   "Points in the paint 54–42; second-chance points 19–12. Los Angeles outscored Indiana 54–42 in the paint and 19–12 on second chances."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   42
+  ],
+  [
+   "Second-chance points",
+   19,
+   12
+  ],
+  [
+   "Field goals made",
+   41,
+   38
+  ],
+  [
+   "Threes made",
+   11,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "IND"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "14 of 31, 5 of 17 from three",
+   39
+  ],
+  [
+   "Walker Kessler",
+   "LAL",
+   "20 rebounds, 7 of 9",
+   17
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "6 assists, 6 of 8 FT",
+   16
+  ],
+  [
+   "Collin Sexton",
+   "LAL",
+   "off the bench, 4 of 7",
+   10
+  ]
+ ],
+ "linescore": {
+  "away": [
+   20,
+   35,
+   26,
+   27
+  ],
+  "home": [
+   32,
+   23,
+   29,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-IND-at-LAL.json",
+ "loser": {
+  "top": [
+   [
+    "Aaron Nesmith",
+    "IND",
+    "7 of 17 · 4 of 10 from three",
+    23
+   ],
+   [
+    "Pascal Siakam",
+    "IND",
+    "9 of 18 · 5 rebounds",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}

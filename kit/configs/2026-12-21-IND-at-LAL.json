@@ -1,0 +1,196 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 109, them: 108, record: '23–6', usName: 'Lakers', themName: 'Pacers',\n    quarters: [[32, 20], [23, 35], [29, 26], [25, 27]],\n    leadUs: 16, leadThem: 6,\n    star: {name: 'Luka Dončić', stats: [['Points', 39, 40], ['Rebounds', 6, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 39, note: '14 of 31 · 5 of 17 from three'},\n      {name: 'Walker Kessler', pts: 17, note: '20 rebounds · 7 of 9'},\n      {name: 'Austin Reaves', pts: 16, note: '6 assists · 6 of 8 FT'},\n      {name: 'Collin Sexton', pts: 10, note: 'off the bench · 4 of 7'},\n      {name: 'Jake LaRavia', pts: 9, note: '4 of 6 · forced the last turnover'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 54, them: 42},\n      {label: 'Second-chance points', us: 19, them: 12},\n      {label: 'Field goals made', us: 41, them: 38},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 15},\n      {label: 'Bench points', us: 25, them: 37},\n      {label: 'Points off turnovers', us: 10, them: 16},\n    ],\n    next: {opp: 'vs Nuggets', when: 'Wed, Dec 23, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Austin Reaves' floating layup with 2:42 left that made it 109–103, the Lakers' last points; Indiana scored the next five and Jake LaRavia knocked the ball away from Andrew Nembhard on the last possession. Drawn with the house template as a floater in the lane: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Reaves' floater",
+  "subP": "Reaves in the lane, 2:42 left",
+  "subL": "Austin Reaves in the lane, Lakers up 107–103 with 2:42 left",
+  "m0": "Lakers +4",
+  "m1": "Lakers +6",
+  "num": "15",
+  "cap1": "Reaves’ floater. Lakers by 6.",
+  "cap2": "109–103, their last points. They needed every one.",
+  "clock": [
+   165,
+   162
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Lakers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 109, Pacers 108 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Lakers'] : ['Pacers at Lakers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Luka 39, Kessler 20 boards.', 'Lakers hang on by 1.'] : ['Luka Dončić scored 39 and Walker Kessler had 17 points and 20 rebounds as the Lakers held on by one.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fifth straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers tied at the half, down 6', 'in the 4th, then a 9–0 run'] : ['Lakers tied 55–55 at the half, trailed by 6 in the fourth, then went on a 9–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Pacers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Dončić: 39 points,', '7 assists'] : ['Luka Dončić: 39 points, 7 assists and 6 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 of 31, 5 of 17 from three,', 'back from a calf bruise.'] : ['14 of 31 from the field and 5 of 17 from three, after missing Saturday’s game with a bruised right calf.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Dončić and Kessler:', '56 of the 109'] : ['Luka Dončić and Walker Kessler combined for 56 of 109']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on second chances'] : ['Won it in the paint and on second chances']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pacers in gray. L.A. scored', '54 in the paint to 42.'] : ['Pacers in gray. Los Angeles outscored Indiana 54–42 in the paint and 19–12 on second chances.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['L.A. won in Denver', '114–106 on Dec 19.'] : ['The Lakers won in Denver 114–106 on Dec 19.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 109 · Pacers 108 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Reaves’ floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Dončić'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 109 to 108 home win over the Pacers: Austin Reaves' floater with 2 minutes 42 seconds left that made it 109 to 103, quarter-by-quarter scoring with a 9 to 0 fourth-quarter run, Luka Dončić's 39 points, 6 rebounds and 7 assists, the top scorers, how the Lakers won, and the next game.",
+ "figure": {
+  "player": "Austin Reaves",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0162,
+  "mass": 0.9634,
+  "label": "Austin Reaves, listed 6-5, 197 lb, No. 15; 6-6.25 wingspan (2021 combine)"
+ },
+ "loser_top": [
+  [
+   "Aaron Nesmith",
+   23,
+   "7 of 17 · 4 of 10 from three"
+  ],
+  [
+   "Pascal Siakam",
+   22,
+   "9 of 18 · 5 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly for the Lakers' 109–108 home win over the Pacers on Dec 21, 2026. All 109 Los Angeles points (Dončić 39, Kessler 17, Reaves 16, Sexton 10, LaRavia 9, Mamukelashvili 5, Williams 5, Grimes 3, Thybulle 3, Vanderbilt 2) and all 108 Indiana points (Nesmith 23, Siakam 22, Nembhard 12, Toppin 12, Oubre Jr. 11, Zubac 8, Nance Jr. 7, Slawson 6, Furphy 4, Wesley 3, Huff 0) add up from the player lines; the lines for Dončić, Kessler, Reaves, Nesmith and Siakam match AP and the Los Angeles Times. The quarter scores (Los Angeles 32–23–29–25, Indiana 20–35–26–27) add up to the final; halftime 55–55 and 84–81 after three match the Los Angeles Times and On SI. Paint points (54–42), second-chance points (19–12), bench points (25–37), points off turnovers (10–16) and biggest leads (16 and 6) are from Hoops Nightly; the 16-point Lakers lead matches AP. Rebound and turnover totals are left off because Hoops Nightly's team numbers don't match its own splits or other sources.",
+  "Luka Dončić had 39 points on 14 of 31 with 5 of 17 from three, 6 rebounds and 7 assists after missing Saturday's win in Denver with a bruised right calf (box; Los Angeles Times; AP). Walker Kessler had 17 points and a season-high 20 rebounds (AP). Indiana led by 6 in the fourth; Dončić came back in with 8:11 left and the Lakers' 9–0 run put them ahead 99–96 (Los Angeles Times; AP). Obi Toppin's halfcourt three at the third-quarter buzzer cut it to 84–81 (AP; Los Angeles Times). The Lakers did not score in the last 2:42 (AP); after a shot-clock violation with 5.7 seconds left, Jake LaRavia knocked the ball away from Andrew Nembhard on Indiana's last possession (AP; Los Angeles Times). It was the Lakers' fifth straight win (AP). Next: the Lakers host Denver on Wednesday, Dec 23, 10:00 PM ET; they won in Denver 114–106 on Dec 19 (Hoops Nightly schedule).",
+  "The play of the game is an original illustration of Austin Reaves' floater: AP has his floating layup with 2:42 left, and On SI has the Lakers ahead 109–103 at that point before Indiana's last five points; Hoops Nightly's play-by-play has 106–109 at 1:40 and Kelly Oubre Jr.'s two free throws at 1:38 for 108–109. So the board goes from Lakers +4 to Lakers +6. (AP says the floater gave the Lakers the lead for good; other accounts have them already ahead after the 9–0 run, so the page doesn't call it a go-ahead basket.) It is drawn with the house template as a floater in the lane; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Austin Reaves' listed 6-foot-5 and 197 pounds with No. 15, arms scaled to his 6-foot-6¼ wingspan from the 2021 draft combine, in the Lakers' home kit with his proposed look from kit/looks.json. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Pacers at Lakers, box score and team stats",
+   "https://hoopsnightly.com/games/2026-12-21-ind-at-lal",
+   "Player box, line score, paint, second-chance, bench and turnover points, biggest leads, final 1:40 play-by-play"
+  ],
+  [
+   "AP (Yahoo Sports): Luka Doncic scores 39, Lakers hold off Pacers 109-108 for their 5th straight victory",
+   "https://sports.yahoo.com/nba/articles/luka-doncic-scores-39-lakers-054632323.html",
+   "Reaves' floater at 2:42, no Lakers points after it, LaRavia's steal, Kessler's 20 rebounds, streak"
+  ],
+  [
+   "Los Angeles Times (Yahoo Sports): Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win",
+   "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-edge-pacers-055439190.html",
+   "Halftime 55–55, 84–81 after three, 9–0 run to 99–96, stat lines, calf contusion"
+  ],
+  [
+   "On SI: Pacers comeback falls short as Luka Dončić and Lakers escape with one-point victory",
+   "https://www.si.com/nba/pacers/onsi/pacers-comeback-falls-short-as-luka-don-i-and-lakers-escape-with-one-point-victory-01madvpvv67v",
+   "109–103 with 2:42 left, Indiana's last five points"
+  ],
+  [
+   "Hoops Nightly: Lakers schedule 2026-27",
+   "https://hoopsnightly.com/teams/lakers/schedule",
+   "Next game vs Nuggets Dec 23, 10:00 PM ET; 114–106 win in Denver Dec 19"
+  ]
+ ]
+}

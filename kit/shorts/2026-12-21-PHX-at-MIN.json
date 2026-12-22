@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-21-PHX-MIN.html",
+  "team": "PHX",
+  "home": false,
+  "number": "22",
+  "player": "Miles Bridges",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0128,
+    "ape": 1.0316,
+    "mass": 1.0165
+  },
+  "build_note": "Listed 6-7, 225 lb (RealGM), 6-9½ wingspan at the 2018 draft combine (NBADraft.net), No. 22",
+  "kicker": "SUNS 119 · TIMBERWOLVES 113 · DEC 21",
+  "hook": [
+    "Miles Bridges breaks the tie.",
+    "The Suns were down 7."
+  ],
+  "clock": "Q4 · 2:40",
+  "us": "PHX",
+  "them": "MIN",
+  "score_before": [
+    109,
+    109
+  ],
+  "score_make": [
+    112,
+    109
+  ],
+  "stamp": "GO-AHEAD",
+  "beat": [
+    "Suns by 3, off Booker's pass.",
+    "They never trailed again."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Suns",
+    "them": "Wolves",
+    "us_pts": 119,
+    "them_pts": 113
+  },
+  "star": {
+    "name": "Devin Booker",
+    "big": 40,
+    "big_label": "points",
+    "lines": [
+      "17 of 18 at the line",
+      "7 assists"
+    ]
+  },
+  "story": "Minnesota led 109–102 with 4:30 left. Phoenix closed on a 17–4 run for its fifth straight win.",
+  "aria": "Animated Short: Miles Bridges' three off Devin Booker's pass with 2 minutes 40 seconds left that broke a 109–109 tie in the Suns' 119–113 win at Minnesota. Booker had 40 points on 17 of 18 at the line and 7 assists. An original illustration, not traced from footage, not to scale."
+}

@@ -1,0 +1,196 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 136, them: 103, record: '15–13', usName: 'Magic', themName: 'Kings',\n    quarters: [[38, 24], [32, 25], [41, 27], [25, 27]],\n    leadUs: 37, leadThem: 2,\n    star: {name: 'Desmond Bane', stats: [['Points', 30, 35], ['Threes made of 9', 7, 9], ['Assists', 2, 5]]},\n    scorers: [\n      {name: 'Desmond Bane', pts: 30, note: '7 of 9 from three · 5 of 5 FT'},\n      {name: 'Jalen Suggs', pts: 22, note: '11 assists · 10 of 10 FT'},\n      {name: 'Nikola Vučević', pts: 18, note: '7 of 9 · 7 rebounds'},\n      {name: 'Wendell Carter Jr.', pts: 15, note: '6 of 9 · 7 rebounds'},\n      {name: 'Tristan da Silva', pts: 13, note: '3 of 8 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 18, them: 8},\n      {label: 'Assists', us: 32, them: 25},\n      {label: 'Free throws made', us: 30, them: 19},\n      {label: 'Fast-break points', us: 19, them: 12},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 6, them: 12},\n    ],\n    next: {opp: 'vs Hornets', when: 'Wed, Dec 23, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Desmond Bane's 26-foot three off Tristan da Silva's pass with 9:42 left in the third quarter, fouled on the shot; he made the free throw for a four-point play, 75–58 to 79–58. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Bane's four-point play",
+  "subP": "Bane from three, 9:42 in the 3rd",
+  "subL": "Desmond Bane from three off Tristan da Silva’s pass, Magic up 75–58 with 9:42 left in the third",
+  "m0": "Magic +17",
+  "m1": "Magic +20",
+  "num": "3",
+  "cap1": "Bane from deep. Magic by 20.",
+  "cap2": "And the free throw: 79–58. Seven threes on the night.",
+  "clock": [
+   590,
+   582
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Kings at Magic Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 136, Kings 103 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Kings at', 'Magic'] : ['Kings at Magic']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Bane: 30 and seven threes.', 'Magic by 33.'] : ['Desmond Bane hit 7 of 9 threes for 30 and Jalen Suggs had 22 points and 11 assists in a 33-point Magic win.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Season-high 136 points'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic up 21 at the half,', 'then led by as many as 37'] : ['Magic up 70–49 at the half, then led by as many as 37']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Magic ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Bane: 30 points,', '7 of 9 from three'] : ['Desmond Bane: 30 points on 7 of 9 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 in the first quarter,', '9 of 13, 5 of 5 FT.'] : ['14 points in the first quarter; 9 of 13 from the field and 5 of 5 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Bane and Suggs:', '52 of the 136'] : ['Desmond Bane and Jalen Suggs combined for 52 of 136, with 13 assists']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Orlando made', '18 of 39 threes to 8 of 27.'] : ['Kings in gray. Orlando made 18 of 39 threes to Sacramento’s 8 of 27.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second game of a', 'four-game homestand.'] : ['The second game of a four-game homestand.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 136 · Kings 103 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bane’s four-point play'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Bane'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 136 to 103 home win over the Kings: Desmond Bane's four-point play with 9 minutes 42 seconds left in the third quarter that made it 79 to 58, quarter-by-quarter scoring, Bane's 30 points on 7 of 9 from three, the top scorers, how the Magic won, and the next game.",
+ "figure": {
+  "player": "Desmond Bane",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0,
+  "label": "Desmond Bane, listed 6-6, 215 lb (Wikipedia), No. 3; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "De'Andre Hunter",
+   18,
+   "5 of 6 · 6 of 7 FT"
+  ],
+  [
+   "Darius Acuff Jr.",
+   17,
+   "7 of 19 · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Magic's 136–103 home win over the Kings on Dec 21, 2026. All 136 Orlando points (Bane 30, Suggs 22, Vučević 18, Carter Jr. 15, da Silva 13, Porter Jr. 12, Black 11, Cain 5, Morales 5, Richardson 3, Castleton 2, J. Carter 0) and all 103 Sacramento points (Hunter 18, Acuff Jr. 17, Monk 12, Cardwell 10, Sabonis 9, Raynaud 9, Vincent 8, Achiuwa 7, LaVine 7, Sharp 3, Black 2, Plowden 1) add up from the player lines. The quarter scores (Orlando 38–32–41–25, Sacramento 24–25–27–27) add up to the final; the 38–24 first quarter and 70–49 halftime match the Orlando Sentinel (Yahoo Sports), WBBW and Hoops Nightly. Threes (18 of 39 to 8 of 27), assists (32–25), free throws (30 of 39 to 19 of 28) and offensive rebounds (6–12) are the team totals; fast-break points (19–12) are from Hoops Nightly. Biggest leads (37 and 2) are from the Plain Text Sports game page and match Hoops Nightly's 37. Paint points are left off: no source we used gives them.",
+  "Desmond Bane had 30 points on 9 of 13 with 7 of 9 from three and 5 of 5 at the line, a season high (AP; Orlando Sentinel), with 14 points in the first quarter (Orlando Sentinel). Jalen Suggs had 22 points, 11 assists and 10 of 10 free throws (box; AP). Nikola Vučević scored a season-high 18 starting at center in place of the injured Goga Bitadze (AP). 136 points was Orlando's season high (AP; WBBW). Next: the Magic host Charlotte on Wednesday, Dec 23, 7:00 PM ET, the second game of a four-game homestand (Hoops Nightly schedule; Orlando Sentinel; WBBW).",
+  "The play of the game is an original illustration of Desmond Bane's four-point play: Plain Text Sports' play-by-play has his 26-foot three, assisted by Tristan da Silva, with the and-one at 9:42 of the third for 58–78, then the free throw for 58–79; AP describes the four-point play early in the third that made it 79–58, a 21-point margin. So the board goes from Magic +17 to Magic +20, and the caption adds the free throw. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Desmond Bane's listed 6-foot-6 and 215 pounds (Wikipedia) with No. 3, arms at the default length (no sourced wingspan), in the Magic's home kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Kings at Magic, Dec 21, 2026",
+   "https://plaintextsports.com/nba/2026-12-21/sac-orl",
+   "Player box, line score, play-by-play (Bane's four-point play at 9:42 of the third), biggest leads"
+  ],
+  [
+   "AP (Yahoo Sports): Desmond Bane and Jalen Suggs power the Magic to a 136-103 win over the Kings",
+   "https://sports.yahoo.com/nba/articles/desmond-bane-jalen-suggs-power-025235892.html",
+   "Four-point play for 79–58, season highs, Vučević starting, next games"
+  ],
+  [
+   "Orlando Sentinel (Yahoo Sports): Beede's Breakdown, Magic cruise past Kings behind Desmond Bane's 30 points",
+   "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-cruise-past-023100997.html",
+   "Halftime 70–49, Bane's 14 in the first quarter, homestand"
+  ],
+  [
+   "WBBW: Desmond Bane hits 7 treys, scores 30 as Magic crown Kings",
+   "https://www.wbbw.com/2026/12/21/desmond-bane-hits-7-treys-scores-30-as-magic-crown-kings/",
+   "Opening run, first-quarter score, season-best 136, four-game home stand"
+  ],
+  [
+   "Hoops Nightly: Magic Hit 18 Threes and Bury Kings in a 136-103 Rout",
+   "https://hoopsnightly.com/games/2026-12-21-sac-at-orl/story",
+   "Biggest lead 37, fast-break points, assists"
+  ]
+ ]
+}

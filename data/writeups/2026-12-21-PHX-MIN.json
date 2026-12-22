@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 40 and a 17–4 finish make it five straight",
+ "dek": "Devin Booker scored 40, and the Suns closed on a 17–4 run after trailing by 7 with 4:30 left.",
+ "three": [
+  [
+   "Devin Booker: 40 points and 7 assists",
+   "10 of 29 from the field and 17 of 18 at the line."
+  ],
+  [
+   "Suns up 65–58 at the half, down 109–102 with 4:30 left, then closed on a 17–4 run",
+   "Devin Booker and Miles Bridges combined for 63 of 119."
+  ],
+  [
+   "Won it at the line and on second chances",
+   "Free throws made 33–21; second-chance points 17–11. Phoenix made 33 of 36 free throws to Minnesota’s 21 of 30."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   33,
+   21
+  ],
+  [
+   "Second-chance points",
+   17,
+   11
+  ],
+  [
+   "Points off turnovers",
+   16,
+   10
+  ],
+  [
+   "Blocks",
+   9,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "10 of 29, 17 of 18 FT",
+   40
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "8 of 14, 3 of 6 from three",
+   23
+  ],
+  [
+   "Dejounte Murray",
+   "PHX",
+   "5 rebounds, 5 assists",
+   18
+  ],
+  [
+   "Luke Kennard",
+   "PHX",
+   "off the bench, 5 of 8",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   31,
+   24,
+   30
+  ],
+  "home": [
+   26,
+   32,
+   27,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-PHX-at-MIN.json",
+ "loser": {
+  "top": [
+   [
+    "LaMelo Ball",
+    "MIN",
+    "16 of 29 · 6 of 10 from three",
+    39
+   ],
+   [
+    "Terrence Shannon Jr.",
+    "MIN",
+    "off the bench · 5 of 8",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

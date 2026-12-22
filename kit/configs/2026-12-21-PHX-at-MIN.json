@@ -1,0 +1,196 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 119, them: 113, record: '15–14', usName: 'Suns', themName: 'Timberwolves',\n    quarters: [[34, 26], [31, 32], [24, 27], [30, 28]],\n    leadUs: 11, leadThem: 7,\n    star: {name: 'Devin Booker', stats: [['Points', 40, 45], ['Rebounds', 4, 5], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 40, note: '10 of 29 · 17 of 18 FT'},\n      {name: 'Miles Bridges', pts: 23, note: '8 of 14 · 3 of 6 from three'},\n      {name: 'Dejounte Murray', pts: 18, note: '5 rebounds · 5 assists'},\n      {name: 'Luke Kennard', pts: 12, note: 'off the bench · 5 of 8'},\n      {name: 'Jordan Goodwin', pts: 9, note: '6 rebounds · 2 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 33, them: 21},\n      {label: 'Second-chance points', us: 17, them: 11},\n      {label: 'Points off turnovers', us: 16, them: 10},\n      {label: 'Blocks', us: 9, them: 3},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 42, them: 56},\n      {label: 'Fast-break points', us: 14, them: 19},\n    ],\n    next: {opp: 'vs Pacers', when: 'Wed, Dec 23, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Miles Bridges' 25-foot three off Devin Booker's pass with 2:40 left that broke a 109–109 tie and put Phoenix ahead for good, in the middle of a 17–4 closing run. Drawn with the house pull-up template: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Bridges puts them ahead",
+  "subP": "Bridges from 25, 2:40 left",
+  "subL": "Miles Bridges off Devin Booker’s pass, tied 109–109 with 2:40 left",
+  "m0": "Tied",
+  "m1": "Suns +3",
+  "num": "22",
+  "cap1": "Bridges from three. Suns by 3.",
+  "cap2": "112–109, and they never trailed again.",
+  "clock": [
+   163,
+   160
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Suns at Timberwolves Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 119, Timberwolves 113 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Suns at', 'Timberwolves'] : ['Suns at Timberwolves']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 40. Down 7 late,', 'then a 17–4 finish.'] : ['Devin Booker scored 40, and the Suns closed on a 17–4 run after trailing by 7 with 4:30 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fifth straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns down 7 with 4:30 left,', 'closed on a 17–4 run'] : ['Suns up 65–58 at the half, down 109–102 with 4:30 left, then closed on a 17–4 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Timberwolves ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 40 points,', '7 assists'] : ['Devin Booker: 40 points and 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 29 from the field,', '17 of 18 at the line.'] : ['10 of 29 from the field and 17 of 18 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Bridges:', '63 of the 119'] : ['Devin Booker and Miles Bridges combined for 63 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on second chances'] : ['Won it at the line and on second chances']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in gray. Phoenix', 'made 33 of 36 free throws.'] : ['Timberwolves in gray. Phoenix made 33 of 36 free throws to Minnesota’s 21 of 30.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pacers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Finished a 4–0 road trip,', 'home to face Indiana.'] : ['Phoenix finished a 4–0 road trip and returns home to face Indiana.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 119 · Timberwolves 113 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bridges puts them ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 119 to 113 road win over the Timberwolves: Miles Bridges' three off Devin Booker's pass with 2 minutes 40 seconds left that broke a 109 to 109 tie, quarter-by-quarter scoring with a 17 to 4 closing run, Booker's 40 points, 4 rebounds and 7 assists, the top scorers, how the Suns won, and the next game.",
+ "figure": {
+  "player": "Miles Bridges",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0316,
+  "mass": 1.0165,
+  "label": "Miles Bridges, listed 6-7, 225 lb (RealGM), No. 22; 6-9½ wingspan at the 2018 draft combine (NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "LaMelo Ball",
+   39,
+   "16 of 29 · 6 of 10 from three"
+  ],
+  [
+   "Terrence Shannon Jr.",
+   16,
+   "off the bench · 5 of 8"
+  ]
+ ],
+ "notes": [
+  "Box score from Plain Text Sports for the Suns' 119–113 win in Minnesota on Dec 21, 2026. All 119 Phoenix points (Booker 40, Bridges 23, Murray 18, Kennard 12, Goodwin 9, Bouyea 6, Dunn 4, Ighodaro 4, Maluach 2, Fleming 1) and all 113 Minnesota points (Ball 39, Shannon Jr. 16, Gobert 13, McDaniels 13, Kuminga 7, Dosunmu 7, Lyles 7, Pullin 7, Clark 4, Broome 0) add up from the player lines, and match Hoops Nightly. The quarter scores (Phoenix 34–31–24–30, Minnesota 26–32–27–28) add up to the final and match Hoops Nightly; halftime 65–58 matches TalkBasket and The FINANCIAL. Free throws (33 of 36 to 21 of 30) and blocks (9–3) are the team totals; paint points (42–56), second-chance points (17–11), points off turnovers (16–10), fast-break points (14–19) and biggest leads (11 and 7) are from Hoops Nightly, and The FINANCIAL has the same paint, second-chance and fast-break numbers. Rebounds are left off: Hoops Nightly's team totals don't match its own splits.",
+  "Devin Booker had 40 points on 10 of 29 with 17 of 18 at the line and 7 assists (box; TalkBasket). Minnesota took its first lead at 93–91 on LaMelo Ball's driving layup with 9:35 left, and Ball's and Terrence Shannon Jr.'s threes made it 109–102 with 4:30 left (TalkBasket; play-by-play). Phoenix scored the next 10 and closed on a 17–4 run (play-by-play; The FINANCIAL). It was the Suns' fifth straight win and ended a 4–0 road trip through Detroit, Milwaukee, Memphis and Minnesota (TalkBasket; The FINANCIAL); Minnesota lost its third straight. Next: Phoenix hosts Indiana on Wednesday, Dec 23, 9:00 PM ET (Hoops Nightly schedule).",
+  "The play of the game is an original illustration of Miles Bridges' go-ahead three: Plain Text Sports' play-by-play has Dejounte Murray's running reverse layup for 109–109 at 3:13 and then Bridges' 25-foot running three at 2:40 for 112–109; The FINANCIAL says Booker assisted it, and TalkBasket says it put the Suns ahead for good. Minnesota scored 4 more points after it (play-by-play). So the board goes from tied to Suns +3. It is drawn with the house pull-up template from about 25 feet; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Miles Bridges' listed 6-foot-7 and 225 pounds (RealGM) with No. 22, arms scaled to the 6-foot-9½ wingspan measured at the 2018 draft combine (NBADraft.net), in the Suns' road kit. He has no approved look yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Plain Text Sports: Suns at Timberwolves, Dec 21, 2026",
+   "https://plaintextsports.com/nba/2026-12-21/phx-min",
+   "Player box, line score, fourth-quarter play-by-play (Bridges' three at 2:40 for 112–109)"
+  ],
+  [
+   "Hoops Nightly: Suns at Timberwolves, box score and team stats",
+   "https://hoopsnightly.com/games/2026-12-21-phx-at-min",
+   "Paint, second-chance, turnover and fast-break points, biggest leads, records"
+  ],
+  [
+   "TalkBasket: Booker scores 40 as Suns beat Timberwolves for fifth straight win",
+   "https://www.talkbasket.net/235552-booker-scores-40-as-suns-beat-timberwolves-for-fifth-straight-win",
+   "Halftime, Minnesota's 109–102 lead, Bridges' three for the lead for good, streaks"
+  ],
+  [
+   "The FINANCIAL: Suns vs Timberwolves, Booker scores 40 as Phoenix closes on 17-4 run",
+   "https://finchannel.com/suns-vs-timberwolves-booker-scores-40-as-phoenix-closes-on-17-4-run/145824/sport/2026/12/",
+   "17–4 closing run, Booker's assist on Bridges' three, 4–0 road trip"
+  ],
+  [
+   "Hoops Nightly: Suns schedule 2026-27",
+   "https://hoopsnightly.com/teams/suns/schedule",
+   "Next game: vs Pacers, Dec 23, 9:00 PM ET"
+  ]
+ ]
+}
