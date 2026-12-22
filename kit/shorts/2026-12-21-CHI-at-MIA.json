@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-21-CHI-MIA.html",
+ "team": "MIA",
+ "home": true,
+ "number": "2",
+ "player": "Davion Mitchell",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9231,
+  "ape": 1.059,
+  "mass": 1.0039
+ },
+ "build_note": "Listed 6-0, 200 lb, No. 2 (Basketball-Reference); 6-4¼ wingspan at the 2021 draft combine (Tankathon)",
+ "kicker": "HEAT 128 · BULLS 122 · DEC 21",
+ "hook": [
+  "Davion Mitchell,",
+  "tied 120–120, 1:06 left"
+ ],
+ "clock": "Q4 · 1:06",
+ "us": "MIA",
+ "them": "CHI",
+ "score_before": [
+  120,
+  120
+ ],
+ "score_make": [
+  122,
+  120
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Heat by 2, 1:06 left.",
+  "They had led by 18."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Heat",
+  "them": "Bulls",
+  "us_pts": 128,
+  "them_pts": 122
+ },
+ "star": {
+  "name": "Davion Mitchell",
+  "big": 14,
+  "big_label": "points, 9 assists",
+  "lines": [
+   "The go-ahead layup at 1:06",
+   "13 straight home wins"
+  ]
+ },
+ "story": "Klay Thompson's 3,000th career three tied it, then Davion Mitchell's layup put the Heat ahead for good with 1:06 left. Miami had led by 18 and trailed by 3.",
+ "aria": "Animated Short: Davion Mitchell's running layup with 1:06 left that broke a 120–120 tie. Heat beat the Bulls 128–122 for their 13th straight home win; Mitchell had 14 points and 9 assists. An original illustration, not traced from footage, not to scale."
+}

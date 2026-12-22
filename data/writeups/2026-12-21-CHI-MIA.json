@@ -1,0 +1,109 @@
+{
+ "headline": "Mitchell's layup holds off Powell's 40",
+ "dek": "Miami led by 18, trailed with 2:20 left, then went ahead for good on Davion Mitchell’s layup with 1:06 left.",
+ "three": [
+  [
+   "Giannis Antetokounmpo: 24 points and 9 rebounds in 29 minutes",
+   "9 of 12 at the line; his two free throws with 23.4 seconds left made it 124–120."
+  ],
+  [
+   "Heat up 65–53 at the half and by 18 early in the fourth, then down 3 with 2:20 left",
+   "Giannis Antetokounmpo and Bam Adebayo combined for 48 of 128."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 26–19; threes made 14–13. Miami made 26 free throws to Chicago’s 19 and 14 threes to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   26,
+   19
+  ],
+  [
+   "Threes made",
+   14,
+   13
+  ],
+  [
+   "Rebounds",
+   42,
+   52
+  ],
+  [
+   "Bench points",
+   28,
+   34
+  ]
+ ],
+ "battle_labels": [
+  "MIA",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Giannis Antetokounmpo",
+   "MIA",
+   "9 rebounds, 9 of 12 FT",
+   24
+  ],
+  [
+   "Bam Adebayo",
+   "MIA",
+   "8 rebounds, 8 of 13",
+   24
+  ],
+  [
+   "Pelle Larsson",
+   "MIA",
+   "10 rebounds",
+   20
+  ],
+  [
+   "Klay Thompson",
+   "MIA",
+   "4 threes, his 3,000th",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   25,
+   29,
+   40
+  ],
+  "home": [
+   40,
+   25,
+   30,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-CHI-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Norman Powell",
+    "CHI",
+    "season high · 17 of 19 FT",
+    40
+   ],
+   [
+    "Nic Claxton",
+    "CHI",
+    "9 rebounds · 8 of 12",
+    17
+   ],
+   [
+    "Josh Giddey",
+    "CHI",
+    "10 rebounds · 14 assists, a triple-double",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Merrill's eight threes sink the Knicks",
+ "dek": "Sam Merrill made 8 threes for a season-high 26, and Cleveland led wire to wire.",
+ "three": [
+  [
+   "Sam Merrill: 26 points, 8 of 13 from three",
+   "9 of 14 from the field and 8 of 13 from three, a season-high 26."
+  ],
+  [
+   "Cavaliers up 53–47 at the half and by as many as 16 in the fourth",
+   "Sam Merrill and Evan Mobley combined for 48 of 107."
+  ],
+  [
+   "Won it from three and in the paint",
+   "Threes made 20–18; assists 30–26. Cleveland made 20 threes to New York’s 18 and won the paint 28–24."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   20,
+   18
+  ],
+  [
+   "Assists",
+   30,
+   26
+  ],
+  [
+   "Points in the paint",
+   28,
+   24
+  ],
+  [
+   "Free throws made",
+   13,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Sam Merrill",
+   "CLE",
+   "8 of 13 from three, season high",
+   26
+  ],
+  [
+   "Evan Mobley",
+   "CLE",
+   "12 rebounds, 4 of 4 from three",
+   22
+  ],
+  [
+   "Donovan Mitchell",
+   "CLE",
+   "7 assists",
+   18
+  ],
+  [
+   "James Harden",
+   "CLE",
+   "7 assists, 6 of 7 FT",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   25,
+   19,
+   34
+  ],
+  "home": [
+   31,
+   22,
+   22,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-NYK-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "19 rebounds · 6 assists",
+    22
+   ],
+   [
+    "OG Anunoby",
+    "NYK",
+    "3 of 9 from three",
+    15
+   ],
+   [
+    "Mikal Bridges",
+    "NYK",
+    "6 rebounds · 5 assists · 3 steals",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

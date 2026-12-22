@@ -1,0 +1,242 @@
+{
+ "team": "CLE",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 107, them: 100, record: '13–17', usName: 'Cavaliers', themName: 'Knicks',\n    quarters: [[31, 22], [22, 25], [22, 19], [32, 34]],\n    leadUs: 16, leadThem: 0,\n    star: {name: 'Sam Merrill', stats: [['Points', 26, 30], ['Threes', 8, 10], ['Assists', 2, 5]]},\n    scorers: [\n      {name: 'Sam Merrill', pts: 26, note: '8 of 13 from three · season high'},\n      {name: 'Evan Mobley', pts: 22, note: '12 rebounds · 4 of 4 from three'},\n      {name: 'Donovan Mitchell', pts: 18, note: '7 assists'},\n      {name: 'James Harden', pts: 17, note: '7 assists · 6 of 7 FT'},\n      {name: 'Jarrett Allen', pts: 11, note: '11 rebounds · 5 assists'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 20, them: 18},\n      {label: 'Assists', us: 30, them: 26},\n      {label: 'Points in the paint', us: 28, them: 24},\n      {label: 'Free throws made', us: 13, them: 12},\n    ],\n    gaps: [\n      {label: 'Bench points', us: 13, them: 27},\n      {label: 'Fast-break points', us: 9, them: 15},\n    ],\n    next: {opp: 'at Wizards', when: 'Wed, Dec 23, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Sam Merrill's pull-up 3-pointer off Jarrett Allen's pass with 9:55 left in the first quarter that made it 8–4 Cavaliers, one of his eight threes in a game Cleveland led from start to finish. Drawn with the house jumper template from the play-by-play: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Merrill pulls up",
+  "subP": "Merrill pulls up, 9:55 in the 1st",
+  "subL": "Sam Merrill off Jarrett Allen’s pass, Cavaliers up 5–4 with 9:55 left in the first",
+  "m0": "Cavaliers +1",
+  "m1": "Cavaliers +4",
+  "num": "5",
+  "cap1": "Merrill’s three. Cavaliers by 4.",
+  "cap2": "One of his 8 threes. Cleveland never trailed.",
+  "clock": [
+   597,
+   595
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Cavaliers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Cavaliers 107, Knicks 100 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Cavaliers'] : ['Knicks at Cavaliers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Merrill made 8 threes.', 'Cleveland never trailed.'] : ['Sam Merrill made 8 threes for a season-high 26, and Cleveland led wire to wire.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Cavaliers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'First two-game streak since Nov. 16'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Cavaliers up 6 at the half,', 'up 16 in the fourth'] : ['Cavaliers up 53–47 at the half and by as many as 16 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Cavaliers ${D.leadUs}; the Knicks never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Cavaliers’ margin underneath. Up 9 after one, up 9 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Merrill: 26 points,', '8 threes'] : ['Sam Merrill: 26 points, 8 of 13 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 14 from the field', 'for a season-high 26.'] : ['9 of 14 from the field and 8 of 13 from three, a season-high 26.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Merrill and Mobley:', '48 of the 107'] : ['Sam Merrill and Evan Mobley combined for 48 of 107']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and in the paint'] : ['Won it from three and in the paint']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Knicks in gray. Cleveland made', '20 threes to New York’s 18.'] : ['Knicks in gray. Cleveland made 20 threes to New York’s 18 and won the paint 28–24.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '10–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The Knicks were without Jalen', 'Brunson for the first time.'] : ['The Knicks played without Jalen Brunson (left wrist), his first missed game this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Cavaliers 107 · Knicks 100 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Merrill pulls up'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Merrill'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 35;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q1', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Cavaliers' 107 to 100 home win over the Knicks: Sam Merrill's pull-up three off Jarrett Allen's pass with 9:55 left in the first quarter that made it 8 to 4, quarter-by-quarter scoring in a game Cleveland led wire to wire, Merrill's season-high 26 points on 8 of 13 from three, the top scorers, how the Cavaliers won, and the next game.",
+ "figure": {
+  "player": "Sam Merrill",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.9892,
+  "label": "Sam Merrill, listed 6-4, 205 lb, No. 5 (Basketball-Reference); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Karl-Anthony Towns",
+   22,
+   "19 rebounds · 6 assists"
+  ],
+  [
+   "OG Anunoby",
+   15,
+   "3 of 9 from three"
+  ],
+  [
+   "Mikal Bridges",
+   14,
+   "6 rebounds · 5 assists · 3 steals"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Cavaliers' 107–100 home win over New York on Dec 21, 2026; Statchasers gives the same Cleveland lines and HoopsNightly the same points for every player on both teams. All 107 Cleveland points and all 100 New York points add up from the player lines, and the quarter scores (31–22–22–32 to 22–25–19–34) add up to the final on all three. Threes (20 of 54 and 18 of 53) and free throws (13 of 15 and 12 of 15) match on Digest Sports and Statchasers; points in the paint (28–24), bench points (13–27, which match the bench players' lines) and fast-break points (9–15) are from HoopsNightly and Statchasers. The sources disagree on turnovers (11–13 or 13–14) and team rebounds (47–47 or 55–49), so neither is used. Records and ranks are from the site's standings after Monday's games.",
+  "Cleveland led 53–47 at the half and 75–66 after three (HoopsNightly; NerdSports), led wire to wire with no lead changes (AP; HoopsNightly) and by as many as 16, 93–77 midway through the fourth (AP). Runs: Cleveland 13–0 in the first quarter (7–8 to 7–21) and 8–0 early in the fourth (74–81 to 74–89); New York 8–0 from 3:17 to 2:18 of the fourth to get within seven (HoopsNightly). James Harden's late three from near the logo (Posting and Toasting; Fear the Sword) is not drawn because no source we could read gives its clock. Merrill's 26 were a season high, with 8 threes for the fifth time in his career (AP). The 107 combined three-point attempts were the most in an NBA game this season (AP). Cleveland won two in a row for the first time since Nov. 16 (AP). New York played without Jalen Brunson (left wrist), Miles McBride, Landry Shamet and Jordan Clarkson (AP); it was Brunson's first missed game of the season (PhilNews). Next: Cleveland at Washington on Wednesday, 7 PM ET, New York hosts Utah on Wednesday (AP; HoopsNightly).",
+  "The play of the game is an original illustration of Sam Merrill's pull-up three: HoopsNightly's play list has it at 9:55 of the first quarter, assisted by Jarrett Allen, making it 8–4 (so 5–4 before). The board goes from Cavaliers +1 to Cavaliers +4. The house jumper drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Cleveland Cavaliers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Sam Merrill's listed 6-foot-4 and 205 pounds with No. 5 (Basketball-Reference's 2026-27 Cavaliers roster), in the Cavaliers' home kit with a proposed lighter skin tone (no approved look yet). No wingspan from a named source, so the arms are standard. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Knicks vs Cavaliers NBA Box Score, Dec 21, 2026",
+   "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+   "Player box for both teams, quarter scores"
+  ],
+  [
+   "Statchasers: Knicks vs Cavaliers Player Stats & Box Score (Dec 21, 2026)",
+   "https://statchasers.com/nba/cleveland-cavaliers-vs-new-york-knicks/2026-12-21/",
+   "Box cross-check, paint, bench and fast-break points"
+  ],
+  [
+   "HoopsNightly: Knicks 100, Cavaliers 107: box score and recap",
+   "https://hoopsnightly.com/games/2026-12-21-nyk-at-cle",
+   "Points cross-check, runs, biggest lead, no lead changes, Merrill's three at 9:55 of the first with Allen's assist, the last 14 seconds"
+  ],
+  [
+   "AP via Yahoo Sports: Merrill makes 8 3-pointers as Cavaliers defeat Knicks 107-100",
+   "https://sports.yahoo.com/nba/articles/merrill-makes-8-3-pointers-024323459.html",
+   "Wire to wire, 93-77 in the fourth, season high, 107 threes tried, two-game streak, injuries, next games"
+  ],
+  [
+   "Posting and Toasting via Yahoo Sports: Cavaliers 107, Knicks 100: Scenes from the end of the road in Cleveland",
+   "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-scenes-024354987.html",
+   "Harden's late three, Merrill at halftime"
+  ],
+  [
+   "Fear the Sword via Yahoo Sports: Diving deeper into Cavs 107-100 win over Knicks",
+   "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-107-100-041109206.html",
+   "Harden's late three, Cleveland lines check"
+  ],
+  [
+   "NerdSports: Cavaliers Beat Knicks 107-100 Behind Sam Merrill's 26",
+   "https://nerdsports.com/2026/12/21/cavaliers-knicks-recap-merrill-26-points/",
+   "Score after three, team totals check"
+  ],
+  [
+   "PhilNews: Sam Merrill Hits 8 Threes, Cavaliers Hold Off Short-Handed Knicks 107-100",
+   "https://philnews.ph/2026/12/22/sam-merrill-hits-8-threes-cavaliers-hold-off-short-handed-knicks-107-100",
+   "Brunson's first missed game"
+  ],
+  [
+   "HoopsNightly: Cavaliers at Wizards Wed, Dec 23",
+   "https://hoopsnightly.com/games/2026-12-23-cle-at-was",
+   "Next game time"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Cleveland Cavaliers Roster and Stats",
+   "https://www.basketball-reference.com/teams/CLE/2027.html",
+   "Number, height, weight for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "team": "MIA",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 128, them: 122, record: '20–9', usName: 'Heat', themName: 'Bulls',\n    quarters: [[40, 28], [25, 25], [30, 29], [33, 40]],\n    leadUs: 18, leadThem: 3,\n    star: {name: 'Giannis Antetokounmpo', stats: [['Points', 24, 25], ['Rebounds', 9, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Giannis Antetokounmpo', pts: 24, note: '9 rebounds · 9 of 12 FT'},\n      {name: 'Bam Adebayo', pts: 24, note: '8 rebounds · 8 of 13'},\n      {name: 'Pelle Larsson', pts: 20, note: '10 rebounds'},\n      {name: 'Klay Thompson', pts: 18, note: '4 threes · his 3,000th'},\n      {name: 'Davion Mitchell', pts: 14, note: '9 assists · the go-ahead layup'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 26, them: 19},\n      {label: 'Threes made', us: 14, them: 13},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 42, them: 52},\n      {label: 'Bench points', us: 28, them: 34},\n    ],\n    next: {opp: 'vs Bulls', when: 'Wed, Dec 23, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Davion Mitchell's running layup with 1:06 left that broke a 120–120 tie, a lead Miami never gave back. Drawn with the house drive-and-layup template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Mitchell goes ahead",
+  "subP": "Mitchell’s layup, 1:06 left",
+  "subL": "Davion Mitchell on the break, tied 120–120 with 1:06 left",
+  "m0": "Tied",
+  "m1": "Heat +2",
+  "num": "2",
+  "cap1": "Mitchell’s layup. Heat by 2.",
+  "cap2": "122–120 with 1:06 left. Never trailed again.",
+  "clock": [
+   69,
+   66
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bulls at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Heat 128, Bulls 122 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bulls at', 'Heat'] : ['Bulls at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Up 18, then down 3.', 'Mitchell put them back up.'] : ['Miami led by 18, trailed with 2:20 left, then went ahead for good on Davion Mitchell’s layup with 1:06 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Heat improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'13 straight home wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Heat up 12 at the half,', 'up 18 early in the fourth'] : ['Heat up 65–53 at the half and by 18 early in the fourth, then down 3 with 2:20 left']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Heat ${D.leadUs}, Bulls ${D.leadThem}; 4 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Heat’s margin underneath. 40–28 after one; lost the fourth 40–33."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Giannis: 24 points', 'in 29 minutes'] : ['Giannis Antetokounmpo: 24 points and 9 rebounds in 29 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Two free throws with 23.4', 'left made it 124–120.'] : ['9 of 12 at the line; his two free throws with 23.4 seconds left made it 124–120.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Giannis and Adebayo:', '48 of the 128'] : ['Giannis Antetokounmpo and Bam Adebayo combined for 48 of 128']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and from three'] : ['Won it at the line and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bulls in gray. Miami made 26', 'free throws to Chicago’s 19.'] : ['Bulls in gray. Miami made 26 free throws to Chicago’s 19 and 14 threes to 13.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Klay Thompson’s 3,000th career', 'three tied it with 2:07 left.'] : ['Klay Thompson’s 3,000th career three tied it 120–120 with 2:07 left.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Heat 128 · Bulls 122 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Mitchell goes ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Giannis'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Heat's 128 to 122 home win over the Bulls: Davion Mitchell's running layup with 1:06 left that broke a 120 to 120 tie, quarter-by-quarter scoring with an 18-point lead and a Chicago rally, Giannis Antetokounmpo's 24 points and 9 rebounds, the top scorers, how the Heat won, and the next game.",
+ "figure": {
+  "player": "Davion Mitchell",
+  "home": true,
+  "tall": 0.9231,
+  "ape": 1.059,
+  "mass": 1.0039,
+  "label": "Davion Mitchell, listed 6-0, 200 lb, No. 2 (Basketball-Reference); 6-4¼ wingspan at the 2021 draft combine (Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Norman Powell",
+   40,
+   "season high · 17 of 19 FT"
+  ],
+  [
+   "Nic Claxton",
+   17,
+   "9 rebounds · 8 of 12"
+  ],
+  [
+   "Josh Giddey",
+   14,
+   "10 rebounds · 14 assists, a triple-double"
+  ]
+ ],
+ "notes": [
+  "Box score from StatGrades for the Heat's 128–122 home win over Chicago on Dec 21, 2026. All 128 Miami points and all 122 Chicago points add up from the player lines, and the quarter scores (40–25–30–33 to 28–25–29–40) add up to the final and match FOX Sports. Lines checked against FOX Sports, AP, NBC Sports, Sports Illustrated and HoopsNightly (Powell 40 on 10 of 24 and 17 of 19 at the line; Giddey 14, 10 and 14; Antetokounmpo 24, 9 and 4 in 29 minutes; Adebayo 24 and 8; Larsson 20 and 10; Thompson 18 with 4 threes). Free throws (26 of 39 and 19 of 26) and threes (14 and 13) match on StatGrades and FOX Sports. Rebounds are 42–52 on StatGrades and NerdSports (41–52 on FOX Sports). Bench points (28–34) are from HoopsNightly and match the bench players' lines. Records and ranks are from the site's standings after Monday's games.",
+  "Miami led 40–28 after one and 65–53 at the half (StatGrades; FOX Sports) and by 18, 104–86 early in the fourth (Bleacher Nation; 95.3 The Score). Chicago answered with a long run (AP: 34–13 over 7½ minutes) and led 117–115 on Patrick Williams' corner three with 2:57 left, its first lead since early in the first quarter, and 120–117 on his three with 2:20 left (95.3 The Score; AP). Klay Thompson's 25-foot three off Davion Mitchell's pass tied it at 120 with 2:07 left, the 3,000th of his career (AP; HoopsNightly). Mitchell's layup with 1:06 left put Miami ahead for good, Adebayo blocked Powell, and Antetokounmpo's two free throws with 23.4 left made it 124–120 (AP; Yardbarker). Miami's biggest lead was 18, Chicago's 3, with 4 lead changes (HoopsNightly). The win was Miami's 13th straight at home (AP; 95.3 The Score). Chicago was without Jalen Smith (calf) (Yahoo Sports; Bleacher Nation). The same teams meet again Wednesday in Miami, 7:30 PM ET (AP; NerdSports).",
+  "The play of the game is an original illustration of Davion Mitchell's go-ahead layup: AP, 95.3 The Score, Wire Report and Yardbarker all have it at 1:06 of the fourth, from 120–120 to 122–120 Heat; HoopsNightly lists it as a running layup with no assist, and Yahoo Sports calls it a fast-break layup against Josh Giddey. So the board goes from tied to Heat +2. The house drive-and-layup drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Miami Heat or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Davion Mitchell's listed 6-foot-0 and 200 pounds with No. 2 (Basketball-Reference's 2026-27 Heat roster), arms scaled to the 6-foot-4¼ wingspan measured at the 2021 draft combine (Tankathon), in the Heat's home kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatGrades: Chicago Bulls at Miami Heat, Mon, Dec 21 — Box Score",
+   "https://statgrades.com/nba/games/401910163",
+   "Player box for both teams, quarter scores"
+  ],
+  [
+   "FOX Sports: Bulls vs. Heat, Final Score, December 21, 2026",
+   "https://www.foxsports.com/nba/chicago-bulls-vs-miami-heat-dec-21-2026-game-boxscore-106929",
+   "Quarter scores and team stats check"
+  ],
+  [
+   "HoopsNightly: Bulls at Heat, Dec 21",
+   "https://hoopsnightly.com/games/2026-12-21-chi-at-mia",
+   "Biggest leads, lead changes, bench points, Thompson's 25-foot three off Mitchell's pass, Mitchell's running layup at 1:06"
+  ],
+  [
+   "TSN (AP): Adebayo, Antetokounmpo each score 24, Thompson makes milestone 3-pointer as Heat hold off Bulls",
+   "https://www.tsn.ca/nba/article/adebayo-antetokounmpo-each-score-24-thompson-makes-milestone-3-pointer-as-heat-hold-off-bulls/",
+   "Late sequence, 34-13 run, 13 straight home wins, next game"
+  ],
+  [
+   "95.3 The Score: Heat recover from Bulls' rally, extend home win streak to 13",
+   "https://www.953thescore.com/2026/12/21/heat-recover-from-bulls-rally-extend-home-win-streak-to-13/",
+   "Clock and score of the late plays, Chicago's first lead"
+  ],
+  [
+   "Yardbarker: Heat's Klay Thompson Makes NBA History In Win Over Bulls",
+   "https://www.yardbarker.com/nba/articles/heats_klay_thompson_makes_nba_history_in_win_over_bulls/s1_17810_44746033",
+   "Clock check (2:20, 2:07, 1:06, 23.4)"
+  ],
+  [
+   "Yahoo Sports: Norman Powell Scores 40 Points, But Heat Get Last Laugh vs. Bulls",
+   "https://sports.yahoo.com/nba/articles/norman-powell-scores-40-points-033555165.html",
+   "Mitchell's fast-break layup, Powell's season high, Giddey's triple-double, Jalen Smith out"
+  ],
+  [
+   "Bleacher Nation: Powell Drops 40 & Bulls Rally From 18 Down but Fall to Heat 128-122",
+   "https://www.bleachernation.com/bulls/2026/12/21/bulls-heat-powell-40/",
+   "Biggest lead"
+  ],
+  [
+   "NerdSports: Heat 128, Bulls 122: Adebayo, Giannis Lead Miami",
+   "https://nerdsports.com/2026/12/21/heat-bulls-recap-adebayo-giannis/",
+   "Rebounds, next game time"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Miami Heat Roster and Stats",
+   "https://www.basketball-reference.com/teams/MIA/2027.html",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Tankathon: Davion Mitchell, 2021 NBA Draft Profile",
+   "https://www.tankathon.com/players/davion-mitchell",
+   "Wingspan for the figure"
+  ]
+ ]
+}

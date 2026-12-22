@@ -1,0 +1,109 @@
+{
+ "headline": "Harper's 30 lifts the Spurs without Wembanyama",
+ "dek": "Without Victor Wembanyama, Dylan Harper scored 30 and the Spurs pulled away with a 16–0 run.",
+ "three": [
+  [
+   "Dylan Harper: 30 points, 5 rebounds, 7 assists",
+   "11 of 21, and 14 in the fourth on 4 of 4 shooting and 6 of 6 at the line."
+  ],
+  [
+   "Spurs up 50–47 at the half, then won the fourth 40–28 with a 16–0 run",
+   "Dylan Harper and Stephon Castle combined for 55 of 118."
+  ],
+  [
+   "Won it from three and on second chances",
+   "Threes made 16–12; second-chance points 21–7. San Antonio made 16 threes to Milwaukee’s 12 and had 21 second-chance points to 7."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   16,
+   12
+  ],
+  [
+   "Second-chance points",
+   21,
+   7
+  ],
+  [
+   "Assists",
+   30,
+   23
+  ],
+  [
+   "Points in the paint",
+   48,
+   42
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Dylan Harper",
+   "SAS",
+   "7 assists, 14 in the 4th",
+   30
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "6 assists, 4 threes",
+   25
+  ],
+  [
+   "Carter Bryant",
+   "SAS",
+   "career high, 5 steals",
+   19
+  ],
+  [
+   "Tobias Harris",
+   "SAS",
+   "off the bench, 3 of 4 from three",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   19,
+   28,
+   28,
+   28
+  ],
+  "home": [
+   31,
+   19,
+   28,
+   40
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-MIL-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Ryan Rollins",
+    "MIL",
+    "6 assists · 3 steals",
+    20
+   ],
+   [
+    "Brayden Burries",
+    "MIL",
+    "6 of 14",
+    18
+   ],
+   [
+    "AJ Green",
+    "MIL",
+    "5 of 13 from three",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
