@@ -1,0 +1,109 @@
+{
+ "headline": "Coby White closes out the 76ers",
+ "dek": "Charlotte led by 16 after three, gave up an 11–0 run to open the fourth, and Coby White scored the last 8 Hornets points.",
+ "three": [
+  [
+   "Grayson Allen: 22 points, five threes",
+   "Grayson Allen shot 8 of 13 and 5 of 8 from three, with 6 rebounds and 4 assists."
+  ],
+  [
+   "Hornets up 61–55 at the half and 87–71 after three",
+   "Grayson Allen and Coby White combined for 40 of 107."
+  ],
+  [
+   "Won it on the glass and off the bench",
+   "Rebounds 54–26; bench points 33–19. Charlotte had 54 rebounds to 26 and 33 bench points to 19."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   54,
+   26
+  ],
+  [
+   "Bench points",
+   33,
+   19
+  ],
+  [
+   "Threes made",
+   15,
+   11
+  ],
+  [
+   "Assists",
+   25,
+   21
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Grayson Allen",
+   "CHA",
+   "8 of 13, 5 of 8 from three",
+   22
+  ],
+  [
+   "Coby White",
+   "CHA",
+   "the last 8 Hornets points",
+   18
+  ],
+  [
+   "Naz Reid",
+   "CHA",
+   "16 rebounds",
+   17
+  ],
+  [
+   "Brandon Miller",
+   "CHA",
+   "6 of 12",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   25,
+   16,
+   25
+  ],
+  "home": [
+   27,
+   34,
+   26,
+   20
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-PHI-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Jaylen Brown",
+    "PHI",
+    "9 of 19 · 6 of 11 at the line",
+    25
+   ],
+   [
+    "LeBron James",
+    "PHI",
+    "9 assists · 5 of 10 from three",
+    21
+   ],
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "7 of 9 at the line",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

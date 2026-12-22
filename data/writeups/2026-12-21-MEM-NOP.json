@@ -1,0 +1,109 @@
+{
+ "headline": "Coward and Grant hold off the Pelicans",
+ "dek": "Memphis led by 19, New Orleans cut it to 85–78 with an 11–0 run, and Jerami Grant’s three stopped it.",
+ "three": [
+  [
+   "Cedric Coward: 18 points, 9 rebounds, 6 assists",
+   "Cedric Coward made 4 of 7 threes and 4 of 4 free throws, and set up Jerami Grant’s three that stopped the run."
+  ],
+  [
+   "Grizzlies up 52–43 at the half, led by 19, then held off an 11–0 Pelicans run",
+   "Cedric Coward and Cam Spencer combined for 32 of 102."
+  ],
+  [
+   "Won it on the glass and off the bench",
+   "Rebounds 54–41; bench points 45–32. Memphis had 54 rebounds to 41 and 45 bench points to 32."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   54,
+   41
+  ],
+  [
+   "Bench points",
+   45,
+   32
+  ],
+  [
+   "Assists",
+   29,
+   21
+  ],
+  [
+   "Threes made",
+   14,
+   10
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Cedric Coward",
+   "MEM",
+   "9 rebounds, 6 assists",
+   18
+  ],
+  [
+   "Cam Spencer",
+   "MEM",
+   "7 assists, 3 steals",
+   14
+  ],
+  [
+   "Isaiah Stewart",
+   "MEM",
+   "off the bench, 3 blocks",
+   12
+  ],
+  [
+   "Zach Edey",
+   "MEM",
+   "5 of 7, 8 rebounds",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   22,
+   20,
+   30
+  ],
+  "home": [
+   26,
+   17,
+   15,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-MEM-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Green",
+    "NOP",
+    "5 of 15",
+    16
+   ],
+   [
+    "Jeremiah Fears",
+    "NOP",
+    "8 of 16 · 6 steals",
+    16
+   ],
+   [
+    "Saddiq Bey",
+    "NOP",
+    "off the bench · 3 threes",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

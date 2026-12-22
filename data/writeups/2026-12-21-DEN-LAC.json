@@ -1,0 +1,109 @@
+{
+ "headline": "Hachimura's 23 sinks his old team",
+ "dek": "Denver never trailed, led by as many as 46, and Rui Hachimura had 21 of his 23 by halftime against the team that traded him.",
+ "three": [
+  [
+   "Rui Hachimura: 23 points, 21 by halftime",
+   "Rui Hachimura shot 8 of 13 and 4 of 7 from three against the Clippers, who had traded him to Denver days earlier."
+  ],
+  [
+   "Nuggets up 61–46 at the half, led by as many as 46 and never trailed",
+   "Rui Hachimura and Jamal Murray combined for 38 of 126."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Points in the paint 58–32; fast-break points 24–8. Denver scored 58 points in the paint to 32 and 24 on the break to 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   58,
+   32
+  ],
+  [
+   "Fast-break points",
+   24,
+   8
+  ],
+  [
+   "Assists",
+   37,
+   20
+  ],
+  [
+   "Steals",
+   13,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Rui Hachimura",
+   "DEN",
+   "21 by halftime, 4 of 7 from three",
+   23
+  ],
+  [
+   "Jamal Murray",
+   "DEN",
+   "5 assists",
+   15
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "12 assists, 8 rebounds",
+   13
+  ],
+  [
+   "Marvin Bagley III",
+   "DEN",
+   "off the bench",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   29,
+   33,
+   32
+  ],
+  "home": [
+   20,
+   26,
+   16,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-DEN-at-LAC.json",
+ "loser": {
+  "top": [
+   [
+    "Aaron Gordon",
+    "LAC",
+    "in his Clippers debut · 5 of 14",
+    13
+   ],
+   [
+    "Brook Lopez",
+    "LAC",
+    "4 of 6 from three",
+    12
+   ],
+   [
+    "Cam Christie",
+    "LAC",
+    "off the bench · 3 of 4 from three",
+    11
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-21-PHI-CHA.html",
+  "team": "CHA",
+  "home": true,
+  "number": "3",
+  "player": "Coby White",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 0.9872,
+    "ape": 1.0,
+    "mass": 0.9852
+  },
+  "build_note": "Listed 6-5, 206 lb, No. 3 (RealGM); no sourced wingspan",
+  "kicker": "HORNETS 107 · 76ERS 96 · DEC 21",
+  "hook": [
+    "Coby White,",
+    "up 9 with 1:13 left"
+  ],
+  "clock": "Q4 · 1:13",
+  "us": "CHA",
+  "them": "PHI",
+  "score_before": [
+    101,
+    92
+  ],
+  "score_make": [
+    103,
+    92
+  ],
+  "stamp": "DAGGER",
+  "beat": [
+    "Step-back, 1:13 left.",
+    "Hornets by 11."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Hornets",
+    "them": "76ers",
+    "us_pts": 107,
+    "them_pts": 96
+  },
+  "star": {
+    "name": "Coby White",
+    "big": 18,
+    "big_label": "points, 8 in the last 1:41",
+    "lines": [
+      "Scored on their last 4 trips",
+      "Grayson Allen added 22"
+    ]
+  },
+  "story": "Charlotte led by 16 after three. Philadelphia opened the fourth on an 11–0 run, and Coby White scored the Hornets' last 8 points in a 107–96 win.",
+  "aria": "Animated Short: Coby White's 18-foot step-back jumper with 1:13 left that made it 103–92 Hornets. Charlotte beats Philadelphia 107–96; White scored 8 of his 18 in the last 1:41 and Grayson Allen had 22. An original illustration, not traced from footage, not to scale."
+}

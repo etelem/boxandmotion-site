@@ -1,0 +1,109 @@
+{
+ "headline": "Bilodeau's career night leads the Nets",
+ "dek": "Tyler Bilodeau scored a career-high 19 off the bench, Egor Demin added 19, and Brooklyn led by as many as 24.",
+ "three": [
+  [
+   "Tyler Bilodeau: a career-high 19 off the bench",
+   "Tyler Bilodeau shot 5 of 6, 4 of 5 from three and 5 of 5 at the line in his fourth NBA game."
+  ],
+  [
+   "Nets up 63–49 at the half and 96–75 after three",
+   "Tyler Bilodeau and Egor Demin combined for 38 of 112."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 17–10; free throws made 29–13. Brooklyn made 17 threes to 10 and 29 free throws to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   10
+  ],
+  [
+   "Free throws made",
+   29,
+   13
+  ],
+  [
+   "Bench points",
+   58,
+   42
+  ],
+  [
+   "Rebounds",
+   48,
+   39
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "POR"
+ ],
+ "top": [
+  [
+   "Tyler Bilodeau",
+   "BKN",
+   "career high, 4 of 5 from three",
+   19
+  ],
+  [
+   "Egor Demin",
+   "BKN",
+   "11 in the third quarter",
+   19
+  ],
+  [
+   "Jordan Poole",
+   "BKN",
+   "off the bench, 7 of 7 FT",
+   17
+  ],
+  [
+   "Keon Ellis",
+   "BKN",
+   "6 of 6 FT",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   23,
+   26,
+   20
+  ],
+  "home": [
+   32,
+   31,
+   33,
+   16
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-21-POR-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Jrue Holiday",
+    "POR",
+    "off the bench · 5 steals",
+    14
+   ],
+   [
+    "Toumani Camara",
+    "POR",
+    "3 of 7 from three",
+    13
+   ],
+   [
+    "Donovan Clingan",
+    "POR",
+    "5 of 6 · 8 rebounds",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

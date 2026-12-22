@@ -1,0 +1,217 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Mon, Dec 21, 2026',\n    us: 107, them: 96, record: '10–18', usName: 'Hornets', themName: '76ers',\n    quarters: [[27, 30], [34, 25], [26, 16], [20, 25]],\n    leadUs: 16, leadThem: 10,\n    star: {name: 'Grayson Allen', stats: [['Points', 22, 25], ['Threes', 5, 10], ['Rebounds', 6, 10]]},\n    scorers: [\n      {name: 'Grayson Allen', pts: 22, note: '8 of 13 · 5 of 8 from three'},\n      {name: 'Coby White', pts: 18, note: 'the last 8 Hornets points'},\n      {name: 'Naz Reid', pts: 17, note: '16 rebounds'},\n      {name: 'Brandon Miller', pts: 14, note: '6 of 12'},\n      {name: 'Ryan Kalkbrenner', pts: 10, note: 'off the bench · 5 of 7'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 54, them: 26},\n      {label: 'Bench points', us: 33, them: 19},\n      {label: 'Threes made', us: 15, them: 11},\n      {label: 'Assists', us: 25, them: 21},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 10, them: 17},\n      {label: 'Steals', us: 3, them: 11},\n    ],\n    next: {opp: 'at Magic', when: 'Wed, Dec 23, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Coby White's 18-foot step-back jumper with 1:13 left that made it 103–92, the second of his four baskets on Charlotte's last four possessions. Drawn with the house pull-up template from the play-by-play: an original illustration, not traced from footage, not to scale.\n",
+  "head": "White closes it",
+  "subP": "White steps back, 1:13 left",
+  "subL": "Coby White with the Hornets up 101–92 and 1:13 left",
+  "m0": "Hornets +9",
+  "m1": "Hornets +11",
+  "num": "3",
+  "cap1": "White’s step-back. Hornets by 11.",
+  "cap2": "103–92. He scored their last 8 points.",
+  "clock": [
+   75,
+   73
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 107, 76ers 96 · Dec 21, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Hornets'] : ['76ers at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Up 16, Charlotte held off a', 'late run. White closed it.'] : ['Charlotte led by 16 after three, gave up an 11–0 run to open the fourth, and Coby White scored the last 8 Hornets points.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fifth win in six games'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets up 6 at the half,', 'up 16 after three'] : ['Hornets up 61–55 at the half and 87–71 after three']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hornets ${D.leadUs}, 76ers ${D.leadThem}; 6 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin underneath. Won the middle quarters 60–41."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Allen: 22 points,', 'five threes'] : ['Grayson Allen: 22 points, five threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 13 from the field,', '5 of 8 from three.'] : ['Grayson Allen shot 8 of 13 and 5 of 8 from three, with 6 rebounds and 4 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Allen and White:', '40 of the 107'] : ['Grayson Allen and Coby White combined for 40 of 107']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and off the bench'] : ['Won it on the glass and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in gray. Charlotte had 54', 'rebounds to 26 and won the bench.'] : ['76ers in gray. Charlotte had 54 rebounds to 26 and 33 bench points to 19.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Magic’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Finished a 4–1 homestand.', 'Next: at Orlando on Wednesday.'] : ['Finished a 4–1 homestand. Next: at Orlando on Wednesday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 107 · 76ers 96 · Dec 21'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'White closes it'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Allen'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 255 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 107 to 96 home win over the 76ers: Coby White's 18-foot step-back jumper with 1 minute 13 seconds left that made it 103 to 92, quarter-by-quarter scoring, Grayson Allen's 22 points and five threes, the top scorers, how Charlotte won on the glass and off the bench, and the next game.",
+ "figure": {
+  "player": "Coby White",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9852,
+  "label": "Coby White, listed 6-5, 206 lb, No. 3 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Jaylen Brown",
+   25,
+   "9 of 19 · 6 of 11 at the line"
+  ],
+  [
+   "LeBron James",
+   21,
+   "9 assists · 5 of 10 from three"
+  ],
+  [
+   "Tyrese Maxey",
+   18,
+   "7 of 9 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for Charlotte's 107–96 home win over Philadelphia on Monday, Dec 21, 2026. All 107 Charlotte points and all 96 Philadelphia points add up from the player lines, and the quarter scores (27–34–26–20 to 30–25–16–25) add up to the final. Team totals: field goals 41 of 81 and 34 of 76, threes 15 of 35 and 11 of 33, free throws 10 of 17 and 17 of 26, rebounds 54–26, assists 25–21, steals 3–11, turnovers 20–8. Bench points (33–19, which also add up from the box score with Allen, White, Reid, Miller and Diabate starting), biggest leads (Hornets 16, 76ers 10) and lead changes (6) are from Hoops Nightly. The record and conference rank are from the site's standings after Monday's games.",
+  "Grayson Allen scored 22 with five 3-pointers, Naz Reid had 17 points and 16 rebounds, and Coby White scored 18, eight of them in the final 1:41 (AP). Charlotte led 61–55 at the half and 87–71 after three; Philadelphia opened the fourth with an 11–0 run, and White then scored on Charlotte's last four possessions (AP; play-by-play). It was Charlotte's fifth win in six games (AP) and finished a 4–1 homestand (HoopsHype via Yahoo Sports). Philadelphia has lost five of six; Joel Embiid sat out with a left ankle injury (AP). Next: Charlotte plays at Orlando on Wednesday; the 76ers host Houston (AP).",
+  "The play of the game is an original illustration of White's late jumper: the Digest Sports play-by-play has his 18-foot step-back jumper at 1:13 of the fourth quarter, from 92–101 to 92–103, and the Hoops Nightly play-by-play has the same shot at 1:13. The move is drawn with the house pull-up template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Coby White's listed 6-foot-5 and 206 pounds with No. 3 (RealGM), arms at body proportion (no wingspan from a named source), in Charlotte's home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: 76ers vs Hornets NBA Box Score, Dec 21, 2026",
+   "https://digestsports.com/nba/games/76ers-vs-hornets-2026-12-21/",
+   "Full player box score, team totals, line score, play-by-play (the 1:13 step-back, the last four minutes)"
+  ],
+  [
+   "Hoops Nightly: 76ers at Hornets, Dec 21 box score and recap",
+   "https://hoopsnightly.com/games/2026-12-21-phi-at-cha",
+   "Starters, bench points, biggest leads, lead changes, play-by-play check of the last 1:31"
+  ],
+  [
+   "AP via WRAL: Grayson Allen scores 22, Coby White comes up big late as Hornets hold off 76ers 107-96",
+   "https://www.wral.com/news/ap/29a0e-grayson-allen-scores-22-coby-white-comes-up-big-late-as-hornets-hold-off-76ers-107-96/",
+   "Score after three, the 11-0 run, White's last four possessions, streaks, Embiid, next games"
+  ],
+  [
+   "HoopsHype via Yahoo Sports: Grayson Allen, Hornets stay hot against 76ers",
+   "https://sports.yahoo.com/nba/articles/grayson-allen-hornets-stay-hot-025340288.html",
+   "The 4-1 homestand"
+  ],
+  [
+   "RealGM: Coby White",
+   "https://basketball.realgm.com/player/Coby-White/Summary/107976",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
