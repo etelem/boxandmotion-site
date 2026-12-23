@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-22-DET-OKC.html",
+  "team": "DET",
+  "home": false,
+  "number": "55",
+  "player": "Duncan Robinson",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0128,
+    "ape": 1.0,
+    "mass": 0.9937
+  },
+  "build_note": "Listed 6-7, 215 lb, No. 55 (RealGM); no wingspan from a named source",
+  "kicker": "PISTONS 127 · THUNDER 117 · DEC 22",
+  "hook": [
+    "Duncan Robinson answers.",
+    "OKC had cut it to 2."
+  ],
+  "clock": "Q4 · 7:30",
+  "us": "DET",
+  "them": "OKC",
+  "score_before": [
+    108,
+    106
+  ],
+  "score_make": [
+    111,
+    106
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Pistons by 5, from 28 feet.",
+    "25 seconds after Topić's three."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Pistons",
+    "them": "Thunder",
+    "us_pts": 127,
+    "them_pts": 117
+  },
+  "star": {
+    "name": "Duncan Robinson",
+    "big": 22,
+    "big_label": "points",
+    "lines": [
+      "5 of 8 from three",
+      "8 of 11 from the field"
+    ]
+  },
+  "story": "Detroit made a season-high 20 threes without Cade Cunningham or Jalen Duren.",
+  "aria": "Animated Short: Duncan Robinson's 28-foot three with 7 minutes 30 seconds left that put the Pistons up 111 to 106, right after Oklahoma City had cut it to two, in Detroit's 127–117 win at Oklahoma City. Robinson had 22 points on 5 of 8 from three. An original illustration, not traced from footage, not to scale."
+}

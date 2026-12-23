@@ -1,0 +1,257 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Tue, Dec 22, 2026',\n    us: 127, them: 117, record: '17–12', usName: 'Pistons', themName: 'Thunder',\n    quarters: [[32, 32], [37, 28], [35, 35], [23, 22]],\n    leadUs: 16, leadThem: 6,\n    star: {name: 'Duncan Robinson', stats: [['Points', 22, 25], ['Threes', 5, 10], ['Rebounds', 5, 10]]},\n    scorers: [\n      {name: 'Duncan Robinson', pts: 22, note: '8 of 11 · 5 of 8 from three'},\n      {name: 'Daniss Jenkins', pts: 21, note: '5 of 9 from three · 6 assists'},\n      {name: 'John Collins', pts: 17, note: '3 of 6 from three · 2 blocks'},\n      {name: 'Isaiah Joe', pts: 14, note: '4 threes · 8 assists'},\n      {name: 'Ausar Thompson', pts: 12, note: 'Career-high 13 assists'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 20, them: 11},\n      {label: 'Assists', us: 36, them: 24},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 33, them: 38},\n      {label: 'Free throws made', us: 15, them: 18},\n    ],\n    next: {opp: 'at Hawks', when: 'Wed, Dec 23, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Duncan Robinson's 28-foot 3-pointer with 7:30 left in the fourth quarter, 25 seconds after Nikola Topić's corner three had pulled Oklahoma City within 108–106, making it 111–106 Pistons. Drawn with the house jumper template from the written recaps: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Robinson answers",
+  "subP": "Robinson answers, 7:30 in the 4th",
+  "subL": "Duncan Robinson from 28 feet, Pistons up 108–106 with 7:30 left in the fourth",
+  "m0": "Pistons +2",
+  "m1": "Pistons +5",
+  "num": "55",
+  "cap1": "Robinson’s three. Pistons by 5.",
+  "cap2": "25 seconds after OKC got within 2.",
+  "clock": [
+   452,
+   450
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pistons at Thunder Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 127, Thunder 117 · Dec 22, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pistons at', 'Thunder'] : ['Pistons at Thunder']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['20 threes, a season high.', 'No Cade, no Duren.'] : ['Detroit made a season-high 20 threes without Cade Cunningham or Jalen Duren.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Season-high 20 threes'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 9 at the half,', 'up 16 in the third'] : ['Pistons up 69–60 at the half and by as many as 16 in the third']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, Thunder ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin underneath. Tied after one, up 9 at the half and after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Robinson: 22 points,', '5 threes'] : ['Duncan Robinson: 22 points, 5 of 8 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 11 from the field', 'for a team-high 22.'] : ['8 of 11 from the field and 5 of 8 from three, a team-high 22.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Robinson and Jenkins:', '43 of the 127'] : ['Duncan Robinson and Daniss Jenkins combined for 43 of 127']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the extra pass'] : ['Won it from three and on the extra pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Thunder in gray. Detroit made', '20 threes to OKC’s 11.'] : ['Thunder in gray. Detroit made 20 threes to Oklahoma City’s 11 and had 36 assists to 24.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['No Cade Cunningham or', 'Jalen Duren for Detroit.'] : ['Detroit played without Cade Cunningham (left knee) and Jalen Duren (right hamstring).'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 127 · Thunder 117 · Dec 22'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Robinson answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Robinson'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 30;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 390 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 127 to 117 road win over the Thunder: Duncan Robinson's 28-foot three with 7:30 left in the fourth quarter that made it 111 to 106, right after Oklahoma City had cut it to two, quarter-by-quarter scoring, Robinson's team-high 22 points with 5 threes, the top scorers, how Detroit won it with a season-high 20 threes, and the next game.",
+ "figure": {
+  "player": "Duncan Robinson",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 0.9937,
+  "label": "Duncan Robinson, listed 6-7, 215 lb, No. 55 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Shai Gilgeous-Alexander",
+   31,
+   "10 of 27 · 10 of 10 FT"
+  ],
+  [
+   "Isaiah Hartenstein",
+   19,
+   "12 rebounds · 8 of 10"
+  ],
+  [
+   "Aday Mara",
+   16,
+   "7 rebounds · 6 assists · 8 of 9"
+  ]
+ ],
+ "notes": [
+  "Box score from FantasyTeamAdvice for the Pistons' 127–117 win at Oklahoma City on Dec 22, 2026; StatMuse gives the same line for every player on both teams. All 127 Detroit points and all 117 Oklahoma City points add up from the player lines, and the quarter scores (32–37–35–23 to 32–28–35–22) add up to the final on both. Threes (20 of 42 and 11 of 22) are from the player lines and match StatMuse, TalkBasket and the AP story on theScore; assists (36–24) and rebounds (33–38) are from StatMuse and match NerdSports; free throws (15 of 16 and 18 of 21) add up from the player lines. The sources disagree on turnovers (13–19 or 14–20), so they aren't used; points in the paint and fast-break points come from one source only (NerdSports) and bench points are unclear (one story lists Aday Mara off the bench, both box scores list him with the first five), so none of these are used. Records and ranks are from the site's standings after Tuesday's games.",
+  "Tied 32–32 after one (Jared McCain's three free throws with 2.0 left, Dallas Sports Journal), Detroit won the second quarter 37–28 and led 69–60 at the half (Paul Reed's fadeaway with 14.2 left) and 104–95 after three (AP on theScore; TalkBasket; Dallas Sports Journal). Oklahoma City's biggest lead was 6, last at 11–5 in the first quarter, and Detroit led for good from 45–42 with 6:07 left in the second (CBS Sports play-by-play; Roundtable Sports). Detroit opened the third 7 of 7 from three, John Collins made three straight threes, and Reed's pull-up with 3:11 left in the third made it 100–84, the biggest lead at 16 (Yahoo Sports; Dallas Sports Journal; FadeAway World). Oklahoma City scored the first six points of the fourth (104–101) and Nikola Topić's corner three made it 108–106 with 7:55 left; Robinson answered 25 seconds later from 28 feet, Reed tipped one in, Robinson's three with 6:11 left made it 116–108 and his last with 1:03 left made it 127–114 (Dallas Sports Journal; theScore; FadeAway World). The 20 threes were a season high and the 36 assists tied one; Ausar Thompson's 13 assists were a career high (Field Level Media via Yardbarker; The Sports Leader). Detroit played without Cade Cunningham (left knee tendinitis) and Jalen Duren (right hamstring); Oklahoma City without Chet Holmgren, Cason Wallace, Jalen Williams and Ajay Mitchell (Yahoo Sports; AP on theScore). Isaiah Joe, traded by the Thunder in the offseason, got a video tribute in his return (AP on theScore). Next: Detroit at Atlanta and Oklahoma City at New Orleans, both Wednesday (AP on theScore; The Oklahoman).",
+  "The play of the game is an original illustration of Duncan Robinson's 28-foot three: Nikola Topić's three made it 108–106 with 7:55 left and Robinson answered 25 seconds later (Dallas Sports Journal), so 7:30 on the clock and 111–106 after it. The board goes from Pistons +2 to Pistons +5. The house jumper drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Duncan Robinson's listed 6-foot-7 and 215 pounds with No. 55 (RealGM; StatsCrew's 2026-27 roster lists 6-8, 215), in the Pistons' road kit with a proposed lighter skin tone (no approved look yet). No wingspan from a named source, so the arms are standard. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "FantasyTeamAdvice: Detroit Pistons vs Oklahoma City Thunder Live Score & Player Stats, Dec 22, 2026",
+   "https://fantasyteamadvice.com/nba/scores/pistons-vs-thunder-december-22-2026",
+   "Player box for both teams, quarter scores"
+  ],
+  [
+   "StatMuse: Pistons 127, Thunder 117 (Dec 22, 2026)",
+   "https://www.statmuse.com/nba/game/12-22-2026-det-at-okc-78982",
+   "Box cross-check, team rebounds and assists"
+  ],
+  [
+   "CBS Sports: Pistons vs. Thunder play-by-play, Dec 22, 2026",
+   "https://www.cbssports.com/nba/gametracker/playbyplay/NBA_20261222_DET@OKC/",
+   "Thunder's biggest lead, last lead change (first half)"
+  ],
+  [
+   "Dallas Sports Journal via Yardbarker: Pistons Beat Thunder As Daniss Jenkins Drills 5 Threes",
+   "https://www.yardbarker.com/nba/articles/pistons_beat_thunder_as_daniss_jenkins_drills_5_threes/s1_17810_44750659",
+   "Fourth-quarter clocks and scores: Topić's three at 7:55, Robinson's 28-footer 25 seconds later, 116–108 at 6:11, 127–114 at 1:03; 100–84 in the third"
+  ],
+  [
+   "AP via theScore: Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
+   "https://www.thescore.com/nba/news/3691559/pistons-beat-the-thunder-127-117-in-a-matchup-of-short-handed-teams",
+   "Halftime, 98–82, 104–95, 108–106, threes, records, injuries, Joe's return, next games"
+  ],
+  [
+   "TalkBasket: Pistons hit 20 threes to beat Thunder",
+   "https://www.talkbasket.net/235772-pistons-hit-20-threes-to-beat-thunder",
+   "Score checks, threes, records"
+  ],
+  [
+   "Field Level Media via Yardbarker: Pistons nail season-high 20 3-pointers in win over Thunder",
+   "https://www.yardbarker.com/nba/articles/pistons_nail_season_high_20_3_pointers_in_win_over_thunder/s1_17045_44750705",
+   "Season-high 20 threes, 36 assists, Thompson's career high, Topić's three"
+  ],
+  [
+   "Yahoo Sports: Pistons continue reign of 3-pointers with win over Thunder",
+   "https://sports.yahoo.com/nba/articles/pistons-continue-reign-3-pointers-035131172.html",
+   "7 of 7 from three to open the third, Cunningham and Duren injuries"
+  ],
+  [
+   "FadeAway World: 4 Things We Learned From Thunder's Failed Comeback Against Pistons",
+   "https://fadeawayworld.net/nba/oklahoma-city-thunder/4-things-we-learned-from-thunders-failed-comeback-against-pistons",
+   "Biggest lead 16, Robinson's late three to go up 13"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Thunder Defense Fails to Defend 3-Point Line in Loss to Pistons",
+   "https://sports.yahoo.com/nba/articles/thunder-defense-fails-defend-3-035706298.html",
+   "Thunder's 11–5 start"
+  ],
+  [
+   "The Oklahoman via Yahoo Sports: Injury-plagued Thunder fall to Pistons in Isaiah Joe's OKC homecoming",
+   "https://sports.yahoo.com/nba/articles/injury-plagued-thunder-fall-pistons-035940277.html",
+   "Thunder lines, next game"
+  ],
+  [
+   "NerdSports: Pistons Beat Thunder 127-117 Behind Duncan Robinson",
+   "https://nerdsports.com/2026/12/22/pistons-thunder-game-recap-december-2026/",
+   "Team assists and rebounds check"
+  ],
+  [
+   "RealGM: Duncan Robinson bio",
+   "https://basketball.realgm.com/player/Duncan-Robinson/Bio/79772",
+   "Number, height, weight for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Pistons hit 20 threes without Cade or Duren",
+ "dek": "Detroit made a season-high 20 threes without Cade Cunningham or Jalen Duren.",
+ "three": [
+  [
+   "Duncan Robinson: 22 points, 5 of 8 from three",
+   "8 of 11 from the field and 5 of 8 from three, a team-high 22."
+  ],
+  [
+   "Pistons up 69–60 at the half and by as many as 16 in the third",
+   "Duncan Robinson and Daniss Jenkins combined for 43 of 127."
+  ],
+  [
+   "Won it from three and on the extra pass",
+   "Threes made 20–11; assists 36–24. Detroit made 20 threes to Oklahoma City’s 11 and had 36 assists to 24."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   20,
+   11
+  ],
+  [
+   "Assists",
+   36,
+   24
+  ],
+  [
+   "Rebounds",
+   33,
+   38
+  ],
+  [
+   "Free throws made",
+   15,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "OKC"
+ ],
+ "top": [
+  [
+   "Duncan Robinson",
+   "DET",
+   "8 of 11, 5 of 8 from three",
+   22
+  ],
+  [
+   "Daniss Jenkins",
+   "DET",
+   "5 of 9 from three, 6 assists",
+   21
+  ],
+  [
+   "John Collins",
+   "DET",
+   "3 of 6 from three, 2 blocks",
+   17
+  ],
+  [
+   "Isaiah Joe",
+   "DET",
+   "4 threes, 8 assists",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   37,
+   35,
+   23
+  ],
+  "home": [
+   32,
+   28,
+   35,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-22-DET-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "10 of 27 · 10 of 10 FT",
+    31
+   ],
+   [
+    "Isaiah Hartenstein",
+    "OKC",
+    "12 rebounds · 8 of 10",
+    19
+   ],
+   [
+    "Aday Mara",
+    "OKC",
+    "7 rebounds · 6 assists · 8 of 9",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}
