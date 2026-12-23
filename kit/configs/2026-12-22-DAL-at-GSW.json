@@ -1,0 +1,221 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Tue, Dec 22, 2026',\n    us: 128, them: 118, record: '17–11', usName: 'Mavericks', themName: 'Warriors',\n    quarters: [[34, 32], [32, 26], [37, 32], [25, 28]],\n    leadUs: 17,\n    star: {name: 'Cooper Flagg', stats: [['Points', 29, 30], ['Rebounds', 8, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 29, note: '9 of 17 · 8 of 9 FT'},\n      {name: 'Max Christie', pts: 22, note: 'off the bench · 6 of 11 from three'},\n      {name: 'Zaccharie Risacher', pts: 20, note: '8 of 14 · 3 blocks'},\n      {name: 'Morez Johnson Jr.', pts: 16, note: '13 rebounds · 7 of 10'},\n      {name: 'Caleb Martin', pts: 16, note: '4 of 8 from three'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 47, them: 45},\n      {label: 'Threes made', us: 18, them: 15},\n      {label: 'Free throws made', us: 16, them: 13},\n    ],\n    gaps: [\n      {label: 'Assists', us: 33, them: 35},\n      {label: 'Steals', us: 6, them: 12},\n    ],\n    next: {opp: 'at Kings', when: 'Wed, Dec 23, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cooper Flagg's driving finger roll with 2:01 left that made it 126–113, after Golden State had cut a 17-point lead to 118–110. Drawn with the house template as a finish in the lane: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Flagg's finger roll",
+  "subP": "Flagg on the drive, 2:01 left",
+  "subL": "Cooper Flagg on the drive, Mavericks up 124–113 with 2:01 left",
+  "m0": "Mavericks +11",
+  "m1": "Mavericks +13",
+  "num": "32",
+  "cap1": "Flagg’s finger roll. Mavericks by 13.",
+  "cap2": "126–113 with 2:01 left.",
+  "clock": [
+   124,
+   121
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Mavericks at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 128, Warriors 118 · Dec 22, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Mavericks at', 'Warriors'] : ['Mavericks at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 29, Christie 22 off', 'the bench. Dallas by 10.'] : ['Cooper Flagg scored 29 and Max Christie 22 off the bench as Dallas won by 10 at Golden State.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 8 at the half,', 'up 13 after three'] : ['Mavericks led 66–58 at the half and 103–90 after three']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 29 points,', '8 rebounds, 7 assists'] : ['Cooper Flagg: 29 points, 8 rebounds and 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 at the half, 19 after three,', '8 of 9 at the line.'] : ['14 at the half, 19 after three, 9 of 17 shooting and 8 of 9 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Christie:', '51 of the 128'] : ['Cooper Flagg and Max Christie combined for 51 of 128']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in silver, Warriors in gray.', 'Dallas made 18 threes to 15.'] : ['Mavericks in silver, Warriors in gray. Dallas made 18 of 41 threes, Golden State 15 of 39.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '4–24';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of a back-to-back.', 'Dallas won both vs Golden State.'] : ['Second night of a back-to-back. Dallas has won both meetings with Golden State.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 128 · Warriors 118 · Dec 22'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Flagg’s finger roll'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 205, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 237, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 128 to 118 win at Golden State: Cooper Flagg's driving finger roll with 2 minutes 1 second left that made it 126 to 113, quarter-by-quarter scoring as Dallas led after every quarter, Flagg's 29 points, 8 rebounds and 7 assists, the top scorers, how Dallas won from three and at the line, and the next game.",
+ "figure": {
+  "player": "Cooper Flagg",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9582,
+  "label": "Cooper Flagg, listed 6-9, 205 lb, No. 32 (RealGM, Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Brandin Podziemski",
+   29,
+   "11 assists · 7 of 9 from three · no turnovers"
+  ],
+  [
+   "Gui Santos",
+   18,
+   "4 of 6 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from FSRoundup's Mavericks vs Warriors box score for Dec 22, 2026 at Golden State; the line score (Dallas 34–32–37–25, Golden State 32–26–32–28) is from Sports Illustrated's scoreboard and matches NerdSports and the halftime (66–58) and after-three (103–90) scores in Dallas Sports Journal, Mavericks Moneyball/Yahoo Sports and TalkBasket. All 128 Dallas points (Flagg 29, Christie 22, Risacher 20, Johnson 16, Martin 16, Gafford 13, Aldama 6, Clayton 3, Marshall 3, Cisse 0) and all 118 Golden State points (Podziemski 29, Santos 18, Richard 15, Lendeborg 13, Bassey 13, Niang 11, Cryer 5, Ike 4, Williams 4, Payton 4, Leons 2) add up from the player lines, and every player's points match his field goals, threes and free throws. Field goals made (47 and 45), threes (18 of 41 and 15 of 39), free throws made (16 and 13), assists (33 and 35) and steals (6 and 12) are summed from the player lines; Dallas's 47 of 87, 18 of 41 and 33 assists match Dallas Sports Journal and TalkBasket. Team rebounds and blocks are left off: the written totals (48–39 in TalkBasket, 56–47 with team rebounds in Mavericks Moneyball/Yahoo) and the player lines don't agree exactly.",
+  "Cooper Flagg had 29 points on 9 of 17 (3 of 7 from three, 8 of 9 FT) with 8 rebounds, 7 assists and 2 blocks in 37 minutes (box score; TalkBasket; Dallas Sports Journal). He had 14 at the half and 19 after three (TalkBasket; Mavericks Moneyball/Yahoo). Max Christie scored a season-high 22 off the bench with 6 of 11 from three (box; Mavericks Moneyball/Yahoo). Dallas led 66–58 at the half and 103–90 after three, and its biggest lead was 17 at 112–95 after Walter Clayton Jr.'s alley-oop to Morez Johnson Jr. with 9:06 left (Dallas Sports Journal; Mavericks Moneyball/Yahoo). Golden State played without Stephen Curry, Draymond Green and Al Horford; Dallas without Kyrie Irving, P.J. Washington and Dereck Lively II (Dallas Sports Journal). Brandin Podziemski had 29 points, 11 assists and no turnovers with 7 of 9 from three (box; TalkBasket). It was Dallas's second straight win after Saturday's 128–107 win over Chicago (Mavericks Moneyball/Yahoo; the site's results), and Dallas also won the first meeting 116–94 in November (Yardbarker preview; VAVEL, Nov 18). Next: Dallas plays at Sacramento on Wednesday, the second night of a back-to-back (Dallas Sports Journal; Mavericks Moneyball/Yahoo; TalkBasket), 10:00 PM ET (the site's schedule).",
+  "The play of the game is an original illustration of Flagg's finger roll with 2:01 left. Graham Ike's floater cut it to 118–110 with 5:07 left (Dallas Sports Journal); Podziemski's three made it 122–113 with 4:04 left after Flagg's reverse layup, Johnson's basket made it 124–113 (2:39, Mavericks Moneyball/Yahoo), and Flagg's basket made it 126–113 with 2:01 left (TalkBasket). Dallas Sports Journal ('drove for a finger roll' to go back up 13 with 2:01 left) and Yardbarker ('At 2:01, Flagg drove for a finger roll that pushed the lead back to 13') describe the move. So the board goes from Mavericks +11 to Mavericks +13. It is drawn with the house template as a finish in the lane; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Flagg's listed 6-foot-9 and 205 pounds with No. 32 (RealGM; Wikipedia), in the Mavericks' road kit; no wingspan from a named source was found, so his arms are drawn to the standard proportion. His look is the proposed one in the house look file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "FSRoundup: Mavericks vs Warriors Box Score (Dec 22)",
+   "https://www.fsroundup.com/nba/game/dallas-mavericks-at-golden-state-warriors-2026-12-22",
+   "Player box for both teams, team totals (summed)"
+  ],
+  [
+   "Sports Illustrated: Mavericks vs Warriors final score and box score, Dec 22, 2026",
+   "https://www.si.com/nba/scoreboard/mavericks-vs-warriors-12-22-2026-1897",
+   "Line score, final"
+  ],
+  [
+   "Dallas Sports Journal: Cooper Flagg closes out Warriors as Mavericks win 128-118",
+   "https://dallassportsjournal.com/mavericks-warriors-recap-flagg-128-118/",
+   "Halftime and after-three scores, 17-point lead at 112–95, Ike's floater to 118–110 at 5:07, Flagg's finger roll for 13 with 2:01 left, absences, next game"
+  ],
+  [
+   "TalkBasket: Cooper Flagg scores 29 as Mavericks beat Warriors",
+   "https://www.talkbasket.net/235775-cooper-flagg-scores-29-as-mavericks-beat-warriors",
+   "Stat lines, Flagg 14 at half and 19 after three, 122–113 at 4:04, Flagg's basket for 126–113 with 2:01 left"
+  ],
+  [
+   "Yardbarker: Mavericks' Cooper Flagg makes Warriors pay for box-and-one plan",
+   "https://www.yardbarker.com/nba/articles/mavericks_cooper_flagg_makes_warriors_pay_for_box_and_one_plan/s1_17810_44751278",
+   "At 2:01, Flagg drove for a finger roll; Gafford cut at 4:58 with GSW within 118–110"
+  ],
+  [
+   "Yahoo Sports (Mavericks Moneyball): 3 thoughts as the Mavericks pull out a 128-118 win",
+   "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-pull-128-060908312.html",
+   "Quarter and half scores, 112–95 with 9:06 left, back-to-back after the Chicago win"
+  ],
+  [
+   "Yahoo Sports (Mavericks Moneyball): Stats recap, 4 numbers from the Mavericks' 128-118 win",
+   "https://sports.yahoo.com/nba/articles/stats-recap-4-numbers-mavericks-065112232.html",
+   "Christie season high, Johnson's jumper for 124–113 at 2:39, 17-point lead"
+  ],
+  [
+   "Yardbarker: Mavericks vs Warriors preview",
+   "https://www.yardbarker.com/nba/articles/dallas_mavericks_vs_golden_state_warriors_currys_elbow_flaggs_fire_and_a_chase_center_classic/s1_17702_44746819",
+   "First meeting: Dallas won 116–94 in November"
+  ],
+  [
+   "RealGM: Cooper Flagg player profile",
+   "https://basketball.realgm.com/player/Cooper-Flagg/Summary/196882",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Wikipedia: Cooper Flagg",
+   "https://en.wikipedia.org/wiki/Cooper_Flagg",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}
