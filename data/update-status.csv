@@ -56,3 +56,4 @@ games_date,check,result,reason
 2026-12-19,06:40,done,4 games (fallback: PTS schedule+Covers team pages; ATL/CHA/CHI/LAL); FOX main current; Mon TV IND-LAL NBA TV (SMW+PTS); Peacock-only SMW listings left off; highlight ids not verified
 2026-12-20,06:40,done,10 games (fallback: Covers+PTS 3; PTS+AP 7 as Covers pages were pre-game copies); FOX main current 09:52Z; Tue TV DET-OKC DAL-GSW NBC/Peacock (SMW+PTS); highlight ids not verified
 2026-12-21,06:40,done,10 games (fallback: Covers matchup+PTS 4; PTS+AP 5; DEN-LAC PTS+CBS gametracker; other Covers pages pre-game copies); FOX stale (cached 17:41Z Dec 21); CBS current; Wed TV HOU-PHI DEN-LAL Prime Video (SMW+PTS); highlight ids not added (YouTube fetch rate-limited)
+2026-12-22,06:40,waiting,3 games verified (DET-OKC Covers+PTS; TOR-WAS PTS+CBS scoreboard; DAL-GSW PTS+Field Level Media; other Covers pages pre-game copies; feed unavailable); FOX stale (cached 18:10Z Dec 22); CBS missing DAL-GSW; saved to pending
