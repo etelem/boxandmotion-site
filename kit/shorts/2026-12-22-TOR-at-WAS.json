@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-22-TOR-WAS.html",
+  "team": "WAS",
+  "home": true,
+  "number": "18",
+  "player": "Kyshawn George",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0,
+    "mass": 0.9524
+  },
+  "build_note": "Listed 6-8, 200 lb, No. 18 (RealGM; Basketball-Reference); no sourced wingspan",
+  "kicker": "WIZARDS 109 · RAPTORS 102 · DEC 22",
+  "hook": [
+    "Kyshawn George, from 27 feet.",
+    "The Wizards had been down 7."
+  ],
+  "clock": "Q4 · 8:28",
+  "us": "WAS",
+  "them": "TOR",
+  "score_before": [
+    82,
+    85
+  ],
+  "score_make": [
+    85,
+    85
+  ],
+  "stamp": "TIES IT",
+  "beat": [
+    "Tied at 85.",
+    "Toronto never led again."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Wizards",
+    "them": "Raptors",
+    "us_pts": 109,
+    "them_pts": 102
+  },
+  "star": {
+    "name": "Kyshawn George",
+    "big": 23,
+    "big_label": "points, 11 in the fourth",
+    "lines": [
+      "Wizards won the 4th 31–19",
+      "AJ Dybantsa added 23"
+    ]
+  },
+  "story": "Toronto led 85–78 early in the fourth. Kyshawn George scored seven straight to put Washington ahead, and the Wizards won the quarter 31–19.",
+  "aria": "Animated Short: Kyshawn George's 27-foot step-back three with 8 minutes 28 seconds left that tied it 85–85 in the Wizards' 109–102 home win over the Raptors. George had 23 points, 11 in the fourth, and AJ Dybantsa added 23. An original illustration, not traced from footage, not to scale."
+}

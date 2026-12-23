@@ -1,0 +1,103 @@
+{
+ "headline": "George's 11 in the fourth lift the Wizards",
+ "dek": "Down 85–78 early in the fourth, Washington won the quarter 31–19, and Kyshawn George scored 11 of his 23 in it.",
+ "three": [
+  [
+   "Kyshawn George: 23 points, 11 in the fourth",
+   "Kyshawn George shot 8 of 16 and 5 of 5 at the line, with 5 rebounds and 3 assists."
+  ],
+  [
+   "Wizards down 56–54 at the half, won the fourth 31–19",
+   "Kyshawn George and AJ Dybantsa combined for 46 of 109."
+  ],
+  [
+   "Won it in the paint, 41 baskets to 34",
+   "Points in the paint 56–38; field goals made 41–34. Washington shot 53% to Toronto’s 37% from the field."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   56,
+   38
+  ],
+  [
+   "Field goals made",
+   41,
+   34
+  ],
+  [
+   "Blocks",
+   8,
+   4
+  ],
+  [
+   "Assists",
+   23,
+   19
+  ]
+ ],
+ "battle_labels": [
+  "WAS",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Kyshawn George",
+   "WAS",
+   "11 in the fourth, 5 of 5 at the line",
+   23
+  ],
+  [
+   "AJ Dybantsa",
+   "WAS",
+   "9 of 15, 6 rebounds, 5 assists",
+   23
+  ],
+  [
+   "Anthony Davis",
+   "WAS",
+   "16 rebounds, 3 blocks",
+   15
+  ],
+  [
+   "Will Riley",
+   "WAS",
+   "off the bench, 6 of 8",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   35,
+   27,
+   19
+  ],
+  "home": [
+   29,
+   25,
+   24,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-22-TOR-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Immanuel Quickley",
+    "TOR",
+    "10 of 26 · 16 of 16 at the line",
+    40
+   ],
+   [
+    "Collin Murray-Boyles",
+    "TOR",
+    "11 rebounds · 4 steals",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}
