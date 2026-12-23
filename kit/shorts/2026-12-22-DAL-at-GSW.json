@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-22-DAL-GSW.html",
+ "team": "DAL",
+ "home": false,
+ "number": "32",
+ "player": "Cooper Flagg",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9582
+ },
+ "build_note": "Listed 6-9, 205 lb, No. 32 (RealGM, Wikipedia); no sourced wingspan",
+ "kicker": "MAVERICKS 128 · WARRIORS 118 · DEC 22",
+ "hook": [
+  "Cooper Flagg,",
+  "up 11 with 2:01 left"
+ ],
+ "clock": "Q4 · 2:01",
+ "us": "DAL",
+ "them": "GSW",
+ "score_before": [
+  124,
+  113
+ ],
+ "score_make": [
+  126,
+  113
+ ],
+ "stamp": "FINGER ROLL",
+ "beat": [
+  "Mavericks by 13, 2:01 left.",
+  "Golden State had been within 8."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Mavericks",
+  "them": "Warriors",
+  "us_pts": 128,
+  "them_pts": 118
+ },
+ "star": {
+  "name": "Cooper Flagg",
+  "big": 29,
+  "big_label": "points, 8 rebounds",
+  "lines": [
+   "7 assists, 8 of 9 at the line",
+   "Max Christie 22 off the bench"
+  ]
+ },
+ "story": "Golden State cut a 17-point Dallas lead to 118–110. Cooper Flagg drove for a finger roll with 2:01 left that put the Mavericks back up 13.",
+ "aria": "Animated Short: Cooper Flagg's driving finger roll with 2 minutes 1 second left that made it 126–113 Mavericks, after Golden State had cut a 17-point lead to 8. Mavericks beat the Warriors 128–118; Flagg had 29 points, 8 rebounds and 7 assists. An original illustration, not traced from footage, not to scale."
+}

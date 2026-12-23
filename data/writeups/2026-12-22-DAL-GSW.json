@@ -1,0 +1,103 @@
+{
+ "headline": "Flagg and Christie carry Dallas past Golden State",
+ "dek": "Cooper Flagg scored 29 and Max Christie 22 off the bench as Dallas won by 10 at Golden State.",
+ "three": [
+  [
+   "Cooper Flagg: 29 points, 8 rebounds and 7 assists",
+   "14 at the half, 19 after three, 9 of 17 shooting and 8 of 9 at the line."
+  ],
+  [
+   "Mavericks led 66–58 at the half and 103–90 after three",
+   "Cooper Flagg and Max Christie combined for 51 of 128."
+  ],
+  [
+   "Won it from three and at the line",
+   "Field goals made 47–45; threes made 18–15. Dallas made 18 of 41 threes, Golden State 15 of 39."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   47,
+   45
+  ],
+  [
+   "Threes made",
+   18,
+   15
+  ],
+  [
+   "Free throws made",
+   16,
+   13
+  ],
+  [
+   "Assists",
+   33,
+   35
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "9 of 17, 8 of 9 FT",
+   29
+  ],
+  [
+   "Max Christie",
+   "DAL",
+   "off the bench, 6 of 11 from three",
+   22
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "8 of 14, 3 blocks",
+   20
+  ],
+  [
+   "Morez Johnson Jr.",
+   "DAL",
+   "13 rebounds, 7 of 10",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   34,
+   32,
+   37,
+   25
+  ],
+  "home": [
+   32,
+   26,
+   32,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-22-DAL-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Brandin Podziemski",
+    "GSW",
+    "11 assists · 7 of 9 from three · no turnovers",
+    29
+   ],
+   [
+    "Gui Santos",
+    "GSW",
+    "4 of 6 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
