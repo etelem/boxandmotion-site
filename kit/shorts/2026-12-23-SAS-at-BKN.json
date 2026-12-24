@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-23-SAS-BKN.html",
+ "team": "SAS",
+ "home": false,
+ "number": "2",
+ "player": "Dylan Harper",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0714,
+  "mass": 1.0065
+ },
+ "build_note": "Listed 6-5, 215 lb, No. 2 (Basketball-Reference); 6-10½ wingspan at the 2025 draft combine (Basketnews)",
+ "kicker": "SPURS 94 · NETS 90 · DEC 23",
+ "hook": [
+  "Dylan Harper,",
+  "tied 82–82 with 5:08 left"
+ ],
+ "clock": "Q4 · 5:08",
+ "us": "SAS",
+ "them": "BKN",
+ "score_before": [
+  82,
+  82
+ ],
+ "score_make": [
+  84,
+  82
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Spurs by 2, 5:08 left.",
+  "Brooklyn never tied it again."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Spurs",
+  "them": "Nets",
+  "us_pts": 94,
+  "them_pts": 90
+ },
+ "star": {
+  "name": "Dylan Harper",
+  "big": 21,
+  "big_label": "points, 8 rebounds",
+  "lines": [
+   "Wembanyama: 25 and 16",
+   "Down 15 early, Spurs won 94–90"
+  ]
+ },
+ "story": "San Antonio scored 9 in the first quarter and trailed by 15. Brooklyn tied it at 82, and Dylan Harper's reverse layup with 5:08 left put the Spurs ahead for good.",
+ "aria": "Animated Short: Dylan Harper's reverse layup off Tobias Harris' pass with 5 minutes 8 seconds left that broke an 82–82 tie. The Spurs beat the Nets 94–90 after trailing by 15; Harper had 21 points and 8 rebounds, Victor Wembanyama 25 points and 16 rebounds. An original illustration, not traced from footage, not to scale."
+}

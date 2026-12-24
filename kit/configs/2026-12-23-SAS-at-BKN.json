@@ -1,0 +1,237 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 94, them: 90, record: '26–6', usName: 'Spurs', themName: 'Nets',\n    quarters: [[9, 21], [35, 15], [24, 26], [26, 28]],\n    leadUs: 11, leadThem: 15,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 25, 30], ['Rebounds', 16, 20], ['Assists', 0, 5]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 25, note: '16 rebounds · 10 of 13 at the line'},\n      {name: 'Dylan Harper', pts: 21, note: '8 rebounds · broke the last tie'},\n      {name: 'Stephon Castle', pts: 14, note: '7 assists · 3 of 6 from three'},\n      {name: 'Julian Champagnie', pts: 11, note: '7 rebounds · 4 of 7'},\n      {name: 'Carter Bryant', pts: 8, note: '3 of 4 in 17 minutes'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 25, them: 15},\n      {label: 'Second-quarter points', us: 35, them: 15},\n      {label: 'Assists', us: 22, them: 20},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 9, them: 13},\n      {label: 'Offensive rebounds', us: 12, them: 17},\n    ],\n    next: {opp: 'at Knicks', when: 'Fri, Dec 25, 12:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Dylan Harper's reverse layup off Tobias Harris' pass with 5:08 left that broke an 82–82 tie, right after Harris grabbed the rebound of Harper's missed floater; San Antonio led the rest of the way. Drawn with the house template as a finish at the rim: an original illustration from the play-by-play and the written account; not traced from footage, not to scale.\n",
+  "head": "Harper breaks the tie",
+  "subP": "Harper’s reverse layup, 5:08 left",
+  "subL": "Dylan Harper off Tobias Harris’ pass, tied 82–82 with 5:08 left",
+  "m0": "Tied",
+  "m1": "Spurs +2",
+  "num": "2",
+  "cap1": "Harper’s reverse layup. Spurs by 2.",
+  "cap2": "84–82. Brooklyn never tied it again.",
+  "clock": [
+   311,
+   308
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Nets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 94, Nets 90 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Nets'] : ['Spurs at Nets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 15 after a 9-point', 'start, the Spurs won 94–90.'] : ['Down 15 after scoring 9 in the first quarter, San Antonio won 94–90.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Third straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 8 at the half,', 'won the second 35–15'] : ['Spurs up 44–36 at the half after winning the second quarter 35–15']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Nets ${D.leadThem}; 1 lead change"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin underneath. Down 21–9 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 25 points,', '16 rebounds'] : ['Victor Wembanyama: 25 points, 16 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['0 for 8 to start, then', '10 of 13 at the line.'] : ['Victor Wembanyama missed his first eight shots, then finished 7 of 19 and 10 of 13 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Harper:', '46 of the 94'] : ['Victor Wembanyama and Dylan Harper combined for 46 of 94']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and in the second'] : ['Won it at the line and in the second quarter']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in gray. San Antonio made', '25 free throws to Brooklyn’s 15.'] : ['Nets in gray. San Antonio made 25 free throws to Brooklyn’s 15, and Brooklyn shot 13 of 52 from three.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Knicks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Wembanyama’s 16th straight 25-point game,', 'tied for 2nd-longest in Spurs history.'] : ['Wembanyama’s 16th straight 25-point game ties George Gervin for the second-longest streak in Spurs history.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 94 · Nets 90 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Harper breaks the tie'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 94 to 90 road win over the Nets: Dylan Harper's reverse layup with 5 minutes 8 seconds left that broke an 82 to 82 tie, quarter-by-quarter scoring as San Antonio came back from 15 down after a 9-point first quarter, Victor Wembanyama's 25 points and 16 rebounds, the top scorers, how the Spurs won at the free-throw line and in the second quarter, and the next game.",
+ "figure": {
+  "player": "Dylan Harper",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0714,
+  "mass": 1.0065,
+  "label": "Dylan Harper, listed 6-5, 215 lb, No. 2 (Basketball-Reference); 6-10½ wingspan at the 2025 draft combine (Basketnews)"
+ },
+ "loser_top": [
+  [
+   "Julius Randle",
+   19,
+   "14 rebounds · 5 assists"
+  ],
+  [
+   "Trey Murphy III",
+   13,
+   "3 of 7 from three · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports (final) for San Antonio's 94–90 win at Brooklyn on Wednesday, Dec 23, 2026. All 94 San Antonio points (25+21+14+11+8+5+5+3+2) and all 90 Brooklyn points (19+13+12+11+7+7+6+5+4+3+3) add up from the player lines, and the quarter scores (9–35–24–26 to 21–15–26–28) add up to the final; Hoops Menu has the same final and line score, and Field Level Media, AP and TalkBasket have the same 94–90 final. Team totals: field goals 30 of 73 and 31 of 86, threes 9 of 28 and 13 of 52, free throws 25 of 39 and 15 of 20, rebounds 46–47, offensive rebounds 12–17, assists 22–20, steals 8–8, blocks 2–2, turnovers 13–15. Biggest leads (Spurs 11, Nets 15) and the one lead change are from the Digest Sports game flow (Nets 24–9 at 11:00 of the second; Spurs 76–65 at 9:50 of the fourth); Hoops Menu has the same leads and one lead change. The record (26–6), conference rank (1st in the West) and the Knicks' 15–15 (after their 127–114 home loss to Utah on Wednesday) are from the site's standings after Wednesday's games.",
+  "Victor Wembanyama had 25 points and 16 rebounds after missing his first eight shots, his 16th straight 25-point game, tying George Gervin for the second-longest streak in Spurs history (Field Level Media; San Antonio Express-News via Yahoo Sports). Dylan Harper scored 21 with 8 rebounds (AP). San Antonio scored 9 points in the first quarter, missing 20 of 23 shots, its worst quarter of the season, and trailed 21–9 (AP; Express-News). The Spurs won the second quarter 35–15 and led 44–36 at the half (AP); a 19–3 run, fuelled by Stephon Castle's threes, gave them their first lead at 28–27 (Field Level Media; Digest Sports play-by-play). San Antonio led 68–62 after three; Brooklyn tied it at 80 and again at 82 on Mikel Brown Jr.'s dunk with about 5½ minutes left (Field Level Media; play-by-play). Harper's 13-foot turnaround with 1:20 left made it 92–84 (Express-News; play-by-play). It was the Spurs' third straight win and snapped Brooklyn's two-game winning streak (Express-News). Next: San Antonio plays the Knicks at Madison Square Garden on Christmas Day at noon ET, an NBA Finals rematch (AP; Fox Sports); Brooklyn hosts New Orleans on Saturday (AP).",
+  "The play of the game is an original illustration of Harper's go-ahead basket: the Digest Sports play-by-play has Harper missing a driving floater at 5:13, Tobias Harris' offensive rebound at 5:11, and Harper's two-point basket with Harris' assist at 5:08 of the fourth quarter, from 82–82 to 84–82; Field Level Media calls it a tiebreaking reverse layup with 5:08 left. San Antonio led the rest of the way (play-by-play). It is drawn with the house template as a finish at the rim, and the board goes from tied to Spurs +2. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Dylan Harper's listed 6-foot-5 and 215 pounds with No. 2 (Basketball-Reference), arms scaled to the 6-foot-10½ wingspan measured at the 2025 draft combine (Basketnews), in the Spurs' road kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Spurs vs Nets NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/spurs-vs-nets-2026-12-23/",
+   "Full player box score, team totals, line score, game flow (biggest leads, lead change, ties), play-by-play (Harper's 5:08 basket, the 1:20 turnaround, the last minute)"
+  ],
+  [
+   "Hoops Menu: Spurs at Nets, December 23, 2026",
+   "https://hoopsmenu.com/games/0022600427",
+   "Final and line score check, biggest leads, lead changes"
+  ],
+  [
+   "Field Level Media: Victor Wembanyama, Spurs endure tough start, rally past Nets",
+   "https://fieldlevelmedia.com/nba/victor-wembanyama-spurs-endure-tough-start-rally-past-nets/",
+   "Harper's tiebreaking reverse layup at 5:08, Wembanyama's 25-point streak, the 19–3 run, the 82–82 tie"
+  ],
+  [
+   "AP via ABC News: Spurs tune up for Christmas NBA Finals rematch in New York by beating the Nets",
+   "https://abcnews.com/Sports/wireStory/spurs-tune-christmas-nba-finals-rematch-new-york-139160636",
+   "Star lines, 9-point first quarter, 35–15 second, halftime, next games"
+  ],
+  [
+   "San Antonio Express-News via Yahoo Sports: 3 takeaways as Victor Wembanyama overcomes slow start to lead Spurs past Nets",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-victor-wembanyama-overcomes-064036808.html",
+   "Harper's 1:20 turnaround, third straight win, Gervin streak, first-quarter shooting"
+  ],
+  [
+   "TalkBasket: Wembanyama recovers from 0-for-8 start as Spurs edge Nets",
+   "https://www.talkbasket.net/236029-wembanyama-recovers-from-0-for-8-start-as-spurs-edge-nets",
+   "Final and star lines check"
+  ],
+  [
+   "Fox Sports: 2026 NBA Christmas games schedule, matchups, start times",
+   "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
+   "Next game: at Knicks, noon ET on Christmas"
+  ],
+  [
+   "Yahoo Sports: Knicks crushed by lowly Jazz to fall to .500 as ugly free fall continues",
+   "https://sports.yahoo.com/nba/articles/knicks-crushed-lowly-jazz-fall-031952127.html",
+   "Knicks' record (15–15) for the next-game card"
+  ],
+  [
+   "Basketball-Reference: Dylan Harper Stats, Height, Weight",
+   "https://www.basketball-reference.com/players/h/harpedy01.html",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Basketnews: 2025 NBA Draft Combine measurements",
+   "https://basketnews.com/news-224506-nba-draft-combine-2025.html",
+   "Wingspan for the figure"
+  ]
+ ]
+}

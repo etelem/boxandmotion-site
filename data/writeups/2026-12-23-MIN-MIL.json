@@ -1,0 +1,109 @@
+{
+ "headline": "Gobert's 23 and 18 end Minnesota's skid",
+ "dek": "Rudy Gobert had 23 points and 18 rebounds, Jonathan Kuminga scored 23, and Minnesota held on after leading by 15.",
+ "three": [
+  [
+   "Rudy Gobert: 23 points, 18 rebounds",
+   "Rudy Gobert shot 9 of 10 from the field and 5 of 18 at the line, with 3 assists and 2 blocks."
+  ],
+  [
+   "Timberwolves up 51–47 at the half, won the third 35–24, then held on",
+   "Rudy Gobert and Jonathan Kuminga combined for 46 of 104."
+  ],
+  [
+   "Won it from the field, 42 baskets to 37",
+   "Rebounds 52–48; field goals made 42–37. Minnesota shot 48% to Milwaukee’s 39% from the field."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   52,
+   48
+  ],
+  [
+   "Field goals made",
+   42,
+   37
+  ],
+  [
+   "Assists",
+   26,
+   20
+  ],
+  [
+   "Free throws made",
+   11,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "MIN",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Rudy Gobert",
+   "MIN",
+   "18 rebounds, 9 of 10 from the field",
+   23
+  ],
+  [
+   "Jonathan Kuminga",
+   "MIN",
+   "9 of 14, 8 rebounds",
+   23
+  ],
+  [
+   "Ayo Dosunmu",
+   "MIN",
+   "7 of 15, 6 assists",
+   14
+  ],
+  [
+   "LaMelo Ball",
+   "MIN",
+   "8 assists",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   23,
+   35,
+   18
+  ],
+  "home": [
+   31,
+   16,
+   24,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-MIN-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Kyle Kuzma",
+    "MIL",
+    "10 of 19 · 6 rebounds",
+    23
+   ],
+   [
+    "Ryan Rollins",
+    "MIL",
+    "9 of 24 · 4 assists",
+    21
+   ],
+   [
+    "Kel'el Ware",
+    "MIL",
+    "19 rebounds · 8 of 13",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

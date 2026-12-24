@@ -1,0 +1,241 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 104, them: 96, record: '21–10', usName: 'Timberwolves', themName: 'Bucks',\n    quarters: [[28, 31], [23, 16], [35, 24], [18, 25]],\n    leadUs: 15, leadThem: 5,\n    star: {name: 'Rudy Gobert', stats: [['Points', 23, 25], ['Rebounds', 18, 20], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Rudy Gobert', pts: 23, note: '18 rebounds · 9 of 10 from the field'},\n      {name: 'Jonathan Kuminga', pts: 23, note: '9 of 14 · 8 rebounds'},\n      {name: \"Nah'Shon Hyland\", pts: 16, note: 'off the bench · 4 threes'},\n      {name: 'Ayo Dosunmu', pts: 14, note: '7 of 15 · 6 assists'},\n      {name: 'LaMelo Ball', pts: 11, note: '8 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 52, them: 48},\n      {label: 'Field goals made', us: 42, them: 37},\n      {label: 'Assists', us: 26, them: 20},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 11, them: 13},\n      {label: 'Steals', us: 7, them: 10},\n      {label: 'Offensive rebounds', us: 15, them: 17},\n    ],\n    next: {opp: 'vs Thunder', when: 'Fri, Dec 25, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Rudy Gobert's two free throws with 27.1 seconds left that made it 104–96, after Milwaukee had cut a 100–87 deficit to 101–96. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Gobert seals it",
+  "subP": "Gobert at the line, 27.1 left",
+  "subL": "Rudy Gobert at the line, up 102–96 with 27.1 seconds left",
+  "m0": "Wolves +6",
+  "m1": "Wolves +8",
+  "num": "27",
+  "cap1": "Gobert makes both. Wolves by 8.",
+  "cap2": "104–96. He was 9 of 10 from the field.",
+  "clock": [
+   30,
+   27
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 104, Bucks 96 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Bucks'] : ['Timberwolves at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Gobert 23 and 18, Kuminga 23.', 'Up 15 after three, held on.'] : ['Rudy Gobert had 23 points and 18 rebounds, Jonathan Kuminga scored 23, and Minnesota held on after leading by 15.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a three-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves up 4 at the half,', 'won the third 35–24'] : ['Timberwolves up 51–47 at the half, won the third 35–24, then held on']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs}, Bucks ${D.leadThem}; 12 lead changes in the first half"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin underneath. Led 86–71 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Gobert: 23 points,', '18 rebounds'] : ['Rudy Gobert: 23 points, 18 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 10 from the field,', '5 of 18 at the line.'] : ['Rudy Gobert shot 9 of 10 from the field and 5 of 18 at the line, with 3 assists and 2 blocks.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Gobert and Kuminga:', '46 of the 104'] : ['Rudy Gobert and Jonathan Kuminga combined for 46 of 104']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from the field,', '42 baskets to 37'] : ['Won it from the field, 42 baskets to 37']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in blue, Bucks in gray.', 'Minnesota shot 48% to Milwaukee’s 39%.'] : ['Timberwolves in blue, Bucks in gray. Minnesota shot 48% to Milwaukee’s 39% from the field.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Thunder’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['2–0 against Milwaukee this season.', 'Hosts Oklahoma City on Christmas.'] : ['2–0 against Milwaukee this season. Hosts Oklahoma City on Christmas night.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 104 · Bucks 96 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Gobert seals it'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Gobert'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 190 * k, startX = shotX;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 190 * k, x2: hoopX - 190 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 190 * k, floor + 56 * k + 10, 'Free-throw line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 12 * up : 12 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "qClock.textContent = '27.1';"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 104 to 96 win at Milwaukee: Rudy Gobert's two free throws with 27.1 seconds left that made it 104 to 96 after the Bucks had cut a 13-point deficit to 5, quarter-by-quarter scoring, Gobert's 23 points and 18 rebounds, the top scorers, how Minnesota won it from the field, and the next game.",
+ "figure": {
+  "player": "Rudy Gobert",
+  "home": false,
+  "tall": 1.0897,
+  "ape": 1.0882,
+  "mass": 1.0494,
+  "label": "Rudy Gobert, listed 7-1, 258 lb, No. 27 (RealGM; Wikipedia), 7-8½ wingspan at the 2013 NBA Draft Combine (Wikipedia)"
+ },
+ "loser_top": [
+  [
+   "Kyle Kuzma",
+   23,
+   "10 of 19 · 6 rebounds"
+  ],
+  [
+   "Ryan Rollins",
+   21,
+   "9 of 24 · 4 assists"
+  ],
+  [
+   "Kel'el Ware",
+   19,
+   "19 rebounds · 8 of 13"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for Minnesota's 104–96 win at Milwaukee on Wednesday, Dec 23, 2026 (final). All 104 Minnesota points (23+23+16+14+11+9+8+0+0) and all 96 Milwaukee points (23+21+19+15+12+4+2+0+0) add up from the player lines, and the quarter scores (28–23–35–18 to 31–16–24–25) add up to the final; NerdSports has the same line score and the AP the same final and 51–47 halftime. Team totals: field goals 42 of 88 and 37 of 94, threes 9 of 37 and 9 of 40, free throws 11 of 28 and 13 of 17, rebounds 52–48, offensive rebounds 15–17, assists 26–20, steals 7–10, blocks 3–3, turnovers 13–13. Minnesota's biggest lead (15) is from the AP; Milwaukee's (5) is from the Digest Sports play-by-play (22–27 and 18–23 in the first quarter), and the AP says neither team led by more than five in the first half. The record (21\u201310), conference rank (4th in the West) and the Thunder's 16\u201314 (after their own win at New Orleans on Wednesday) are from the site's standings after Wednesday's games. The 2–0 season series is from the site's results (Minnesota won the first meeting 112–100 on Nov 2).",
+  "Rudy Gobert had 23 points and 18 rebounds but made 5 of 18 free throws, 4 of 14 in the fourth quarter; Jonathan Kuminga scored 23 (AP). The first half had 12 lead changes and five ties, and Minnesota closed it on a 9–0 run with a Jaden McDaniels dunk to lead 51–47 (AP); the run started with a Kuminga three (KTIK; play-by-play). Minnesota won the third quarter 35–24, led by as many as 15 and never trailed in the second half (AP; play-by-play). With under four minutes left, Ayo Dosunmu's layup put Minnesota up 13 (Wolves On SI); Milwaukee cut the 100–87 deficit to 101–96 on Brayden Burries' jumper with 1:24 left, Gobert made one of two at 1:01 (102–96), Milwaukee missed three threes on one possession, and Gobert made both with 27.1 seconds left (AP). The win snapped Minnesota's three-game losing streak; it was Milwaukee's ninth straight loss, a day after the Bucks fired general manager Jon Horst (AP). Milwaukee was without Tyler Herro, Jaime Jaquez Jr., Myles Turner, Caris LeVert and Nate Ament (AP). Kyle Kuzma scored 23, Ryan Rollins 21, and Kel'el Ware had 19 points and 19 rebounds (AP). Next: Minnesota hosts Oklahoma City on Christmas night, 8:00 PM ET (AP; Squawka; FOX 9); Milwaukee plays at Orlando on Sunday (AP).",
+  "The play of the game is an original illustration of Gobert's two free throws with 27.1 seconds left: the AP has Burries' jumper for 101–96 with 1:24 left, Gobert's one of two for 102–96 with 1:01 left and his pair with 27.1 seconds remaining; the Digest Sports play-by-play has the same free throws at 1:01 (102–96) and 0:27.1 (103–96, 104–96). The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Rudy Gobert's listed 7-foot-1 and 258 pounds with No. 27 (RealGM; Wikipedia), with arms scaled to his 7-foot-8½ wingspan from the 2013 NBA Draft Combine (Wikipedia), in Minnesota's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Timberwolves vs Bucks NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/timberwolves-vs-bucks-2026-12-23/",
+   "Full player box score, team totals, line score, play-by-play (the 9–0 run to end the half, the third quarter, Dosunmu's 3:56 layup, Burries at 1:24, Gobert's free throws at 1:01 and 27.1)"
+  ],
+  [
+   "AP via Yahoo Sports: Rudy Gobert has 23 points and 18 rebounds as Timberwolves beat Bucks 104-96",
+   "https://sports.yahoo.com/nba/articles/rudy-gobert-23-points-18-034334462.html",
+   "Final, halftime, first-half lead changes and ties, 15-point lead, the closing sequence, streaks, absences, next games"
+  ],
+  [
+   "AP via CBS Minnesota: Rudy Gobert has 23 points, 18 rebounds as Wolves beat Bucks 104-96",
+   "https://www.cbsnews.com/minnesota/news/minnesota-timberwolves-beat-milwaukee-bucks-104-96/",
+   "Second copy of the AP story: final, 100–87, the 27.1-second free throws"
+  ],
+  [
+   "KTIK: Timberwolves hang on, hand Bucks' ninth straight loss",
+   "https://www.ktik.com/2026/12/23/timberwolves-hang-on-hand-bucks-ninth-straight-loss/",
+   "The 9–0 run sparked by Kuminga's three, Milwaukee's ninth straight loss"
+  ],
+  [
+   "SI (Wolves On SI): 4 Things Timberwolves Box Score vs Bucks Won't Tell You",
+   "https://si.com/nba/timberwolves/onsi/four-things-timberwolves-box-score-bucks-tell-you-01mag1nrry6c",
+   "Dosunmu's layup for a 13-point lead with under four minutes left"
+  ],
+  [
+   "NerdSports: Timberwolves Beat Bucks 104-96 Behind Rudy Gobert",
+   "https://nerdsports.com/2026/12/23/timberwolves-bucks-game-recap-gobert/",
+   "Second line score by quarter"
+  ],
+  [
+   "Squawka: NBA Christmas games 2026",
+   "https://www.squawka.com/ca/news/nba/nba-christmas-games-2026/",
+   "Thunder at Timberwolves, Dec 25, 8:00 PM ET"
+  ],
+  [
+   "RealGM: Rudy Gobert",
+   "https://basketball.realgm.com:443/player/Rudy-Gobert/Summary/25858",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Wikipedia (via Wikiwand): Rudy Gobert",
+   "https://wikiwand.com/en/articles/Rudy_Gobert",
+   "Height, weight, 2013 combine wingspan for the figure"
+  ]
+ ]
+}

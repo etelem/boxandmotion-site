@@ -1,0 +1,109 @@
+{
+ "headline": "Murray's 39 and 22 threes sink the Lakers",
+ "dek": "Jamal Murray scored 39 with 8 threes, and Denver made a season-high 22 in a 22-point win in Los Angeles.",
+ "three": [
+  [
+   "Jamal Murray: 39 points on 8 of 12 from three",
+   "21 points by halftime; Jamal Murray shot 12 of 16 and 7 of 7 at the line, with 7 rebounds and 7 assists."
+  ],
+  [
+   "Nuggets up 71–58 at the half, then led by as many as 32",
+   "Jamal Murray and Nikola Jokić combined for 53 of 132, with 17 assists."
+  ],
+  [
+   "Won it from three, 22 makes to 17",
+   "Field goals made 48–36; assists 35–21. Denver shot 52% to L.A.’s 40% from the field."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   48,
+   36
+  ],
+  [
+   "Assists",
+   35,
+   21
+  ],
+  [
+   "Points off turnovers",
+   25,
+   12
+  ],
+  [
+   "Threes made",
+   22,
+   17
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "LAL"
+ ],
+ "top": [
+  [
+   "Jamal Murray",
+   "DEN",
+   "12 of 16, 8 of 12 from three",
+   39
+  ],
+  [
+   "Julian Strawther",
+   "DEN",
+   "off the bench, 6 rebounds",
+   15
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "10 assists, 6 rebounds",
+   14
+  ],
+  [
+   "Rui Hachimura",
+   "DEN",
+   "6 rebounds, 2 steals",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   41,
+   30,
+   36,
+   25
+  ],
+  "home": [
+   37,
+   21,
+   24,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-DEN-at-LAL.json",
+ "loser": {
+  "top": [
+   [
+    "Luka Dončić",
+    "LAL",
+    "7 of 15 · 8 assists",
+    24
+   ],
+   [
+    "Austin Reaves",
+    "LAL",
+    "7 of 17 · 4 assists",
+    18
+   ],
+   [
+    "Ziaire Williams",
+    "LAL",
+    "off the bench · 6 of 9",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

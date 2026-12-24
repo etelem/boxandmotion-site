@@ -1,0 +1,103 @@
+{
+ "headline": "Spurs rally from 15 down to edge Brooklyn",
+ "dek": "Down 15 after scoring 9 in the first quarter, San Antonio won 94–90.",
+ "three": [
+  [
+   "Victor Wembanyama: 25 points, 16 rebounds",
+   "Victor Wembanyama missed his first eight shots, then finished 7 of 19 and 10 of 13 at the line."
+  ],
+  [
+   "Spurs up 44–36 at the half after winning the second quarter 35–15",
+   "Victor Wembanyama and Dylan Harper combined for 46 of 94."
+  ],
+  [
+   "Won it at the line and in the second quarter",
+   "Free throws made 25–15; second-quarter points 35–15. San Antonio made 25 free throws to Brooklyn’s 15, and Brooklyn shot 13 of 52 from three."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   25,
+   15
+  ],
+  [
+   "Second-quarter points",
+   35,
+   15
+  ],
+  [
+   "Assists",
+   22,
+   20
+  ],
+  [
+   "Threes made",
+   9,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "16 rebounds, 10 of 13 at the line",
+   25
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "8 rebounds, broke the last tie",
+   21
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "7 assists, 3 of 6 from three",
+   14
+  ],
+  [
+   "Julian Champagnie",
+   "SAS",
+   "7 rebounds, 4 of 7",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   9,
+   35,
+   24,
+   26
+  ],
+  "home": [
+   21,
+   15,
+   26,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-SAS-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "14 rebounds · 5 assists",
+    19
+   ],
+   [
+    "Trey Murphy III",
+    "BKN",
+    "3 of 7 from three · 7 rebounds",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

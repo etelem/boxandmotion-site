@@ -1,0 +1,103 @@
+{
+ "headline": "Dort's season-high 27 leads Atlanta's rout",
+ "dek": "Atlanta scored a season-high 80 points by halftime, shot a season-best 59.5%, and never trailed.",
+ "three": [
+  [
+   "Luguentz Dort: a season-high 27 points",
+   "Luguentz Dort shot 7 of 11, 4 of 6 from three and 9 of 9 at the line, with 9 rebounds and 4 assists."
+  ],
+  [
+   "Hawks up 80–65 at the half, led by as many as 30 and never trailed",
+   "Luguentz Dort and Onyeka Okongwu combined for 48 of 129."
+  ],
+  [
+   "Won it at the line and on the glass",
+   "Field goals made 44–38; free throws made 27–15. Atlanta shot 59.5% to Detroit’s 41.3% from the field."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   44,
+   38
+  ],
+  [
+   "Free throws made",
+   27,
+   15
+  ],
+  [
+   "Rebounds",
+   48,
+   36
+  ],
+  [
+   "Assists",
+   29,
+   26
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "DET"
+ ],
+ "top": [
+  [
+   "Luguentz Dort",
+   "ATL",
+   "season high, 9 of 9 at the line",
+   27
+  ],
+  [
+   "Onyeka Okongwu",
+   "ATL",
+   "7 of 11, 3 of 5 from three",
+   21
+  ],
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "5 assists, 2 steals",
+   19
+  ],
+  [
+   "Corey Kispert",
+   "ATL",
+   "off the bench, 4 of 7 from three",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   29,
+   19,
+   18
+  ],
+  "home": [
+   39,
+   41,
+   28,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-DET-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Isaiah Joe",
+    "DET",
+    "7 of 14 · 2 of 8 from three",
+    17
+   ],
+   [
+    "Ebuka Okorie",
+    "DET",
+    "off the bench · 6 of 7 at the line",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

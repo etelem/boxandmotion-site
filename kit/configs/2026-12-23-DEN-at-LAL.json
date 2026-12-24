@@ -1,0 +1,267 @@
+{
+ "team": "DEN",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 132, them: 110, record: '16–12', usName: 'Nuggets', themName: 'Lakers',\n    quarters: [[41, 37], [30, 21], [36, 24], [25, 28]],\n    leadUs: 32, leadThem: 10,\n    star: {name: 'Jamal Murray', stats: [['Points', 39, 40], ['Threes made', 8, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Jamal Murray', pts: 39, note: '12 of 16 · 8 of 12 from three'},\n      {name: 'Julian Strawther', pts: 15, note: 'off the bench · 6 rebounds'},\n      {name: 'Nikola Jokić', pts: 14, note: '10 assists · 6 rebounds'},\n      {name: 'Rui Hachimura', pts: 12, note: '6 rebounds · 2 steals'},\n      {name: 'Derrick Jones Jr.', pts: 12, note: '4 of 5 from the field'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 48, them: 36},\n      {label: 'Assists', us: 35, them: 21},\n      {label: 'Points off turnovers', us: 25, them: 12},\n      {label: 'Threes made', us: 22, them: 17},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 14, them: 21},\n    ],\n    next: {opp: 'at Warriors', when: 'Fri, Dec 25, 10:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jamal Murray's 25-foot three with 8:28 left in the third quarter, fouled on the shot by Matisse Thybulle; he made the free throw for his second four-point play of the night, 79–67 to 83–67, the last of the 12 straight Denver points he scored to open the half. Drawn with the house pull-up template from the play-by-play and a written account: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Murray's four-point play",
+  "subP": "Murray from three, 8:28 in the 3rd",
+  "subL": "Jamal Murray from 25 feet, Nuggets up 79–67 with 8:28 left in the third",
+  "m0": "Nuggets +12",
+  "m1": "Nuggets +15",
+  "num": "27",
+  "cap1": "Murray from deep. Nuggets by 15.",
+  "cap2": "And the free throw: 83–67. His 2nd four-point play.",
+  "clock": [
+   512,
+   508
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nuggets at Lakers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nuggets 132, Lakers 110 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nuggets at', 'Lakers'] : ['Nuggets at Lakers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Murray: 39 and 8 threes.', 'Nuggets by 22.'] : ['Jamal Murray scored 39 with 8 threes, and Denver made a season-high 22 in a 22-point win in Los Angeles.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nuggets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended the Lakers’ 5-game streak'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nuggets up 13 at the half,', 'led by as many as 32'] : ['Nuggets up 71–58 at the half, then led by as many as 32']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nuggets ${D.leadUs}, Lakers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nuggets’ margin underneath. Up 107–82 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Murray: 39 points,', '8 of 12 from three'] : ['Jamal Murray: 39 points on 8 of 12 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['21 by halftime, 12 of 16,', '7 of 7 at the line.'] : ['21 points by halftime; Jamal Murray shot 12 of 16 and 7 of 7 at the line, with 7 rebounds and 7 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Murray and Jokić:', '53 of the 132'] : ['Jamal Murray and Nikola Jokić combined for 53 of 132, with 17 assists']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three,', '22 makes to 17'] : ['Won it from three, 22 makes to 17']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Lakers in gray. Denver shot', '52% to L.A.’s 40%.'] : ['Lakers in gray. Denver shot 52% to L.A.’s 40% from the field.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Warriors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Avenged Saturday’s 114–106', 'home loss to the Lakers.'] : ['Denver avenged Saturday’s 114–106 home loss to the Lakers.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nuggets 132 · Lakers 110 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Murray’s four-point play'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Murray'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 176, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 208, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nuggets' 132 to 110 road win over the Lakers: Jamal Murray's four-point play with 8 minutes 28 seconds left in the third quarter that made it 83 to 67, quarter-by-quarter scoring, Murray's 39 points on 8 of 12 from three, the top scorers, how Denver won from three, and the next game.",
+ "figure": {
+  "player": "Jamal Murray",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 1.0131,
+  "label": "Jamal Murray, listed 6-4, 215 lb, No. 27 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Luka Dončić",
+   24,
+   "7 of 15 · 8 assists"
+  ],
+  [
+   "Austin Reaves",
+   18,
+   "7 of 17 · 4 assists"
+  ],
+  [
+   "Ziaire Williams",
+   16,
+   "off the bench · 6 of 9"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker (final) for Denver's 132–110 road win over the Lakers on Wednesday, Dec 23, 2026. All 132 Denver points (Murray 39, Strawther 15, Jokić 14, Hachimura 12, Jones Jr. 12, Johnson 11, Dunn 11, Braun 9, Diallo 3, Holmes II 2, Bagley III 2, T. Jones 1, Nembhard 1, DeRozan 0, S. Jones 0) and all 110 Lakers points (Dončić 24, Reaves 18, Williams 16, Carr 11, Sexton 10, Mamukelashvili 7, Hardy 6, Kessler 5, LaRavia 4, Grimes 4, Thiero 3, Looney 2, Thybulle 0, Vanderbilt 0, B. James 0) add up from the player lines, and the quarter scores (41–30–36–25 to 37–21–24–28) add up to the final; the 132–110 final matches AP, the California Post, TeamRankings and the Denver Gazette, and the 71–58 halftime and 107–82 after three match AP, TalkBasket and NerdSports. Team totals: field goals 48 of 93 and 36 of 89, threes 22 of 47 and 17 of 39, free throws 14 of 18 and 21 of 26, assists 35–21, steals 10–6, turnovers 11–16. Points off turnovers (25–12) are from the Denver Gazette. Denver's biggest lead (32) is from The Sporting Tribune (Yahoo Sports), IBTimes and KMJ; the Lakers' biggest lead (10, at 15–5 in the first quarter) is from the Digest Sports play-by-play and SB Nation (Yahoo Sports). The record (16–12), conference rank (7th in the West) and the Warriors' 15–15 on the next-game card (after their own loss at the Clippers on Wednesday) are from the site's standings after Wednesday's games.",
+  "Jamal Murray had 39 points on 12 of 16, 8 of 12 from three and 7 of 7 at the line, with 7 rebounds and 7 assists, 21 of them by halftime (AP; box). Denver made a season-high 22 threes (AP), and seven Nuggets scored in double figures (Denver Gazette). Nikola Jokić had 14 points and 10 assists and hit a three at the first-quarter buzzer for a 41–37 lead (AP; KMJ). Luka Dončić scored 24 before leaving in the third quarter with a right quad contusion after a knee collision with Rui Hachimura (AP); Austin Reaves scored 18 and sat out the fourth (AP). The loss ended the Lakers' five-game winning streak (The Sporting Tribune; SI). Denver avenged a 114–106 home loss to the Lakers on Saturday (AP; TalkBasket). It was Murray's most points since he scored 39 on Dec. 2 (NBC Sports). Next: Denver plays at Golden State on Friday, Dec 25, 10:30 PM ET (Hoops Nightly schedule; AP); the Lakers host Philadelphia on Christmas Day (AP).",
+  "The play of the game is an original illustration of Jamal Murray's four-point play: the Digest Sports play-by-play has his 25-foot three at 8:28 of the third quarter for 82–67, a shooting foul on Matisse Thybulle (the call upheld on review) and the free throw for 83–67, after Murray had scored Denver's first nine points of the half; KMJ's game story describes his three and reverse layup, then his second four-point play of the game to make it 83–67. So the board goes from Nuggets +12 to Nuggets +15, and the caption adds the free throw. The move is drawn with the house pull-up template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Denver Nuggets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jamal Murray's listed 6-foot-4 and 215 pounds with No. 27 (RealGM), arms at body proportion (no wingspan from a named source), in Denver's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Nuggets vs. Lakers gametracker box score, Dec 23, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261223_DEN@LAL/",
+   "Final player box score, team totals, line score"
+  ],
+  [
+   "Digest Sports: Nuggets vs Lakers NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/nuggets-vs-lakers-2026-12-23/",
+   "Play-by-play through the third quarter (the 8:28 four-point play, Murray's run to open the half, the Lakers' 15–5 lead, the end of the first quarter)"
+  ],
+  [
+   "AP via TSN: Murray scores 39, leads Nuggets' 3-point barrage to down Lakers in Christmas tune-up",
+   "https://www.tsn.ca/nba/article/murray-scores-39-leads-nuggets-3-point-barrage-to-down-lakers-in-christmas-tune-up/",
+   "Final, halftime, season-high 22 threes, Murray's 21 at the half, Dončić's injury, Reaves sat the fourth, the Saturday loss, next games"
+  ],
+  [
+   "KMJ NewsTalk 580: Nuggets pull away from Lakers after Luka Doncic exits with quad injury",
+   "https://www.kmjnow.com/2026/12/23/nuggets-pull-away-from-lakers-after-luka-doncic-exits-with-quad-injury/",
+   "Murray's second four-point play for 83–67, Jokić's buzzer three, 107–82 after three, 32-point lead"
+  ],
+  [
+   "SB Nation (Silver Screen and Roll) via Yahoo Sports: Lakers blown out by Nuggets as Luka Dončić exits with injury",
+   "https://sports.yahoo.com/nba/articles/lakers-blown-nuggets-luka-don-053753847.html",
+   "Lakers' early 10-point lead, Murray's five straight to open the third, Denver up 25 after three"
+  ],
+  [
+   "The Sporting Tribune via Yahoo Sports: Luka Dončić exits with injury as Nuggets snap Lakers' five-game winning streak",
+   "https://sports.yahoo.com/nba/articles/luka-don-exits-injury-nuggets-073233239.html",
+   "Lakers' five-game streak ended, 32-point lead"
+  ],
+  [
+   "California Post via Yahoo Sports: Lakers suffer worst loss of season as Luka Doncic suffers leg injury",
+   "https://sports.yahoo.com/nba/articles/lakers-suffer-worst-loss-season-054903633.html",
+   "Final score, Lakers' side"
+  ],
+  [
+   "Denver Gazette: 3 Takeaways from Nuggets' dominant win over Lakers",
+   "https://www.denvergazette.com/2026/12/23/nuggets-vs-lakers-3-takeaways-from-denvers-dominant-performance/",
+   "Halftime, points off turnovers, seven in double figures, records"
+  ],
+  [
+   "TalkBasket: Jamal Murray erupts for 39 as Nuggets rout Lakers",
+   "https://www.talkbasket.net/236043-jamal-murray-erupts-for-39-as-nuggets-rout-lakers",
+   "Quarter scores, 107–82 after three"
+  ],
+  [
+   "IBTimes AU: Jamal Murray Scores 39, Denver Drains Season-High 22 3s in 132-110 Rout of the Lakers",
+   "https://www.ibtimes.com.au/jamal-murray-nuggets-rout-lakers-1881766",
+   "Final, 32-point lead, records"
+  ],
+  [
+   "SI (Nuggets On SI): Three Takeaways From the Nuggets' Statement Win Over Lakers",
+   "https://www.si.com/nba/nuggets/onsi/three-takeaways-from-the-nuggets-statement-win-over-lakers",
+   "Lakers' five-game streak, Murray's line"
+  ],
+  [
+   "NBC Sports: Jamal Murray torches Lakers for game-high 39",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/jamal-murray-torches-lakers-for-game-high-39",
+   "Most points since Dec. 2"
+  ],
+  [
+   "TeamRankings: Denver at LA Lakers game log",
+   "https://www.teamrankings.com/nba/matchup/nuggets-lakers-2026-12-23/game-log",
+   "Final score check"
+  ],
+  [
+   "Hoops Nightly: Nuggets schedule 2026-27",
+   "https://hoopsnightly.com/teams/nuggets/schedule",
+   "Next game date and time"
+  ],
+  [
+   "RealGM: Jamal Murray",
+   "https://basketball.realgm.com/player/Jamal-Murray/FAQ/49976",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

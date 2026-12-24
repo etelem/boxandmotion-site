@@ -1,0 +1,109 @@
+{
+ "headline": "Markkanen's 30 snaps Utah's five-game skid",
+ "dek": "Lauri Markkanen scored 30 and Keyonte George had 17 assists as Utah ended a five-game losing streak.",
+ "three": [
+  [
+   "Lauri Markkanen: 30 points, 7 threes",
+   "Lauri Markkanen shot 9 of 15, 7 of 12 from three and 5 of 6 at the line, with 5 rebounds."
+  ],
+  [
+   "Jazz up 65–59 at the half, never trailed after the first quarter, led by as many as 17",
+   "Lauri Markkanen and Ace Bailey combined for 52 of 127."
+  ],
+  [
+   "Won it off the bench, 42 points to 13",
+   "Bench points 42–13; free throws made 28–18. Utah had 32 assists on its 41 baskets."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   42,
+   13
+  ],
+  [
+   "Free throws made",
+   28,
+   18
+  ],
+  [
+   "Threes made",
+   17,
+   14
+  ],
+  [
+   "Assists",
+   32,
+   29
+  ]
+ ],
+ "battle_labels": [
+  "UTA",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Lauri Markkanen",
+   "UTA",
+   "9 of 15, 7 of 12 from three",
+   30
+  ],
+  [
+   "Ace Bailey",
+   "UTA",
+   "9 of 13, 8 straight late in the 4th",
+   22
+  ],
+  [
+   "Keyonte George",
+   "UTA",
+   "17 assists, a career high",
+   17
+  ],
+  [
+   "Cam Thomas",
+   "UTA",
+   "off the bench, 5 of 9",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   35,
+   38,
+   24
+  ],
+  "home": [
+   23,
+   36,
+   31,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-UTA-at-NYK.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "9 of 20 · 9 of 9 at the line",
+    29
+   ],
+   [
+    "Mikal Bridges",
+    "NYK",
+    "7 of 14 from three",
+    27
+   ],
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "15 rebounds",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}
