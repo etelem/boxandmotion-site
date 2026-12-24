@@ -1,0 +1,236 @@
+{
+ "team": "CHI",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 143, them: 110, record: '13–17', usName: 'Bulls', themName: 'Heat',\n    quarters: [[26, 24], [38, 31], [35, 28], [44, 27]],\n    leadUs: 36, leadThem: 4,\n    star: {name: 'Buddy Hield', stats: [['Points', 25, 30], ['Threes', 7, 10], ['Rebounds', 4, 5]]},\n    scorers: [\n      {name: 'Buddy Hield', pts: 25, note: 'off the bench · 7 of 11 from three'},\n      {name: 'Tre Jones', pts: 15, note: 'off the bench · 6 of 9 · 6 assists'},\n      {name: 'Leonard Miller', pts: 14, note: 'off the bench · 7 rebounds'},\n      {name: 'Isaac Okoro', pts: 12, note: '5 of 7 · 12 by halftime'},\n      {name: 'Norman Powell', pts: 12, note: '4 assists · 4 of 4 FT'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 93, them: 41},\n      {label: 'Threes made', us: 21, them: 16},\n      {label: 'Assists', us: 39, them: 30},\n    ],\n    gaps: [\n      {label: 'Blocks', us: 3, them: 9},\n    ],\n    next: {opp: 'vs Pistons', when: 'Sat, Dec 26, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Buddy Hield's pull-up 3-pointer with 11:37 left, the first shot of the fourth quarter he made, which made it 102–83 Bulls; 11 seconds later his and-one layup made it 105–83. Drawn with the house template as a pull-up three: an original illustration from written accounts and the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Hield opens the fourth",
+  "subP": "Hield pulls up, 11:37 in the 4th",
+  "subL": "Buddy Hield pulls up from three, Bulls up 99–83 with 11:37 left",
+  "m0": "Bulls +16",
+  "m1": "Bulls +19",
+  "num": "7",
+  "cap1": "Hield’s pull-up three. Bulls by 19.",
+  "cap2": "First of his 6 points in 11 seconds.",
+  "clock": [
+   700,
+   697
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bulls at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Bulls 143, Heat 110 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bulls at', 'Heat'] : ['Bulls at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Hield 25, the bench 93.', 'Chicago by 33.'] : ['Buddy Hield scored 25 and the Bulls’ bench scored 93 as Chicago won by 33 in Miami.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Bulls improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a two-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Bulls up 9 at the half,', 'won the second half 79–55'] : ['Bulls led 64–55 at the half and won the second half 79–55']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bulls ${D.leadUs}, Heat ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Bulls’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Hield: 25 points', 'in under 20 minutes'] : ['Buddy Hield: 25 points in under 20 minutes off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 at the half, 7 of 11 from three,', '6 in 11 seconds to open the 4th.'] : ['10 at the half, 7 of 11 from three, and 6 points in 11 seconds to open the fourth.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['The bench:', '93 of the 143'] : ['The Bulls’ bench scored 93 of their 143']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and from three'] : ['Won it off the bench and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bulls in white, Heat in gray.', 'Chicago made 21 of 41 threes.'] : ['Bulls in white, Heat in gray. Chicago made 21 of 41 threes, Miami 16 of 42.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Bulls split the two games in Miami.', 'Miami had won the first two meetings.'] : ['Chicago split the two games in Miami after the Heat won the first two meetings.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Bulls 143 · Heat 110 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Hield’s pull-up three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Hield'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 100;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Bulls' 143 to 110 win at Miami: Buddy Hield's pull-up three with 11 minutes 37 seconds left that made it 102 to 83, quarter-by-quarter scoring as Chicago led after every quarter, Hield's 25 points with 7 threes off the bench, the top scorers, how Chicago won off the bench and from three, and the next game.",
+ "figure": {
+  "player": "Buddy Hield",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0552,
+  "mass": 1.0181,
+  "label": "Buddy Hield, listed 6-5, 220 lb, No. 7 (StatMuse); 6-9¼ wingspan at the 2016 draft combine (Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Giannis Antetokounmpo",
+   28,
+   "12 of 18 · 9 rebounds in 25 minutes"
+  ],
+  [
+   "Klay Thompson",
+   14,
+   "3 of 10 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports' Bulls vs Heat box score for Dec 23, 2026 at Miami; the line score (Chicago 26–38–35–44, Miami 24–31–28–27) matches FOX Sports and the first-quarter (26–24), halftime (64–55) and after-three (99–83) scores in OnTap Sports Net, Yahoo Sports and VAVEL. All 143 Chicago points (Hield 25, Jones 15, Miller 14, Buzelis 12, Okoro 12, Powell 12, Collins 11, Sellers 11, Claxton 9, Hawkins 7, Awaka 6, Giddey 5, Peterson 2, Swain 2) and all 110 Miami points (Antetokounmpo 28, Thompson 14, Hardaway 13, Mitchell 12, Larsson 11, Conwell 8, Wiggins 7, Gardner 5, Jovic 4, Adebayo 4, Portis 2, Richards 2, Smith 0, Fontecchio 0) add up from the player lines, and every player's points match his field goals, threes and free throws. Threes (21 of 41 and 16 of 42), assists (39 and 30) and blocks (3 and 9) are summed from the player lines and match the box's team totals; Chicago's 21 of 41 and 39 assists match OnTap Sports Net and 95.3 The Score. Bench points (93 to 41) are summed from the five reserves who scored for Chicago and match the AP story (ABC News, CBS Miami) and 95.3 The Score.",
+  "Buddy Hield had 25 points on 8 of 13 (7 of 11 from three, 2 of 3 FT) with 4 rebounds, 3 assists and 3 steals in 19:34 off the bench (box score; OnTap Sports Net; FOX Sports). He had 10 at the half (95.3 The Score). Chicago led 64–55 at the half and 99–83 after three; Miami's biggest lead was 4 in the first quarter (OnTap Sports Net; Yahoo Sports). After the Heat tied it 68–68 at 8:37 of the third (95.3 The Score; SI), Chicago outscored them 51–17 over the next 11½ minutes (AP via ABC News and CBS Miami); the lead reached 36 at 143–107 with 54 seconds left (CBS Sports play-by-play; 95.3 The Score). The bench's 93 points broke the franchise record for bench scoring (Chicago Tribune via Yahoo Sports; SI). The win ended Miami's 13-game home winning streak (AP) and Chicago's two-game losing streak (95.3 The Score), and Chicago split the two games in Miami after the Heat had won the first two meetings, 125–120 on Dec 14 and 128–122 on Dec 21 (AP; the site's results). Chicago played without Noa Essengue, Patrick Williams, Jalen Smith and Caleb Wilson (Chicago Tribune via Yahoo Sports; OnTap Sports Net). Next: Chicago hosts Detroit on Saturday (AP), 8:00 PM ET (SportBusy).",
+  "The play of the game is an original illustration of Hield's pull-up three with 11:37 left. Tre Jones' fadeaway at the third-quarter buzzer made it 99–83; Hield's pull-up three made it 102–83 with 11:37 left, and after Jaylin Sellers' steal his cutting layup and free throw made it 105–83 with 11:26 left (CBS Sports play-by-play). The AP story (ABC News; CBS Miami) has him scoring six in an 11-second span in the opening moments of the fourth, and SI describes the three to start the quarter and the and-one layup after Sellers stole the inbound pass. So the board goes from Bulls +16 to Bulls +19. It is drawn with the house template as a pull-up three; the shot distance isn't reported, the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Chicago Bulls or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Hield's listed 6-foot-5 and 220 pounds with No. 7 (StatMuse), in the Bulls' road kit, with his arms scaled to the 6-foot-9¼ wingspan measured at the 2016 draft combine (Bleacher Report). He is not in the house look file yet, so he is drawn with the default look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Bulls vs Heat NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/bulls-vs-heat-2026-12-23/",
+   "Player box for both teams, team totals"
+  ],
+  [
+   "FOX Sports: Bulls vs. Heat final score, December 23, 2026",
+   "https://www.foxsports.com/nba/chicago-bulls-vs-miami-heat-dec-23-2026-game-boxscore-106942",
+   "Line score, final"
+  ],
+  [
+   "CBS Sports: Bulls vs. Heat gametracker, December 23, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_CHI@MIA/",
+   "Play-by-play: Jones at the buzzer 99–83, Hield's pull-up three 102–83 at 11:37, and-one 105–83 at 11:26, 143–107 at 0:54"
+  ],
+  [
+   "ABC News (AP): Bulls go on huge 2nd-half run, roll past Heat 143-110",
+   "https://abcnews.com/Sports/wireStory/bulls-huge-2nd-half-run-roll-past-heat-139160374",
+   "51–17 run after 68–68, six in 11 seconds, home streak, meetings, next games"
+  ],
+  [
+   "CBS Miami: Bulls rout Heat 143-110 behind Buddy Hield's 25 off the bench",
+   "https://www.cbsnews.com/miami/news/bulls-heat-143-110-buddy-hield-25-off-bench-home-streak-ends-dancer-stretcher/",
+   "Six in 11 seconds, 51–17, next games"
+  ],
+  [
+   "OnTap Sports Net: Hield, bench power short-handed Bulls to 143-110 rout of Heat",
+   "https://ontapsportsnet.com/nba/chicago-bulls/bulls-heat-recap-december-23-2026/",
+   "Quarter and half scores, Heat's 4-point lead, stat lines, inactives"
+  ],
+  [
+   "95.3 The Score: Reserves combine for 93 points as Bulls overpower Heat",
+   "https://www.953thescore.com/2026/12/23/reserves-combine-for-93-points-as-bulls-overpower-heat/",
+   "68–68 at 8:37, lead of 36, Hield 10 at the half, two-game skid"
+  ],
+  [
+   "Yahoo Sports (Chicago Tribune): 3 takeaways from the Bulls' 143-110 romp in Miami",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-chicago-bulls-143-035900799.html",
+   "Franchise-record 93 bench points, absences, Sellers' steal and Hield's and-one"
+  ],
+  [
+   "Yahoo Sports: Heat humbled at home by Bulls, 143-110",
+   "https://sports.yahoo.com/nba/articles/heat-humbled-home-bulls-143-031900445.html",
+   "Quarter and half scores, Antetokounmpo's line"
+  ],
+  [
+   "SI (Bulls On SI): 3 takeaways after Bulls' bench crushes the Heat",
+   "https://si.com/nba/bulls/onsi/3-takeaways-after-bulls-bench-crushes-the-heat-in-dominant-143-110-victory-23",
+   "Hield's three to open the fourth and the and-one, bench record"
+  ],
+  [
+   "SportBusy: Detroit Pistons at Chicago Bulls, Dec 26, 2026",
+   "https://www.sportbusy.com/games/nba/14330462-detroit-pistons-at-chicago-bulls-2026-12-26/",
+   "Next game time"
+  ],
+  [
+   "StatMuse: Buddy Hield",
+   "https://www.statmuse.com/nba/ask/hielt",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Bleacher Report: Buddy Hield NBA Combine 2016 measurements",
+   "https://bleacherreport.com/articles/2639707-buddy-hield-nba-combine-2016-measurements-analysis-and-draft-projection",
+   "Wingspan for the figure"
+  ]
+ ]
+}

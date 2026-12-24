@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-23-GSW-LAC.html",
+  "team": "LAC",
+  "home": true,
+  "number": "4",
+  "player": "Kobe Sanders",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0256,
+    "ape": 1.0,
+    "mass": 0.9689
+  },
+  "build_note": "Listed 6-8, 207 lb, No. 4 (RealGM, Land of Basketball); no wingspan from a named source",
+  "kicker": "CLIPPERS 114 · WARRIORS 109 · DEC 23",
+  "hook": [
+    "Kobe Sanders, from 33 feet.",
+    "Shot clock running out."
+  ],
+  "clock": "Q4 · 2:52",
+  "us": "LAC",
+  "them": "GSW",
+  "score_before": [
+    104,
+    97
+  ],
+  "score_make": [
+    107,
+    97
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Clippers by 10, 2:52 left.",
+    "Just before the shot clock expired."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Clippers",
+    "them": "Warriors",
+    "us_pts": 114,
+    "them_pts": 109
+  },
+  "star": {
+    "name": "Kobe Sanders",
+    "big": 16,
+    "big_label": "points",
+    "lines": [
+      "4 of 6 from three",
+      "off the bench"
+    ]
+  },
+  "story": "The Clippers held off Curry's 32 to end an eight-game losing streak.",
+  "aria": "Animated Short: Kobe Sanders' 33-foot three just before the shot clock expired with 2 minutes 52 seconds left, putting the Clippers up 107 to 97 in their 114–109 win over Golden State that ended an eight-game losing streak. Sanders had 16 points off the bench on 4 of 6 from three. An original illustration, not traced from footage, not to scale."
+}

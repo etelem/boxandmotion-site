@@ -1,0 +1,103 @@
+{
+ "headline": "Hield and a 93-point bench rout Miami",
+ "dek": "Buddy Hield scored 25 and the Bulls’ bench scored 93 as Chicago won by 33 in Miami.",
+ "three": [
+  [
+   "Buddy Hield: 25 points in under 20 minutes off the bench",
+   "10 at the half, 7 of 11 from three, and 6 points in 11 seconds to open the fourth."
+  ],
+  [
+   "Bulls led 64–55 at the half and won the second half 79–55",
+   "The Bulls’ bench scored 93 of their 143."
+  ],
+  [
+   "Won it off the bench and from three",
+   "Bench points 93–41; threes made 21–16. Chicago made 21 of 41 threes, Miami 16 of 42."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   93,
+   41
+  ],
+  [
+   "Threes made",
+   21,
+   16
+  ],
+  [
+   "Assists",
+   39,
+   30
+  ],
+  [
+   "Blocks",
+   3,
+   9
+  ]
+ ],
+ "battle_labels": [
+  "CHI",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Buddy Hield",
+   "CHI",
+   "off the bench, 7 of 11 from three",
+   25
+  ],
+  [
+   "Tre Jones",
+   "CHI",
+   "off the bench, 6 of 9, 6 assists",
+   15
+  ],
+  [
+   "Leonard Miller",
+   "CHI",
+   "off the bench, 7 rebounds",
+   14
+  ],
+  [
+   "Isaac Okoro",
+   "CHI",
+   "5 of 7, 12 by halftime",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   38,
+   35,
+   44
+  ],
+  "home": [
+   24,
+   31,
+   28,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-CHI-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Giannis Antetokounmpo",
+    "MIA",
+    "12 of 18 · 9 rebounds in 25 minutes",
+    28
+   ],
+   [
+    "Klay Thompson",
+    "MIA",
+    "3 of 10 from three",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

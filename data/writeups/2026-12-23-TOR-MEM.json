@@ -1,0 +1,103 @@
+{
+ "headline": "Coward and Spencer lead a 37-point Memphis rout",
+ "dek": "Cedric Coward scored 24 and Cam Spencer had 21 points and 11 assists as Memphis won by 37.",
+ "three": [
+  [
+   "Cedric Coward: 24 points, 5 of 8 from three",
+   "16 by halftime, 7 of 11 from the field in 25 minutes."
+  ],
+  [
+   "Grizzlies led 75–52 at the half and 108–76 after three",
+   "Cedric Coward and Cam Spencer combined for 45 of 141."
+  ],
+  [
+   "Won it from three and off turnovers",
+   "Field goals made 47–34; threes made 22–16. Memphis had 33 assists on 47 baskets and made 22 of 40 threes."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   47,
+   34
+  ],
+  [
+   "Threes made",
+   22,
+   16
+  ],
+  [
+   "Assists",
+   33,
+   25
+  ],
+  [
+   "Points off turnovers",
+   38,
+   17
+  ]
+ ],
+ "battle_labels": [
+  "MEM",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Cedric Coward",
+   "MEM",
+   "7 of 11, 5 of 8 from three",
+   24
+  ],
+  [
+   "Cam Spencer",
+   "MEM",
+   "11 assists, 3 steals",
+   21
+  ],
+  [
+   "Scotty Pippen Jr.",
+   "MEM",
+   "off the bench, season high, 4 steals",
+   20
+  ],
+  [
+   "Jerami Grant",
+   "MEM",
+   "off the bench, 6 of 6, 5 of 5 from three",
+   19
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   24,
+   24,
+   28
+  ],
+  "home": [
+   41,
+   34,
+   33,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-TOR-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Nate Bittle",
+    "TOR",
+    "off the bench · career high · 6 of 7 from three",
+    20
+   ],
+   [
+    "RJ Barrett",
+    "TOR",
+    "8 of 17",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

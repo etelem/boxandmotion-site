@@ -1,0 +1,215 @@
+{
+ "team": "MEM",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 141, them: 104, record: '21–11', usName: 'Grizzlies', themName: 'Raptors',\n    quarters: [[41, 28], [34, 24], [33, 24], [33, 28]],\n    leadUs: 42,\n    star: {name: 'Cedric Coward', stats: [['Points', 24, 25], ['Rebounds', 3, 5], ['3-pointers', 5, 10]]},\n    scorers: [\n      {name: 'Cedric Coward', pts: 24, note: '7 of 11 · 5 of 8 from three'},\n      {name: 'Cam Spencer', pts: 21, note: '11 assists · 3 steals'},\n      {name: 'Scotty Pippen Jr.', pts: 20, note: 'off the bench · season high · 4 steals'},\n      {name: 'Jerami Grant', pts: 19, note: 'off the bench · 6 of 6, 5 of 5 from three'},\n      {name: 'Jaylen Wells', pts: 14, note: '5 of 7'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 47, them: 34},\n      {label: 'Threes made', us: 22, them: 16},\n      {label: 'Assists', us: 33, them: 25},\n      {label: 'Points off turnovers', us: 38, them: 17},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 6, them: 13},\n    ],\n    next: {opp: 'at Clippers', when: 'Sat, Dec 26, 10:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Cam Spencer's 10-foot fadeaway with 5 seconds left in the first quarter that made it 41–28, capping Memphis' 41-point quarter. Drawn with the house jumper template from written accounts (the fade itself isn't drawn): an original illustration; not traced from footage, not to scale.\n",
+  "head": "Spencer’s fadeaway",
+  "subP": "Spencer from 10 feet, 5 seconds left",
+  "subL": "Cam Spencer from 10 feet, Grizzlies up 39–28 with 5 seconds left in the first",
+  "m0": "Grizzlies +11",
+  "m1": "Grizzlies +13",
+  "num": "24",
+  "cap1": "Spencer’s fadeaway. Grizzlies by 13.",
+  "cap2": "41–28, a 41-point first quarter.",
+  "clock": [
+   11,
+   5
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Grizzlies 141, Raptors 104 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Grizzlies'] : ['Raptors at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Coward 24, Spencer 21 and', '11 assists. Memphis by 37.'] : ['Cedric Coward scored 24 and Cam Spencer had 21 points and 11 assists as Memphis won by 37.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Grizzlies improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Grizzlies up 23 at the half,', 'up 32 after three'] : ['Grizzlies led 75–52 at the half and 108–76 after three']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Grizzlies ${D.leadUs}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Grizzlies’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Coward: 24 points,', '5 of 8 from three'] : ['Cedric Coward: 24 points, 5 of 8 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['16 by halftime,', '7 of 11 in 25 minutes.'] : ['16 by halftime, 7 of 11 from the field in 25 minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Coward and Spencer:', '45 of the 141'] : ['Cedric Coward and Cam Spencer combined for 45 of 141']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off turnovers'] : ['Won it from three and off turnovers']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Grizzlies in blue, Raptors in gray.', 'Memphis: 33 assists on 47 baskets.'] : ['Grizzlies in blue, Raptors in gray. Memphis had 33 assists on 47 baskets and made 22 of 40 threes.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '6–23';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Memphis swept the season series 2–0.', 'It won at Toronto 118–102 on Nov 9.'] : ['Memphis swept the season series 2–0, after winning 118–102 at Toronto on Nov 9.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Grizzlies 141 · Raptors 104 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Spencer’s fadeaway'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Coward'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q1', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 140 : 160) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 192, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 224, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Grizzlies' 141 to 104 win over Toronto: Cam Spencer's 10-foot fadeaway with 5 seconds left in the first quarter that made it 41 to 28, quarter-by-quarter scoring as Memphis led after every quarter and by as many as 42, Cedric Coward's 24 points with 5 of 8 from three, the top scorers, how Memphis won from three and off turnovers, and the next game.",
+ "figure": {
+  "player": "Cam Spencer",
+  "home": true,
+  "tall": 0.9615,
+  "ape": 1.0267,
+  "mass": 0.9958,
+  "label": "Cam Spencer, listed 6-3, 205 lb, No. 24 (RealGM); 6-5 wingspan (2024 draft combine via Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Nate Bittle",
+   20,
+   "off the bench · career high · 6 of 7 from three"
+  ],
+  [
+   "RJ Barrett",
+   19,
+   "8 of 17"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports' Raptors vs Grizzlies box score for Dec 23, 2026, with Toronto's player lines matching Yahoo Sports' box score; the line score (Memphis 41–34–33–33, Toronto 28–24–24–28) is the same in DigestSports, Yahoo Sports and NerdSports, and the halftime (75–52) and after-three (108–76) scores match Yahoo Sports (Roundtable Sports) and Field Level Media. All 141 Memphis points (Coward 24, Spencer 21, Pippen 20, Grant 19, Wells 14, Hendricks 10, Edey 9, Stewart 9, Boozer 9, Murray 6, Small 0, Prosper 0) and all 104 Toronto points (Bittle 20, Barrett 19, Shead 14, Murray-Boyles 14, Quickley 12, Martin 11, Walter 5, Graves 3, Key 3, Smith 3, Anderson 0) add up from the player lines, and every player's points match his field goals, threes and free throws. Field goals (47 of 73 and 34 of 80), threes (22 of 40 and 16 of 42), assists (33 and 25) are summed from the player lines; Memphis' 47 of 73, 22 of 40 and 33 assists match Field Level Media, Yahoo Sports and NerdSports. Points off turnovers (38 to 17) are from NerdSports, Memphis' 38 also in Yahoo Sports; offensive rebounds (Toronto 13, Memphis 6) are from Grizzlies On SI.",
+  "Cedric Coward had 24 points on 7 of 11 (5 of 8 from three, 5 of 6 FT) with 3 rebounds in 25 minutes, 16 of them by halftime (box score; Yahoo Sports). Cam Spencer had 21 points and 11 assists with 3 steals, 14 and 8 at the break (box; Yahoo Sports). Scotty Pippen Jr. scored a season-high 20 off the bench with 4 steals, and Jerami Grant scored 19 on 6 of 6 shooting, 5 of 5 from three (box; Field Level Media). Memphis never trailed: the only tie was 2–2 (Yahoo Sports). It shot 13 of 18 in the first quarter and led 75–52 at the half, its highest-scoring first half of the season, and the lead reached 42 in the second half (Field Level Media; Yahoo Sports). Toronto played without Scottie Barnes and Jakob Poeltl (Field Level Media). Nate Bittle scored a career-high 20 off the bench with 6 of 7 from three (Field Level Media). It was Memphis' second straight win after Monday's 102–90 win at New Orleans (Yahoo Sports; the site's results), and Memphis also won the first meeting 118–102 at Toronto on Nov 9 (the site's results). Next: Memphis plays at the Clippers on Saturday, 9:30 p.m. CT (10:30 PM ET), then at the Lakers on Sunday (Yahoo Sports).",
+  "The play of the game is an original illustration of Spencer's fadeaway at the end of the first quarter. Yahoo Sports (Roundtable Sports) describes it: 'His 10-foot fadeaway with 5 seconds left made it 41-28.' The first quarter ended 41–28 (line score), so the basket took it from 39–28 to 41–28 and the board goes from Grizzlies +11 to Grizzlies +13. It is drawn with the house jumper template from 10 feet, without the fade; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Memphis Grizzlies or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Spencer's listed 6-foot-3 and 205 pounds with No. 24 (RealGM) and a 6-foot-5 wingspan (2024 draft combine via Sportskeeda), in the Grizzlies' home kit; his look is the proposed one in the house look file, not yet approved. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Raptors vs Grizzlies NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/raptors-vs-grizzlies-2026-12-23/",
+   "Player box for both teams, line score, team totals (summed)"
+  ],
+  [
+   "Yahoo Sports: Toronto Raptors 104, Memphis Grizzlies 141 box score",
+   "https://sports.yahoo.com/nba/toronto-raptors-memphis-grizzlies-2026122329/",
+   "Toronto player lines, line score, records"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Grizzlies rout Raptors 141-104 behind Cedric Coward",
+   "https://sports.yahoo.com/nba/articles/grizzlies-rout-raptors-141-104-071245799.html",
+   "Play of the game (10-foot fadeaway, 5 seconds left, 41–28), only tie 2–2, halftime splits, 42-point lead, next games"
+  ],
+  [
+   "Field Level Media via The Ticket: Hot-shooting Grizzlies score 75 in first half, cruise past Raptors",
+   "https://www.theticket.com/2026/12/23/hot-shooting-grizzlies-score-75-in-first-half-cruise-past-raptors/",
+   "Halftime 75–52, 42-point lead, shooting splits, Pippen season high, Bittle career high, absences"
+  ],
+  [
+   "NerdSports: Grizzlies beat Raptors 141-104 behind Cedric Coward",
+   "https://nerdsports.com/2026/12/23/grizzlies-raptors-game-recap-december-23/",
+   "Quarter scores, points off turnovers"
+  ],
+  [
+   "Grizzlies On SI: Winners and losers as Coward and Spencer lead Grizzlies' domination of Raptors",
+   "https://www.si.com/nba/grizzlies/onsi/winners-and-losers-as-coward-and-spencer-lead-grizzlies-domination-of-raptors-01majxxxndk1",
+   "Offensive rebounds 13–6, stat lines"
+  ],
+  [
+   "RealGM: Cam Spencer bio",
+   "https://basketball.realgm.com/player/Cam-Spencer/Bio/134471",
+   "Height, weight, number for the figure"
+  ],
+  [
+   "Sportskeeda: What is Cam Spencer's wingspan?",
+   "https://sportskeeda.com/basketball/cam-spencer-wingspan",
+   "Wingspan (2024 draft combine) for the figure"
+  ]
+ ]
+}

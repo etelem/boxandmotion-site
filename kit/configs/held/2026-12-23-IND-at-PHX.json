@@ -1,0 +1,226 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 111, them: 82, record: '13–17', usName: 'Pacers', themName: 'Suns',\n    quarters: [[20, 35], [32, 14], [38, 18], [21, 15]],\n    leadThem: 19,\n    star: {name: 'Obi Toppin', stats: [['Points', 25, 30], ['Rebounds', 5, 10], ['Threes', 5, 10]]},\n    scorers: [\n      {name: 'Obi Toppin', pts: 25, note: 'off the bench · 5 of 9 from three'},\n      {name: 'Aaron Nesmith', pts: 24, note: '7 of 8 · 3 of 3 from three'},\n      {name: 'Pascal Siakam', pts: 20, note: '8 rebounds'},\n      {name: 'Ivica Zubac', pts: 13, note: '8 rebounds'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 42, them: 29},\n      {label: 'Threes made', us: 11, them: 7},\n      {label: 'Points in the paint', us: 52, them: 38},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 16, them: 17},\n    ],\n    next: {opp: 'at Jazz', when: 'Sat, Dec 26, 5:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Aaron Nesmith's four-point play with 2:33 left in the third quarter that made it 84–58, the end of an 11–0 run and a 32–9 start to the half. Drawn with the house template as a pull-up three: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Nesmith’s four-point play",
+  "subP": "Nesmith from three, 2:33 left in the 3rd",
+  "subL": "Aaron Nesmith from three, Pacers up 80–58 with 2:33 left in the third",
+  "m0": "Pacers +22",
+  "m1": "Pacers +25",
+  "num": "23",
+  "cap1": "Nesmith’s four-point play. Pacers by 26.",
+  "cap2": "84–58 with 2:33 left in the third.",
+  "clock": [
+   156,
+   153
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Suns Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 111, Suns 82 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Suns'] : ['Pacers at Suns']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 19 early, Indiana', 'won by 29. Toppin 25.'] : ['Down 19 in the first quarter, Indiana won by 29 at Phoenix. Obi Toppin scored 25, Aaron Nesmith 24.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'7 wins in their last 10'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers down 19 early,', 'won the middle two 70–32'] : ['Pacers down 19 in the first, then won the second and third quarters 70–32']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadThem}, late in the first quarter"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Toppin: 25 points,', '5 of 9 from three'] : ['Obi Toppin: 25 points and 5 of 9 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['15 in the first half off the', 'bench. 10 of 15 shooting.'] : ['15 in the first half off the bench, 10 of 15 shooting, with 5 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Toppin and Nesmith:', '49 of the 111'] : ['Obi Toppin and Aaron Nesmith combined for 49 of 111']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and from three'] : ['Won it in the paint and from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pacers in gold, Suns in gray.', 'Indiana won the paint 52–38.'] : ['Pacers in gold, Suns in gray. Indiana won the paint 52–38 and made 11 of 25 threes to 7 of 26.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–23';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Game four of a five-game trip.', 'Indiana is 2–1 on it so far.'] : ['Game four of a five-game road trip. Indiana is 2–1 on it so far.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 111 · Suns 82 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Nesmith’s four-point play'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Toppin'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 111 to 82 win at Phoenix: Aaron Nesmith's four-point play with 2 minutes 33 seconds left in the third quarter that made it 84 to 58, quarter-by-quarter scoring as Indiana came back from 19 down in the first quarter, Obi Toppin's 25 points with 5 threes off the bench, the top scorers, how Indiana won in the paint and from three, and the next game at Utah.",
+ "figure": {
+  "player": "Aaron Nesmith",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 1.0065,
+  "label": "Aaron Nesmith, listed 6-5, 215 lb, No. 23 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Devin Booker",
+   26,
+   "20 in the first quarter · 10 of 11 FT"
+  ],
+  [
+   "Jamaree Bouyea",
+   11,
+   "off the bench · season high"
+  ]
+ ],
+ "notes": [
+  "Final score and line score (Indiana 20–32–38–21, Phoenix 35–14–18–15) from theScore's game page, matching NerdSports and the AP story (35–20 after one, 52–49 at the half, 90–67 after three, 21–15 in the fourth; 70–32 over the second and third quarters). Team totals from the AP story (via 640 WXSM / The Ticket) and theScore: Indiana 42 of 83 from the field, 11 of 25 from three, 16 of 21 at the line, 52–38 in the paint; Phoenix 29 of 78, 7 of 26, 17 of 20. A full player box score could not be opened this morning, so the points check is partial: the Indiana lines used here (Toppin 25, Nesmith 24, Siakam 20, Zubac 13, Nembhard 4) account for 86 of 111 and the Phoenix lines (Booker 26, Bouyea 11, Rasheer Fleming 7, Pat Spencer 7) for 51 of 82; every one of those lines is from at least two written sources. Toppin's 10 of 15 with 5 of 9 from three makes 25, Nesmith's 7 of 8 with 3 of 3 from three and 7 of 8 free throws makes 24, and Booker's 7 of 20 with 10 of 11 free throws makes 26. Team rebounds are left off: the AP-based and theScore totals don't agree.",
+  "Obi Toppin scored a season-high 25 off the bench on 10 of 15 shooting with 5 of 9 from three and 5 rebounds, 15 of them in the first half (AP; Yahoo Sports; TalkBasket; wire.report). Aaron Nesmith had 24 on 7 of 8, 3 of 3 from three and 7 of 8 at the line, with two four-point plays (Yahoo Sports; NerdSports; Sports Illustrated's Pacers On SI), 13 of them in the third quarter (AP). Pascal Siakam had 20 points and 8 rebounds and Ivica Zubac 13 and 8 (AP; Yahoo Sports). Andrew Nembhard scored 4 with 9 assists and 2 steals (Yahoo Sports). Phoenix led 30–11 with 1:43 left in the first and by as many as 19 (Yahoo Sports; AP; Burn City Sports); Booker scored 20 of his 26 in the first quarter (AP; Yahoo Sports). Indiana closed the half on a 25–6 run, opened the third on a 32–9 run and allowed its fewest points of the season (AP). It ended Phoenix's five-game winning streak (AP). Indiana is 13–17 with seven wins in its last 10 and 2–1 on its five-game road trip (AP; Yahoo Sports; TalkBasket). Next: at Utah on Saturday (TalkBasket; Pacers On SI), 5:00 PM ET (SportBusy). Indiana played without Tyrese Haliburton (hamstring), Ben Sheppard, Quenton Jackson and Braden Smith (wire.report; TalkBasket).",
+  "The play of the game is an original illustration of Nesmith's four-point play with 2:33 left in the third quarter. The AP story says Indiana's 32–9 start to the half reached 84–58 with 2:33 left 'after a Nesmith four-point play', so the score before it was 80–58; wire.report puts it at the end of an 11–0 run from 73–58 at 4:15. A four-point play is a made three plus the free throw, so the board goes from Pacers +22 to Pacers +25 on the three, and the caption gives the 84–58 after the free throw. The stories don't describe the move or the distance, so it is drawn with the house template's plain pull-up three; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Nesmith's listed 6-foot-5 and 215 pounds with No. 23 (RealGM), in the Pacers' road kit; no wingspan from a named source was found, so his arms are drawn to the standard proportion. He isn't in the house look file yet, so he is drawn with the default look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "theScore: Indiana Pacers vs Phoenix Suns",
+   "https://beta.thescore.com/nba/event/2463074",
+   "Final, line score, team shooting totals"
+  ],
+  [
+   "640 WXSM (AP): Pacers overcome slow start, snap Suns' five-game win streak",
+   "https://www.640wxsm.com/2026/12/23/pacers-overcome-slow-start-snap-suns-five-game-win-streak/",
+   "Quarter and half scores, runs, Nesmith's four-point play for 84–58 at 2:33 of the third, team shooting, paint points, streaks"
+  ],
+  [
+   "The Ticket (AP): Pacers overcome slow start, snap Suns' five-game win streak",
+   "https://www.theticket.com/2026/12/23/pacers-overcome-slow-start-snap-suns-five-game-win-streak/",
+   "Same AP story: stat lines, 30–11 start, records"
+  ],
+  [
+   "Yahoo Sports: From 19 down to a 29-point win; 3 reasons for the Pacers wild win in Phoenix",
+   "https://sports.yahoo.com/nba/articles/19-down-29-point-win-043858710.html",
+   "Stat lines (Toppin, Nesmith, Siakam, Zubac, Nembhard, Booker, Bouyea), 30–11 with 1:43 left, records"
+  ],
+  [
+   "NerdSports: Pacers Beat Suns 111-82 Behind Obi Toppin's 25 Points",
+   "https://nerdsports.com/2026/12/23/pacers-suns-recap-obi-toppin/",
+   "Line score, Nesmith's and Toppin's shooting, team totals"
+  ],
+  [
+   "wire.report: Toppin, Nesmith power Pacers past Suns in 111-82 comeback rout",
+   "https://wire.report/article/ind-phx-recap-2026-12-24",
+   "11–0 run from 73–58 (4:15) to 84–58 (2:33), stat lines, injuries"
+  ],
+  [
+   "TalkBasket: Obi Toppin leads Pacers to 29-point rout of Suns",
+   "https://talkbasket.net/236041-obi-toppin-leads-pacers-to-29-point-rout-of-suns",
+   "Booker 10 of 11 FT, Fleming and Spencer 7 each, records, next game at Utah"
+  ],
+  [
+   "Sports Illustrated (Pacers On SI): Nesmith, Toppin Keep Pacers Rolling in December",
+   "https://si.com/nba/pacers/onsi/nesmith-toppin-keep-pacers-rolling-in-december-01mak1bn51ww",
+   "Nesmith's two four-point plays and shooting, next game at Utah"
+  ],
+  [
+   "Burn City Sports: Phoenix Suns collapse against Pacers",
+   "https://burncitysports.com/2026/12/23/phoenix-suns-pacers-devin-booker-30",
+   "Phoenix led by as many as 19"
+  ],
+  [
+   "SportBusy: Indiana Pacers at Utah Jazz, Dec 26, 2026",
+   "https://www.sportbusy.com/games/nba/14330459-indiana-pacers-at-utah-jazz-2026-12-26/",
+   "Next game tip time"
+  ],
+  [
+   "RealGM: Aaron Nesmith",
+   "https://basketball.realgm.com/player/Aaron-Nesmith/FAQ/132149",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

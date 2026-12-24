@@ -1,0 +1,109 @@
+{
+ "headline": "Harden's 26 and 11 assists carry Cleveland",
+ "dek": "James Harden had 26 points and 11 assists as Cleveland won its third straight, 125–112 at Washington.",
+ "three": [
+  [
+   "James Harden: 26 points, 11 assists and 5 threes",
+   "8 of 15 shooting, 5 of 8 from three, two of them back to back in the fourth."
+  ],
+  [
+   "Cavaliers led 69–61 at the half and 96–89 after three",
+   "James Harden and Donovan Mitchell combined for 47 of 125."
+  ],
+  [
+   "Won the paint and the glass",
+   "Points in the paint 52–36; rebounds 43–32. Cleveland outscored Washington 52–36 in the paint."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   52,
+   36
+  ],
+  [
+   "Rebounds",
+   43,
+   32
+  ],
+  [
+   "Assists",
+   32,
+   25
+  ],
+  [
+   "Free throws made",
+   20,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "WAS"
+ ],
+ "top": [
+  [
+   "James Harden",
+   "CLE",
+   "11 assists, 5 of 8 from three",
+   26
+  ],
+  [
+   "Donovan Mitchell",
+   "CLE",
+   "6 assists, 4 steals",
+   21
+  ],
+  [
+   "Jarrett Allen",
+   "CLE",
+   "11 rebounds, 8 of 9",
+   19
+  ],
+  [
+   "Evan Mobley",
+   "CLE",
+   "10 rebounds, 8 of 12 FT",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   40,
+   29,
+   27,
+   29
+  ],
+  "home": [
+   25,
+   36,
+   28,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-CLE-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Kyshawn George",
+    "WAS",
+    "11 of 18 · 3 of 6 from three",
+    26
+   ],
+   [
+    "Trae Young",
+    "WAS",
+    "6 assists · 7 of 7 FT",
+    19
+   ],
+   [
+    "AJ Dybantsa",
+    "WAS",
+    "6 rebounds · 5 of 6 FT",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}
