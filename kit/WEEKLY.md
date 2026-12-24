@@ -84,12 +84,13 @@ Send with SendUserFile: both Shorts MP4s. Then a SendUserMessage with:
 Then wait for his reply in this session. Change whatever he asks and send new previews.
 **On approve:**
 1. Merge the branch into main, then `python3 build.py`, commit, and push. Use the same retry loop as kit/push_site.sh.
-2. **Don't post the Shorts yourself (the owner, Nov 29: two Shorts a morning, and a waiting deep dive takes the second slot).**
+2. **Don't post the Shorts yourself (the owner, Dec 24: one Short a day on YouTube and X; a deep dive goes out on a morning with no
+   games or no standout game).**
    Keep each Short's MP4 hosted at `src/anim/<file>.mp4` and add one entry per Short to `data/shorts-queue.json` (same fields as
    the entries there: kind, added, mp4, mp4_path, page, id_file, id_field, title, description, x_text, hashtags), scouting report
    first. Titles: "<Player>'s <move>, explained | Box & Motion scouting report" and "<Coach>'s <play>, on the board | <Team> vs <Opp>".
-   Recap run 1 posts the first entry the next morning (to YouTube and X), writes the video id and removes the MP4
-   (PROCEDURE.md "The morning's two Shorts"). Commit the queue with the merge.
+   Recap run 1 posts the first entry on the next such morning (to YouTube and X), writes the video id and removes the MP4
+   (PROCEDURE.md "The morning's one Short"). Commit the queue with the merge.
 3. The Shorts aren't posted yet, so the newsletter links the deep-dive pages only. Schedule it for Sunday 9:00 AM ET (or the time the owner gave), then report the
    scheduled time. beehiiv's free plan refuses `schedule_post` (Nov 29): if it's refused, send the owner the post's editor link
    to schedule it by hand. (9:00, not earlier, so the Sunday top-up can add Saturday's games first.)

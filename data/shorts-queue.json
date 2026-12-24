@@ -1,9 +1,10 @@
 {
- "_about": "Deep-dive Shorts waiting for a YouTube slot. The owner (Nov 29): two Shorts a morning; a waiting deep dive takes the second slot. Recap run 1 posts the first entry and removes it here. See kit/PROCEDURE.md 'The morning's two Shorts'.",
+ "_about": "Deep-dive Shorts waiting to be posted. The owner (Dec 24): one Short a day on YouTube and X. The first entry goes out on a morning with no games or no standout game; recap run 1 posts it and removes it here. x_sent = already on X, so YouTube only. See kit/PROCEDURE.md 'The morning's one Short'.",
  "queue": [
   {
    "kind": "coach's board",
    "added": "2026-12-13",
+   "x_sent": "2026-12-15",
    "mp4": "https://boxandmotion.com/anim/timberwolves-kuminga-baseline-ato.mp4",
    "mp4_path": "src/anim/timberwolves-kuminga-baseline-ato.mp4",
    "page": "boxandmotion.com/coaches/chris-finch/",
