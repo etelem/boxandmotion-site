@@ -54,7 +54,7 @@ S={'drive':dict(t0=19/30,bounce=[.80],step=[(.70,.5),(1.16,.7),(1.72,1)],squeak=
    'stepback':dict(t0=0,bounce=[.15,.86],step=[(1.74,.8)],squeak=[(.34,1),(.62,.9),(1.16,1.15),(1.74,.85),(1.8,1.1)],hands=1.42),
    'fadeaway':dict(t0=19/30,bounce=[.85],step=[(1.2,.8),(1.62,.9)],squeak=[(1.2,1.1),(1.45,.85),(1.64,1.2)],hands=1.12)}
 CUT=MOVE.endswith('+cut'); MOVE=MOVE.replace('+cut','')
-S['eurostep']={**S['drive'],'step':[(.70,.5),(1.16,1),(1.72,1.1)],'squeak':[(1.16,1.2),(1.74,.85)]}
+S['eurostep']={**S['drive'],'step':[(.70,.5),(1.16,1.2),(1.78,1.1)],'squeak':[(1.17,1.3),(1.42,.8),(1.79,.95)]}
 S=dict(S.get(MOVE,S['drive']))   # every finish at the rim shares the drive's footwork
 if CUT: S['bounce']=[]
 import subprocess
@@ -76,6 +76,7 @@ u=T(1.47); fx(np.sin(ph(140*(7.5)**(u/1.47)))*(u/1.47)**1.6*.16*(1+.4*np.sin(2*n
 fx(bell(91,1.4),R_-.01,.4,.1,.8); fx(bp(nz(.12),2500,8000)*np.exp(-T(.12)/.03),R_,.6); fx(whoosh(.7,400,3500,.35),R_,.7,.2,.4)
 fx(whoosh(1.25,200,1800,.8),C,.9,0,.3); fx(riser(1.25,250,5200),C,.7)
 for k in range(2): fx(kick(.9,42,.16,30),C+k*B,.8)
+if MOVE in('drive','reverse','eurostep'): fx(bounce(.62),MK-.625,.75); fx(bell(84,.5),MK-.62,.14,0,.4)   # off the glass
 if MOVE=='dunk': fx(clunk(),MK-.02,1.5,0,.4); fx(boom(1.2,48),MK-.01,.9,0,.3)
 fx(swish(),MK-.04,.8 if MOVE=='dunk' else 1.7,0,.35); fx(boom(1.6),MK,1.2,0,.35); fx(whoosh(.9,5000,300,.15),MK,.7)
 hit=lambda a,g=1:(fx(kick(1.1,46,.2),a+.06,.8*g),fx(clap(),a+.06,.5*g))

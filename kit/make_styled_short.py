@@ -147,7 +147,7 @@ def sampler(out):
         cfg=dict(team='B&M',us='B&M',them='---',home=False,number='',player=name.title(),hook=[name.title(),''],beat=['',''],clock='Q4 · 0:00',score_before=[0,0],score_make=[2,0],stamp=name,move=mv,final=dict(label='FINAL',us='',them='',us_pts=0,them_pts=0),star=dict(name='x',big=0,big_label='',lines=[]),kicker='')
         G,html=page(cfg,{},'inked'); G['demo']=name; html=re.sub(r'const G=\{',lambda m:'const G={"demo":'+json.dumps(name)+',',html,count=1)
         t,fr=(0 if mv=='stepback' else 19/30),[]
-        while t<(6.6 if mv=='dunk' else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
+        while t<(6.6 if mv in('dunk','drive','reverse','eurostep') else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
         frames(html,'inked',G,fr,ff.stdin.write); print(name,len(fr),flush=True)
     ff.stdin.close(); assert ff.wait()==0
 

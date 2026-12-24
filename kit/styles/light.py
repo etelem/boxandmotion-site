@@ -147,23 +147,23 @@ def over_png(img,s,gain=1.,add=False):
     p=dec(s).astype(F)/255; a=p[...,3:]; c=np.power(p[...,2::-1],2.2)*gain
     return img+c*a if add else img*(1-a)+c*a
 def body_scene(r,t):
-    cam=r['cam'];gy=r['gy'];x=r['x']; ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; J={f['k']:f['j'] for f in r['figs']}; N=X=None
+    cam=r['cam'];gy=r['gy'];x=r['x'];fy=r.get('fy',gy); ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; J={f['k']:f['j'] for f in r['figs']}; N=X=None
     if x<1:
         im=night(t,r['world'],cam,gy,1.+.0*t)
         if r.get('bk'): im=over_png(im,r['bk'],1.)
-        st,ss=ft['star']; mid=(ss[1].start+ss[1].stop)/2; im*=(1-.6*np.exp(-(((xx-mid)/210)**2+((yy-gy-4)/26)**2)*1.5)*r.get('gr',1.))[...,None]
+        st,ss=ft['star']; mid=(ss[1].start+ss[1].stop)/2; im*=(1-.6*np.exp(-(((xx-mid)/210)**2+((yy-fy-4)/26)**2)*1.5)*r.get('gr',1.))[...,None]
         def guard():
             if 'def' in ft: d,s=ft['def']; dd=light(d,TH['KD'],TH['damb'],albedo=d['C']*0+A3(TH['dalb'])); q=np.dstack([dd*d['A'][...,None],d['A']]); q=cv2.GaussianBlur(q,(0,0),2.4); im[s]=im[s]*(1-q[...,3:])+q[...,:3]
         if not r.get('dfront'): guard()
         lit=light(st,TH['K1'],AMB,spec=.15)
         # floor reflection
-        y1=ss[0].stop; h=min(H-int(gy)-4,300)
-        if h>10 and y1>int(gy)-h: 
+        y1=ss[0].stop; h=min(H-int(fy)-4,300)
+        if h>10 and y1>int(fy)-h: 
             ref=np.zeros((h,ss[1].stop-ss[1].start,4),F); src=np.dstack([lit*st['A'][...,None],st['A']])
             for i in range(h):
-                yy0=int(gy)-i-ss[0].start
+                yy0=int(fy)-i-ss[0].start
                 if 0<=yy0<src.shape[0]: ref[i]=src[yy0]
-            ref=G(ref,8)*np.linspace(.4,0,h,dtype=F)[:,None,None]; v=im[int(gy)+4:int(gy)+4+h,ss[1]]; v[:]=v*(1-ref[...,3:]*.6)+ref[...,:3]
+            ref=G(ref,8)*np.linspace(.4,0,h,dtype=F)[:,None,None]; v=im[int(fy)+4:int(fy)+4+h,ss[1]]; v[:]=v*(1-ref[...,3:]*.6)+ref[...,:3]
         if r.get('bf'): sph(im,r['ball'],nball)
         ov(im[ss],lit,st['A'])
         if r.get('dfront'): guard()

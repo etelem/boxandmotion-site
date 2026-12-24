@@ -22,6 +22,11 @@ if(G.cut&&G.move=='fadeaway'){MV.pass=1.0;MV.from=-1;MV.ball=null;MV.snd={...MV.
 if(G.cut&&MV.rim){MV.pass=1.07;MV.snd={...MV.snd,bounce:[]}}
 // where everything stands at time t: the star (feet), the hoop, the defender. Dunks push in on the rim at the end.
 const zoomAt=t=>MV.dunk&&t>=LC?1.62+.1*E.io(cl((t-LC)/(LM-LC))):1;
-const bodyAt=t=>{const slow=t>=LX,u=cl((t-LX)/(LC-LX)),sb=MV.s*(1+(MV.rim?.02:.03)*seg(t,T0,2.4))+(slow?(MV.rim?.2:.42)*E.io(u):0),sl=slow?(MV.rim?44:56)*u:0,g0=(MV.rim?1800:1790)+sl,z=MV.z?MV.z(t):0,s=sb*TALL*(1+.07*z),lf=MV.lift(t)-(MV.dunk?(TALL-1)*285*sb*cl(MV.lift(t)/300):0),hx=988+1140-MV.w(t)+(MV.hoopdx||0),hy=g0-372*sb,d=MV.def(t),dz=MV.dz?MV.dz(t):0,k=zoomAt(t),P=(x,y)=>k==1?[x,y]:[655+(x-(hx-29*sb))*k,760+(y-hy)*k],b0=P(MV.x(t),g0-lf+62*z),f0=P(0,g0+62*z),h0=P(hx,hy),e0=P(d.dx,g0+22+62*dz-d.dl);
- return{raw:MV.pose(t),p:up(MV.pose(t)),s:s*k,sb:sb*k,x:b0[0],y:b0[1],gy:f0[1],sl,dir:MV.dir?MV.dir(t):1,hoop:h0,def:{...d,x:e0[0],y:e0[1],s:sb*k*.98*(1+.07*dz)},k}};
+const bodyAt=t=>{const slow=t>=LX,u=cl((t-LX)/(LC-LX)),sb=MV.s*(1+(MV.rim?.02:.03)*seg(t,T0,2.4))+(slow?(MV.rim?.2:.42)*E.io(u):0),sl=slow?(MV.rim?44:56)*u:0,g0=(MV.g0||(MV.rim?1800:1790))+sl,z=MV.z?MV.z(t):0,s=sb*TALL*(1+.07*z),lf=MV.lift(t)-(MV.dunk?(TALL-1)*285*sb*cl(MV.lift(t)/300):0),hx=988+1140-MV.w(t)+(MV.hoopdx||0),hy=g0-372*sb,d=MV.def(t),dz=MV.dz?MV.dz(t):0,k=zoomAt(t),P=(x,y)=>k==1?[x,y]:[655+(x-(hx-29*sb))*k,760+(y-hy)*k],b0=P(MV.x(t),g0-lf+62*z),f0=P(0,g0),y0=P(0,g0+62*z),h0=P(hx,hy),e0=P(d.dx,g0+22+62*dz-d.dl);
+ return{raw:MV.pose(t),p:up(MV.pose(t)),s:s*k,sb:sb*k,x:b0[0],y:b0[1],gy:f0[1],fy:y0[1],sl,dir:MV.dir?MV.dir(t):1,hoop:h0,def:{...d,x:e0[0],y:e0[1],s:sb*k*.98*(1+.07*dz)},k}};
 const QB=ARC&&ARC.type=='quarters'?(()=>{const n=ARC.m.length,w=948/n,mx=Math.max(8,...ARC.m.map(Math.abs));return ARC.m.map((m,i)=>({m,lab:ARC.lab[i],x:66+w*(i+.5),w:w*.62,h:Math.abs(m)/mx*330,a:i==n-1?2.42:.15+i*2.1/(n-1)}))})():[];
+
+// where a banked layup touches the glass, and the path seen from the front: up to the square, off it, down through
+const BKT=.5,TOUCH=LC+BKT*(LM-LC);
+const glassAt=(hx,hy,sb)=>MV.frontal?[hx+44*sb*.245,hy-196*sb*.245]:[hx-7*sb,hy-60*sb];
+const bankPath=(hx,hy,z)=>{const d=MV.frontal?1:-1,bx=hx+d*50*z,by=hy-205*z;return a=>{if(a<BKT){const q=a/BKT;return[lerp(540+d*300,bx,E.out(q)),lerp(1390,by,E.out(q)),lerp(182,60*z,E.out(q))]}const q=(a-BKT)/(1-BKT);return[lerp(bx,hx,q),by+(hy-14-by)*q*q-34*z*4*q*(1-q)*.5,lerp(60*z,74*z,q)]}};
