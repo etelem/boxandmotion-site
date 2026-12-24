@@ -1,0 +1,103 @@
+{
+ "headline": "Mara's career-high 25 carries the Thunder past New Orleans",
+ "dek": "Aday Mara scored a career-high 25 off the bench, and six Thunder players reached double figures.",
+ "three": [
+  [
+   "Aday Mara: a career-high 25 points off the bench",
+   "11 of 15 from the field, with 7 rebounds, 7 assists and 3 blocks."
+  ],
+  [
+   "Thunder led by 16 in the third, fell behind 86–85, then won the fourth 25–18",
+   "Aday Mara and Jared McCain combined for 47 of 108."
+  ],
+  [
+   "Won it on the pass and on the glass",
+   "Assists 32–21; rebounds 47–41. Oklahoma City had 32 assists to 21 and outrebounded New Orleans 47–41."
+  ]
+ ],
+ "battle": [
+  [
+   "Assists",
+   32,
+   21
+  ],
+  [
+   "Rebounds",
+   47,
+   41
+  ],
+  [
+   "Steals",
+   3,
+   8
+  ],
+  [
+   "Free throws made",
+   8,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Aday Mara",
+   "OKC",
+   "11 of 15, 7 assists, 3 blocks",
+   25
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "9 of 16, 4 threes",
+   22
+  ],
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "3 of 5 from three, 2 blocks",
+   20
+  ],
+  [
+   "Isaiah Hartenstein",
+   "OKC",
+   "11 rebounds, 6 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   30,
+   23,
+   25
+  ],
+  "home": [
+   28,
+   25,
+   27,
+   18
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-OKC-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Jeremiah Fears",
+    "NOP",
+    "9 of 13 · 6 assists",
+    24
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "8 of 21 · 2 of 8 from three",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

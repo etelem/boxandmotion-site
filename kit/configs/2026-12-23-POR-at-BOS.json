@@ -1,0 +1,245 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 107, them: 104, record: '22–8', usName: 'Celtics', themName: 'Blazers',\n    quarters: [[29, 31], [11, 20], [28, 15], [22, 24]],\n    leadUs: 7, leadThem: 12,\n    star: {name: 'Jayson Tatum', stats: [['Points', 26, 30], ['Rebounds', 6, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 26, note: '9 of 27 · the tying layup · 5 in OT'},\n      {name: 'Paul George', pts: 21, note: '8 of 22 · 3 threes'},\n      {name: 'Neemias Queta', pts: 17, note: '16 rebounds · 3 of 3 from three'},\n      {name: 'Derrick White', pts: 15, note: '9 in OT · 9 rebounds · 6 assists'},\n      {name: 'Payton Pritchard', pts: 11, note: '4 of 15 · 4 rebounds'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 61, them: 45},\n      {label: 'Free throws made', us: 20, them: 14},\n      {label: 'Steals', us: 13, them: 8},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 13, them: 16},\n      {label: 'Blocks', us: 3, them: 9},\n    ],\n    next: {opp: 'vs Heat', when: 'Fri, Dec 25, 2:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's driving layup past Robert Williams III with 2.8 seconds left in regulation that tied it 90–90 and forced overtime, after Paul George's layup had cut Portland's lead to 90–88. Drawn with the house drive-and-layup template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Tatum ties it",
+  "subP": "Tatum on the drive, 2.8 left",
+  "subL": "Jayson Tatum on the drive, Blazers up 90–88 in the final seconds",
+  "m0": "Blazers +2",
+  "m1": "Tied",
+  "num": "0",
+  "cap1": "Tatum’s layup. Tied 90–90.",
+  "cap2": "2.8 seconds left. Boston won overtime 17–14.",
+  "clock": [
+   8,
+   2.8
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Blazers at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 107, Blazers 104 (OT) · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Blazers at', 'Celtics'] : ['Blazers at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 6 with 1:07 left.', 'Tatum tied it. Won in OT.'] : ['Down 88–82 with 1:07 left, the Celtics tied it on Jayson Tatum’s layup with 2.8 seconds left and won in overtime.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'10th straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics down 11 at the half,', 'won overtime 17–14'] : ['Celtics down 51–40 at the half and 88–82 with 1:07 left, tied it 90–90, then won overtime 17–14']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin underneath. Won the third 28–15; OT: 17–14."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 26 points,', '5 in overtime'] : ['Jayson Tatum: 26 points, 5 of them in overtime']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 27, 6 rebounds.', 'Tied it with 2.8 left.'] : ['9 of 27 with 6 rebounds and 4 assists; his layup tied it with 2.8 seconds left and his banked three made it 101–95 in overtime.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and George:', '47 of the 107'] : ['Jayson Tatum and Paul George combined for 47 of 107']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and at the line'] : ['Won it on the glass and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Boston had 61', 'rebounds to 45, 26 offensive.'] : ['Blazers in gray. Boston outrebounded Portland 61–45, 26 of them offensive, and made 20 free throws to 14.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Neemias Queta: 17 and 16,', 'back from a bruised knee.'] : ['Neemias Queta had 17 points and 16 rebounds in his return from a bruised knee.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 107 · Blazers 104 · OT · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum ties it'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 107 to 104 overtime home win over the Trail Blazers: Jayson Tatum's driving layup with 2.8 seconds left in regulation that tied it 90 to 90, quarter-by-quarter scoring as Boston came back from 11 down at the half and 6 down with 1:07 left, Tatum's 26 points, the top scorers, how Boston won it on the glass and at the line, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (RealGM); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Deni Avdija",
+   27,
+   "12 rebounds · 9 assists · 8 of 8 FT"
+  ],
+  [
+   "Toumani Camara",
+   25,
+   "6 of 11 from three · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers for the Celtics' 107–104 overtime win over Portland on Dec 23, 2026; VAVEL gives the same points, rebounds, assists, field goals and threes for every player on both teams. All 107 Boston points and all 104 Portland points add up from the player lines, and the period scores (29–11–28–22–17 to 31–20–15–24–14) add up to the final on both; VAVEL has the same halftime (51–40 Portland), end of the third (68–66 Boston) and end of regulation (90–90). Rebounds 61–45 match Yahoo Sports; threes (13 of 50 and 16 of 55) and Boston's 26 offensive rebounds match Roundtable Sports and the Boston Globe; free throws (20 of 23 and 14 of 18), steals (13–8) and blocks (3–9) are Covers' team totals. Tatum's line (26 points, 9 of 27, 2 of 10 from three, 6 rebounds, 4 assists) matches Roundtable Sports and VAVEL; Queta's 17 and 16 with 3 of 3 from three matches AP via Yahoo and Roundtable; Deni Avdija's 27, 12 and 9 and Toumani Camara's 25 with 6 of 11 from three match AP via Yahoo. Turnovers differ between sources (Boston 18 or 19), so they aren't used. Boston's record (22–8, first in the East) is from Celtics Wire via Yahoo and Roundtable Sports and Miami's 20–10 from Celtics Wire; both match the site's standings after Wednesday's games.",
+  "Portland led 31–29 after one. Boston's run in the second quarter gave it a 7-point lead (NBC Sports Boston; Sports Illustrated), then Portland closed the half on a 16–0 run over the final 4:01 to lead 51–40 (Boston Globe; NBC Sports Boston). Portland's lead reached 12 early in the third (Yahoo Sports); Jordan Walsh's putback made it 58–51 with 6:40 left, Payton Pritchard's baseline jumper with 4:30 left made it 60–58 Boston, Donovan Clingan's five straight points put Portland back in front, and Mitchell Robinson's free throws at the end of the quarter made it 68–66 (NBC Sports Boston; Boston Globe; ByteWire). Paul George's three and lob to Queta made it 79–74 with 8:33 left (NBC Sports Boston), then Boston went without a point from 7:11 to 0:59 (Roundtable Sports; Boston Globe). Portland led 88–82 with 1:07 left after a Camara free throw, Pritchard cut it to 88–84, Jrue Holiday's basket with 33 seconds left made it 90–86, George's layup made it 90–88 with 31.3 seconds left, and after a Holiday airball Tatum's layup tied it with 2.8 seconds left; Boston outscored Portland 8–2 in the last 59.2 seconds and Avdija's heave missed (Boston Globe; Yahoo Sports; ByteWire). In overtime Sidy Cissoko's three and Avdija's two free throws put Portland up 95–90; Derrick White's three, Tatum's jumper to tie it 95–95, Baylor Scheierman's go-ahead three off Tatum's pass and Tatum's banked three as the shot clock ran out made it 101–95, an 11–0 run; Camara's three cut it to 103–100 and White's free throws with 13.3 seconds left made it a five-point game (AP via Yahoo; Yahoo Sports; ByteWire; VAVEL). White scored 9 in overtime (Sports Illustrated; Memesita). It was Boston's 10th straight win (AP via Yahoo). Portland played without Ja Morant (nasal fracture) (AP via Yahoo). Next: Boston hosts Miami on Christmas Day at 2:30 PM ET (Roundtable Sports); Portland plays at Washington on Saturday, Dec 26, at 1:00 PM ET (Yahoo Sports; Surprise Sports).",
+  "The play of the game is an original illustration of Jayson Tatum's tying basket: the Boston Globe and Roundtable Sports have his layup with 2.8 seconds left in regulation, the Globe that he drove past Robert Williams III, right after George's layup made it 90–88 with 31.3 seconds left (Boston Globe) and Holiday's airball; regulation ended 90–90 (VAVEL; Memesita). So the board goes from Blazers +2 to Tied. The house drive-and-layup drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 229 pounds with No. 0 (RealGM), arms scaled to a 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' home kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Trail Blazers vs Celtics game overview and player stats, Dec 23, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388915",
+   "Player box for both teams, period scores, team totals"
+  ],
+  [
+   "VAVEL: Portland Trail Blazers 104-107 Boston Celtics, highlights and points",
+   "https://www.vavel.com/en-us/nba/2026/12/23/1284959-celtics-vs-trail-blazers-live-score-nba.html",
+   "Box cross-check, halftime, end of third, 90–90 after regulation, 95–95 in OT"
+  ],
+  [
+   "AP via Yahoo Sports: Celtics beat Trail Blazers 107-104 in OT for 10th straight",
+   "https://sports.yahoo.com/nba/articles/celtics-beat-trail-blazers-107-043719730.html",
+   "Overtime sequence, Tatum's 5 in OT, Queta, Avdija and Camara lines, streak, Morant out"
+  ],
+  [
+   "The Boston Globe: Celtics make late push to force overtime, win their 10th in a row",
+   "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-td-garden/",
+   "Tatum's tying layup at 2.8 past Williams III, 88–82 at 1:07, George at 31.3, 16–0 to end the half, 8–2 finish"
+  ],
+  [
+   "Yahoo Sports: Trail Blazers Push Celtics to Overtime but Fall Short in Boston",
+   "https://sports.yahoo.com/nba/articles/trail-blazers-push-celtics-overtime-041737659.html",
+   "Portland's 12-point lead, 90–86 at 33 seconds, OT 11–0 run, rebounds, Portland record and next game"
+  ],
+  [
+   "Roundtable Sports: Boston Celtics: Four Takeaways from Overtime Win Over Trail Blazers",
+   "https://roundtable.io/sports/nba/celtics/news/boston-celtics-four-takeaways-from-overtime-win-over-trail-blazers",
+   "Tatum's line, layup at 2.8, 101–95, threes, drought 7:11 to 0:59, record, next game and time"
+  ],
+  [
+   "NBC Sports Boston: Recap: Tatum's heroics help Celtics beat Blazers, extend win streak",
+   "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-celtics-win-streak-highlights-trail-blazers/821536/",
+   "Halftime, Boston's 7-point lead, third-quarter scores and clocks, 79–74 at 8:33"
+  ],
+  [
+   "Celtics Wire via Yahoo Sports: Boston Celtics steal 107-104 win in OT vs. Portland Trail Blazers to keep streak alive",
+   "https://sports.yahoo.com/nba/articles/boston-celtics-steal-107-104-035159905.html",
+   "Record 22–8, first in the East, White's line, Heat 20–10"
+  ],
+  [
+   "Sports Illustrated: Celtics Miss 70 Shots and Still Win 10th Straight",
+   "https://www.si.com/nba/celtics/onsi/celtics-miss-70-shots-and-still-win-10th-straight-what-the-box-score-won-t-tell-you-01mak8chzdqt",
+   "Seven-point lead, White's 9 in OT, Queta's threes"
+  ],
+  [
+   "ByteWire News: Celtics Stay Perfect at Home: Tatum's Overtime Dagger Extends Win Streak",
+   "https://bytewire.news/celtics-stay-perfect-home-tatums-overtime-dagger-extends-win/",
+   "Fourth-quarter and OT sequence, Scheierman's three, Holiday airball"
+  ],
+  [
+   "Memesita: Celtics Rally Past Blazers 107-104 in OT to Extend Win Streak to 10 Games",
+   "https://www.memesita.com/celtics-rally-past-blazers-107-104-extend-win-streak-10/",
+   "90–90 after regulation, 103–100, White's 9 in OT"
+  ],
+  [
+   "Surprise Sports: Trail Blazers vs Wizards, Dec 26, 2026",
+   "https://surprisesports.com/scores/nba/trail-blazers-vs-wizards-401910187",
+   "Portland's next game time"
+  ],
+  [
+   "RealGM: Jayson Tatum bio",
+   "https://basketball.realgm.com/player/Jayson-Tatum/Bio/52034",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "DraftExpress: Jayson Tatum profile (measurements)",
+   "https://www.draftexpress.com/profile/Jayson-Tatum-7249/",
+   "Wingspan for the figure"
+  ]
+ ]
+}

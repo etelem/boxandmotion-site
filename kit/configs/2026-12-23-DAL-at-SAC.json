@@ -1,0 +1,252 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 117, them: 111, record: '18–11', usName: 'Mavericks', themName: 'Kings',\n    quarters: [[31, 21], [31, 38], [28, 30], [27, 22]],\n    leadUs: 14,\n    star: {name: 'Cooper Flagg', stats: [['Points', 39, 40], ['Rebounds', 7, 10], ['Assists', 15, 20]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 39, note: '9 of 18 · 19 of 23 FT · 15 assists'},\n      {name: 'Caleb Martin', pts: 26, note: '9 of 15 · 4 of 6 from three · 12 in the 4th'},\n      {name: 'Zaccharie Risacher', pts: 14, note: '7 of 15 · 7 rebounds'},\n      {name: 'Morez Johnson Jr.', pts: 14, note: '5 of 6 · 4 of 6 FT'},\n      {name: 'Daniel Gafford', pts: 12, note: '6 of 9 · 7 rebounds · 5 assists'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 28, them: 15},\n      {label: 'Rebounds', us: 42, them: 26},\n      {label: 'Assists', us: 27, them: 25},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 9, them: 12},\n      {label: 'Steals', us: 5, them: 10},\n    ],\n    next: {opp: 'vs Suns', when: 'Sat, Dec 26, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Caleb Martin's 26-foot 3-pointer off Cooper Flagg's pass with 56 seconds left, after Zach LaVine's layup had cut Dallas's lead to 112–109 at 1:12, making it 115–109 Mavericks. Drawn with the house jumper template from the written recaps: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Martin’s three",
+  "subP": "Martin from deep, 56 seconds left",
+  "subL": "Caleb Martin from 26 feet, Mavericks up 112–109 with 56 seconds left",
+  "m0": "Mavericks +3",
+  "m1": "Mavericks +6",
+  "num": "16",
+  "cap1": "Martin’s three. Mavericks by 6.",
+  "cap2": "Flagg found him. 115–109, 56 seconds left.",
+  "clock": [
+   58,
+   56
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Mavericks at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 117, Kings 111 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Mavericks at', 'Kings'] : ['Mavericks at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg 39 and 15 assists.', 'Martin 26. Dallas by 6.'] : ['Cooper Flagg had 39 points and a career-high 15 assists, and Caleb Martin 26, as Dallas won by 6 at Sacramento.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 3 at the half,', 'won the fourth 27–22'] : ['Mavericks led 62–59 at the half and 90–89 after three, then won the fourth 27–22']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks ${D.leadUs}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 39 points,', 'career-high 15 assists'] : ['Cooper Flagg: 39 points, 7 rebounds and a career-high 15 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['21 at the half, 31 after three,', '19 of 23 at the line.'] : ['21 at the half, 31 after three, 9 of 18 shooting and 19 of 23 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg and Martin:', '65 of the 117'] : ['Cooper Flagg and Caleb Martin combined for 65 of 117']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the glass'] : ['Won it at the line and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Mavericks in silver, Kings in gray.', 'Dallas made 28 free throws to 15.'] : ['Mavericks in silver, Kings in gray. Dallas made 28 of 38 free throws, Sacramento 15 of 16.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Suns’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Won the second night of a', 'back-to-back without Kyrie Irving.'] : ['Won the second night of a back-to-back without Kyrie Irving.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 117 · Kings 111 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Martin’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 205, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 237, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 117 to 111 win at Sacramento: Caleb Martin's 26-foot three off Cooper Flagg's pass with 56 seconds left that made it 115 to 109, quarter-by-quarter scoring, Flagg's 39 points, 7 rebounds and career-high 15 assists, the top scorers, how Dallas won it at the free-throw line and on the glass, and the next game.",
+ "figure": {
+  "player": "Caleb Martin",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9828,
+  "label": "Caleb Martin, listed 6-5, 205 lb, No. 16 (RealGM, Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   28,
+   "11 assists · 6 of 13 from three"
+  ],
+  [
+   "Zach LaVine",
+   25,
+   "9 of 19 · 3 of 9 from three"
+  ],
+  [
+   "Precious Achiuwa",
+   18,
+   "9 of 16 · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's Mavericks 117, Kings 111 game page for Dec 23, 2026 at Sacramento. All 117 Dallas points (Flagg 39, Martin 26, Risacher 14, Johnson 14, Gafford 12, Christie 9, Aldama 2, De Larrea 1, Clayton 0, Cisse 0, Sasser 0) and all 111 Sacramento points (Acuff 28, LaVine 25, Achiuwa 18, Sabonis 14, Monk 9, Hunter 5, Sharp 5, Raynaud 4, Plowden 3, Vincent 0) add up from the player lines, and every player's points match his field goals, threes and free throws. The quarter scores (Dallas 31–31–28–27, Sacramento 21–38–30–22) add up to the final and match the 31–21 first quarter, 62–59 halftime, 90–89 after three and 27–22 fourth quarter in Dallas Sports Journal and Yardbarker and Sportbusy's scoring log. The written stories give the same lines for Flagg (39, 7 rebounds, 15 assists, 19 of 23 FT, 18 shots), Martin (26, 9 of 15, 4 of 6 from three, 4 of 4 FT), Acuff (28, 11 assists, 10 of 24, 6 threes), LaVine 25, Achiuwa 18 with 7 rebounds, Sabonis 14, Risacher 14, Johnson 14 and Gafford 12 (AP on Yahoo Sports; Dallas Sports Journal; Yahoo Sports' Kings story), and the team free throws (28 of 38 and 15 of 16). Rebounds (42–26), assists (27–25), threes (9 of 28 and 12 of 32) and steals (5–10) are summed from the player lines. Dallas is 18–11 and 6th in the West (Yahoo Sports' Kings story; the site's standings after Wednesday's games); the Suns are 15–15 after losing to Indiana on Wednesday (the site's standings).",
+  "Cooper Flagg had 39 points on 9 of 18 (2 of 6 from three, 19 of 23 FT) with 7 rebounds and a career-high 15 assists; his 23 free-throw attempts were also a career high (box; AP; Sports Illustrated's Mavericks site). He had 21 points at the half, 11 of them at the line, and 31 points and 12 assists after three (Dallas Sports Journal; Yardbarker). It was his tenth 30-point game this season (AP), and per the Mavericks he joined Luka Dončić and De'Aaron Fox as the only players 20 or younger with 30 points and 15 assists in a regulation game (Dallas Sports Journal). Caleb Martin scored 26, 12 of them in the fourth quarter (Dallas Sports Journal; Yardbarker). Dallas led 11–2 to open and by as many as 14 at 51–37 in the second quarter, after Max Christie's back-to-back threes keyed a 14–2 run (AP; Dallas Sports Journal; Yardbarker); Darius Acuff Jr.'s threes with 36.2 and 3.6 seconds left made it 62–59 at the half. De'Andre Hunter's three gave Sacramento a 69–68 lead in the third, and Dallas led 90–89 after three (Dallas Sports Journal). Martin's three tied it at 96 with 7:56 left, Flagg's free throws with 6:25 left put Dallas up 100–96, and Daniel Gafford's floater capped a 9–0 run at 102–96 (Dallas Sports Journal). Yahoo Sports counted 14 lead changes and nine ties. Dallas played without Kyrie Irving, sitting out the second night of a back-to-back; Sacramento without Keegan Murray and Leaky Black (Yahoo Sports). It was Dallas's third straight win (Yahoo Sports) after Tuesday's 128–118 win at Golden State. Next: Dallas hosts Phoenix on Saturday and Sacramento hosts Utah on Sunday (AP), at 8:00 PM ET and 6:00 PM ET (Sportbusy's schedule pages).",
+  "The play of the game is an original illustration of Caleb Martin's 26-foot three with 56 seconds left. Flagg's two free throws with 1:49 left made it 112–105, Zach LaVine's layup with 1:12 left cut it to 112–109, and Martin's three off Flagg's pass made it 115–109 with 56 seconds left (Dallas Sports Journal; AP; Yardbarker; Yahoo Sports). Martin said Flagg had drawn a double team (Dallas Sports Journal). Sportbusy's scoring log has the same scores (112–109, then 115–109) with a 0:53 clock; the 56 seconds in three written stories is used. So the board goes from Mavericks +3 to Mavericks +6. The house jumper drawing is used because the stories don't say where on the floor he shot from; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Caleb Martin's listed 6-foot-5 and 205 pounds with No. 16 (RealGM; Wikipedia), in the Mavericks' road kit with the house default look (no look on file yet). No wingspan from a named source, so the arms are standard. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Mavericks 117, Kings 111 (Dec 23, 2026)",
+   "https://www.statmuse.com/nba/game/12-23-2026-dal-at-sac-78997",
+   "Player box for both teams, quarter scores, team totals"
+  ],
+  [
+   "AP via Yahoo Sports: Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
+   "https://sports.yahoo.com/nba/articles/cooper-flaggs-39-points-career-061129252.html",
+   "Stat lines, 11–2 start, 14-point lead, Martin's three with 56 seconds left, free throws, next games"
+  ],
+  [
+   "Dallas Sports Journal: Cooper Flagg's 39 And 15 Help Mavericks Hold Off Kings",
+   "https://dallassportsjournal.com/mavericks-kings-recap-flagg-martin/",
+   "Quarter, half and after-three scores, 14–2 run to 51–37, Acuff's late threes, 69–68, 96–96 at 7:56, 9–0 run, LaVine's layup at 1:12, Martin's three for 115–109"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks' Caleb Martin Hits 3 That Held Off Kings In Final Minute",
+   "https://dallassportsjournal.com/caleb-martin-late-3-kings-rhythm-dusty-may/",
+   "Martin's 26-footer at 0:56 from 112–109 to 115–109, Flagg's pass and the double team, Martin's line"
+  ],
+  [
+   "Dallas Sports Journal via NewsBreak: Mavericks' Cooper Flagg Outdraws Entire Kings Team At The Line",
+   "https://www.newsbreak.com/dallas-sports-journal-325793972/5088710086054-mavericks-cooper-flagg-outdraws-entire-kings-team-at-the-line",
+   "Flagg's free throws for 100–96 at 6:25 and 112–105 at 1:49, 21 at the half"
+  ],
+  [
+   "Yardbarker (Dallas Sports Journal): Mavericks Beat Kings As Caleb Martin Scores 12 In Fourth Quarter",
+   "https://www.yardbarker.com/nba/articles/mavericks_beat_kings_as_caleb_martin_scores_12_in_fourth_quarter/s1_17810_44755448",
+   "Score checks, biggest lead 14, Martin's three at 0:56, Flagg's 31 and 12 after three"
+  ],
+  [
+   "Yahoo Sports: What we learned as Kings squander Darius Acuff Jr.'s 28 points in loss to Mavs",
+   "https://sports.yahoo.com/nba/articles/learned-kings-squander-darius-acuff-220505148.html",
+   "Records, third straight win, lead changes, Acuff's line, absences"
+  ],
+  [
+   "Sports Illustrated (Mavericks On SI): Winners and Losers as Cooper Flagg Sets Two Career Highs",
+   "https://www.si.com/nba/mavericks/onsi/winner-losers-cooper-flagg-sets-two-career-highs-dallas-mavericks-beat-sacramento-kings-",
+   "Flagg's career highs in assists and free-throw attempts"
+  ],
+  [
+   "Sportbusy: Dallas Mavericks at Sacramento Kings, Dec 23, 2026",
+   "https://www.sportbusy.com/games/nba/14330455-dallas-mavericks-at-sacramento-kings-2026-12-23/",
+   "Final, scoring log for the last three minutes"
+  ],
+  [
+   "Sportbusy: Phoenix Suns at Dallas Mavericks, Dec 26, 2026",
+   "https://www.sportbusy.com/games/nba/14330463-phoenix-suns-at-dallas-mavericks-2026-12-26/",
+   "Next game date and time"
+  ],
+  [
+   "RealGM: Caleb Martin player profile",
+   "https://basketball.realgm.com/player/Caleb-Martin/Summary/80111",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Wikipedia: Caleb Martin (basketball)",
+   "https://en.wikipedia.org/wiki/Caleb_Martin_(basketball)",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

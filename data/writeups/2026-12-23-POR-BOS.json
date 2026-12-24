@@ -1,0 +1,105 @@
+{
+ "headline": "Tatum forces OT, Celtics win their 10th straight",
+ "dek": "Down 88–82 with 1:07 left, the Celtics tied it on Jayson Tatum’s layup with 2.8 seconds left and won in overtime.",
+ "three": [
+  [
+   "Jayson Tatum: 26 points, 5 of them in overtime",
+   "9 of 27 with 6 rebounds and 4 assists; his layup tied it with 2.8 seconds left and his banked three made it 101–95 in overtime."
+  ],
+  [
+   "Celtics down 51–40 at the half and 88–82 with 1:07 left, tied it 90–90, then won overtime 17–14",
+   "Jayson Tatum and Paul George combined for 47 of 107."
+  ],
+  [
+   "Won it on the glass and at the line",
+   "Rebounds 61–45; free throws made 20–14. Boston outrebounded Portland 61–45, 26 of them offensive, and made 20 free throws to 14."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   61,
+   45
+  ],
+  [
+   "Free throws made",
+   20,
+   14
+  ],
+  [
+   "Steals",
+   13,
+   8
+  ],
+  [
+   "Threes made",
+   13,
+   16
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "POR"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "9 of 27, the tying layup, 5 in OT",
+   26
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "8 of 22, 3 threes",
+   21
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "16 rebounds, 3 of 3 from three",
+   17
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "9 in OT, 9 rebounds, 6 assists",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   20,
+   15,
+   24,
+   14
+  ],
+  "home": [
+   29,
+   11,
+   28,
+   22,
+   17
+  ],
+  "ot": true
+ },
+ "source": "kit/configs/2026-12-23-POR-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Deni Avdija",
+    "POR",
+    "12 rebounds · 9 assists · 8 of 8 FT",
+    27
+   ],
+   [
+    "Toumani Camara",
+    "POR",
+    "6 of 11 from three · 7 rebounds",
+    25
+   ]
+  ],
+  "source": "box score"
+ }
+}

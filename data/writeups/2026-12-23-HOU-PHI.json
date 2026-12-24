@@ -1,0 +1,103 @@
+{
+ "headline": "Şengün and Durant roll past the short-handed 76ers",
+ "dek": "Alperen Şengün scored 27 and Kevin Durant 26 against a 76ers team without LeBron James or Joel Embiid.",
+ "three": [
+  [
+   "Alperen Şengün: 27 points, 11 rebounds, 7 assists",
+   "10 of 20 from the field and 6 of 7 at the line, a game-high 27."
+  ],
+  [
+   "Rockets up 65–47 at the half and 97–67 after three",
+   "Alperen Şengün and Kevin Durant combined for 53 of 124."
+  ],
+  [
+   "Won it from three and on the glass",
+   "Threes made 17–11; rebounds 49–33. Houston made 17 threes to Philadelphia’s 11 and out-rebounded them 49–33."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   11
+  ],
+  [
+   "Rebounds",
+   49,
+   33
+  ],
+  [
+   "Assists",
+   26,
+   20
+  ],
+  [
+   "Steals",
+   6,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "HOU",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Alperen Şengün",
+   "HOU",
+   "10 of 20, 11 rebounds, 7 assists",
+   27
+  ],
+  [
+   "Kevin Durant",
+   "HOU",
+   "8 of 16, 3 threes, 6 rebounds",
+   26
+  ],
+  [
+   "Amen Thompson",
+   "HOU",
+   "8 of 12 from the field",
+   20
+  ],
+  [
+   "Marcus Smart",
+   "HOU",
+   "4 of 5 from three, no turnovers",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   38,
+   32,
+   27
+  ],
+  "home": [
+   20,
+   27,
+   20,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-HOU-at-PHI.json",
+ "loser": {
+  "top": [
+   [
+    "Jaylen Brown",
+    "PHI",
+    "6 of 17 · 6 assists",
+    20
+   ],
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "6 of 18 · 6 rebounds",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

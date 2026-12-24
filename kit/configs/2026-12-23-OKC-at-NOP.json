@@ -1,0 +1,250 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Wed, Dec 23, 2026',\n    us: 108, them: 98, record: '16–14', usName: 'Thunder', themName: 'Pelicans',\n    quarters: [[30, 28], [30, 25], [23, 27], [25, 18]],\n    leadUs: 16, leadThem: 3,\n    star: {name: 'Aday Mara', stats: [['Points', 25, 30], ['Rebounds', 7, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Aday Mara', pts: 25, note: '11 of 15 · 7 assists · 3 blocks'},\n      {name: 'Jared McCain', pts: 22, note: '9 of 16 · 4 threes'},\n      {name: 'Shai Gilgeous-Alexander', pts: 20, note: '3 of 5 from three · 2 blocks'},\n      {name: 'Isaiah Hartenstein', pts: 13, note: '11 rebounds · 6 assists'},\n      {name: 'Kenrich Williams', pts: 10, note: '8 rebounds · 5 assists'},\n    ],\n    edges: [\n      {label: 'Assists', us: 32, them: 21},\n      {label: 'Rebounds', us: 47, them: 41},\n    ],\n    gaps: [\n      {label: 'Steals', us: 3, them: 8},\n      {label: 'Free throws made', us: 8, them: 11},\n    ],\n    next: {opp: 'at Timberwolves', when: 'Fri, Dec 25, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jared McCain's fast-break layup at the halftime buzzer, after Aday Mara's block, that capped a 6–0 run and made it 60–53 Thunder. Drawn with the house drive-and-layup template from the written recaps: an original illustration, not traced from footage, not to scale.\n",
+  "head": "McCain at the buzzer",
+  "subP": "McCain on the break, 3 seconds left in the half",
+  "subL": "Jared McCain on the break off Mara’s block, Thunder up 58–53 with 3 seconds left in the half",
+  "m0": "Thunder +5",
+  "m1": "Thunder +7",
+  "num": "3",
+  "cap1": "McCain’s layup. Thunder by 7.",
+  "cap2": "60–53 at the half, off Mara’s block.",
+  "clock": [
+   3,
+   0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Thunder at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 108, Pelicans 98 · Dec 23, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Thunder at', 'Pelicans'] : ['Thunder at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Mara’s career-high 25.', 'Six in double figures.'] : ['Aday Mara scored a career-high 25 off the bench, and six Thunder players reached double figures.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 5 of their last 7'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder led by 16, fell behind,', 'won the fourth 25–18'] : ['Thunder led by 16 in the third, fell behind 86–85, then won the fourth 25–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Thunder ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’s margin underneath. Up 7 at the half, 3 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Mara: career-high 25', 'off the bench'] : ['Aday Mara: a career-high 25 points off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 15, with 7 rebounds,', '7 assists and 3 blocks.'] : ['11 of 15 from the field, with 7 rebounds, 7 assists and 3 blocks.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Mara and McCain:', '47 of the 108'] : ['Aday Mara and Jared McCain combined for 47 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the pass', 'and on the glass'] : ['Won it on the pass and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. OKC had 32', 'assists to New Orleans’ 21.'] : ['Pelicans in gray. Oklahoma City had 32 assists to 21 and outrebounded New Orleans 47–41.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Timberwolves’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '21–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of a back-to-back,', 'without Holmgren or Jalen Williams.'] : ['Second night of a back-to-back, without Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso or Ajay Mitchell.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 108 · Pelicans 98 · Dec 23'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'McCain at the buzzer'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Mara'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 108 to 98 road win over the Pelicans: Jared McCain's fast-break layup at the halftime buzzer, off Aday Mara's block, that made it 60 to 53, quarter-by-quarter scoring with a 16-point lead and a New Orleans rally, Mara's career-high 25 points off the bench with 7 rebounds and 7 assists, the top scorers, how Oklahoma City won it on assists and rebounds, and the next game.",
+ "figure": {
+  "player": "Jared McCain",
+  "home": false,
+  "tall": 0.9615,
+  "ape": 1.0067,
+  "mass": 0.9712,
+  "label": "Jared McCain, listed 6-3, 195 lb, No. 3 (Wikipedia); 6-3½ wingspan at the NBA draft combine (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Jeremiah Fears",
+   24,
+   "9 of 13 · 6 assists"
+  ],
+  [
+   "Jalen Green",
+   19,
+   "8 of 21 · 2 of 8 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from StatGrades for the Thunder's 108–98 win at New Orleans on Dec 23, 2026; Digest Sports gives the same line for every player on both teams. All 108 Oklahoma City points and all 98 New Orleans points add up from the player lines, and the quarter scores (30–30–23–25 to 28–25–27–18) add up to the final on both and match Daily Thunder and SportBusy. Assists (32–21), rebounds (47–41), steals (3–8), free throws (8 of 12 and 11 of 16) and threes (12 of 32 and 9 of 30) are from the team totals and add up from the player lines on both box scores; shooting and assists also match Thunder Wire on Yahoo Sports. Turnovers were even (10–10), so they aren't used. Records are from AP (Thunder 16–14, Pelicans 8–24); the West rank (9th, EFE via Infobae) and the Timberwolves' 21–10 match the site's standings after Wednesday's games.",
+  "Oklahoma City led 30–28 after one. Mara's block fed Jared McCain's fast-break layup at the halftime buzzer, the end of a 6–0 run, for a 60–53 lead at the half (AP on theScore; TalkBasket). The Thunder opened the second half on a 12–3 run (AP) and led 72–56 when New Orleans called timeout with 8:51 left in the third, the biggest lead at 16 (Sports Illustrated's Pelicans site; SportBusy). New Orleans came back, and Jalen Green's corner three made it 86–85 Pelicans with 9:16 left in the fourth, their first lead since early in the first quarter (AP); the Thunder answered with six straight points and never trailed again, winning the fourth 25–18 (AP; TalkBasket). New Orleans' biggest lead was 3, at 7–4 in the first quarter (SportBusy). Shai Gilgeous-Alexander was held without a basket for the first 17 minutes (AP) and still reached 20 points for the 27th straight game (Field Level Media). Six Thunder players scored in double figures (Thunder Wire). The win was Oklahoma City's fifth in seven games, a night after losing at home to Detroit, and it played without Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso and Ajay Mitchell (AP; Field Level Media). New Orleans was without Zion Williamson for a family matter (0–4 without him this season) and has lost six straight (AP). Next: Oklahoma City at Minnesota on Christmas Day, 8:00 PM ET (CBS Sports; The Oklahoman has 7 p.m. Central), and New Orleans at Brooklyn on Saturday (AP).",
+  "The play of the game is an original illustration of Jared McCain's layup at the end of the first half: AP and TalkBasket both say Mara's block fed McCain's fast-break layup at the buzzer to cap a 6–0 run for 60–53, so 58–53 before it; Thunder Wire says three seconds remained when McCain got his clear path to the rim (SportBusy logs the basket at 0:04). The board goes from Thunder +5 to Thunder +7 and the clock runs from 3.0 to the buzzer. The house drive-and-layup drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jared McCain's listed 6-foot-3 and 195 pounds with No. 3 (Wikipedia), arms scaled to the 6-foot-3½ wingspan measured at the NBA draft combine (Sportskeeda), in the Thunder's road kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatGrades: Oklahoma City Thunder at New Orleans Pelicans, Wed, Dec 23 — Box Score & Grades",
+   "https://statgrades.com/nba/games/401910182",
+   "Player box for both teams, quarter scores, team totals"
+  ],
+  [
+   "Digest Sports: Thunder vs Pelicans NBA Box Score, Dec 23, 2026",
+   "https://digestsports.com/nba/games/thunder-vs-pelicans-2026-12-23/",
+   "Box cross-check for every player, quarter scores"
+  ],
+  [
+   "SportBusy: Oklahoma City Thunder at New Orleans Pelicans, Dec 23, 2026",
+   "https://www.sportbusy.com/games/nba/14330452-oklahoma-city-thunder-at-new-orleans-pelicans-2026-12-23/",
+   "Scoring log: 58–53 before the halftime layup, biggest leads (72–56 and 7–4)"
+  ],
+  [
+   "AP via theScore: Thunder outlast the Zion Williamson-less Pelicans 108-98",
+   "https://www.thescore.com/nba/news/3692234/thunder-outlast-the-zion-williamson-less-pelicans-108-98",
+   "McCain's layup off Mara's block at the buzzer for 60–53, 12–3 start to the third, 86–85 with 9:16 left, records, next games"
+  ],
+  [
+   "AP via ABC News: Thunder outlast the Zion Williamson-less Pelicans 108-98",
+   "https://abcnews.com/Sports/wireStory/thunder-outlast-zion-williamson-pelicans-108-98-139160960",
+   "Thunder absences, Gilgeous-Alexander's first 17 minutes, Williamson, homestand"
+  ],
+  [
+   "TalkBasket: Aday Mara's career night lifts depleted Thunder past Pelicans",
+   "https://www.talkbasket.net/236038-aday-maras-career-night-lifts-depleted-thunder-past-pelicans",
+   "Halftime play check, fourth-quarter 6–0 answer, 25–18 fourth, records"
+  ],
+  [
+   "Field Level Media: Aday Mara has career night as Thunder dump Pelicans",
+   "https://fieldlevelmedia.com/nba/aday-mara-has-career-night-as-thunder-dump-pelicans/",
+   "Career high, 5 wins in 7, Gilgeous-Alexander's 27th straight 20-point game"
+  ],
+  [
+   "Sports Illustrated (Pelicans On SI): 4 Things the Box Score Won't Tell You About the Pelicans' Loss to the Thunder",
+   "https://www.si.com/nba/pelicans/onsi/4-things-the-box-score-won-t-tell-you-about-the-pelicans-loss-to-the-thunder",
+   "72–56 at the 8:51 timeout in the third, comeback from 16"
+  ],
+  [
+   "Thunder Wire via Yahoo Sports: Player grades: Thunder take care of business in 108-98 win over Pelicans",
+   "https://sports.yahoo.com/nba/articles/player-grades-thunder-care-business-044856922.html",
+   "Three seconds left on McCain's layup, six in double figures, shooting check"
+  ],
+  [
+   "The Oklahoman via Yahoo Sports: OKC Thunder rookies Aday Mara, Bennett Stirtz fuel win over New Orleans Pelicans",
+   "https://sports.yahoo.com/nba/articles/okc-thunder-rookies-aday-mara-033658567.html",
+   "Record, next game time"
+  ],
+  [
+   "EFE via Infobae: 98-108. Los Thunder respiran en Nueva Orleans con el mejor partido de Aday Mara en la NBA",
+   "https://www.infobae.com/espana/agencias/2026/12/24/98-108-los-thunder-respiran-en-nueva-orleans-con-el-mejor-partido-de-aday-mara-en-la-nba/",
+   "Ninth in the West, Mara's line"
+  ],
+  [
+   "Daily Thunder: Scoreboard: Thunder beat Pelicans",
+   "https://www.dailythunder.com/scoreboard-0022600433-thunder-pelicans/",
+   "Quarter scores check"
+  ],
+  [
+   "CBS Sports: 2026 NBA Christmas Day schedule rankings",
+   "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings",
+   "Thunder at Timberwolves, Christmas Day, 8 p.m. ET"
+  ],
+  [
+   "Wikipedia: Jared McCain",
+   "https://en.wikipedia.org/wiki/Jared_McCain",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Sportskeeda: What is Jared McCain's wingspan?",
+   "https://www.sportskeeda.com/basketball/jared-mccain-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}

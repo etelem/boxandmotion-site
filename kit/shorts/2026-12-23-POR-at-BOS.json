@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-23-POR-BOS.html",
+ "team": "BOS",
+ "home": true,
+ "number": "0",
+ "player": "Jayson Tatum",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191
+ },
+ "build_note": "Listed 6-8, 229 lb, No. 0 (RealGM); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)",
+ "kicker": "CELTICS 107 · BLAZERS 104 · OT · DEC 23",
+ "hook": [
+  "Jayson Tatum,",
+  "down 2, final seconds"
+ ],
+ "clock": "Q4 · 2.8",
+ "us": "BOS",
+ "them": "POR",
+ "score_before": [
+  88,
+  90
+ ],
+ "score_make": [
+  90,
+  90
+ ],
+ "stamp": "TIES IT",
+ "beat": [
+  "Tied 90–90, 2.8 seconds left.",
+  "Boston won overtime 17–14."
+ ],
+ "final": {
+  "label": "FINAL · OT",
+  "us": "Celtics",
+  "them": "Blazers",
+  "us_pts": 107,
+  "them_pts": 104
+ },
+ "star": {
+  "name": "Jayson Tatum",
+  "big": 26,
+  "big_label": "points, 6 rebounds",
+  "lines": [
+   "5 in overtime, 4 assists",
+   "Boston's 10th straight win"
+  ]
+ },
+ "story": "Portland led 88–82 with 1:07 left. Jayson Tatum drove for the tying layup with 2.8 seconds left, and Boston won in overtime for its 10th straight.",
+ "aria": "Animated Short: Jayson Tatum's driving layup with 2.8 seconds left in regulation that tied it 90–90 after Portland had led 88–82 with 1:07 left. Celtics beat the Trail Blazers 107–104 in overtime for their 10th straight win; Tatum had 26 points and 6 rebounds. An original illustration, not traced from footage, not to scale."
+}

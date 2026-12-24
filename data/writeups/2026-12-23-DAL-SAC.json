@@ -1,0 +1,109 @@
+{
+ "headline": "Flagg's 39 and 15 assists hold off the Kings",
+ "dek": "Cooper Flagg had 39 points and a career-high 15 assists, and Caleb Martin 26, as Dallas won by 6 at Sacramento.",
+ "three": [
+  [
+   "Cooper Flagg: 39 points, 7 rebounds and a career-high 15 assists",
+   "21 at the half, 31 after three, 9 of 18 shooting and 19 of 23 at the line."
+  ],
+  [
+   "Mavericks led 62–59 at the half and 90–89 after three, then won the fourth 27–22",
+   "Cooper Flagg and Caleb Martin combined for 65 of 117."
+  ],
+  [
+   "Won it at the line and on the glass",
+   "Free throws made 28–15; rebounds 42–26. Dallas made 28 of 38 free throws, Sacramento 15 of 16."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   28,
+   15
+  ],
+  [
+   "Rebounds",
+   42,
+   26
+  ],
+  [
+   "Assists",
+   27,
+   25
+  ],
+  [
+   "Threes made",
+   9,
+   12
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "9 of 18, 19 of 23 FT, 15 assists",
+   39
+  ],
+  [
+   "Caleb Martin",
+   "DAL",
+   "9 of 15, 4 of 6 from three, 12 in the 4th",
+   26
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "7 of 15, 7 rebounds",
+   14
+  ],
+  [
+   "Morez Johnson Jr.",
+   "DAL",
+   "5 of 6, 4 of 6 FT",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   31,
+   28,
+   27
+  ],
+  "home": [
+   21,
+   38,
+   30,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-DAL-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "11 assists · 6 of 13 from three",
+    28
+   ],
+   [
+    "Zach LaVine",
+    "SAC",
+    "9 of 19 · 3 of 9 from three",
+    25
+   ],
+   [
+    "Precious Achiuwa",
+    "SAC",
+    "9 of 16 · 7 rebounds",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

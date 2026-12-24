@@ -1,0 +1,103 @@
+{
+ "headline": "Miller's 35 carries the Hornets past Orlando",
+ "dek": "Brandon Miller scored 35, 26 of them after halftime, and Naz Reid made a season-high six threes.",
+ "three": [
+  [
+   "Brandon Miller: 35 points, 26 after halftime",
+   "13 of 21 from the field, 4 of 7 from three, 15 in the third quarter and 11 in the fourth."
+  ],
+  [
+   "Hornets up 60–55 at the half and by 17 in the fourth, then held off a 13–0 Magic run",
+   "Brandon Miller and Naz Reid combined for 58 of 129."
+  ],
+  [
+   "Won it off the bench and from the floor",
+   "Bench points 57–35; field goals made 44–37. Charlotte shot 44 of 82 and its bench outscored Orlando’s 57–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   57,
+   35
+  ],
+  [
+   "Field goals made",
+   44,
+   37
+  ],
+  [
+   "Assists",
+   32,
+   28
+  ],
+  [
+   "Threes made",
+   18,
+   16
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "ORL"
+ ],
+ "top": [
+  [
+   "Brandon Miller",
+   "CHA",
+   "13 of 21, 26 in the second half",
+   35
+  ],
+  [
+   "Naz Reid",
+   "CHA",
+   "Season-high 6 threes, 9 rebounds",
+   23
+  ],
+  [
+   "Grant Williams",
+   "CHA",
+   "off the bench, season high, 7 of 10",
+   20
+  ],
+  [
+   "Dennis Schröder",
+   "CHA",
+   "off the bench, 3 of 5 from three",
+   19
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   29,
+   39,
+   30
+  ],
+  "home": [
+   30,
+   25,
+   30,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-23-CHA-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "Desmond Bane",
+    "ORL",
+    "8 of 17 · 8 of 9 FT",
+    28
+   ],
+   [
+    "Anthony Black",
+    "ORL",
+    "off the bench · 6 of 8 FT",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
