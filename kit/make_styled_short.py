@@ -104,7 +104,7 @@ def page(cfg,rc,style):
     font=lambda n,f,x='': f"@font-face{{font-family:{n};src:url(file://{ST}/fonts/{f}.woff2);{x}}}"
     ar='font-weight:100 900;font-stretch:62% 125%;'
     css=font('Archivo','archivo',ar)+font('Archivo','archivo-ext',ar+'unicode-range:U+0100-02AF;')+font('Mono','mono')+font('Sans','sans')
-    js=[open(os.path.join(ST,f)).read() for f in('engine.js','moves.js','game.js','parts.js',style.replace('inked','ink')+'.js')]
+    js=[open(os.path.join(ST,f)).read() for f in('engine.js','moves.js','game.js','parts.js','finish.js',style.replace('inked','ink')+'.js')]
     return G,'<!DOCTYPE html><meta charset="utf-8"><style>'+css+'body{margin:0}</style><canvas id="c"></canvas><script>const G='+json.dumps(G).replace('</','<\\/')+';</script>'+''.join(f'<script>{x}</script>' for x in js)
 
 ENC=['-c:v','libx264','-preset','veryfast','-crf','19','-maxrate','9M','-bufsize','14M','-g','60','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv']
@@ -147,7 +147,7 @@ def sampler(out):
         cfg=dict(team='B&M',us='B&M',them='---',home=False,number='',player=name.title(),hook=[name.title(),''],beat=['',''],clock='Q4 · 0:00',score_before=[0,0],score_make=[2,0],stamp=name,move=mv,final=dict(label='FINAL',us='',them='',us_pts=0,them_pts=0),star=dict(name='x',big=0,big_label='',lines=[]),kicker='')
         G,html=page(cfg,{},'inked'); G['demo']=name; html=re.sub(r'const G=\{',lambda m:'const G={"demo":'+json.dumps(name)+',',html,count=1)
         t,fr=(0 if mv=='stepback' else 19/30),[]
-        while t<(6.6 if mv in('dunk','drive','reverse','eurostep') else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
+        while t<(7.4 if mv in('dunk','drive','fingerroll','eurostep') else 6.6 if mv=='reverse' else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
         frames(html,'inked',G,fr,ff.stdin.write); print(name,len(fr),flush=True)
     ff.stdin.close(); assert ff.wait()==0
 
@@ -172,7 +172,7 @@ if __name__=='__main__':
     cut=175 if style=='xray' else (f0+f1)//2; ps=[]
     for i,(x,y) in enumerate(((f0,cut),(cut,f1))): ps.append(subprocess.Popen([sys.executable,os.path.abspath(__file__),a.config,'--style',style,'--part',str(x),str(y),f'{wd}/{i}.mp4']))
     if any([p.wait() for p in ps]): sys.exit('render failed')
-    subprocess.run([sys.executable,os.path.join(ST,'sound.py'),G['move']+('+cut' if G['cut'] else ''),(cfg.get('arc') or {}).get('type','quarters'),str(len(re.findall(r'\[\d+, ?\d+\]',re.search(r'quarters: (.*)',G['recap'] or 'quarters: ').group(1)))+(1 if 'OT' in cfg['final'].get('label','') else 0) or 4),f'{wd}/mix.wav',str((cfg.get('arc') or {}).get('down') or (cfg.get('arc') or {}).get('n') or 0)],check=True)
+    subprocess.run([sys.executable,os.path.join(ST,'sound.py'),('floater' if G['move']=='drive' and cfg.get('floater') else G['move'])+('+cut' if G['cut'] else ''),(cfg.get('arc') or {}).get('type','quarters'),str(len(re.findall(r'\[\d+, ?\d+\]',re.search(r'quarters: (.*)',G['recap'] or 'quarters: ').group(1)))+(1 if 'OT' in cfg['final'].get('label','') else 0) or 4),f'{wd}/mix.wav',str((cfg.get('arc') or {}).get('down') or (cfg.get('arc') or {}).get('n') or 0)],check=True)
     open(f'{wd}/l.txt','w').write(f"file '{wd}/0.mp4'\nfile '{wd}/1.mp4'\n"); tmp=out+'.tmp.mp4'
     subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',f'{wd}/l.txt','-i',f'{wd}/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-2:LRA=12,alimiter=limit=0.8:level=false,aresample=48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',tmp],check=True); os.replace(tmp,out)
     n=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',out],capture_output=True,text=True).stdout.strip().strip(',')); assert n==f1-f0,(n,f1-f0)

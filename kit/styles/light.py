@@ -146,10 +146,54 @@ VG=(1-.45*cl(np.hypot((xx-W/2)/(W*.75),(yy-H/2)/(H*.68))-.35)**1.6)[...,None]; G
 def over_png(img,s,gain=1.,add=False):
     p=dec(s).astype(F)/255; a=p[...,3:]; c=np.power(p[...,2::-1],2.2)*gain
     return img+c*a if add else img*(1-a)+c*a
+def make_fx(im,v,cx,cy,rx=130,ry=38):
+    """the moment it drops: rings off the rim, sparks, a white flash"""
+    q=np.zeros((H,W),F)
+    for i in range(2):
+        w=v-i*.1
+        if 0<w<.8: cv2.ellipse(q,(int(cx),int(cy)),(int(rx+w*1000),int(ry+w*330*(ry/38)**.6)),0,0,360,float(1-w/.8),max(1,int(16*(1-w/.8))),cv2.LINE_AA)
+    s=np.zeros((H,W),F); g=np.random.default_rng(4)
+    for i in range(70):
+        a=g.uniform(0,2*np.pi); sp=g.uniform(200,900); x=cx+np.cos(a)*sp*(1-np.exp(-v*3))/1.6; y=cy+30+np.sin(a)*sp*.7*(1-np.exp(-v*3))/1.6+v*v*320; f=max(0,1-v/g.uniform(.5,1.25))
+        if f>0: cv2.circle(s,(int(x*8),int(y*8)),int(8*g.uniform(1.2,3.6)),float(f),-1,cv2.LINE_AA,3)
+    return im+G(q,3)[...,None]*np.array(TH['ring'],F)*.8+s[...,None]*np.array(TH['ring']*1.5,F)
+def warp_fig(b,s,w):
+    """stretch the lit dunker toward the lens (same map as mapU in finish.js, run backwards)"""
+    fx,fy,fs=w['flat']; ex,ey=w['e']; k=(yy-w['at'][1])/(w['F']*w['s0']); d=(np.sqrt(np.maximum(1e-6,1+2*w['a']*k))-1)/w['a']; S=w['s0']*(1+w['a']*d)
+    X=ex+(xx-w['at'][0]-w['kx']*w['s0']*np.maximum(0,d))/S; Y=ey+d; mx=(X*fs+fx-s[1].start).astype(F); my=(Y*fs+fy-s[0].start).astype(F); o={}
+    for q,v in b.items(): o[q]=cv2.remap(v,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
+    return o
+def under_scene(r,t):
+    v=r['v']; hx,hy=r['hp']; f=r['figs'][0]; b=warp_fig(*build(f['p'],TH['kit']),r['warp']); X=r['x']; top=r.get('top')
+    if X:
+        beat=np.exp(-((t-TX)%.625)*5); im=np.zeros((H,W,3),F)+np.array(TH['xdark'],F)+(np.exp(-(((xx-hx)/560)**2+((yy-hy)/680)**2)))[...,None]*np.array(TH['xglow']*1.15,F); q=np.zeros((H,W),F)
+        for i in range(30): a=i*2*np.pi/30+.05; ln(q,[(hx+np.cos(a)*230,hy+np.sin(a)*230),(hx+np.cos(a)*2100,hy+np.sin(a)*2100)],1,.45)
+        for i in range(8): rr=190*1.5**((i+(t*1.6)%1)); cv2.ellipse(q,(int(hx),int(hy)),(int(rr),int(rr)),0,0,360,.42,1,cv2.LINE_AA)
+        im+=(q*cl((np.hypot(xx-hx,yy-hy)-200)/420))[...,None]*np.array(TH['grid'],F); add=lambda im,k,g: over_png(im,r[k],g,True); shade=xball(1.25)
+    else:
+        z=1.35; im=np.zeros((H,W,3),F)+np.array(TH['dark'],F); cr=cv2.warpAffine(CROWD,np.array([[z,0,-560],[0,z,-120]],F),(W,H),flags=cv2.INTER_LINEAR); im+=cr*(.55*np.exp(-((yy-1500)/620)**2)+.05)[...,None]
+        sm=np.roll(smoke,(int(-t*14),int(t*22)),(0,1))[::2,::2]; k=1+2.6*np.exp(-max(0,v)*4); q=beam(180,-260,.12,.13,[1,.84,.58],.3*k)+beam(900,-260,-.16,.15,TH['beam'],.34*k); im+=cv2.resize(q*(.55+.8*sm[...,None]),(W,H)); im+=(np.exp(-np.hypot((xx-hx)/430,(yy-hy)/560)**2))[...,None]*np.array(TH['haze']*2,F)*(.5+2.2*np.exp(-max(0,v)*4))
+        rl=np.zeros((H,W),F)
+        for i in range(9):
+            a=-2.9+i*.34
+            for j in(-1,0,1): x=hx+np.cos(a)*690+j*34*-np.sin(a); y=hy-60+np.sin(a)*640+j*34*np.cos(a); cv2.circle(rl,(int(x*8),int(y*8)),88,1.,-1,cv2.LINE_AA,3)
+        im+=rl[...,None]*np.array([1.5,1.35,1.1],F)+G(rl,26)[...,None]*np.array([1.4,1.05,.7],F)*1.6; g1=1.1+1.3*np.exp(-max(0,v)*5); add=lambda im,k,g: over_png(im,r[k],g1); shade=nball
+    im=add(im,'hb',1.5)
+    if X:
+        im*=1-.85*b['A'][...,None]; im+=xfig(b,*TH['XC'],.86+.22*beat,.026); sk,hot=bones(f['j'],t); im=im*(1-.6*sk[...,None])+sk[...,None]*np.array([1.4,1.35,1.5],F)*.9; hs=G(hot,5); im+=hot[...,None]*np.array([2.4,2.1,1.7],F)+hs[...,None]*np.array([1.6,.7,.2],F)
+    else: ov(im,light(b,TH['K1'],AMB,spec=.15),b['A'])
+    if r.get('ball') and v<0: sph(im,r['ball'],shade)
+    im=add(im,'hm',1.5)
+    if r.get('ball') and v>=0 and not top: sph(im,r['ball'],shade)
+    im=add(im,'hf',1.6)
+    if v>=0: im=make_fx(im,v,hx,hy,210,150); dust(im,t)
+    if r.get('ball') and v>=0 and top: sph(im,r['ball'],shade)
+    im=bloom(im,.35 if X else .72,(7,25,70),(.5,.36,.24) if X else (.36,.28,.22))
+    return im+np.array([1.3,1.25,1.15],F)*np.exp(-max(0,v)*16)*(v>=0)+np.array([.5,.6,.9],F)*np.exp(-(t-5)*16)*(v<0)
 def body_scene(r,t):
     cam=r['cam'];gy=r['gy'];x=r['x'];fy=r.get('fy',gy); ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; J={f['k']:f['j'] for f in r['figs']}; N=X=None
     if x<1:
-        im=night(t,r['world'],cam,gy,1.+.0*t)
+        v_=r.get('v'); k_=1 if v_ is None else 1+2.2*np.exp(-v_*4.5); im=night(t,r['world'],cam,gy,k_,1+(r.get('zoom',1)-1)*.6)
         if r.get('bk'): im=over_png(im,r['bk'],1.)
         st,ss=ft['star']; mid=(ss[1].start+ss[1].stop)/2; im*=(1-.6*np.exp(-(((xx-mid)/210)**2+((yy-fy-4)/26)**2)*1.5)*r.get('gr',1.))[...,None]
         def guard():
@@ -165,6 +209,7 @@ def body_scene(r,t):
                 if 0<=yy0<src.shape[0]: ref[i]=src[yy0]
             ref=G(ref,8)*np.linspace(.4,0,h,dtype=F)[:,None,None]; v=im[int(fy)+4:int(fy)+4+h,ss[1]]; v[:]=v*(1-ref[...,3:]*.6)+ref[...,:3]
         if r.get('bf'): sph(im,r['ball'],nball)
+        if r.get('fk'): im=over_png(im,r['fk'],1.)
         ov(im[ss],lit,st['A'])
         if r.get('dfront'): guard()
         if r.get('ball') and not r.get('bf'):
@@ -174,10 +219,13 @@ def body_scene(r,t):
                 for i in range(9): cv2.line(tr,(int(b[0]+i*34),int(b[1]-i*6)),(int(b[0]+i*34+34),int(b[1]-i*6-6)),float(.5*(1-i/9)),int(b[2]*1.7*(1-i/12)),cv2.LINE_AA)
                 im+=G(tr,7)[...,None]*np.array([1,.5,.2],F)*.55
             sph(im,b,nball)
+        if v_ is not None: im=make_fx(im,v_,*r['fx'],150,40)+np.array([1.2,1.15,1.05],F)*np.exp(-v_*16)
         dust(im,t); N=bloom(im,.75,(7,25,70),(.34,.26,.2))
     if x>0:
         beat=np.exp(-((t-TX)%.625)*5); im=xbg(t,cam,gy,.9+.35*beat); 
         if r.get('xk'): im=over_png(im,r['xk'],1.5,True)
+        if r.get('bf') and r.get('xf'): sph(im,r['ball'],xball(1.2))
+        if r.get('xf'): im=over_png(im,r['xf'],1.6,True)
         if 'def' in ft: d,s=ft['def']; im[s]+=xfig(d,*TH['XD'],.52,.02)
         st,ss=ft['star']; im[ss]*=1-.82*st['A'][...,None]; im[ss]+=xfig(st,*TH['XC'],.86+.22*beat,.026); sk,hot=bones(J['star'],t); im=im*(1-.6*sk[...,None])+sk[...,None]*np.array([1.4,1.35,1.5],F)*.9; hs=G(hot,5); im+=hot[...,None]*np.array([2.4,2.1,1.7],F)+hs[...,None]*np.array([1.6,.7,.2],F)
         if r.get('path'):
@@ -186,8 +234,13 @@ def body_scene(r,t):
                 a=i*.026
                 if a<r['path'][6]: cv2.circle(pa,(int((px+vx*a)*8),int((py+vy*a+g*a*a)*8)),int(8*(5 if a<v else 3.6)),1. if a<v else .45,-1,cv2.LINE_AA,3)
             im+=pa[...,None]*np.array([1.7,.65,.14],F)
+        if r.get('guide'):
+            g=np.zeros((H,W),F)
+            for x_,y_,a in r['guide']: cv2.circle(g,(int(x_*8),int(y_*8)),int(8*4),float(a),-1,cv2.LINE_AA,3)
+            im+=g[...,None]*np.array([1.7,.65,.14],F)
+        if r.get('v') is not None: im=make_fx(im,r['v'],*r['fx'],150,40)+np.array([1.2,1.15,1.05],F)*np.exp(-r['v']*16)
         u=pulse(t); fl=1+2.2*np.exp(-((t-PE)/.09)**2)+(.9*np.exp(-(t-PE)*2.5) if t>PE else 0); 
-        if r.get('ball'): sph(im,r['ball'],xball(fl))
+        if r.get('ball') and not(r.get('bf') and r.get('xf')): sph(im,r['ball'],xball(fl))
         X=bloom(im,.35,(7,25,70),(.5,.36,.24))
     if N is None: return X
     if X is None: return N
@@ -227,11 +280,11 @@ def arc_scene(r,t):
     return bloom(im,.35,(7,25,70),(.5,.36,.24))
 def final_scene(r,t):
     v=r['v']; x,y,rad=r['by']; im=xbg(t,(0,0),1700,.9); sph(im,(x,y,rad+8*v,t*1.7),xball(1.05+1.2*np.exp(-v*5))); return bloom(im,.35,(7,25,70),(.5,.36,.24))+A3(TH['ring'])*.6*np.exp(-v*14)
-SCENES={'body':body_scene,'hoop':hoop_scene,'arc':arc_scene,'final':final_scene}
+SCENES={'body':body_scene,'under':under_scene,'hoop':hoop_scene,'arc':arc_scene,'final':final_scene}
 def frame(r,i,flip=False):
     """r = what the page returned for this frame -> finished RGB picture"""
     t=r['t']; p=dec(r['txt'])
     if r['mode']=='card': return p[:,:,2::-1].copy()
     im=tone(SCENES[r['mode']](r,t))*VG+GR[i%4]
-    if flip and r['mode'] in('body','hoop'): im=im[:,::-1]
+    if flip and r['mode'] in('body','hoop','under'): im=im[:,::-1]
     p=p.astype(F)/255; a=p[...,3:]; return (cl(im*(1-a)+p[...,2::-1]*a)*255+.5).astype(np.uint8)

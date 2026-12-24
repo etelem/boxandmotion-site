@@ -55,6 +55,7 @@ S={'drive':dict(t0=19/30,bounce=[.80],step=[(.70,.5),(1.16,.7),(1.72,1)],squeak=
    'fadeaway':dict(t0=19/30,bounce=[.85],step=[(1.2,.8),(1.62,.9)],squeak=[(1.2,1.1),(1.45,.85),(1.64,1.2)],hands=1.12)}
 CUT=MOVE.endswith('+cut'); MOVE=MOVE.replace('+cut','')
 S['eurostep']={**S['drive'],'step':[(.70,.5),(1.16,1.2),(1.78,1.1)],'squeak':[(1.17,1.3),(1.42,.8),(1.79,.95)]}
+STAY=MOVE in('drive','fingerroll','eurostep')
 S=dict(S.get(MOVE,S['drive']))   # every finish at the rim shares the drive's footwork
 if CUT: S['bounce']=[]
 import subprocess
@@ -81,7 +82,10 @@ if MOVE=='dunk': fx(clunk(),MK-.02,1.5,0,.4); fx(boom(1.2,48),MK-.01,.9,0,.3)
 fx(swish(),MK-.04,.8 if MOVE=='dunk' else 1.7,0,.35); fx(boom(1.6),MK,1.2,0,.35); fx(whoosh(.9,5000,300,.15),MK,.7)
 hit=lambda a,g=1:(fx(kick(1.1,46,.2),a+.06,.8*g),fx(clap(),a+.06,.5*g))
 for a in(MK+.12,MK+.43,7.62,8.16,15-1.25,14.0625,14.375): hit(a)
-fx(whoosh(.3,300,3000),7.35,.6); fx(bounce(1.3),7.52,.6); fx(whoosh(.4,2500,300),9.2,.6)
+fx(whoosh(.3,300,3000),7.35,.6); fx(bounce(1.3),6.68 if STAY else 7.52,.6);
+if STAY: fx(lp(kick(.8,60,.08,60),900),6.68,1.1); fx(squeak(.9),6.72,.3,-.1)   # he lands under the rim
+if MOVE=='dunk': fx(whoosh(.42,350,5200,.8),MK+.14,1.,0,.2)   # the ball coming at the lens
+fx(whoosh(.4,2500,300),9.2,.6)
 if ARC=='quarters':
     for i in range(BARS-1): z=9.375+.15+i*2.1/(BARS-1); fx(kick(.9,46,.14),z,.7); fx(clap(),z,.35); fx(bell(67+i*3,.9),z,.32,-.4+.8*i/max(1,BARS-2),.4)
 elif ARC=='comeback':
