@@ -104,7 +104,7 @@ def page(cfg,rc,style):
     font=lambda n,f,x='': f"@font-face{{font-family:{n};src:url(file://{ST}/fonts/{f}.woff2);{x}}}"
     ar='font-weight:100 900;font-stretch:62% 125%;'
     css=font('Archivo','archivo',ar)+font('Archivo','archivo-ext',ar+'unicode-range:U+0100-02AF;')+font('Mono','mono')+font('Sans','sans')
-    js=[open(os.path.join(ST,f)).read() for f in('engine.js','moves.js','game.js','parts.js','finish.js',style.replace('inked','ink')+'.js')]
+    js=[open(os.path.join(ST,f)).read() for f in('engine.js','moves.js','game.js','parts.js','finish.js','views.js',style.replace('inked','ink')+'.js')]
     return G,'<!DOCTYPE html><meta charset="utf-8"><style>'+css+'body{margin:0}</style><canvas id="c"></canvas><script>const G='+json.dumps(G).replace('</','<\\/')+';</script>'+''.join(f'<script>{x}</script>' for x in js)
 
 ENC=['-c:v','libx264','-preset','veryfast','-crf','19','-maxrate','9M','-bufsize','14M','-g','60','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv']
@@ -147,7 +147,7 @@ def sampler(out):
         cfg=dict(team='B&M',us='B&M',them='---',home=False,number='',player=name.title(),hook=[name.title(),''],beat=['',''],clock='Q4 · 0:00',score_before=[0,0],score_make=[2,0],stamp=name,move=mv,final=dict(label='FINAL',us='',them='',us_pts=0,them_pts=0),star=dict(name='x',big=0,big_label='',lines=[]),kicker='')
         G,html=page(cfg,{},'inked'); G['demo']=name; html=re.sub(r'const G=\{',lambda m:'const G={"demo":'+json.dumps(name)+',',html,count=1)
         t,fr=(0 if mv=='stepback' else 19/30),[]
-        while t<(7.4 if mv in('dunk','drive','fingerroll','eurostep') else 6.6 if mv=='reverse' else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
+        while t<(7.4 if mv in('dunk','drive','fingerroll','eurostep','floater','reverse') else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
         frames(html,'inked',G,fr,ff.stdin.write); print(name,len(fr),flush=True)
     ff.stdin.close(); assert ff.wait()==0
 

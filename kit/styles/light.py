@@ -76,7 +76,7 @@ def build(ps,K='#3a4660'):
         A=np.maximum(A,full)
     m=np.hypot(N[...,0],N[...,1]); N*=np.where(m>.985,.985/np.maximum(m,1e-6),1)[...,None]; nz=np.sqrt(np.maximum(.02,1-(N**2).sum(-1)))
     # crop to screen
-    x0,y0=max(0,-X0),max(0,-Y0); x1,y1=min(w,W-X0),min(h,H-Y0)
+    x0,y0=max(0,-X0),max(0,-Y0); x1,y1=max(x0,min(w,W-X0)),max(y0,min(h,H-Y0))
     c=(slice(y0,y1),slice(x0,x1)); return dict(A=A[c],n=np.dstack([N,nz]).astype(F)[c],C=C[c],AO=AO[c],S=S[c]),(slice(Y0+y0,Y0+y1),slice(X0+x0,X0+x1))
 def sph(img,b,shade):
     cx,cy,r,rot=b[:4]; d,s=sphere(cx,cy,r,(.5+rot*.15,-.5,.35+rot)); y0=max(0,-s[0].start);x0=max(0,-s[1].start); y1=min(s[0].stop,H)-s[0].start; x1=min(s[1].stop,W)-s[1].start
@@ -164,12 +164,23 @@ def warp_fig(b,s,w):
     for q,v in b.items(): o[q]=cv2.remap(v,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
     return o
 def under_scene(r,t):
-    v=r['v']; hx,hy=r['hp']; f=r['figs'][0]; b=warp_fig(*build(f['p'],TH['kit']),r['warp']); X=r['x']; top=r.get('top')
+    """one lit frame from a moving-camera ending: under the net (dunk), above the rim (floater), behind the glass (reverse)"""
+    v=r['v']; hx,hy=r['hp']; view=r.get('view','under'); X=r['x']; cut=r.get('cut',5); ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; ft={k:q for k,q in ft.items() if q[0]['A'].size}; J={f['k']:f['j'] for f in r['figs']}
+    st,ss=ft['star']
+    if r.get('warp'): st,ss=warp_fig(st,ss,r['warp']),(slice(0,H),slice(0,W))
     if X:
-        beat=np.exp(-((t-TX)%.625)*5); im=np.zeros((H,W,3),F)+np.array(TH['xdark'],F)+(np.exp(-(((xx-hx)/560)**2+((yy-hy)/680)**2)))[...,None]*np.array(TH['xglow']*1.15,F); q=np.zeros((H,W),F)
-        for i in range(30): a=i*2*np.pi/30+.05; ln(q,[(hx+np.cos(a)*230,hy+np.sin(a)*230),(hx+np.cos(a)*2100,hy+np.sin(a)*2100)],1,.45)
-        for i in range(8): rr=190*1.5**((i+(t*1.6)%1)); cv2.ellipse(q,(int(hx),int(hy)),(int(rr),int(rr)),0,0,360,.42,1,cv2.LINE_AA)
-        im+=(q*cl((np.hypot(xx-hx,yy-hy)-200)/420))[...,None]*np.array(TH['grid'],F); add=lambda im,k,g: over_png(im,r[k],g,True); shade=xball(1.25)
+        beat=np.exp(-((t-TX)%.625)*5); im=np.zeros((H,W,3),F)+np.array(TH['xdark'],F)+(np.exp(-(((xx-hx)/560)**2+((yy-hy)/680)**2)))[...,None]*np.array(TH['xglow']*1.15,F)
+        if view!='over':
+            q=np.zeros((H,W),F)
+            for i in range(30): a=i*2*np.pi/30+.05; ln(q,[(hx+np.cos(a)*230,hy+np.sin(a)*230),(hx+np.cos(a)*2100,hy+np.sin(a)*2100)],1,.45)
+            for i in range(8): rr=190*1.5**((i+(t*1.6)%1)); cv2.ellipse(q,(int(hx),int(hy)),(int(rr),int(rr)),0,0,360,.42,1,cv2.LINE_AA)
+            im+=(q*cl((np.hypot(xx-hx,yy-hy)-200)/420))[...,None]*np.array(TH['grid'],F)
+        else: im=over_png(im,r['fl'],1.2,True)
+        shade=xball(1.25)
+    elif view=='over':
+        fl=1+2.*np.exp(-max(0,v)*4.5); im=over_png(np.zeros((H,W,3),F),r['fl'],1.); im*=(.1+1.05*np.exp(-(((xx-hx)/470)**2+((yy-hy-240)/760)**2)))[...,None]*np.array([1.,.93,.9],F)*fl; im+=(np.exp(-np.hypot((xx-hx)/360,(yy-hy)/420)**2))[...,None]*np.array(TH['haze'],F)*.7*fl; shade=nball
+    elif view=='glass':
+        k=1+2.4*np.exp(-max(0,v)*4.5); im=night(t,0,(60,60),2300,k,1.3); im+=(np.exp(-np.hypot((xx-hx)/430,(yy-hy)/560)**2))[...,None]*np.array(TH['haze']*1.6,F)*(.5+1.8*np.exp(-max(0,v)*4)); shade=nball
     else:
         z=1.35; im=np.zeros((H,W,3),F)+np.array(TH['dark'],F); cr=cv2.warpAffine(CROWD,np.array([[z,0,-560],[0,z,-120]],F),(W,H),flags=cv2.INTER_LINEAR); im+=cr*(.55*np.exp(-((yy-1500)/620)**2)+.05)[...,None]
         sm=np.roll(smoke,(int(-t*14),int(t*22)),(0,1))[::2,::2]; k=1+2.6*np.exp(-max(0,v)*4); q=beam(180,-260,.12,.13,[1,.84,.58],.3*k)+beam(900,-260,-.16,.15,TH['beam'],.34*k); im+=cv2.resize(q*(.55+.8*sm[...,None]),(W,H)); im+=(np.exp(-np.hypot((xx-hx)/430,(yy-hy)/560)**2))[...,None]*np.array(TH['haze']*2,F)*(.5+2.2*np.exp(-max(0,v)*4))
@@ -177,21 +188,33 @@ def under_scene(r,t):
         for i in range(9):
             a=-2.9+i*.34
             for j in(-1,0,1): x=hx+np.cos(a)*690+j*34*-np.sin(a); y=hy-60+np.sin(a)*640+j*34*np.cos(a); cv2.circle(rl,(int(x*8),int(y*8)),88,1.,-1,cv2.LINE_AA,3)
-        im+=rl[...,None]*np.array([1.5,1.35,1.1],F)+G(rl,26)[...,None]*np.array([1.4,1.05,.7],F)*1.6; g1=1.1+1.3*np.exp(-max(0,v)*5); add=lambda im,k,g: over_png(im,r[k],g1); shade=nball
-    im=add(im,'hb',1.5)
-    if X:
-        im*=1-.85*b['A'][...,None]; im+=xfig(b,*TH['XC'],.86+.22*beat,.026); sk,hot=bones(f['j'],t); im=im*(1-.6*sk[...,None])+sk[...,None]*np.array([1.4,1.35,1.5],F)*.9; hs=G(hot,5); im+=hot[...,None]*np.array([2.4,2.1,1.7],F)+hs[...,None]*np.array([1.6,.7,.2],F)
-    else: ov(im,light(b,TH['K1'],AMB,spec=.15),b['A'])
-    if r.get('ball') and v<0: sph(im,r['ball'],shade)
-    im=add(im,'hm',1.5)
-    if r.get('ball') and v>=0 and not top: sph(im,r['ball'],shade)
-    im=add(im,'hf',1.6)
-    if v>=0: im=make_fx(im,v,hx,hy,210,150); dust(im,t)
-    if r.get('ball') and v>=0 and top: sph(im,r['ball'],shade)
+        im+=rl[...,None]*np.array([1.5,1.35,1.1],F)+G(rl,26)[...,None]*np.array([1.4,1.05,.7],F)*1.6; shade=nball
+    gain={'hb':1.5,'hm':1.5,'hf':1.6,'gl':1.5} if X else dict.fromkeys(('hb','hm','hf','gl'),1.1+1.3*np.exp(-max(0,v)*5))
+    if r.get('guide') and X:
+        g=np.zeros((H,W),F)
+        for x_,y_,a in r['guide']: cv2.circle(g,(int(x_*8),int(y_*8)),32,float(a),-1,cv2.LINE_AA,3)
+    else: g=None
+    ops=r.get('ops') or (['hb','star','ball','hm','hf'] if v<0 else ['hb','star','hm','hf','fx','ball'] if r.get('top') else ['hb','star','hm','ball','hf'])
+    if v>=0 and 'fx' not in ops: ops=[*ops,'fx']
+    for o in ops:
+        if o=='star':
+            if X:
+                im[ss]*=1-.85*st['A'][...,None]; im[ss]+=xfig(st,*TH['XC'],.86+.22*beat,.026); sk,hot=bones(J['star'],t); im=im*(1-.6*sk[...,None])+sk[...,None]*np.array([1.4,1.35,1.5],F)*.9; hs=G(hot,5); im+=hot[...,None]*np.array([2.4,2.1,1.7],F)+hs[...,None]*np.array([1.6,.7,.2],F)
+            else: ov(im[ss],light(st,TH['K1'],AMB,spec=.15),st['A'])
+        elif o=='def':
+            if 'def' not in ft: continue
+            d,s=ft['def']
+            if X: im[s]*=1-.6*d['A'][...,None]; im[s]+=xfig(d,*TH['XD'],.52,.02)
+            else: dd=light(d,TH['KD'],TH['damb'],albedo=d['C']*0+A3(TH['dalb'])); q=np.dstack([dd*d['A'][...,None],d['A']]); q=cv2.GaussianBlur(q,(0,0),1.6); im[s]=im[s]*(1-q[...,3:])+q[...,:3]
+        elif o=='ball':
+            if r.get('ball'): sph(im,r['ball'],shade)
+        elif o=='fx': im=make_fx(im,v,hx,hy,210 if view!='glass' else 150,150 if view=='under' else 190 if view=='over' else 40); dust(im,t)
+        else: im=over_png(im,r[o],gain[o],bool(X))
+    if g is not None: im+=g[...,None]*np.array([1.7,.65,.14],F)
     im=bloom(im,.35 if X else .72,(7,25,70),(.5,.36,.24) if X else (.36,.28,.22))
-    return im+np.array([1.3,1.25,1.15],F)*np.exp(-max(0,v)*16)*(v>=0)+np.array([.5,.6,.9],F)*np.exp(-(t-5)*16)*(v<0)
+    return im+np.array([1.3,1.25,1.15],F)*np.exp(-max(0,v)*16)*(v>=0)+np.array([.5,.6,.9],F)*np.exp(-(t-cut)*16)*(v<0)
 def body_scene(r,t):
-    cam=r['cam'];gy=r['gy'];x=r['x'];fy=r.get('fy',gy); ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; J={f['k']:f['j'] for f in r['figs']}; N=X=None
+    cam=r['cam'];gy=r['gy'];x=r['x'];fy=r.get('fy',gy); ft={f['k']:build(f['p'],TH['kit'] if f['k']=='star' else '#3a4660') for f in r['figs']}; ft={k:q for k,q in ft.items() if q[0]['A'].size}; J={f['k']:f['j'] for f in r['figs']}; N=X=None   # a player still off screen has nothing to light
     if x<1:
         v_=r.get('v'); k_=1 if v_ is None else 1+2.2*np.exp(-v_*4.5); im=night(t,r['world'],cam,gy,k_,1+(r.get('zoom',1)-1)*.6)
         if r.get('bk'): im=over_png(im,r['bk'],1.)
