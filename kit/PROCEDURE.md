@@ -165,7 +165,11 @@ Build everything first (research, configs, reels, frame checks, the Short config
         (inked about 1 minute, X-ray about 8: run it in the background and wait). Add `--late` after 8:30 AM ET (inked, fast).
         `moment.mp4` + `moment.jpg` are the silent loop on the game page: keep them when `short.mp4` is cleaned up.
      3. `bash kit/push_site.sh "Styled Short: <key>"`, wait 3 minutes, use the printed thumbnail offset, and post as below.
-     4. Exit code 3 or any error: keep the Short that step 7 built, post that one, and say so in the report. Never delay the post for a redraw.
+     The moves it can draw: layup, finger roll, floater, Euro step, reverse layup, dunk, catch-and-shoot, pull-up, step-back and
+        fadeaway, each picked from the recap's own sentence about the play (so name the finish there exactly as the sources do, and
+        say if he got it off a pass). So a DUNK can be the pick: write its Short file with `"play_type": "drive"` even though
+        `make_playshort.py` can't draw it; if the redraw then fails, post the next best game's Short instead.
+     4. Exit code 3 (a lob, tip-in, putback or hook) or any error: keep the Short that step 7 built, post that one, and say so in the report. Never delay the post for a redraw.
      Players are drawn from `kit/looks.json` (approved or proposed); no look on file = X-ray from start to finish.
 3. **Post that one Short** to YouTube and X (and TikTok/Instagram if connected) with the settings in step 2 below. First check
    Buffer (`list_posts`, status sent): a channel that already has a post today gets nothing more. For a deep dive: `assets.video.url` is the queue entry's `mp4`; title, description and X main post come from the entry

@@ -46,11 +46,17 @@ def glass():
     for i in range(70):
         k=rng.random()**1.6*1.4; f=rng.uniform(2200,9500); n=int(k*SR); u=T(d-k)[:len(t)-n]; x[n:n+len(u)]+=np.sin(2*np.pi*f*u)*np.exp(-u/.05)*rng.uniform(.05,.28)
     return x
+def clunk(): t=T(.8); return (np.sin(2*np.pi*70*t)*np.exp(-t/.12)*1.3+bp(nz(.8),700,3500)*np.exp(-t/.03)*1.2+np.sin(2*np.pi*523*t)*np.exp(-t/.2)*.12)
 MOVE,ARC,BARS,OUT,CNT=sys.argv[1],sys.argv[2],int(sys.argv[3]),sys.argv[4],int(sys.argv[5])
 S={'drive':dict(t0=19/30,bounce=[.80],step=[(.70,.5),(1.16,.7),(1.72,1)],squeak=[(.70,.95),(1.16,1.15),(1.73,.9)],hands=1.08),
    'pullup':dict(t0=19/30,bounce=[.80],step=[(.70,.5),(1.16,.7),(1.62,.9),(1.80,.7)],squeak=[(.70,.95),(1.62,1.15),(1.80,.9)],hands=1.08),
    'catch':dict(t0=19/30,bounce=[],step=[(.92,.8)],squeak=[(.93,1.05),(1.7,.9)],hands=1.22),
-   'stepback':dict(t0=0,bounce=[.15,.86],step=[(1.74,.8)],squeak=[(.34,1),(.62,.9),(1.16,1.15),(1.74,.85),(1.8,1.1)],hands=1.42)}[MOVE]
+   'stepback':dict(t0=0,bounce=[.15,.86],step=[(1.74,.8)],squeak=[(.34,1),(.62,.9),(1.16,1.15),(1.74,.85),(1.8,1.1)],hands=1.42),
+   'fadeaway':dict(t0=19/30,bounce=[.85],step=[(1.2,.8),(1.62,.9)],squeak=[(1.2,1.1),(1.45,.85),(1.64,1.2)],hands=1.12)}
+CUT=MOVE.endswith('+cut'); MOVE=MOVE.replace('+cut','')
+S['eurostep']={**S['drive'],'step':[(.70,.5),(1.16,1),(1.72,1.1)],'squeak':[(1.16,1.2),(1.74,.85)]}
+S=dict(S.get(MOVE,S['drive']))   # every finish at the rim shares the drive's footwork
+if CUT: S['bounce']=[]
 import subprocess
 B=.625; MK=6.25; OFF=17.07-MK
 raw=subprocess.run(f"ffmpeg -loglevel error -ss {OFF} -t {DUR} -i '{MUSIC}' -ac 2 -ar {SR} -f f32le -",shell=True,capture_output=True).stdout
@@ -70,7 +76,8 @@ u=T(1.47); fx(np.sin(ph(140*(7.5)**(u/1.47)))*(u/1.47)**1.6*.16*(1+.4*np.sin(2*n
 fx(bell(91,1.4),R_-.01,.4,.1,.8); fx(bp(nz(.12),2500,8000)*np.exp(-T(.12)/.03),R_,.6); fx(whoosh(.7,400,3500,.35),R_,.7,.2,.4)
 fx(whoosh(1.25,200,1800,.8),C,.9,0,.3); fx(riser(1.25,250,5200),C,.7)
 for k in range(2): fx(kick(.9,42,.16,30),C+k*B,.8)
-fx(swish(),MK-.04,1.7,0,.35); fx(boom(1.6),MK,1.2,0,.35); fx(whoosh(.9,5000,300,.15),MK,.7)
+if MOVE=='dunk': fx(clunk(),MK-.02,1.5,0,.4); fx(boom(1.2,48),MK-.01,.9,0,.3)
+fx(swish(),MK-.04,.8 if MOVE=='dunk' else 1.7,0,.35); fx(boom(1.6),MK,1.2,0,.35); fx(whoosh(.9,5000,300,.15),MK,.7)
 hit=lambda a,g=1:(fx(kick(1.1,46,.2),a+.06,.8*g),fx(clap(),a+.06,.5*g))
 for a in(MK+.12,MK+.43,7.62,8.16,15-1.25,14.0625,14.375): hit(a)
 fx(whoosh(.3,300,3000),7.35,.6); fx(bounce(1.3),7.52,.6); fx(whoosh(.4,2500,300),9.2,.6)

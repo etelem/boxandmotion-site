@@ -4,16 +4,19 @@
      --style auto|xray|inked   auto (default) follows the rules below
      --late                    data came in late: use the fast inked style
      --clip reels/<key>/moment.mp4  also cut the play as a small silent loop for the game page (plus moment.jpg)
+     --moves sampler.mp4       every move once on an unnamed figure in our own colours (no game, no names): for checking the drawings
      --stills 1.5,4.2 out.jpg  draw a few frames instead of the video (check these first)
 
 X-RAY  = the shot that decided the game: it tied the game or took the lead in the last 5 minutes of the 4th or in overtime,
          or it is stamped GAME-WINNER, BUZZER-BEATER or DAGGER. Also any player with no look on file (he stays in X-ray throughout).
 INKED  = a big night with no single deciding shot.
-Optional keys in the Short config: "style", "move" (drive, pullup, catch, stepback), "hand": "left", "floater": true,
+Moves: drive (layup), fingerroll, floater, eurostep, reverse, dunk, pullup, stepback, catch, fadeaway. The script picks one from the
+recap's own sentence about the play. "cut": true = he catches a pass on the way to the rim instead of dribbling.
+Optional keys in the Short config: "style", "move" (any of the above), "cut", "hand": "left",
 "close": [line, big line], and "arc" for the middle section (default: the lead at every quarter break):
   {"type": "comeback", "down": 6, "title": ["DOWN 6.", "1:07 LEFT."], "steps": [[0.12, 82, 88, "1:07 left"], ...], "slam": "OVERTIME.", "slam2": "..."}
   {"type": "streak", "n": 9, "mark": "L", "title": ["9 STRAIGHT LOSSES", "TO THE THUNDER."], "slam": "SNAPPED."}
-Only put facts there that the recap's sources give. Exit code 3 = this play can't be drawn honestly (a dunk, tip or lob):
+Only put facts there that the recap's sources give. Exit code 3 = this play can't be drawn honestly (a lob, tip-in, putback or hook):
 use make_playshort.py for that game instead."""
 import sys, os, json, re, subprocess, time, colorsys, tempfile, argparse
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE); ST=os.path.join(HERE,'styles'); sys.path[:0]=[HERE,ST]
@@ -62,9 +65,14 @@ def pick_move(cfg,rc):
     if cfg.get('move'): return cfg['move']
     head=re.split(r' that | which |, (?:right )?after |, his |\. |; ',(rc.get('play') or {}).get('comment',''))[0].lower()
     own=' '.join([*cfg['hook'],*(cfg.get('beat') or cfg.get('ft_line') or [])[:1],cfg.get('stamp','')]).lower()
+    if re.search(r'\balley|\blob\b|\btip-?in|\btipped|put-?back|\bhook\b',head): sys.exit('SKIP: a lob, tip-in, putback or hook shot is not drawn by this kit yet; use make_playshort.py')
+    feed=bool(re.search(r"\bpass\b|\bfeed|\bfound\b|\bcut|\binbound",head)) and not re.search(r'\bdriv|\brunning|pull-?up|step-?back',head)
+    for k,rx in(('dunk',r'\bdunk|\bslam'),('eurostep',r'euro-?\s?step'),('fingerroll',r'finger-?\s?roll'),('reverse',r'\breverse'),('floater',r'floater|\brunner\b|teardrop'),('fadeaway',r'fade-?\s?away|\bfading|turn-?around')):
+        if re.search(rx,head) or (not head and re.search(rx,own)):
+            if k!='floater' and feed: cfg['cut']=True   # he caught a pass on the move: no dribble is drawn
+            return k
     if cfg.get('play_type')=='drive':
-        if re.search(r'\bdunk|\balley|\blob\b|\btip-?in|\bputback',head+' '+own): sys.exit('SKIP: a dunk, lob or tip is not drawn by this kit; use make_playshort.py')
-        if 'floater' in head+' '+own: cfg['floater']=True
+        if feed: cfg['cut']=True
         return 'drive'
     for text in(head,own):
         for k,rx in(('stepback',r'step-?back|steps back'),('pullup',r'pull-?up|pulls up|off the dribble'),('catch',r"\bpass\b|catch|\bfeed|\bfound\b|kick-?out|corner|assist|inbound")):
@@ -92,7 +100,7 @@ def page(cfg,rc,style):
     if look.get('beard'): a=look.get('stubble',1)*.85; beard=hx([x*(1-a)+y*a for x,y in zip(rgb(skin),rgb(hair))])
     th=theme(cfg['us'],cfg['them'],kit); th['gear']=[look[x] for x in('wristband','legSleeve') if look.get(x)]
     left=cfg.get('hand')=='left' or (cfg.get('hand')!='right' and cfg['player'] in LEFT)
-    G=dict(cfg=cfg,recap=rc.get('D'),theme=th,kit=kit,look=look,beard=beard,number=str(cfg['number']),move=pick_move(cfg,rc),noLook=not known and style=='xray',left=left,style=style)
+    G=dict(cfg=cfg,recap=rc.get('D'),theme=th,kit=kit,look=look,beard=beard,number=str(cfg['number']),move=pick_move(cfg,rc),cut=bool(cfg.get('cut')),noLook=not known and style=='xray',left=left,style=style)
     font=lambda n,f,x='': f"@font-face{{font-family:{n};src:url(file://{ST}/fonts/{f}.woff2);{x}}}"
     ar='font-weight:100 900;font-stretch:62% 125%;'
     css=font('Archivo','archivo',ar)+font('Archivo','archivo-ext',ar+'unicode-range:U+0100-02AF;')+font('Mono','mono')+font('Sans','sans')
@@ -107,7 +115,7 @@ def frames(html,style,G,fr,sink):
     cv2.setNumThreads(1); err=[]
     if style=='xray':
         import light as Lt
-        Lt.TH.update({k:(np.array(v,np.float32) if isinstance(v,list) and v and isinstance(v[0],float) else v) for k,v in G['theme'].items()}); Lt.make_crowd()
+        Lt.TH.update({k:(np.array(v,np.float32) if isinstance(v,list) and v and isinstance(v[0],float) else v) for k,v in G['theme'].items()}); Lt.make_crowd(); Lt.PE=6.2 if G['move']=='dunk' else 4.35
     with sync_playwright() as p:
         b=p.chromium.launch(args=['--allow-file-access-from-files']); pg=b.new_page(); pg.on('pageerror',lambda e:err.append(str(e)))
         f=tempfile.NamedTemporaryFile('w',suffix='.html',delete=False,encoding='utf-8'); f.write(html); f.close(); pg.goto('file://'+f.name)
@@ -130,8 +138,22 @@ def part(html,style,G,a,b,out):
     ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error',*src,'-framerate',str(FPS),'-i','-','-vf',vf,*ENC,out],stdin=subprocess.PIPE)
     frames(html,style,G,range(a,b),lambda o: ff.stdin.write(o.tobytes() if style=='xray' else o)); ff.stdin.close(); assert ff.wait()==0
 
+def sampler(out):
+    """one clip per move: our own colours, no player, no team, no score"""
+    TEAMS['B&M']=dict(name='Box & Motion',c1='#2a2e38',c2='#FF5A1F'); TEAMS['---']=dict(name='Defense',c1='#5b6678',c2='#8792a6')
+    L=[('drive','LAYUP'),('fingerroll','FINGER ROLL'),('floater','FLOATER'),('eurostep','EURO STEP'),('reverse','REVERSE LAYUP'),('dunk','DUNK'),('catch','CATCH AND SHOOT'),('pullup','PULL-UP'),('stepback','STEP-BACK'),('fadeaway','FADEAWAY')]
+    ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-stream_loop','-1','-i',os.path.join(HERE,'music','courtside-breakbeat.mp3'),'-map','0:v','-map','1:a','-shortest','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',*ENC,'-crf','23','-maxrate','5M','-c:a','aac','-b:a','160k','-movflags','+faststart',out],stdin=subprocess.PIPE)
+    for mv,name in L:
+        cfg=dict(team='B&M',us='B&M',them='---',home=False,number='',player=name.title(),hook=[name.title(),''],beat=['',''],clock='Q4 · 0:00',score_before=[0,0],score_make=[2,0],stamp=name,move=mv,final=dict(label='FINAL',us='',them='',us_pts=0,them_pts=0),star=dict(name='x',big=0,big_label='',lines=[]),kicker='')
+        G,html=page(cfg,{},'inked'); G['demo']=name; html=re.sub(r'const G=\{',lambda m:'const G={"demo":'+json.dumps(name)+',',html,count=1)
+        t,fr=(0 if mv=='stepback' else 19/30),[]
+        while t<(6.6 if mv=='dunk' else 5): fr.append(t*FPS); t+=(1.7 if 2.6<t<4.0 else 1)/FPS
+        frames(html,'inked',G,fr,ff.stdin.write); print(name,len(fr),flush=True)
+    ff.stdin.close(); assert ff.wait()==0
+
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(); ap.add_argument('config'); ap.add_argument('--style',default='auto'); ap.add_argument('--late',action='store_true'); ap.add_argument('--stills',nargs=2); ap.add_argument('--out'); ap.add_argument('--part',nargs=3); ap.add_argument('--clip'); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('config',nargs='?'); ap.add_argument('--moves'); ap.add_argument('--style',default='auto'); ap.add_argument('--late',action='store_true'); ap.add_argument('--stills',nargs=2); ap.add_argument('--out'); ap.add_argument('--part',nargs=3); ap.add_argument('--clip'); a=ap.parse_args()
+    if a.moves: sampler(a.moves); sys.exit()
     cfg=json.load(open(a.config)); rc=recap_for(a.config,cfg); known=bool(look_for(cfg['player'])[0])
     miss=[k for k in('player','hook','clock','us','them','score_before','score_make','stamp','final','star','number') if not cfg.get(k) and cfg.get(k)!=0]
     if miss: print('SKIP: the Short file has no',', '.join(miss),'- use make_playshort.py'); sys.exit(3)
@@ -150,7 +172,7 @@ if __name__=='__main__':
     cut=175 if style=='xray' else (f0+f1)//2; ps=[]
     for i,(x,y) in enumerate(((f0,cut),(cut,f1))): ps.append(subprocess.Popen([sys.executable,os.path.abspath(__file__),a.config,'--style',style,'--part',str(x),str(y),f'{wd}/{i}.mp4']))
     if any([p.wait() for p in ps]): sys.exit('render failed')
-    subprocess.run([sys.executable,os.path.join(ST,'sound.py'),G['move'],(cfg.get('arc') or {}).get('type','quarters'),str(len(re.findall(r'\[\d+, ?\d+\]',re.search(r'quarters: (.*)',G['recap'] or 'quarters: ').group(1)))+(1 if 'OT' in cfg['final'].get('label','') else 0) or 4),f'{wd}/mix.wav',str((cfg.get('arc') or {}).get('down') or (cfg.get('arc') or {}).get('n') or 0)],check=True)
+    subprocess.run([sys.executable,os.path.join(ST,'sound.py'),G['move']+('+cut' if G['cut'] else ''),(cfg.get('arc') or {}).get('type','quarters'),str(len(re.findall(r'\[\d+, ?\d+\]',re.search(r'quarters: (.*)',G['recap'] or 'quarters: ').group(1)))+(1 if 'OT' in cfg['final'].get('label','') else 0) or 4),f'{wd}/mix.wav',str((cfg.get('arc') or {}).get('down') or (cfg.get('arc') or {}).get('n') or 0)],check=True)
     open(f'{wd}/l.txt','w').write(f"file '{wd}/0.mp4'\nfile '{wd}/1.mp4'\n"); tmp=out+'.tmp.mp4'
     subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',f'{wd}/l.txt','-i',f'{wd}/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-2:LRA=12,alimiter=limit=0.8:level=false,aresample=48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',tmp],check=True); os.replace(tmp,out)
     n=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',out],capture_output=True,text=True).stdout.strip().strip(',')); assert n==f1-f0,(n,f1-f0)

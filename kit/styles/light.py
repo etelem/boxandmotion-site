@@ -152,7 +152,9 @@ def body_scene(r,t):
         im=night(t,r['world'],cam,gy,1.+.0*t)
         if r.get('bk'): im=over_png(im,r['bk'],1.)
         st,ss=ft['star']; mid=(ss[1].start+ss[1].stop)/2; im*=(1-.6*np.exp(-(((xx-mid)/210)**2+((yy-gy-4)/26)**2)*1.5)*r.get('gr',1.))[...,None]
-        if 'def' in ft: d,s=ft['def']; dd=light(d,TH['KD'],TH['damb'],albedo=d['C']*0+A3(TH['dalb'])); q=np.dstack([dd*d['A'][...,None],d['A']]); q=cv2.GaussianBlur(q,(0,0),2.4); im[s]=im[s]*(1-q[...,3:])+q[...,:3]
+        def guard():
+            if 'def' in ft: d,s=ft['def']; dd=light(d,TH['KD'],TH['damb'],albedo=d['C']*0+A3(TH['dalb'])); q=np.dstack([dd*d['A'][...,None],d['A']]); q=cv2.GaussianBlur(q,(0,0),2.4); im[s]=im[s]*(1-q[...,3:])+q[...,:3]
+        if not r.get('dfront'): guard()
         lit=light(st,TH['K1'],AMB,spec=.15)
         # floor reflection
         y1=ss[0].stop; h=min(H-int(gy)-4,300)
@@ -164,6 +166,7 @@ def body_scene(r,t):
             ref=G(ref,8)*np.linspace(.4,0,h,dtype=F)[:,None,None]; v=im[int(gy)+4:int(gy)+4+h,ss[1]]; v[:]=v*(1-ref[...,3:]*.6)+ref[...,:3]
         if r.get('bf'): sph(im,r['ball'],nball)
         ov(im[ss],lit,st['A'])
+        if r.get('dfront'): guard()
         if r.get('ball') and not r.get('bf'):
             b=r['ball']
             if b[4]:

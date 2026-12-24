@@ -1,6 +1,6 @@
 // Turns the nightly Short config (kit/shorts/<key>.json) and the recap config into everything the scenes need. Only what the files say.
 const D=G.recap?new Function(G.recap+';return D')():null,CF=G.cfg,TH=G.theme,HI=TH.accent;
-const MV=MOVES[G.move],T0=MV.t0,THREE=!!CF.three||CF.score_make[0]-CF.score_before[0]==3;
+const MV={...MOVES[G.move]},T0=MV.t0,THREE=!!CF.three||CF.score_make[0]-CF.score_before[0]==3;
 KIT.STAR=G.kit;
 const LKS=G.look,STAR={...{armFront:1},kit:KIT.STAR,num:G.number,numc:G.kit.n,numo:G.kit.no,skin:LKS.skin,hair:LKS.hairColor||'#121010',hs:LKS.hair||'crop',beard:G.beard||undefined,wrist:LKS.wristband,sleeve:LKS.legSleeve,mass:cl(CF.build?.mass||1,.92,1.1)},TALL=cl(CF.build?.tall||1,.93,1.1);
 const HOOK=CF.hook.map(s=>s.toUpperCase()),BEAT=(CF.beat||CF.ft_line||[]).map(s=>s.toUpperCase()),NAMED=HOOK.join(' ').includes(CF.player.toUpperCase());
@@ -18,5 +18,10 @@ function fit(s,z,max,min=.7){const w=wid(s,z);if(w<=max)return[[s,z]];if(max/w>=
 // stack lines up from a baseline; returns [text,size,y,index of the source line]
 function stack(ls,bottom,max,gap=.96){const r=[];ls.forEach(([s,z],i)=>fit(s,z,max).forEach(q=>r.push([...q,0,i])));let y=bottom;for(let i=r.length-1;i>=0;i--){r[i][2]=y;y-=r[i][1]*gap}return r}
 function stackTop(ls,top,max,gap=.92,min=.7){const r=[];let y=top;ls.forEach(([s,z],i)=>fit(s,z,max,min).forEach(q=>{y+=q[1]*gap*(r.length?1:.74);r.push([...q,y,i])}));return r}
-const bodyAt=t=>{const slow=t>=LX,u=cl((t-LX)/(LC-LX)),sb=MV.s*(1+(MV.rim?.02:.03)*seg(t,T0,2.4))+(slow?(MV.rim?.2:.42)*E.io(u):0),sl=slow?(MV.rim?44:56)*u:0;return{p:up(MV.pose(t)),s:sb*TALL,sb,x:MV.x(t),y:(MV.rim?1800:1790)-MV.lift(t)+sl,gy:(MV.rim?1800:1790)+sl,sl}};
+if(G.cut&&G.move=='fadeaway'){MV.pass=1.0;MV.from=-1;MV.ball=null;MV.snd={...MV.snd,bounce:[]}}
+if(G.cut&&MV.rim){MV.pass=1.07;MV.snd={...MV.snd,bounce:[]}}
+// where everything stands at time t: the star (feet), the hoop, the defender. Dunks push in on the rim at the end.
+const zoomAt=t=>MV.dunk&&t>=LC?1.62+.1*E.io(cl((t-LC)/(LM-LC))):1;
+const bodyAt=t=>{const slow=t>=LX,u=cl((t-LX)/(LC-LX)),sb=MV.s*(1+(MV.rim?.02:.03)*seg(t,T0,2.4))+(slow?(MV.rim?.2:.42)*E.io(u):0),sl=slow?(MV.rim?44:56)*u:0,g0=(MV.rim?1800:1790)+sl,z=MV.z?MV.z(t):0,s=sb*TALL*(1+.07*z),lf=MV.lift(t)-(MV.dunk?(TALL-1)*285*sb*cl(MV.lift(t)/300):0),hx=988+1140-MV.w(t)+(MV.hoopdx||0),hy=g0-372*sb,d=MV.def(t),dz=MV.dz?MV.dz(t):0,k=zoomAt(t),P=(x,y)=>k==1?[x,y]:[655+(x-(hx-29*sb))*k,760+(y-hy)*k],b0=P(MV.x(t),g0-lf+62*z),f0=P(0,g0+62*z),h0=P(hx,hy),e0=P(d.dx,g0+22+62*dz-d.dl);
+ return{raw:MV.pose(t),p:up(MV.pose(t)),s:s*k,sb:sb*k,x:b0[0],y:b0[1],gy:f0[1],sl,dir:MV.dir?MV.dir(t):1,hoop:h0,def:{...d,x:e0[0],y:e0[1],s:sb*k*.98*(1+.07*dz)},k}};
 const QB=ARC&&ARC.type=='quarters'?(()=>{const n=ARC.m.length,w=948/n,mx=Math.max(8,...ARC.m.map(Math.abs));return ARC.m.map((m,i)=>({m,lab:ARC.lab[i],x:66+w*(i+.5),w:w*.62,h:Math.abs(m)/mx*330,a:i==n-1?2.42:.15+i*2.1/(n-1)}))})():[];

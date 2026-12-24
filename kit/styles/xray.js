@@ -6,7 +6,7 @@ const shadeB=(y0,a=.92)=>{c.fillStyle=grad(0,y0,0,H,[0,'rgba(3,6,12,0)'],[.4,`rg
 const DIM='rgba(255,255,255,.7)';
 function headX(t){c.fillStyle=grad(0,0,0,560,[0,'rgba(3,6,12,.82)'],[1,'rgba(3,6,12,0)']);c.fillRect(0,0,W,560);const post=t>=LM;
  if(t<LS){const s=t>=LH?SH:post?SM:SB,fl=post?1+.22*Math.exp(-(t-LM)*7):1;let x=70;const put=(v,col,w,k=1)=>{F(v,x,142,56,col,{al:'left',w,sx:k,sy:k});x+=wid(v,56,{w})+18};put(CF.us,'#fff',800);put(''+s[0],post?HI:'#fff',900,fl);x+=30;put(CF.them,DIM,800);put(''+s[1],DIM,900);MONO(CF.clock,1010,138,38,'#fff',{al:'right'});c.fillStyle='rgba(255,255,255,.35)';c.fillRect(70,172,940,2)}
- if(t<LX+.1){if(!NAMED)say(t,CF.player.toUpperCase(),238,DIM,-1,LX-.25,54);for(const[s,z,y,i]of stackTop([[HOOK[0],150],[HOOK[1],150]],NAMED?212:262,950,.92,.5))say(t,s,y,i?HI:'#fff',-1,LX-(i?.2:.25),z)}
+ if(t<LX+.1){if(!NAMED)say(t,CF.player.toUpperCase(),238,DIM,-1,LX-.25+(MV.txtEnd||0),54);for(const[s,z,y,i]of stackTop([[HOOK[0],150],[HOOK[1],150]],NAMED?212:262,950,.92,.5))say(t,s,y,i?HI:'#fff',-1,LX-(i?.2:.25)+(MV.txtEnd||0),z)}
  if(post&&t<LH){big(t,CF.stamp.replace(/\.?$/,'.'),1590,'#fff',LM+.12,300);big(t,`${SM[0]}–${SM[1]}`,1790,HI,LM+.43,220)}
  if(t>=LH&&t<LS){shadeB(1200);for(const[s,z,y,i]of stack(BEAT.map((s,i)=>[s,i?124:170]),1790,950))big(t,s,y,i?HI:'#fff',i?LH+.66:LH+.12,z)}
  if(t>=LS&&t<LP)arcText(t-LS,t);
@@ -28,17 +28,17 @@ function arcArt(v){if(!ARC)return;c.lineJoin=c.lineCap='round';const st=(w,col,f
   for(let i=0;i<n;i++){const a=v-.1-i*dt;if(a<0)continue;const r_=Math.floor(i/cols),inRow=Math.min(cols,n-r_*cols);let x=540+(i%cols-(inRow-1)/2)*gx,y=cy+(r_-(rows-1)/2)*gy,al=1;if(sn>0){const e=1-Math.exp(-sn*3.2);x+=(x-540+(i%2-.5)*30)*e*2.4;y+=(y-cy)*e*2.4+sn*sn*300;al=Math.max(0,1-sn*1.3)}const rr=R*(1+.5*Math.exp(-a*12)),on=i<left||ARC.type!='comeback',col=on?(ARC.good?HI:TH.opp):HI;c.globalAlpha=al*(on?1:.4);c.beginPath();c.arc(x,y,on?rr:R,0,TAU);st(on?7:4,col);c.globalAlpha=al;if(!on){c.beginPath();c.moveTo(x-R*.4,y+4);c.lineTo(x-R*.1,y+R*.35);c.lineTo(x+R*.45,y-R*.33);st(13,HI)}else if(ARC.mark)F(ARC.mark,x,y+R*.36,R,'',{k:9,kc:col});else{c.globalAlpha=al*.25;c.beginPath();c.arc(x,y,rr*.62,0,TAU);c.fillStyle=col;c.fill()}}}
  if(sn>0)for(let i=0;i<3;i++){const z=sn-i*.1;if(z>0&&z<.9){c.globalAlpha=1-z/.9;c.beginPath();c.arc(540,ARC.type=='quarters'?1000:ARC.type=='comeback'?805:1000,250+z*1100,0,TAU);st(18*(1-z/.9)+1,HI)}}c.globalAlpha=1}
 // ---------- one frame ----------
-const RELB=(()=>{const b=bodyAt(LR);return[b.x+b.p.b[0]*b.s,b.y+b.p.b[1]*b.s]})();
+const RELB=(()=>{const b=bodyAt(LR);return[b.x+b.dir*b.p.b[0]*b.s,b.y+b.p.b[1]*b.s]})();
 function frameX(t){const loop=t>LD_-.35?E.io(cl((t-(LD_-.35))/.32)):0;const r=frameX0(t);if(loop)r.loop=loop;return r}
 function frameX0(t){T=t;const r={t,txt:layer(()=>headX(t)),figs:[],mode:'body',gr:1};
- if(t<LC){const slow=t>=LX,B=bodyAt(t),{s,sb,p}=B,cm=t>LR?E.in(cl((t-LR)/(LC-LR))):0,px=-cm*(MV.rim?150:430),py=cm*(MV.rim?190:330),w=MV.w(t);r.cam=[px,py];r.world=w;r.gr=MV.lift(t)>0?(t<MV.up?.7:.45):1;const x=B.x+px,y=B.y+py;r.gy=B.gy+py;r.s=s;
-  r.figs.push({k:'star',...grabFig(p,{...OP,...STAR,mass:OP.mass*STAR.mass+.03,x,y,s,sway:t<1?-1.5:t<2?-.7:.4})});
-  const d=MV.def(t);r.figs.push({k:'def',...grabFig(up(d.p),{...OP,x:d.dx+px,y:B.gy+22-d.dl+py,s:sb*.98,dir:d.dir,sway:-.5})});
-  if(MV.rim){const hx=988+1140-w+px+(CF.floater?110:0),hy=B.gy+py-372*sb;if(hx<1500){r.bk=layer(()=>sideHoop(hx,hy,sb,0));if(slow||t>LX-.1||G.noLook)r.xk=layer(()=>sideHoop(hx,hy,sb,1))}r.hp=[hx,hy]}
-  const bl=MV.ball&&MV.ball(t);let b=bl?[x+bl[0]*s,bl[1]>-60?B.gy+py+bl[1]*s:y+(bl[1]-15)*s]:[x+p.b[0]*s,y+p.b[1]*s];
-  if(MV.pass&&t<MV.pass){const u=cl((t-T0)/(MV.pass-T0)),e=bodyAt(MV.pass),q=[e.x+e.p.b[0]*e.s,e.y+e.p.b[1]*e.s];b=[lerp(1240,q[0],u),lerp(q[1]-150,q[1],u)-50*Math.sin(u*Math.PI)]}
-  if(t>LR){const v=t-LR;let vx=560,vy=-560,g=170,V=1.56;if(MV.rim){V=1.15;g=CF.floater?420:330;vx=(r.hp[0]-px-29*sb-RELB[0])/V;vy=((r.hp[1]-py)-10-RELB[1]-g*V*V)/V}b=[RELB[0]+vx*v+px,RELB[1]+vy*v+g*v*v+py];r.path=[RELB[0]+px,RELB[1]+py,vx,vy,g,v,MV.rim?V:v+.55]}
-  r.bf=MV.beh&&MV.beh(t)?1:0;const fly=MV.pass&&t<MV.pass;r.ball=[b[0],b[1],13.4*sb,t<1.4?t*(fly?13:8):11+(t-1.4)*.5-(t>LR?(t-LR)*(MV.rim?-2:9):0),fly?1:0];r.x=G.noLook?1:t<LX-.02?0:cl((t-(LX-.02))/.34)}
+ if(t<LC||MV.dunk&&t<LM){const slow=t>=LX,B=bodyAt(t),{s,sb,p,dir}=B,cm=t>LR&&!MV.dunk?E.in(cl((t-LR)/(LC-LR))):0,px=-cm*(MV.rim?150:G.move=='fadeaway'?150:430),py=cm*(MV.rim?190:330),w=MV.w(t);r.cam=[px,py];r.world=w;r.gr=MV.lift(t)>0?(t<MV.up?.7:.45):1;const x=B.x+px,y=B.y+py;r.gy=Math.min(B.gy+py,H+400);r.s=s;
+  r.figs.push({k:'star',...grabFig(p,{...OP,...STAR,mass:OP.mass*STAR.mass+.03,x,y,s,dir:Math.abs(dir)<.3?(dir<0?-.3:.3):dir,sway:t<1?-1.5:t<2?-.7:.4})});
+  const d=B.def,dg=grabFig(up(d.p),{...OP,x:d.x+px,y:d.y+py,s:d.s,dir:d.dir,sway:-.5});if(dg.p.length)r.figs.push({k:'def',...dg});r.dfront=MV.front&&MV.front(t)?1:0;
+  if(MV.rim){const hx=B.hoop[0]+px+(CF.floater&&G.move=='drive'?110:0),hy=B.hoop[1]+py,zz=sb*.245,pre=slow||t>LX-.1||G.noLook;if(hx<1700&&hx>-600){if(MV.frontal){const both=xr=>()=>{hoopL('back',zz,hx,hy,-1,xr);hoopL('front',zz,hx,hy,-1,xr)};r.bk=layer(both(false));if(pre)r.xk=layer(both(true))}else{r.bk=layer(()=>sideHoop(hx,hy,sb,0));if(pre)r.xk=layer(()=>sideHoop(hx,hy,sb,1))}}r.hp=[MV.frontal?hx+29*sb:hx,hy]}
+  const bl=MV.ball&&MV.ball(t);let b=bl?[x+dir*bl[0]*s,bl[1]>-60?B.gy+py+bl[1]*s:y+(bl[1]-15)*s]:[x+dir*p.b[0]*s,y+p.b[1]*s];
+  if(MV.pass&&t<MV.pass){const u=cl((t-T0)/(MV.pass-T0)),e=bodyAt(MV.pass),q=[e.x+e.dir*e.p.b[0]*e.s,e.y+e.p.b[1]*e.s];b=[lerp(MV.from?-160:1240,q[0],u),lerp(q[1]-150,q[1],u)-50*Math.sin(u*Math.PI)]}
+  if(t>LR&&!MV.dunk){const v=t-LR;let vx=560,vy=-560,g=170,V=1.56;if(MV.rim){V=1.15;g=MV.arcG||(CF.floater?420:330);vx=(r.hp[0]-px-29*sb-RELB[0])/V;vy=((r.hp[1]-py)-10-RELB[1]-g*V*V)/V}b=[RELB[0]+vx*v+px,RELB[1]+vy*v+g*v*v+py];r.path=[RELB[0]+px,RELB[1]+py,vx,vy,g,v,MV.rim?V:v+.55]}
+  r.bf=MV.beh&&MV.beh(t)?1:0;const fly=MV.pass&&t<MV.pass;r.ball=[b[0],b[1],13.4*sb,t<1.4?t*(fly?13:8):11+(t-1.4)*.5-(t>LR&&!MV.dunk?(t-LR)*(MV.rim?-2:9):0),fly?1:0];r.x=G.noLook?1:t<LX-.02?0:cl((t-(LX-.02))/.34)}
  else if(t<LH){r.mode='hoop';const pre=t<LM,u=cl((t-LC)/(LM-LC)),v=t-LM,rim=MV.rim,z=pre?(rim?lerp(.82,1.12,E.io(u)):lerp(.42,1.12,E.in(u)**.9)):1.12+.03*v,hx=540+(rim?26:40)*Math.sin(u*3)*(1-u),hy=pre?lerp(rim?1010:740,930,E.io(u)):930;
   const at=rim?a=>[lerp(250,hx,E.out(a)),lerp(1560,hy-14,a)-1560*a*(1-a)*(1+.15*a),lerp(190,74*z,E.out(Math.min(1,a*1.06))**.8)]:a=>[lerp(400,hx,E.out(a)),lerp(1650,hy-14,a)-1280*a*(1-a)*(1-.1*a),lerp(320,74*z,E.out(Math.min(1,a*1.06))**.8)];
   const by=v<.16?lerp(916,1110,v/.16):1110+(v-.16)*420+(v-.16)**2*2600,b=pre?at(u):[540+v*18,by,83];r.x=pre?1:0;r.hoop=[hx,hy,z];r.v=v;r.u=u;r.ball=[...b,-t*(rim?5:10),0];r.front=pre?u>.94:1;r.hb=layer(()=>hoopL('back',z,hx,hy,pre?-1:v,pre));r.hf=layer(()=>hoopL('front',z,hx,hy,pre?-1:v,pre));if(pre){r.guide=[];for(let i=0;i<=26;i++){const a=i/26;if(a>=u){const q=at(a);r.guide.push([q[0],q[1],1-a])}}}}

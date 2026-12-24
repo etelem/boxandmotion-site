@@ -38,12 +38,12 @@ const two=(a,b,l1,l2,sg)=>{const dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy)||
 // ---------- running moves: feet locked to the floor while they are down, joints on smooth curves ----------
 function runner(K){const ut=(()=>{const a=[0];for(let i=1;i<=1100;i++)a.push(a[i-1]+spl(.6+(i-.5)*.002,K.v)*.002);return a})(),U=t=>{const q=cl((t-.6)/.002,0,1100),i=Math.min(1099,Math.floor(q));return lerp(ut[i],ut[i+1],q-i)};
  const lock=(t,S)=>{for(const[a,b,x]of S)if(t>=a&&t<=b)return[x-(U(t)-U(a)),0];return null},off=(S,i)=>[S[i][2]-(U(S[i][1])-U(S[i][0])),0],LK=K.lk(S=>off(K.stl,S)),RK=K.rk(S=>off(K.str,S));
- const TF=.80,TCH=1.07,ballD=t=>t<TF?[lerp(66,74,(t-.6)/(TF-.6)),lerp(-74,2,((t-.6)/(TF-.6))**1.25)]:t<TCH?(u=>[lerp(74,60,u),lerp(2,-106,u*(1.62-.62*u))])((t-TF)/(TCH-TF)):sp2(t,K.b);
+ const TF=.80,TCH=1.07,ballD=t=>G.cut&&t<TCH?[60,-122]:t<TF?[lerp(66,74,(t-.6)/(TF-.6)),lerp(-74,2,((t-.6)/(TF-.6))**1.25)]:t<TCH?(u=>[lerp(74,60,u),lerp(2,-106,u*(1.62-.62*u))])((t-TF)/(TCH-TF)):sp2(t,K.b);
  const pose=t=>{const hip=[spl(t,K.hx),spl(t,K.hy)],a=spl(t,K.lean),nk=[hip[0]+Math.sin(a)*83,hip[1]-Math.cos(a)*83],q={...base0,hip,neck:nk,head:[nk[0]+lerp(2,10,cl(a/.45)),nk[1]-lerp(27,23,cl(a/.45))],b:ballD(t),fs:.28};
   q.lf=lock(t,K.stl)||sp2(t,LK);q.rf=lock(t,K.str)||sp2(t,RK);q.la=spl(t,K.la);q.ra=spl(t,K.ra);
   const ank=(f,r)=>{const X=-18*.86,Y=-11*.86;return[f[0]+17+X*Math.cos(r)-Y*Math.sin(r),f[1]+X*Math.sin(r)+Y*Math.cos(r)]};q.lk=two([hip[0]+4,hip[1]+2],ank(q.lf,q.la),61,58,-1);q.rk=two([hip[0]-4,hip[1]+2],ank(q.rf,q.ra),61,58,-1);
-  const b=q.b,rel=sp2(t,K.rh),lr=sp2(t,K.lh);q.rh=t<TCH?sp2(t,[[.6,[62,-93]],[.70,[63,-94]],[.84,[60,-108]],[.97,[60,-117]],[TCH,[56,-120]]]):[b[0]+rel[0],b[1]+rel[1]];
-  const sh=[nk[0]+32+3*Math.sin((t-.6)*8),nk[1]+44],lb=[b[0]+lr[0],b[1]+lr[1]],m=E.io(cl((t-1.02)/.24));q.lh=[lerp(sh[0],lb[0],m),lerp(sh[1],lb[1],m)];
+  const b=q.b,rel=sp2(t,K.rh),lr=sp2(t,K.lh);q.rh=t<TCH&&G.cut?sp2(t,[[.6,[20,-126]],[.74,[6,-110]],[.9,[40,-128]],[1.0,[50,-124]],[TCH,[46,-122]]]):t<TCH?sp2(t,[[.6,[62,-93]],[.70,[63,-94]],[.84,[60,-108]],[.97,[60,-117]],[TCH,[56,-120]]]):[b[0]+rel[0],b[1]+rel[1]];
+  const sh=G.cut?sp2(t,[[.6,[nk[0]-6,nk[1]+76]],[.78,[nk[0]+36,nk[1]+52]],[.95,[70,-134]],[1.1,[66,-124]]]):[nk[0]+32+3*Math.sin((t-.6)*8),nk[1]+44],lb=[b[0]+lr[0],b[1]+lr[1]],m=E.io(cl((t-1.02)/.24));q.lh=[lerp(sh[0],lb[0],m),lerp(sh[1],lb[1],m)];
   q.re=two([nk[0]-15,nk[1]+11],q.rh,44,42,1);q.le=two([nk[0]+15,nk[1]+10],q.lh,44,42,1);q.rw=spl(t,K.rw);q.lw=spl(t,K.lw);q.ht=spl(t,K.ht);return q};
  return{U,pose}}
 const DRV=runner({v:[[.6,610],[.87,600],[1.16,590],[1.34,560],[1.72,470],[1.8,310],[1.95,250],[2.2,200],[2.5,45]],stl:[[.70,.87,48],[1.72,1.95,54]],str:[[1.16,1.34,50]],
@@ -71,6 +71,19 @@ const tail=(l,h)=>[[l,Z_.l,E.in],[h,Z_.h,E.out],[4.0,{...mixA(Z_.h,Z_.l,.1),b:[3
 const jump=(t,a,k=185)=>t<a?0:k*E.out(cl((t-a)/.72))+(t>a+.79?24*Math.sin(cl((t-a-.79)/1.9)*Math.PI):0);
 const T1=19/30;
 // each move: pose(t), screen x, world scroll, lift, defender, and the sounds it makes
+// ---------- finishes at the rim: the same two long strides, then each finish has its own shape ----------
+const turnP=(p,a,c0=[0,-130])=>{const q={...p},C=Math.cos(a),S_=Math.sin(a);for(const j of J)q[j]=[c0[0]+(p[j][0]-c0[0])*C-(p[j][1]-c0[1])*S_,c0[1]+(p[j][0]-c0[0])*S_+(p[j][1]-c0[1])*C];q.lw=p.lw+a;q.rw=p.rw+a;q.ht=p.ht+a*.6;q.la=p.la+a*.5;q.ra=p.ra+a*.5;return q};
+const legsUp={lk:[-6,-74],lf:[-30,-20],la:1.1,rk:[43,-114],rf:[24,-55],ra:.6};
+const FN_={
+ // finger roll: palm up, long arm, the ball rolls off the fingertips
+ roll:[[2.6,Q_({...Y_.h1,re:[34,-190],rh:[70,-206],rw:-.25,b:[88,-222],lh:[66,-196],le:[42,-180],lw:-.4,ht:-.24}),E.out],[3.5,Q_({...Y_.h2,re:[40,-214],rh:[73,-244],rw:-.4,b:[90,-261],lh:[66,-186],le:[40,-180],lw:-.2})],[LR,Q_({...Y_.r,re:[38,-236],rh:[63,-275],rw:-.55,b:[79,-294],lh:[62,-178],le:[36,-180],lw:0}),E.io],[LR+.27,Q_({...Y_.f,re:[34,-238],rh:[52,-283],rw:-1.35,lh:[60,-172]}),E.out]],
+ // floater: early, high, one soft push over the big man
+ floater:[[2.6,Q_({...Y_.h1,re:[32,-222],rh:[40,-262],rw:-1.35,b:[44,-286],rk:[34,-100],rf:[18,-44],ra:.6}),E.out],[4.0,Q_({...Y_.h2,re:[31,-228],rh:[38,-268],rw:-1.4,b:[42,-292],rk:[32,-98],rf:[14,-42]})],[LR,Q_({...Y_.r,re:[33,-244],rh:[46,-287],rw:-1.2,b:[54,-314],rk:[28,-96],rf:[10,-40]}),E.in],[LR+.27,Q_({...Y_.f,re:[34,-242],rh:[50,-283],rw:.5,rk:[24,-92],rf:[6,-34]}),E.out]],
+ // reverse: under the rim, then up and back over the shoulder
+ reverse:[[2.6,Q_({...Y_.h1,head:[14,-240],ht:-.3,re:[20,-184],rh:[40,-216],rw:-1.1,b:[48,-240],lh:[60,-214]}),E.out],[3.5,Q_({...Y_.h2,head:[17,-238],neck:[6,-215],ht:-.5,re:[-6,-226],rh:[4,-262],rw:-1.6,b:[4,-287],lh:[62,-196],lw:-.3})],[LR,Q_({...Y_.r,head:[19,-237],neck:[7,-215],ht:-.62,re:[-20,-244],rh:[-28,-286],rw:-1.9,b:[-38,-311],lh:[60,-184],lw:0}),E.io],[LR+.27,Q_({...Y_.f,head:[18,-237],neck:[7,-215],ht:-.6,re:[-18,-246],rh:[-30,-287],rw:-2.4}),E.out]],
+ // dunk: cocked back on the way up, over the top, through the rim
+ dunk:(()=>{const b={...legsUp,head:[-1,-244],neck:[2,-218],hip:[-6,-138],le:[35,-184],lh:[56,-160],lw:.1,rk:[37,-112],rf:[6,-80],ra:1.25,lk:[2,-78],lf:[-26,-36],la:1.2,fs:.22};return[[2.55,Q_({...b,re:[8,-196],rh:[26,-236],rw:-1.4,b:[30,-260],ht:-.2}),E.out],[3.3,Q_({...b,re:[-27,-236],rh:[-24,-280],rw:-1.85,b:[-32,-303],ht:-.22}),E.io],[4.9,Q_({...b,head:[-3,-244],re:[-29,-240],rh:[-28,-284],rw:-1.95,b:[-37,-307],ht:-.26})],[5.65,Q_({...b,head:[-7,-242],re:[2,-255],rh:[22,-295],rw:-1.05,b:[33,-316],lh:[54,-152],lw:.3,ht:-.14}),E.in],[LM,Q_({...b,head:[-4,-241],re:[34,-245],rh:[62,-266],rw:.75,b:[70,-259],le:[30,-178],lh:[42,-142],lw:.7,rk:[30,-104],rf:[2,-70],ht:.02}),E.in]]})()};
+const rimPose=(t,fin)=>{const A_=[[1.98,Y_.tk],...fin];return t<1.94?DRV.pose(t):t<2.1?mixA(DRV.pose(t),poseAt(t,A_),E.io((t-1.94)/.16)):poseAt(t,A_)};
 const MOVES={
  drive:{t0:T1,s:3.18,rim:1,pose:t=>{const A_=[[1.98,Y_.tk],[2.6,Y_.h1,E.out],[4.1,Y_.h2],[LR,Y_.r,E.in],[LR+.27,Y_.f,E.out]];return t<1.94?DRV.pose(t):t<2.1?mixA(DRV.pose(t),poseAt(t,A_),E.io((t-1.94)/.16)):poseAt(t,A_)},
   x:t=>t<2.5?spl(t,[[.6,330],[1.2,372],[1.98,432],[2.5,480]]):kf(t,[[2.5,480],[LR,560,E.lin],[5,580,E.lin]]),w(t){return t<2.5?1110-((DRV.U(2.5)-DRV.U(t))*3.2-(480-this.x(t))):kf(t,[[2.5,1110],[5,1170,E.lin]])},
@@ -88,3 +101,28 @@ const MOVES={
   hop:t=>t>1.14&&t<1.74?52*Math.sin((t-1.14)/.6*Math.PI):0,lift(t){return t<2.16?this.hop(t):jump(t,2.16)},up:2.16,ball:t=>t<1.42?lerp2(t,BK):null,beh:t=>t>.8&&t<1.36,
   def(t){return{dx:kf(t,[[0,860],[.6,1050,E.out],[1.15,1075],[1.6,1060],[2.3,950,E.io],[5,890]])-this.w(t)*.25,dl:t<2.28?0:150*E.out(cl((t-2.28)/.8)),dir:-1,p:poseAt(t,[[0,DG],[.5,DB],[1.2,DB],[1.65,DG],[2.2,A.close],[2.6,A.ctst]])}},
   snd:{bounce:[.15,.86],step:[[1.74,.8]],squeak:[[.34,1],[.62,.9],[1.16,1.15],[1.74,.85],[1.8,1.1]],hands:1.42}}};
+const rimW=x=>t=>t<2.5?1110-((DRV.U(2.5)-DRV.U(t))*3.2-(x(2.5)-x(t))):kf(t,[[2.5,1110],[5,1170,E.lin],[LM,1176,E.lin]]);
+Object.assign(MOVES,{
+ fingerroll:(()=>{const x=t=>MOVES.drive.x(t)-52*seg(t,1.6,2.6);return{...MOVES.drive,x,w:rimW(x),pose:t=>rimPose(t,FN_.roll)}})(),
+ floater:(()=>{const x=t=>t<2.5?spl(t,[[.6,250],[1.2,280],[1.98,300],[2.5,318]]):kf(t,[[2.5,318],[LR,352,E.lin],[5,360,E.lin]]);return{...MOVES.drive,x,w:rimW(x),arcG:640,pose:t=>rimPose(t,FN_.floater),lift:t=>t<1.98?0:165*E.out(cl((t-1.98)/.75))+(t>2.75?20*Math.sin(cl((t-2.75)/2.1)*Math.PI):0),
+  def:t=>({dx:kf(t,[[.6,1750],[1.7,900,E.lin],[2.3,775,E.out],[5,752,E.lin]]),dl:t<2.2?0:95*E.out(cl((t-2.2)/.8)),dir:-1,p:poseAt(t,[[.6,DB],[1.5,DG],[1.95,A.close],[2.5,A.ctst]])})}})(),
+ eurostep:{...MOVES.drive,w:rimW(MOVES.drive.x),z:t=>spl(t,[[.6,0],[.9,.25],[1.16,1],[1.34,1],[1.72,-1],[1.95,-1],[2.4,-.35],[2.9,0],[5,0]]),wide:1,
+  dz:t=>spl(t,[[.6,0],[1.05,.1],[1.3,.9],[1.7,1],[2.4,.9],[5,.8]]),front:t=>t>1.42&&t<2.05,
+  def:t=>({dx:t<2.6?spl(t,[[.6,1060],[.9,820],[1.16,668],[1.4,520],[1.6,395],[1.8,250],[2.1,120],[2.6,120]]):kf(t,[[2.6,120],[5,150,E.lin]]),dl:0,dir:t<1.75?-1:1,p:poseAt(t,[[.6,DG],[.95,DB],[1.2,DG],[1.42,EUD],[1.75,EUD],[2.05,A.close],[2.5,{...A.close,le:[34,-190],lh:[66,-200]}]])}),
+  snd:{...MOVES.drive.snd,step:[[.70,.5],[1.16,1],[1.72,1.1]],squeak:[[1.16,1.2],[1.74,.85]]}},
+ reverse:(()=>{const x=t=>t<2.5?spl(t,[[.6,300],[1.2,345],[1.98,420],[2.5,500]]):kf(t,[[2.5,500],[LR,712,E.lin],[5,745,E.lin]]);return{...MOVES.drive,x,w:rimW(x),frontal:1,hoopdx:-430,txtEnd:-.55,pose:t=>rimPose(t,FN_.reverse),
+  def:t=>{const d=MOVES.drive.def(t);return{...d,dx:t<2.5?d.dx:kf(t,[[2.5,152],[3.2,250,E.out],[5,300,E.lin]])}}}})(),
+ dunk:(()=>{const x=t=>t<2.5?spl(t,[[.6,330],[1.2,372],[1.98,430],[2.5,482]]):kf(t,[[2.5,482],[4.4,560,E.lin],[LM,640,E.io]]);return{...MOVES.drive,x,w:rimW(x),dunk:1,pose:t=>rimPose(t,FN_.dunk),lift:t=>t<1.98?0:322*E.out(cl((t-1.98)/1.15))+(t>3.1?22*Math.sin(cl((t-3.1)/3.3)*Math.PI):0),
+  def:t=>{const d=MOVES.drive.def(t);return{...d,dl:t<2.08?0:165*E.out(cl((t-2.08)/.9))}}}})(),
+ fadeaway:{t0:T1,s:3.45,ball:t=>t<1.12?(t<.85?[lerp(46,50,(t-.6)/.25),lerp(-92,2,((t-.6)/.25)**1.2)]:(u=>[lerp(50,46,u),lerp(2,-104,u*(1.6-.6*u))])((t-.85)/.27)):null,
+  dir:t=>t<1.4?-1:t<1.56?((t-1.4)/.16<.5?-1:1)*lerp(.62,1,Math.abs((t-1.4)/.16*2-1)):1,pose:t=>poseAt(t,[[.6,FD.a],[.9,FD.b],[1.12,FD.a],[1.36,FD.c,E.io],[1.6,FD.d],[1.82,Z_.g,E.out],[2.12,Z_.l,E.in],[2.85,FD.h,E.out],[4.0,FD.h2],[LR,FD.r,E.in],[LR+.27,FD.f,E.out]]),
+  x:t=>t<2.5?spl(t,[[.6,330],[.95,352],[1.2,392],[1.4,400],[1.7,372],[2.1,352],[2.5,330]]):kf(t,[[2.5,330],[LR,262,E.lin],[5,250,E.lin]]),w:t=>kf(t,[[.6,-40],[1.2,20,E.out],[5,-30]]),lift:t=>jump(t,2.08,170),up:2.08,
+  def:t=>({dx:t<2.4?spl(t,[[.6,560],[.95,584],[1.2,650],[1.5,672],[1.9,700],[2.4,735]]):kf(t,[[2.4,735],[5,790]]),dl:t<2.3?0:140*E.out(cl((t-2.3)/.8)),dir:-1,p:poseAt(t,[[.6,DG],[1.2,DB],[1.6,DG],[2.25,A.close],[2.7,A.ctst]])}),
+  snd:{bounce:[.85],step:[[1.2,.8],[1.62,.9]],squeak:[[1.2,1.1],[1.45,.85],[1.64,1.2]],hands:1.12}}});
+const EUD=Q_({head:[24,-196],neck:[15,-173],hip:[-10,-100],lk:[42,-66],lf:[58,0],rk:[-14,-62],rf:[-52,0],ra:.3,le:[50,-150],lh:[84,-134],re:[4,-136],rh:[40,-112],lw:.2,rw:.3,fs:.42});
+const FD=(()=>{const L=-.2,hp=(p,a)=>turnP(p,a,[-5,-140]),kick={rk:[22,-92],rf:[30,-36],ra:.1,lk:[12,-86],lf:[-4,-26],la:.6};return{
+ a:Q_({head:[12,-210],neck:[6,-185],hip:[-12,-107],lk:[30,-70],lf:[32,0],rk:[2,-58],rf:[-32,0],le:[34,-146],lh:[52,-118],re:[8,-140],rh:[42,-108],lw:.9,rw:1,b:[46,-104],ht:.06,fs:.3}),
+ b:Q_({head:[6,-208],neck:[0,-183],hip:[-17,-106],lk:[27,-70],lf:[32,0],rk:[-2,-58],rf:[-34,0],le:[30,-146],lh:[50,-124],re:[4,-138],rh:[40,-100],lw:.9,rw:1.1,b:[46,-100],ht:.02,fs:.3}),
+ c:Q_({head:[10,-212],neck:[5,-187],hip:[-10,-108],lk:[26,-68],lf:[24,0],rk:[6,-60],rf:[-24,0],le:[32,-150],lh:[46,-140],re:[10,-142],rh:[34,-136],lw:.2,rw:.2,b:[46,-150],ht:0,fs:.28}),
+ d:Q_({head:[10,-212],neck:[5,-187],hip:[-10,-108],lk:[26,-68],lf:[22,0],rk:[8,-60],rf:[-20,0],le:[34,-154],lh:[50,-156],re:[12,-144],rh:[40,-148],lw:-.3,rw:-.2,b:[54,-166],ht:-.06,fs:.28}),
+ h:hp({...Z_.h,...kick},L),h2:hp({...Z_.h,...kick},L*1.15),r:hp({...Z_.r,...kick},L*1.2),f:hp({...Z_.f,...kick},L*1.2)}})();
