@@ -330,6 +330,13 @@ window.addEventListener('message', function (e) {
   addEventListener('resize',fill); fill();
 })();
 (function(){
+  // the moment, as a silent looping clip (Dec 24): plays while on screen, pauses off screen; reduced motion gets a play button
+  var vs=[].slice.call(document.querySelectorAll('video[data-mv]')); if(!vs.length) return;
+  if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){ vs.forEach(function(v){ v.controls=true; }); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ var v=e.target; if(e.isIntersecting){ v.muted=true; var p=v.play(); if(p&&p.catch) p.catch(function(){ v.controls=true; }); } else v.pause(); }); },{threshold:0.35});
+  vs.forEach(function(v){ io.observe(v); });
+})();
+(function(){
   // home library feed: load each animation when it comes near the screen (Nov 15)
   var fs=[].slice.call(document.querySelectorAll('iframe[data-lazy]')); if(!fs.length) return;
   var go=function(f){ if(!f.src) f.src=f.getAttribute('data-lazy'); };
