@@ -154,6 +154,23 @@ Build everything first (research, configs, reels, frame checks, the Short config
    - A game whose play isn't a drive or a jumper can't be a Short (step 7): skip it for the next one. If a chosen game's Short
      wasn't built (it wasn't its run's top game), build it now from its reel config (step 7), copy it to `reels/<key>/short.mp4`,
      push and wait 3 minutes before posting.
+   - **Then redraw a game pick in the new style (the owner, Dec 24, 2026: "X-ray" for the shot that decided a game, "inked" for a
+     big night).** `python3 -c "import cv2, playwright, scipy" || pip install --break-system-packages opencv-python-headless playwright scipy`, then
+     1. Frames first: `python3 kit/make_styled_short.py kit/shorts/<config>.json --stills 0.8,2.2,3.8,4.7,7.1,9,10.8,12.7,15,18.6 kit/out/look.jpg`
+        and look: shot type and hand right, his number readable, no text clipped or on top of other text, the shooting arm in
+        front of the neck, every number the same as the recap's. The style and the shot type are picked from the files and
+        printed; fix a wrong one with `"style"`, `"move"` or `"hand"` in the Short config (the script's header lists every key).
+        A comeback or a streak the sources give with scores and clocks can replace the quarter chart (`"arc"`).
+     2. Build: `python3 kit/make_styled_short.py kit/shorts/<config>.json --out reels/<key>/short.mp4 --clip reels/<key>/moment.mp4`
+        (inked about 1 minute, X-ray about 8: run it in the background and wait). Add `--late` after 8:30 AM ET (inked, fast).
+        `moment.mp4` + `moment.jpg` are the silent loop on the game page: keep them when `short.mp4` is cleaned up.
+     3. `bash kit/push_site.sh "Styled Short: <key>"`, wait 3 minutes, use the printed thumbnail offset, and post as below.
+     The moves it can draw: layup, finger roll, floater, Euro step, reverse layup, dunk, catch-and-shoot, pull-up, step-back and
+        fadeaway, each picked from the recap's own sentence about the play (so name the finish there exactly as the sources do, and
+        say if he got it off a pass). So a DUNK can be the pick: write its Short file with `"play_type": "drive"` even though
+        `make_playshort.py` can't draw it; if the redraw then fails, post the next best game's Short instead.
+     4. Exit code 3 (a lob, tip-in, putback or hook) or any error: keep the Short that step 7 built, post that one, and say so in the report. Never delay the post for a redraw.
+     Players are drawn from `kit/looks.json` (approved or proposed); no look on file = X-ray from start to finish.
 3. **Post that one Short** to YouTube and X (and TikTok/Instagram if connected) with the settings in step 2 below. First check
    Buffer (`list_posts`, status sent): a channel that already has a post today gets nothing more. For a deep dive: `assets.video.url` is the queue entry's `mp4`; title, description and X main post come from the entry
    (description followed by the usual site/newsletter/unofficial lines and the entry's hashtags); the X reply is

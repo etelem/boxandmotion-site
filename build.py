@@ -1131,6 +1131,12 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
     ph = PLAY_HEAD.get(g["key"])
     if mo and ph:
         mo = mo.replace(f'<h3 class="sr-only">{E(pname or "The play")}</h3>', f'<h3>{E(ph[0])}</h3><p>{E(ph[1])}</p>', 1)
+    # the day's Short in one of the two new styles (Dec 24): its play as a small, silent, looping clip made by
+    # kit/make_styled_short.py --clip; every other game keeps the reel's drawing
+    if os.path.isfile(f"reels/{g['key']}/moment.mp4"):
+        hd = ph or ((pname or "The play") + ".", re.split(r" (?:Drawn|An original)\b", pdesc or "")[0])
+        mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(hd[0])}</h3>' + (f'<p>{E(hd[1])}</p>' if hd[1] else "")
+              + f'<div class="cs-phone"><video data-mv src="{R}reels/{g["key"]}/moment.mp4" poster="{R}reels/{g["key"]}/moment.jpg" muted loop playsinline preload="none" aria-label="The play of the game, drawn in motion"></video></div>{foot}</section>')
     m = (links or {}).get("moment")
     xm = re.match(r"https://(?:x|twitter)\.com/nba/status/(\d+)", (m or {}).get("x") or "")
     if xm:
