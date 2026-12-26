@@ -45,9 +45,10 @@ def theme(us,them,kit):
     def pure(h,k=1.,w=.05): v=L(h); m=max(v); return [(x/m*(1-w)+w)*k for x in v]
     A,O=pure(a),pure(o); neutral=sat(a)<.2
     if neutral: A=[.62,.80,1.]
+    gray=max(rgb(a))-min(rgb(a))<.15   # silver or white teams (SAS, BKN): brightening a near-gray turns it blue, so the inked style keeps it silver
     c1=TEAMS[us]['c1']; mix=lambda p,q,k: [x*(1-k)+y*k for x,y in zip(p,q)]
     oc=TEAMS[them]['c1']; oc=oc if abs(lum(oc)-lum(c1))>.04 or min(abs(hue(oc)-hue(c1)),360-abs(hue(oc)-hue(c1)))>30 else (TEAMS[them]['c2'] if .03<lum(TEAMS[them]['c2'])<.6 else '#2b3140')
-    b=c1 if sat(c1)>.2 else '#3b4658'; ink=dict(us=tint(c1,max(.26,min(.42,colorsys.rgb_to_hls(*rgb(c1))[1]))),them=oc,hi=tint(a,.68,.8) if not neutral else '#ffd35c',ra=tint(a,.36,.62) if not neutral else '#74869c',rb=tint(a,.43,.62) if not neutral else '#8c9db2',
+    b=c1 if sat(c1)>.2 else '#3b4658'; ink=dict(us=tint(c1,max(.26,min(.42,colorsys.rgb_to_hls(*rgb(c1))[1]))),them=oc,hi='#b9c4cf' if gray else tint(a,.68,.8),ra='#4b5058' if gray else tint(a,.36,.62),rb='#5d636c' if gray else tint(a,.43,.62),
         da=tint(b,.15),db=tint(b,.21),bg=[tint(b,.07),tint(b,.16),tint(b,.27)],crowd=[tint(b,v) for v in(.20,.15,.26,.18)],crowd2=[tint(b,v) for v in(.30,.24,.36,.21)]+[tint(TEAMS[us]['c2'],.3) if sat(TEAMS[us]['c2'])>.2 else tint(b,.33)],sil=tint(oc if sat(oc)>.2 else '#2b3140',.18),opA=tint(oc,.22),opB=tint(oc,.28))
     return dict(ink=ink,accent=a,opp=o,c1=c1,oc=oc,
         hoop=','.join(str(int(255*(v*.55+.45)**.8)) for v in A),
