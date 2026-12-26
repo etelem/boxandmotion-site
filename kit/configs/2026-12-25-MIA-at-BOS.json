@@ -1,0 +1,241 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Fri, Dec 25, 2026',\n    us: 131, them: 85, record: '23–8', usName: 'Celtics', themName: 'Heat',\n    quarters: [[33, 24], [27, 17], [33, 18], [38, 26]],\n    leadUs: 50, leadThem: 2,\n    star: {name: 'Jayson Tatum', stats: [['Points', 30, 35], ['Assists', 9, 10], ['Steals', 4, 5]]},\n    scorers: [\n      {name: 'Jayson Tatum', pts: 30, note: '12 of 22 · 9 assists · 4 steals'},\n      {name: 'Derrick White', pts: 20, note: '8 of 12 · 6 rebounds'},\n      {name: 'Payton Pritchard', pts: 19, note: '8 of 11 · 6 assists'},\n      {name: 'Neemias Queta', pts: 15, note: '6 of 7 · 9 rebounds · 3 blocks'},\n      {name: 'Baylor Scheierman', pts: 13, note: 'off the bench · 3 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 21, them: 13},\n      {label: 'Rebounds', us: 64, them: 46},\n      {label: 'Assists', us: 29, them: 19},\n      {label: 'Blocks', us: 8, them: 3},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 12, them: 16},\n    ],\n    next: {opp: 'vs Cavaliers', when: 'Mon, Dec 28, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's running pull-up 3-pointer with 7:53 left in the third quarter, four seconds after he stripped Davion Mitchell, that took Boston from 70–41 to 73–41 in the middle of a 22–1 run to open the second half. Drawn with the house pull-up template from the play-by-play and the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Tatum’s steal and three",
+  "subP": "Tatum pulls up, 7:53 in the 3rd",
+  "subL": "Jayson Tatum off his own steal, Celtics up 70–41 in the third",
+  "m0": "Celtics +29",
+  "m1": "Celtics +32",
+  "num": "0",
+  "cap1": "Tatum’s three. Celtics by 32.",
+  "cap2": "73–41 during a 22–1 run to start the half.",
+  "clock": [
+   477,
+   473
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 131, Heat 85 · Dec 25, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Celtics'] : ['Heat at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['A 46-point Christmas', 'rout. 11 straight wins.'] : ['Boston beat Miami by 46 on Christmas, its 11th straight win, behind Jayson Tatum’s 30.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'11 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 19 at the half,', 'opened the 3rd on a 22–1 run'] : ['Celtics up 60–41 at the half, then opened the third on a 22–1 run to lead 82–42']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Heat ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin underneath. Won every quarter."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 30 points,', '9 assists, 4 steals'] : ['Jayson Tatum: 30 points, 9 assists and 4 steals']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['20 in the first half.', 'Sat the whole fourth.'] : ['20 in the first half, 30 in 30 minutes. He sat out the fourth quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Tatum and White:', '50 of the 131'] : ['Jayson Tatum and Derrick White combined for 50 of 131']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on the glass'] : ['Won it from three and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. Boston made 21', 'threes to 13 and won the boards.'] : ['Heat in gray. Boston made 21 threes to 13 and outrebounded Miami 64–46.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Cavaliers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['21 threes: a Celtics', 'Christmas Day record.'] : ['21 threes on 47 tries, a Celtics Christmas Day record; Miami shot 34.1 percent.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 131 · Heat 85 · Dec 25'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum’s steal and three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 131 to 85 home win over the Heat on Christmas Day: Jayson Tatum's steal and running pull-up 3-pointer with 7:53 left in the third that made it 73 to 41, quarter-by-quarter scoring, Tatum's 30 points, 9 assists and 4 steals, the top scorers, how the Celtics won, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 1.0191,
+  "label": "Jayson Tatum, listed 6-8, 229 lb, No. 0 (RealGM; StatMuse); 6-11 wingspan (2016 Nike Hoop Summit, DraftExpress)"
+ },
+ "loser_top": [
+  [
+   "Giannis Antetokounmpo",
+   21,
+   "7 of 15 · 7 rebounds"
+  ],
+  [
+   "Bam Adebayo",
+   10,
+   "7 rebounds · 3 of 10"
+  ]
+ ],
+ "notes": [
+  "Box score from RealGM (both teams) for the Celtics' 131–85 home win over Miami on Dec 25, 2026. All 131 Boston points and all 85 Miami points add up from the player lines, and the quarter scores (33–27–33–38 to 24–17–18–26) add up to the final; the first-half quarters and the 60–41 halftime score match the CBS Sports play-by-play, AP and the Boston Globe. Boston made 21 of 47 threes (a team Christmas Day record, Boston Globe) to Miami's 13 of 44; rebounds 64–46 and assists 29–19 are RealGM's team totals; Miami shot 34.1 percent with 19 turnovers (Boston Globe; Hot Hot Hoops). Player lines cross-checked against Bleacher Report. Records and ranks are from the site's standings after Friday's games: Celtics 23–8 and first in the East, Heat 20–11, Cavaliers 14–17.",
+  "Miami's only lead was 5–3 on Giannis Antetokounmpo's three at 10:49 of the first (CBS Sports play-by-play). Jayson Tatum's three with 3 seconds left in the first made it 33–24, and his driving finger roll at the halftime horn, right after he blocked Klay Thompson, made it 60–41 (CBS Sports play-by-play; Boston Globe). Boston opened the third on a 22–1 run to 82–42: Derrick White's four-point play made it 70–41 at 8:27, Tatum's three 73–41 at 7:53, and threes by Paul George, Hugo Gonzalez and Payton Pritchard made it 82–42 with 5:41 left (CBS Sports play-by-play; Boston Globe; AP has the run as 22–2 and the score as 73–42 after Tatum's three; we use the play-by-play). Boston led by as many as 50 (Bleacher Report). Tatum had 20 in the first half and sat out the fourth (Boston Globe; ArchySport). It was Boston's 11th straight win (AP; Boston Globe) and Erik Spoelstra's first Christmas loss after nine wins (AP). Next: Boston hosts Cleveland on Monday (AP; Sportbusy, 8:00 PM ET), Miami hosts Charlotte on Sunday (AP).",
+  "The play of the game is an original illustration of Jayson Tatum's 3-pointer with 7:53 left in the third: the CBS Sports play-by-play has Tatum stealing the ball from Davion Mitchell at 7:57 and making a \"three point running pullup jump shot\" at 7:53 for 73–41, and AP writes that White's four-point play and \"a 3 from the top of the key\" by Tatum put Boston up big early in the third. So the board goes from Celtics +29 to Celtics +32. It is drawn with the house pull-up template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 229 pounds (RealGM; StatMuse) with No. 0, arms scaled to the 6-foot-11 wingspan measured at the 2016 Nike Hoop Summit (DraftExpress), in the Celtics' home kit with his look from our looks file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "RealGM: Dec 25, 2026 - Miami Heat 85 at Boston Celtics 131 box score",
+   "https://basketball.realgm.com/nba/boxscore/2026-12-25/Miami-at-Boston/530260",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "CBS Sports: Heat vs. Celtics gametracker and play-by-play, Dec 25, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261225_MIA@BOS/",
+   "Play of the game (steal at 7:57, three at 7:53, 73–41), the 22–1 run, Miami's only lead, end-of-quarter plays"
+  ],
+  [
+   "AP via Yahoo Sports: Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
+   "https://sports.yahoo.com/nba/articles/tatum-scores-30-points-carry-001754010.html",
+   "Scoring, halftime, third-quarter run, Spoelstra's record, next games"
+  ],
+  [
+   "The Boston Globe: Jayson Tatum, Celtics torch Heat in Christmas Day stocking stuffer at TD Garden",
+   "https://www.bostonglobe.com/2026/12/25/sports/celtics-heat-christmas-matchup-nba-basketball/",
+   "End-of-quarter plays, 22–1 run, 21 threes record, shooting, streak"
+  ],
+  [
+   "Bleacher Report: Heat vs. Celtics Top Box Score Player Stats, Highlights from Christmas Day 2026",
+   "https://bleacherreport.com/articles/25548984-heat-vs-celtics-top-box-score-player-stats-highlights-christmas-day-2026",
+   "Player lines cross-check, biggest lead of 50, record 23–8"
+  ],
+  [
+   "CBS Boston: Boston Celtics rout Miami Heat 131-85 in Christmas matchup of East's top teams",
+   "https://www.cbsnews.com/boston/news/boston-celtics-miami-heat-christmas-recap-tatum/",
+   "Scoring cross-check, third-quarter scores, next games"
+  ],
+  [
+   "Hot Hot Hoops: Celtics steamroll Heat on Christmas Day, win 131-85",
+   "https://hothothoops.com/2026/12/25/boston-celtics-steamroll-miami-heat-christmas-day/",
+   "Shooting percentages, the run over the first 6:31 of the half"
+  ],
+  [
+   "Sportbusy: Cleveland Cavaliers at Boston Celtics, Dec 28, 2026",
+   "https://www.sportbusy.com/games/nba/14330478-cleveland-cavaliers-at-boston-celtics-2026-12-28/",
+   "Boston's next game time"
+  ],
+  [
+   "RealGM: Jayson Tatum bio",
+   "https://basketball.realgm.com/player/Jayson-Tatum/Bio/52034",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "DraftExpress: Jayson Tatum profile (measurements)",
+   "https://www.draftexpress.com/profile/Jayson-Tatum-7249/",
+   "Wingspan for the figure"
+  ]
+ ]
+}
