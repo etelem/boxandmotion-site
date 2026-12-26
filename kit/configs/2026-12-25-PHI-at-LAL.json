@@ -1,0 +1,227 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Fri, Dec 25, 2026',\n    us: 126, them: 104, record: '20–11', usName: '76ers', themName: 'Lakers',\n    quarters: [[26, 39], [37, 22], [32, 27], [31, 16]],\n    leadUs: 26, leadThem: 15,\n    star: {name: 'LeBron James', stats: [['Points', 24, 25], ['Rebounds', 12, 15], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Tyrese Maxey', pts: 29, note: '11 of 23 · 5 of 6 at the line'},\n      {name: 'LeBron James', pts: 24, note: '12 rebounds · 6 assists'},\n      {name: 'VJ Edgecombe', pts: 21, note: '8 of 12 · 2 steals'},\n      {name: 'Jaylen Brown', pts: 12, note: '4 of 11 · 3 assists'},\n      {name: 'Dominick Barlow', pts: 10, note: 'off the bench · 4 of 7'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 66, them: 46},\n      {label: 'Fast-break points', us: 32, them: 9},\n      {label: 'Assists', us: 27, them: 20},\n      {label: 'Steals', us: 10, them: 7},\n    ],\n    gaps: [\n      {label: 'Offensive rebounds', us: 14, them: 21},\n      {label: 'Blocks', us: 5, them: 7},\n    ],\n    next: {opp: 'at Clippers', when: 'Sun, Dec 27, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jaylen Brown's mid-range jumper with 3:49 left in the third quarter that put the 76ers up 84–79 and capped a 12–0 run from 79–72 down. Drawn with the house pull-up template from the written recaps: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Brown caps the run",
+  "subP": "Brown pulls up, 3:49 in the 3rd",
+  "subL": "Jaylen Brown with the 76ers up 82–79 and 3:49 left in the third",
+  "m0": "76ers +3",
+  "m1": "76ers +5",
+  "num": "7",
+  "cap1": "Brown’s jumper. 76ers by 5.",
+  "cap2": "84–79, a 12–0 run from 7 down.",
+  "clock": [
+   231,
+   229
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Lakers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 126, Lakers 104 · Dec 25, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Lakers'] : ['76ers at Lakers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 13 after one, the 76ers', 'won the last three by 35.'] : ['Down 13 after one quarter, the 76ers won the last three 100–65 on Christmas Day.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second win in eight games'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers up 2 at the half,', 'outscored L.A. 63–43 after'] : ['76ers up 63–61 at the half, outscored the Lakers 63–43 after it']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "76ers ${D.leadUs}, Lakers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin underneath. Won the last three quarters 100–65."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['LeBron: 24 points,', '12 rebounds'] : ['LeBron James: 24 points, 12 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 14, 6 assists in', 'his 21st Christmas game.'] : ['LeBron James shot 8 of 14 with 12 rebounds and 6 assists in his record 21st Christmas game.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Maxey and Edgecombe:', '50 of the 126'] : ['Tyrese Maxey and VJ Edgecombe combined for 50 of 126']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the break'] : ['Won it in the paint and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Lakers in gray. 66 paint points', 'to 46, 32 on the break to 9.'] : ['Lakers in gray. Philadelphia had 66 points in the paint to 46 and 32 fast-break points to 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '6–23';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Opened a five-game road trip.', 'Next: at the Clippers on Sunday.'] : ['Opened a five-game road trip. Next: at the Clippers on Sunday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 126 · Lakers 104 · Dec 25'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brown caps the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'LeBron'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 255 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 126 to 104 road win over the Lakers on Christmas Day: Jaylen Brown's mid-range jumper with 3 minutes 49 seconds left in the third quarter that made it 84 to 79 and capped a 12 to 0 run, quarter-by-quarter scoring, LeBron James's 24 points and 12 rebounds, the top scorers, how Philadelphia won in the paint and on the break, and the next game.",
+ "figure": {
+  "player": "Jaylen Brown",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0184,
+  "label": "Jaylen Brown, listed 6-6, 223 lb, No. 7 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Austin Reaves",
+   25,
+   "7 of 18 · 10 of 12 at the line"
+  ],
+  [
+   "Quentin Grimes",
+   18,
+   "14 in the first quarter"
+  ],
+  [
+   "Collin Sexton",
+   14,
+   "off the bench · 5 of 11"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com for Philadelphia's 126–104 road win over the Lakers on Friday, Dec 25, 2026 (Christmas Day, Crypto.com Arena). All 126 Philadelphia points and all 104 Los Angeles points add up from the player lines, and the quarter scores (26–37–32–31 to 39–22–27–16) add up to the final. Team totals: field goals 46 of 91 and 36 of 87, threes 11 of 31 and 12 of 37, free throws 23 of 28 and 20 of 30, rebounds 46–47 (offensive 14–21), assists 27–20, steals 10–7, blocks 5–7. Points in the paint (66–46) and fast-break points (32–9) are on Covers and match Pump It Up Magazine and NBC10 (fast breaks 32–9); biggest leads (76ers 26, Lakers 15) are from Covers. Turnovers are left out (Covers has 18 for L.A., two written recaps say 19). The record and conference rank are from the site's standings after Friday's games.",
+  "Tyrese Maxey scored 29, LeBron James had 24 points, 12 rebounds and 6 assists in his first game back in Los Angeles, and VJ Edgecombe added 21; Austin Reaves scored 25 and Quentin Grimes 18, 14 of them in the first quarter (AP via CBS Los Angeles; NBC10). The Lakers led 39–26 after one; James's transition dunk cut it to 46–43 and Maxey's step-back three gave Philadelphia its first lead, 51–49 (NBC10; Yahoo Sports live blog). Philadelphia led 63–61 at the half (Yahoo Sports live blog; Pump It Up Magazine) and outscored the Lakers 63–43 after it (NY Post via Yahoo Sports). It was James's record 21st Christmas game, and the 76ers' second win in eight games, opening a five-game road trip (AP). Luka Dončić missed the game (AP; NBC10) and Joel Embiid missed his third straight (AP). Next: the 76ers play at the Clippers on Sunday (NBC10); the Lakers host Memphis on Sunday (NY Post via Yahoo Sports).",
+  "The play of the game is an original illustration of Brown's jumper: Reaves's free throws made it 79–72 Lakers in the third quarter, and the 76ers answered with a 12–0 run capped by a Brown mid-range jumper (NBC10, Noah Levick); Pump It Up Magazine has Brown's step-back at 3:49 of the third putting Philadelphia ahead 84–79. The move is drawn with the house pull-up template; the shot's distance isn't reported, so it is drawn from mid-range. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jaylen Brown's listed 6-foot-6 and 223 pounds with No. 7 (RealGM), arms at body proportion (no wingspan from a named source), in Philadelphia's road kit. His look in kit/looks.json is still proposed. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers.com: 76ers vs Lakers Game Overview, Dec 25, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/385513",
+   "Full player box score, team totals, line score, paint and fast-break points, biggest leads"
+  ],
+  [
+   "AP via CBS Los Angeles: LeBron James leads 76ers to win over Lakers 126-104 on Christmas in his LA return",
+   "https://www.cbsnews.com/losangeles/news/lebron-james-leads-philadelphia-76ers-win-los-angeles-lakers-christmas-day/",
+   "Stat lines, 21st Christmas game, second win in eight, road trip, Embiid and Dončić out"
+  ],
+  [
+   "NBC10 Philadelphia (Noah Levick): Observations after Sixers beat Lakers on Christmas in James' Los Angeles return",
+   "https://1001rss.com/article/4790793-observations-after-sixers-beat-lakers-on-christmas-in-james-los-angeles-return",
+   "The 79–72 deficit, the 12–0 run capped by Brown's jumper, Maxey's go-ahead three, records, next game"
+  ],
+  [
+   "Pump It Up Magazine: 76ers Pull Away From Lakers 126–104 on Christmas Day",
+   "https://www.pumpitupmagazine.com/lakers-76ers-christmas-day-2026-postgame-recap/",
+   "Brown's step-back at 3:49 of the third for 84–79, halftime 63–61, paint and fast-break points"
+  ],
+  [
+   "Yahoo Sports: LeBron James thrives, takes on Bronny on Christmas (live blog)",
+   "https://sports.yahoo.com/nba/breaking-news/live/sixers-vs-lakers-live-updates-injury-news-highlights-christmas-210000663.html",
+   "Quarter and halftime scores, first lead 51–49"
+  ],
+  [
+   "NY Post via Yahoo Sports: LeBron, 76ers spoil Luka-less Lakers' Christmas with blowout loss",
+   "https://sports.yahoo.com/nba/articles/lebron-76ers-spoil-luka-less-011216221.html",
+   "Second half 63–43, Grimes's first quarter, Lakers' next game"
+  ],
+  [
+   "RealGM: Jaylen Brown",
+   "https://basketball.realgm.com/player/Jaylen-Brown/Bio/52544",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
