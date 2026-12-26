@@ -1,0 +1,109 @@
+{
+ "headline": "Wembanyama's 41 holds off the Knicks",
+ "dek": "The Spurs led by 16, New York tied it at 79 with 2:41 left, and Victor Wembanyama finished with 41.",
+ "three": [
+  [
+   "Victor Wembanyama: 41 points, 13 rebounds",
+   "Victor Wembanyama scored 18 in the fourth and went 19 of 22 at the line, 11 of 11 in the fourth quarter."
+  ],
+  [
+   "Spurs up 54–42 at the half, held on as New York won the fourth 30–25",
+   "Victor Wembanyama and Devin Vassell combined for 56 of 93."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 26–13; threes made 11–6. San Antonio made 26 free throws to New York’s 13, and 11 threes to 6."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   26,
+   13
+  ],
+  [
+   "Threes made",
+   11,
+   6
+  ],
+  [
+   "Blocks",
+   6,
+   3
+  ],
+  [
+   "Field goals made",
+   28,
+   36
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "13 rebounds, 19 of 22 at the line",
+   41
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "7 rebounds, 3 of 8 from three",
+   15
+  ],
+  [
+   "Tobias Harris",
+   "SAS",
+   "8 rebounds, 2 blocks",
+   8
+  ],
+  [
+   "Julian Champagnie",
+   "SAS",
+   "5 rebounds, 2 of 5 from three",
+   7
+  ]
+ ],
+ "linescore": {
+  "away": [
+   21,
+   33,
+   14,
+   25
+  ],
+  "home": [
+   18,
+   24,
+   19,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-25-SAS-at-NYK.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Brunson",
+    "NYK",
+    "16 in the fourth · 11 of 13 at the line",
+    32
+   ],
+   [
+    "Josh Hart",
+    "NYK",
+    "10 rebounds · 3 of 6 from three",
+    17
+   ],
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "11 rebounds · fouled out late",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
