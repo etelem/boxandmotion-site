@@ -1,0 +1,58 @@
+{
+  "out": "short-2026-12-25-SAS-NYK.html",
+  "team": "SAS",
+  "home": false,
+  "number": "1",
+  "player": "Victor Wembanyama",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.1282,
+    "ape": 1.0909,
+    "mass": 0.9843
+  },
+  "build_note": "Listed 7-4, 235 lb, No. 1 (Wikipedia); reported 8-0 wingspan (Wikipedia, an estimate)",
+  "kicker": "SPURS 93 · KNICKS 91 · DEC 25",
+  "hook": [
+    "Victor Wembanyama,",
+    "up 1 with 1:03 left"
+  ],
+  "clock": "Q4 · 1:03",
+  "us": "SAS",
+  "them": "NYK",
+  "score_before": [
+    81,
+    80
+  ],
+  "score_make": [
+    84,
+    80
+  ],
+  "score_ft": [
+    85,
+    80
+  ],
+  "stamp": "4-POINT PLAY",
+  "ft_line": [
+    "+1 at the line.",
+    "Spurs by 5. Towns fouled out."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Spurs",
+    "them": "Knicks",
+    "us_pts": 93,
+    "them_pts": 91
+  },
+  "star": {
+    "name": "Victor Wembanyama",
+    "big": 41,
+    "big_label": "points, 13 rebounds",
+    "lines": [
+      "18 in the 4th, 11 of 11 at the line",
+      "Spurs led by 16, Knicks tied it at 79"
+    ]
+  },
+  "story": "The Knicks erased a 16-point lead and tied it at 79. With the Spurs up one and 1:03 left, Victor Wembanyama hit a three, drew Karl-Anthony Towns' sixth foul and made the free throw.",
+  "aria": "Animated Short: Victor Wembanyama's three-pointer with 1 minute 3 seconds left, fouled by Karl-Anthony Towns, and the free throw, a four-point play from 81–80 to 85–80. The Spurs beat the Knicks 93–91 on Christmas Day; Wembanyama had 41 points and 13 rebounds. An original illustration, not traced from footage, not to scale."
+}
