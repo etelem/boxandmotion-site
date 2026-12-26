@@ -1,0 +1,103 @@
+{
+ "headline": "Celtics rout the Heat for an 11th straight win",
+ "dek": "Boston beat Miami by 46 on Christmas, its 11th straight win, behind Jayson Tatum’s 30.",
+ "three": [
+  [
+   "Jayson Tatum: 30 points, 9 assists and 4 steals",
+   "20 in the first half, 30 in 30 minutes. He sat out the fourth quarter."
+  ],
+  [
+   "Celtics up 60–41 at the half, then opened the third on a 22–1 run to lead 82–42",
+   "Jayson Tatum and Derrick White combined for 50 of 131."
+  ],
+  [
+   "Won it from three and on the glass",
+   "Threes made 21–13; rebounds 64–46. Boston made 21 threes to 13 and outrebounded Miami 64–46."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   21,
+   13
+  ],
+  [
+   "Rebounds",
+   64,
+   46
+  ],
+  [
+   "Assists",
+   29,
+   19
+  ],
+  [
+   "Blocks",
+   8,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Jayson Tatum",
+   "BOS",
+   "12 of 22, 9 assists, 4 steals",
+   30
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "8 of 12, 6 rebounds",
+   20
+  ],
+  [
+   "Payton Pritchard",
+   "BOS",
+   "8 of 11, 6 assists",
+   19
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "6 of 7, 9 rebounds, 3 blocks",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   17,
+   18,
+   26
+  ],
+  "home": [
+   33,
+   27,
+   33,
+   38
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-25-MIA-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "Giannis Antetokounmpo",
+    "MIA",
+    "7 of 15 · 7 rebounds",
+    21
+   ],
+   [
+    "Bam Adebayo",
+    "MIA",
+    "7 rebounds · 3 of 10",
+    10
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Jokić's triple-double sinks the Warriors",
+ "dek": "Nikola Jokić had 22, 14 and 14, and Denver won the third quarter 37–25 to win on Christmas in San Francisco.",
+ "three": [
+  [
+   "Nikola Jokić: 22 points, 14 rebounds and 14 assists",
+   "His seventh triple-double of the season, on 8 of 13 shooting, with 3 steals."
+  ],
+  [
+   "Nuggets down 59–55 at the half, won the third 37–25 and led by 17",
+   "Jamal Murray and Nikola Jokić combined for 49 of 116, with 21 assists."
+  ],
+  [
+   "Won it on turnovers and on the break",
+   "Points off turnovers 26–16; steals 16–8. Golden State turned it over 20 times and Denver scored 26 points off them."
+  ]
+ ],
+ "battle": [
+  [
+   "Points off turnovers",
+   26,
+   16
+  ],
+  [
+   "Steals",
+   16,
+   8
+  ],
+  [
+   "Fast-break points",
+   19,
+   7
+  ],
+  [
+   "Points in the paint",
+   58,
+   50
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Jamal Murray",
+   "DEN",
+   "9 of 24, 5 threes, 7 assists",
+   27
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "14 rebounds, 14 assists, 3 steals",
+   22
+  ],
+  [
+   "Julian Strawther",
+   "DEN",
+   "off the bench, 7 of 13",
+   19
+  ],
+  [
+   "Cameron Johnson",
+   "DEN",
+   "6 of 11, 5 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   31,
+   37,
+   24
+  ],
+  "home": [
+   30,
+   29,
+   25,
+   24
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-25-DEN-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Stephen Curry",
+    "GSW",
+    "4 of 10 from three · 6 turnovers",
+    23
+   ],
+   [
+    "Gui Santos",
+    "GSW",
+    "7 of 12 · 6 rebounds",
+    17
+   ],
+   [
+    "Yaxel Lendeborg",
+    "GSW",
+    "8 assists · 7 rebounds",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
