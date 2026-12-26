@@ -1,0 +1,41 @@
+{
+  "out": "cooper-flagg-riseup.html",
+  "team": "DAL",
+  "number": "32",
+  "name": "Cooper Flagg",
+  "title": "The stop-short pull-up",
+  "sub": "38.7 points a game, Dec 19–25",
+  "trait_label": "Up over people",
+  "build": {
+    "tall": 1.0513,
+    "ape": 1.0,
+    "mass": 0.9524,
+    "skin": "#f0d2b6",
+    "hair": "crop",
+    "hairColor": "#6b4a2e"
+  },
+  "build_note": "Listed 6-10, 205 lb, No. 32 (RealGM, Wikipedia; Basketball-Reference lists 6-9); no wingspan from a named source, so arms are drawn to his height. His look in kit/looks.json is only proposed; he is drawn with it (light skin, short brown hair), never the dark default, until the owner approves one.",
+  "kit": {
+    "jersey": "#0053BC",
+    "number": "#FFFFFF"
+  },
+  "steps": [
+    [
+      "1",
+      "Downhill",
+      "Attacks his man. Still on his hip."
+    ],
+    [
+      "2",
+      "Stop short",
+      "15 to 17 feet. Limited dribbles."
+    ],
+    [
+      "3",
+      "The rise",
+      "Squares in the air, up over the contest."
+    ]
+  ],
+  "aria": "Animated illustration of Cooper Flagg's stop-short pull-up: he drives downhill with his defender still on his hip, stops short in the mid-range, 15 to 17 feet from the rim, and rises high for a pull-up jumper over the defender's contest. Afterimages stack under him as he rises, and two dashed lines mark the top of the contest and his higher release. An original drawing, not traced from footage, not to scale.",
+  "kicker": "Scouting report · Cooper Flagg"
+}
