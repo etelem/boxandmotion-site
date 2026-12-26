@@ -1,9 +1,9 @@
 {
  "ATL": {
-  "top6": 86,
+  "top6": 87,
   "top10": 100,
   "wins": 48,
-  "chg": 6,
+  "chg": 7,
   "rec_before": [
    17,
    11
@@ -11,7 +11,7 @@
  },
  "BKN": {
   "top6": 0,
-  "top10": 3,
+  "top10": 4,
   "wins": 26,
   "chg": 0,
   "rec_before": [
@@ -22,7 +22,7 @@
  "BOS": {
   "top6": 100,
   "top10": 100,
-  "wins": 58,
+  "wins": 59,
   "chg": 0,
   "rec_before": [
    21,
@@ -50,40 +50,40 @@
   ]
  },
  "CLE": {
-  "top6": 27,
+  "top6": 29,
   "top10": 88,
   "wins": 40,
-  "chg": 12,
+  "chg": 14,
   "rec_before": [
    12,
    17
   ]
  },
  "DET": {
-  "top6": 88,
+  "top6": 89,
   "top10": 100,
   "wins": 49,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    16,
    12
   ]
  },
  "IND": {
-  "top6": 8,
-  "top10": 65,
+  "top6": 9,
+  "top10": 66,
   "wins": 37,
-  "chg": 0,
+  "chg": 1,
   "rec_before": [
    12,
    16
   ]
  },
  "MIA": {
-  "top6": 93,
+  "top6": 91,
   "top10": 100,
-  "wins": 50,
-  "chg": 0,
+  "wins": 49,
+  "chg": -2,
   "rec_before": [
    19,
    9
@@ -100,40 +100,40 @@
   ]
  },
  "NYK": {
-  "top6": 42,
-  "top10": 93,
-  "wins": 42,
-  "chg": -14,
+  "top6": 35,
+  "top10": 91,
+  "wins": 41,
+  "chg": -21,
   "rec_before": [
    15,
    13
   ]
  },
  "ORL": {
-  "top6": 42,
-  "top10": 93,
+  "top6": 44,
+  "top10": 94,
   "wins": 42,
-  "chg": 2,
+  "chg": 4,
   "rec_before": [
    14,
    13
   ]
  },
  "PHI": {
-  "top6": 98,
+  "top6": 99,
   "top10": 100,
-  "wins": 53,
-  "chg": -1,
+  "wins": 54,
+  "chg": 0,
   "rec_before": [
    19,
    9
   ]
  },
  "TOR": {
-  "top6": 11,
-  "top10": 70,
+  "top6": 12,
+  "top10": 71,
   "wins": 37,
-  "chg": -7,
+  "chg": -6,
   "rec_before": [
    12,
    16
@@ -160,20 +160,20 @@
   ]
  },
  "DEN": {
-  "top6": 39,
-  "top10": 96,
+  "top6": 45,
+  "top10": 98,
   "wins": 48,
-  "chg": 11,
+  "chg": 17,
   "rec_before": [
    14,
    12
   ]
  },
  "GSW": {
-  "top6": 4,
-  "top10": 66,
-  "wins": 41,
-  "chg": -6,
+  "top6": 3,
+  "top10": 59,
+  "wins": 40,
+  "chg": -7,
   "rec_before": [
    15,
    13
@@ -200,30 +200,30 @@
   ]
  },
  "LAL": {
-  "top6": 97,
+  "top6": 95,
   "top10": 100,
-  "wins": 58,
-  "chg": 0,
+  "wins": 57,
+  "chg": -2,
   "rec_before": [
    22,
    6
   ]
  },
  "MEM": {
-  "top6": 60,
+  "top6": 59,
   "top10": 99,
   "wins": 50,
-  "chg": 13,
+  "chg": 12,
   "rec_before": [
    19,
    11
   ]
  },
  "MIN": {
-  "top6": 85,
+  "top6": 79,
   "top10": 100,
-  "wins": 54,
-  "chg": -3,
+  "wins": 53,
+  "chg": -9,
   "rec_before": [
    20,
    9
@@ -240,10 +240,10 @@
   ]
  },
  "OKC": {
-  "top6": 58,
-  "top10": 98,
+  "top6": 63,
+  "top10": 99,
   "wins": 50,
-  "chg": -6,
+  "chg": -1,
   "rec_before": [
    15,
    13
@@ -251,7 +251,7 @@
  },
  "PHX": {
   "top6": 2,
-  "top10": 53,
+  "top10": 56,
   "wins": 39,
   "chg": -1,
   "rec_before": [
@@ -261,7 +261,7 @@
  },
  "POR": {
   "top6": 26,
-  "top10": 93,
+  "top10": 94,
   "wins": 46,
   "chg": -19,
   "rec_before": [

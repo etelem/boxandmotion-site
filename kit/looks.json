@@ -379,5 +379,13 @@
  "Duncan Robinson": {
   "status": "proposed",
   "skin": "#f0d2b6"
+ },
+ "Isaiah Hartenstein": {
+  "status": "proposed",
+  "skin": "#f0d2b6",
+  "hair": "swept",
+  "hairColor": "#3b2a1d",
+  "beard": true,
+  "stubble": 0.5
  }
 }

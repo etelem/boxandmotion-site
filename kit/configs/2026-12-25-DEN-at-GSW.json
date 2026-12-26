@@ -1,0 +1,255 @@
+{
+ "team": "DEN",
+ "D": "  const D = {\n    date: 'Fri, Dec 25, 2026',\n    us: 116, them: 108, record: '17–12', usName: 'Nuggets', themName: 'Warriors',\n    quarters: [[24, 30], [31, 29], [37, 25], [24, 24]],\n    leadUs: 17, leadThem: 8,\n    star: {name: 'Nikola Jokić', stats: [['Points', 22, 25], ['Rebounds', 14, 15], ['Assists', 14, 15]]},\n    scorers: [\n      {name: 'Jamal Murray', pts: 27, note: '9 of 24 · 5 threes · 7 assists'},\n      {name: 'Nikola Jokić', pts: 22, note: '14 rebounds · 14 assists · 3 steals'},\n      {name: 'Julian Strawther', pts: 19, note: 'off the bench · 7 of 13'},\n      {name: 'Cameron Johnson', pts: 15, note: '6 of 11 · 5 rebounds'},\n      {name: 'Christian Braun', pts: 13, note: '6 of 10 from the field'},\n    ],\n    edges: [\n      {label: 'Points off turnovers', us: 26, them: 16},\n      {label: 'Steals', us: 16, them: 8},\n      {label: 'Fast-break points', us: 19, them: 7},\n      {label: 'Points in the paint', us: 58, them: 50},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 10, them: 12},\n    ],\n    next: {opp: 'vs Pacers', when: 'Sun, Dec 27, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jamal Murray's 19-foot step-back jumper inside the last 2:47 that took Denver from 110–104 to 112–104, right after Stephen Curry's layup had capped a 9–0 Golden State run. The play-by-play clock for the shot isn't available, so the board shows 'Under 2:47' (Curry's layup was at 2:47). Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Murray answers",
+  "subP": "Murray steps back, under 2:47 left",
+  "subL": "Jamal Murray’s step-back, Nuggets up 110–104 with under 2:47 left",
+  "m0": "Nuggets +6",
+  "m1": "Nuggets +8",
+  "num": "27",
+  "cap1": "Murray from 19. Nuggets by 8.",
+  "cap2": "It ended a 9–0 Warriors run. 112–104.",
+  "clock": [
+   170,
+   167
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nuggets at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nuggets 116, Warriors 108 · Dec 25, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nuggets at', 'Warriors'] : ['Nuggets at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jokić’s triple-double.', 'Won the 3rd 37–25.'] : ['Nikola Jokić had 22, 14 and 14, and Denver won the third quarter 37–25 to win on Christmas in San Francisco.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nuggets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Third straight road win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nuggets down 4 at the half,', 'won the third 37–25'] : ['Nuggets down 59–55 at the half, won the third 37–25 and led by 17']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nuggets ${D.leadUs}, Warriors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nuggets’ margin underneath. Up 92–84 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jokić: 22 points,', '14 rebounds, 14 assists'] : ['Nikola Jokić: 22 points, 14 rebounds and 14 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['His 7th triple-double of', 'the season. 8 of 13.'] : ['His seventh triple-double of the season, on 8 of 13 shooting, with 3 steals.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Murray and Jokić:', '49 of the 116'] : ['Jamal Murray and Nikola Jokić combined for 49 of 116, with 21 assists']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on turnovers', 'and on the break'] : ['Won it on turnovers and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Warriors in gray. Golden State had', '20 turnovers; Denver scored 26 off them.'] : ['Warriors in gray. Golden State turned it over 20 times and Denver scored 26 points off them.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pacers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['First win over Golden State', 'in three tries this season.'] : ['Denver’s first win over Golden State in three tries this season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nuggets 116 · Warriors 108 · Dec 25'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Murray answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jokić'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 65;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 285 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 176, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 208, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "qClock.textContent = '2:47';"
+  ],
+  [
+   "T(board, bx + 306, by + 30, 'Clock', 'b m', 18, 'end');",
+   "T(board, bx + 306, by + 30, 'Under', 'b m', 18, 'end');"
+  ]
+ ],
+ "aria": "Animated recap of the Nuggets' 116 to 108 road win over the Warriors on Christmas: Jamal Murray's 19-foot step-back with under 2 minutes 47 seconds left that made it 112 to 104 after a 9 to 0 Golden State run, quarter-by-quarter scoring, Nikola Jokić's 22 points, 14 rebounds and 14 assists, the top scorers, how the Nuggets won, and the next game.",
+ "figure": {
+  "player": "Jamal Murray",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0395,
+  "mass": 1.0131,
+  "label": "Jamal Murray, listed 6-4, 215 lb, No. 27 (RealGM); reported 6-7 wingspan (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Stephen Curry",
+   23,
+   "4 of 10 from three · 6 turnovers"
+  ],
+  [
+   "Gui Santos",
+   17,
+   "7 of 12 · 6 rebounds"
+  ],
+  [
+   "Yaxel Lendeborg",
+   15,
+   "8 assists · 7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers (both teams) for the Nuggets' 116–108 road win over Golden State on Dec 25, 2026. All 116 Denver points and all 108 Golden State points add up from the player lines, and the quarter scores (24–31–37–24 to 30–29–25–24) add up to the final and match NerdSports, the Denver Gazette (Warriors up 6 after one, 59–55 at the half) and the Digest Sports play-by-play. Shooting (44 of 90 and 39 of 87; threes 10 of 35 and 12 of 41) matches Field Level Media and Wire Report; steals 16–8 and free throws 18 of 24 each are Covers' team totals; points off turnovers (26–16), fast-break points (19–7) and points in the paint (58–50) are from NerdSports, with 26 off 20 turnovers also in Field Level Media and the Denver Gazette. Curry's 6 turnovers: Field Level Media. Records and ranks are from the site's standings after Friday's games: Nuggets 17–12 and seventh in the West, Warriors 15–16, Pacers 13–17. Next game time from the site's schedule (8:00 PM ET Sunday).",
+  "Golden State's biggest lead was 8, first at 47–39 on Brandin Podziemski's three at 5:06 of the second (Digest Sports play-by-play). Nikola Jokić's floater with 12.5 seconds left in the half made it 59–55 Warriors at the break (Digest Sports; Sport News Africa). Denver won the third 37–25 and led 92–84 after three (Covers; NerdSports); a 12–0 run in the third gave Denver the lead for good (Field Level Media). Julian Strawther's two free throws and three-point play opened a 9–0 run to start the fourth, making it 101–84, Denver's biggest lead, 17 (Field Level Media; DenverSports.com). Golden State answered with nine straight to get within 110–104 on Stephen Curry's layup with 2:47 left (Field Level Media; DenverSports.com). It was Jokić's seventh triple-double of the season (Field Level Media; Nuggets On SI), Denver's third straight road win (Nuggets On SI) and its first win over Golden State in three tries this season after losses of 134–114 and 142–117 (Field Level Media; Wire Report; AP). Next: both teams play at home Sunday night, Denver against Indiana and Golden State against Minnesota (AP; NerdSports).",
+  "The play of the game is an original illustration of Jamal Murray's step-back after Curry's layup cut it to 110–104 with 2:47 left: Field Level Media writes \"Murray then drilled a 19-footer\" and DenverSports.com calls it a 19-foot step-back, followed by Jokić's run-out reverse layup and Murray's driving layup. So the board goes from Nuggets +6 to Nuggets +8. We could not reach a play-by-play with the exact clock of the shot, so the clock box says \"Under 2:47\" instead of a time. The move is drawn with the house pull-up template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Denver Nuggets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jamal Murray's listed 6-foot-4 and 215 pounds with No. 27 (RealGM), arms scaled to a reported 6-foot-7 wingspan (Sportskeeda), in Denver's road kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Nuggets vs Warriors game overview and player stats, Dec 25, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/385515",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "Digest Sports: Nuggets vs Warriors box score and play-by-play, Dec 25, 2026",
+   "https://digestsports.com/nba/games/nuggets-vs-warriors-2026-12-25/",
+   "Golden State's biggest lead (8), end of the first half, early third-quarter scores"
+  ],
+  [
+   "Field Level Media: Nikola Jokic's triple-double powers Nuggets to victory over Warriors",
+   "https://fieldlevelmedia.com/nba/nikola-jokics-triple-double-powers-nuggets-to-victory-over-warriors/",
+   "Play of the game (Murray's 19-footer after 110–104 at 2:47), runs, 101–84, triple-double count, turnovers, shooting"
+  ],
+  [
+   "DenverSports.com: Nuggets keep unwrapping their new identity, beat Warriors on Xmas",
+   "https://denversports.com/nba/denver-nuggets/unwrapping-new-identity-dubs",
+   "Murray's 19-foot step-back, the 17-point lead, the closing sequence"
+  ],
+  [
+   "AP via ABC News: Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+   "https://abcnews.com/Sports/wireStory/jokic-triple-double-leads-nuggets-past-curry-warriors-139183858",
+   "Scoring, Curry's three at 6:52 (103–92), Dec 10 meeting, next games"
+  ],
+  [
+   "NerdSports: Nuggets Beat Warriors 116-108 Behind Jokic Triple-Double",
+   "https://nerdsports.com/2026/12/25/nuggets-warriors-jokic-triple-double-recap/",
+   "Quarter scores, points off turnovers, fast-break and paint points, records, next game times"
+  ],
+  [
+   "Denver Gazette: 3 Takeaways from Nuggets' Christmas win over Warriors",
+   "https://www.denvergazette.com/2026/12/25/nuggets-vs-warriors-3-takeaways-from-denvers-christmas-win/",
+   "First-quarter and halftime scores, steals and turnovers, record 17–12"
+  ],
+  [
+   "Nuggets On SI: Three Takeaways From the Nuggets' Christmas Day Win vs. Warriors",
+   "https://www.si.com/nba/nuggets/onsi/three-takeaways-from-the-nuggets-christmas-day-win-vs-warriors",
+   "Third straight road win, seventh triple-double"
+  ],
+  [
+   "Wire Report: Warriors fall 116-108 to Nuggets",
+   "https://wire.report/article/warriors-fall-116-108-to-nuggets-as-veteran-mistakes-draw-cr-2026-12-26",
+   "Season series results, team shooting check"
+  ],
+  [
+   "Sport News Africa: Jokic leads Denver fightback at Golden State 116-108",
+   "https://sportnewsafrica.com/en/news/nba-jokic-leads-denver-fightback-at-golden-state-116-108/",
+   "Jokić's floater for 59–55 at the half, 101–84 with ten minutes left"
+  ],
+  [
+   "RealGM: Jamal Murray",
+   "https://basketball.realgm.com/player/Jamal-Murray/FAQ/49976",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

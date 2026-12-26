@@ -2,20 +2,6 @@
  "_about": "Deep-dive Shorts waiting to be posted. The owner (Dec 24): one Short a day on YouTube and X. The first entry goes out on a morning with no games or no standout game; recap run 1 posts it and removes it here. x_sent = already on X, so YouTube only. See kit/PROCEDURE.md 'The morning's one Short'.",
  "queue": [
   {
-   "kind": "coach's board",
-   "added": "2026-12-13",
-   "x_sent": "2026-12-15",
-   "mp4": "https://boxandmotion.com/anim/timberwolves-kuminga-baseline-ato.mp4",
-   "mp4_path": "src/anim/timberwolves-kuminga-baseline-ato.mp4",
-   "page": "boxandmotion.com/coaches/chris-finch/",
-   "id_file": "data/deepdives.json",
-   "id_field": "boards[anim=timberwolves-kuminga-baseline-ato.html].youtube",
-   "title": "Chris Finch's baseline-cut play, on the board | Timberwolves vs Clippers",
-   "description": "Down 104-103 with 17.1 seconds left, Minnesota took a timeout: Hyland to Gobert at the arc, Lopez steps up, Kuminga cuts along the baseline, and Gobert's bounce pass sets up the winning dunk with 6.4 left. Timberwolves 105, Clippers 104.",
-   "x_text": "Down 104-103, 17.1 left, out of a timeout: Gobert at the arc, Kuminga's baseline cut, a bounce pass and the winning dunk with 6.4 left. Timberwolves 105, Clippers 104.",
-   "hashtags": "#NBA #Shorts #Timberwolves #Kuminga"
-  },
-  {
    "kind": "scouting report",
    "added": "2026-12-20",
    "mp4": "https://boxandmotion.com/anim/luka-doncic-floater.mp4",

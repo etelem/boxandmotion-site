@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-25-DEN-GSW.html",
+  "team": "DEN",
+  "home": false,
+  "number": "27",
+  "player": "Jamal Murray",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 0.9744,
+    "ape": 1.0395,
+    "mass": 1.0131
+  },
+  "build_note": "Listed 6-4, 215 lb, No. 27 (RealGM); reported 6-7 wingspan (Sportskeeda)",
+  "kicker": "NUGGETS 116 · WARRIORS 108 · DEC 25",
+  "hook": [
+    "Warriors run off nine straight.",
+    "Jamal Murray answers."
+  ],
+  "clock": "Under 2:47",
+  "us": "DEN",
+  "them": "GSW",
+  "score_before": [
+    110,
+    104
+  ],
+  "score_make": [
+    112,
+    104
+  ],
+  "stamp": "STEP-BACK",
+  "beat": [
+    "Step-back from 19 feet.",
+    "Nuggets by 8 again."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Nuggets",
+    "them": "Warriors",
+    "us_pts": 116,
+    "them_pts": 108
+  },
+  "star": {
+    "name": "Nikola Jokić",
+    "big": 22,
+    "big_label": "points",
+    "lines": [
+      "14 rebounds, 14 assists",
+      "His 7th triple-double this season"
+    ]
+  },
+  "story": "Down 59–55 at the half, Denver won the third 37–25 and led by 17. Nuggets 116, Warriors 108 on Christmas.",
+  "aria": "Animated Short: Jamal Murray's 19-foot step-back jumper with under 2 minutes 47 seconds left, right after a 9–0 Golden State run had cut the Denver lead to 110–104, making it 112–104 in the Nuggets' 116–108 Christmas win over the Warriors. Nikola Jokić had 22 points, 14 rebounds and 14 assists. An original illustration, not traced from footage, not to scale."
+}
