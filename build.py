@@ -122,8 +122,23 @@ TABS = [("Games", "Last night’s games", "last-night/index.html", '<path d="M4 
         ("Film Room", "Film Room", "learn/index.html", '<path d="M6 6l4 4M10 6l-4 4"/><circle cx="17" cy="17" r="3"/><path d="M9 14c1 3 3 4 5 4" stroke-dasharray="1 2.4"/>'),
         ("Odds", "Playoff odds", "odds/index.html", '<path d="M4 19h16M7 16v-4M12 16V8M17 16v-7"/>')]
 def _hhref(R, h): return h if h.startswith("http") else R + h
-def page(path, title, body, active=None, desc="Every NBA game, more than the box score: the story, the play that decided it, drawn in motion.", band=""):
+# ---- Google Search Console (Dec 26): canonical link on every page, sitemap.xml + robots.txt written at the end of the build.
+# Paste the content="..." value of Search Console's HTML tag here; it goes on the home page only. Empty = no tag.
+SITE = "https://boxandmotion.com/"
+GOOGLE_SITE_VERIFICATION = "pSpaVH5s5vvsdlTWMwrEYW_7EDnxhauJLkb3ezE-R7I"
+SITEMAP = []  # canonical addresses of every indexable page, filled by page()
+def canon_url(path): return SITE + (path[:-len("index.html")] if path.endswith("index.html") else path)
+
+def page(path, title, body, active=None, desc="Every NBA game, more than the box score: the story, the play that decided it, drawn in motion.", band="", canonical=None, index=True):
     depth = path.count("/"); R = "/" if path == "404.html" else "../" * depth
+    # canonical: the page's own clean address (trailing slash, no index.html); a page that copies another points at that one
+    if path == "404.html": seo = '<meta name="robots" content="noindex">'
+    elif not index: seo = '<meta name="robots" content="noindex,follow">'
+    else:
+        cu = canon_url(canonical or path); seo = f'<link rel="canonical" href="{cu}">'
+        if canonical is None: SITEMAP.append(cu)
+    if path == "index.html" and GOOGLE_SITE_VERIFICATION:
+        seo += f'<meta name="google-site-verification" content="{E(GOOGLE_SITE_VERIFICATION)}">'
     # header buttons on computers and tablets (owner, Nov 15): same pill style as "Get The Sunday Box"
     hdpills = "".join(f'<a class="pill sm{" on" if HDACT.get(active) == n else ""}" href="{_hhref(R, h)}">{n}</a>' for n, h in HDNAV)
     nav = [("Games", "last-night/index.html"), ("Teams", "teams/index.html"), ("Learn", "learn/index.html")]
@@ -134,6 +149,7 @@ def page(path, title, body, active=None, desc="Every NBA game, more than the box
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
+{seo}
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Albert+Sans:wght@400;600;700&display=swap">
@@ -1240,7 +1256,7 @@ R = "../"
 body = ('<section><p class="k">Your teams</p><h1 class="h1">Your teams moved.</h1><p class="lead">They now sit at the top of '
         '<a href="../teams/index.html#yours">Teams</a>, with every team below to follow.</p></section>'
         '<script>location.replace("../teams/index.html#yours")</script>')
-page("your-team/index.html", "Your teams · Box & Motion Hoops", body, active="Teams")
+page("your-team/index.html", "Your teams · Box & Motion Hoops", body, active="Teams", index=False)
 
 # ---- teams index ----
 def tcard2(c, R):
@@ -1304,7 +1320,7 @@ learn_body = lambda R: f'''<section><p class="k">Film Room</p><h1 class="h1">Bre
 <section><div class="row" style="margin-bottom:18px">{chips}</div><div class="lib" data-lib>{"".join(learn_card(R, x) for x in LEARN)}</div></section>
 {closer(R)}'''
 page("learn/index.html", "Film Room · Box & Motion Hoops", learn_body(R), active="Learn")
-page("deep-dives/index.html", "Film Room · Box & Motion Hoops", learn_body(R), active="Learn")
+page("deep-dives/index.html", "Film Room · Box & Motion Hoops", learn_body(R), active="Learn", canonical="learn/index.html")
 
 # ---- player: Luka ----
 R = "../../"
@@ -1522,6 +1538,14 @@ body = f'''<section style="max-width:46em"><p class="k">About Box &amp; Motion</
 <p style="margin:0">Contact: <a href="mailto:boxandmotionhoops@gmail.com">boxandmotionhoops@gmail.com</a></p></section>'''
 page("about/index.html", "About · Box & Motion Hoops", body, active="About", desc="We want more out of our box scores: every NBA game, told through the numbers and simple X’s and O’s, in motion.")
 page("404.html", "Not found · Box & Motion Hoops", '<section><h1 class="h1">Air ball.</h1><p class="lead">That page doesn\'t exist. <a href="/">Back to the home page</a>.</p></section>')
+
+# ---- sitemap.xml + robots.txt (Dec 26): every indexable page, rebuilt each run; /reels/ and /anim/ are embedded pieces, left out ----
+with open(f"{OUT}/sitemap.xml", "w") as f:
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    for u in sorted(set(SITEMAP), key=lambda u: (u != SITE, u)): f.write(f"<url><loc>{E(u)}</loc></url>\n")
+    f.write("</urlset>\n")
+with open(f"{OUT}/robots.txt", "w") as f:
+    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
 
 n = sum(len(fs) for _, _, fs in os.walk(OUT))
 print("built", n, "files")
