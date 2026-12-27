@@ -1,0 +1,211 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Sat, Dec 26, 2026',\n    us: 118, them: 114, record: '14–17', usName: 'Pacers', themName: 'Jazz',\n    quarters: [[27, 17], [34, 32], [36, 34], [21, 31]],\n    leadUs: 20, leadThem: 0,\n    star: {name: 'Pascal Siakam', stats: [['Points', 20, 25], ['Rebounds', 5, 10], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'Pascal Siakam', pts: 20, note: '6 of 16 · 8 assists'},\n      {name: 'Kelly Oubre Jr.', pts: 18, note: '5 of 8 · 6 of 6 at the line'},\n      {name: 'Aaron Nesmith', pts: 18, note: '4 of 5 from three'},\n      {name: 'Ivica Zubac', pts: 14, note: '14 rebounds'},\n      {name: 'T.J. McConnell', pts: 10, note: 'off the bench · 5 of 10'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 27, them: 16},\n      {label: 'Fast-break points', us: 13, them: 0},\n      {label: 'Rebounds', us: 48, them: 39},\n      {label: 'Steals', us: 7, them: 3},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 13, them: 14},\n    ],\n    next: {opp: 'at Nuggets', when: 'Sun, Dec 27, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kelly Oubre Jr.'s corner three off Pascal Siakam's pass with 1:33 left that made it 113–109, right after Cam Thomas's step-back three had cut a 20-point Indiana lead to 110–109. Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Oubre from the corner",
+  "subP": "Oubre from the corner, 1:33 left",
+  "subL": "Kelly Oubre Jr. off Pascal Siakam’s pass, Pacers up 110–109 with 1:33 left",
+  "m0": "Pacers +1",
+  "m1": "Pacers +4",
+  "num": "10",
+  "cap1": "Oubre from three. Pacers by 4.",
+  "cap2": "113–109, after Utah cut a 20-point lead to 1.",
+  "clock": [
+   96,
+   93
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pacers at Jazz Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 118, Jazz 114 · Dec 26, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pacers at', 'Jazz'] : ['Pacers at Jazz']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Up 20, then held on', 'after Utah got within 1.'] : ['Indiana led by 20 in the second half, then held on after Utah got within 113–112 with 1:19 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'8–3 in December'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers up 12 at the half,', 'held off a 31–21 fourth'] : ['Pacers up 61–49 at the half and 97–83 after three, then held off Utah’s 31–21 fourth quarter']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pacers ${D.leadUs}, Jazz ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Siakam: 20 points,', '8 assists'] : ['Pascal Siakam: 20 points and 8 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 6 at the line, and', 'the pass for the dagger.'] : ['Pascal Siakam made 6 of 6 at the line and found Kelly Oubre Jr. in the corner for the late three.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Pacers in', 'double figures'] : ['Six Pacers scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and on the break'] : ['Won it at the line and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gray. 27 of 34 at the', 'line, 13 fast-break points to 0.'] : ['Jazz in gray. Indiana made 27 of 34 free throws to Utah’s 16 of 20 and had 13 fast-break points to none.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['3–1 on the road trip.', 'Next: at Denver on Sunday.'] : ['Indiana is 3–1 on its five-game road trip, which ends at Denver on Sunday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 118 · Jazz 114 · Dec 26'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Oubre from the corner'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Siakam'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 335 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 118 to 114 road win over the Jazz: Kelly Oubre Jr.'s corner three off Pascal Siakam's pass with 1 minute 33 seconds left that made it 113 to 109 after Utah had cut a 20-point lead to one, quarter-by-quarter scoring, Siakam's 20 points and 8 assists, the top scorers, how Indiana won at the line and on the break, and the next game.",
+ "figure": {
+  "player": "Kelly Oubre Jr.",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 0.982,
+  "label": "Kelly Oubre Jr., listed 6-7, 210 lb, No. 10 (Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Lauri Markkanen",
+   19,
+   "8 rebounds · 6 of 6 at the line"
+  ],
+  [
+   "Cam Thomas",
+   18,
+   "off the bench · 16 in the last 17 minutes"
+  ],
+  [
+   "Keyonte George",
+   17,
+   "8 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports for Indiana's 118–114 win at Utah on Saturday, Dec 26, 2026 (Delta Center); CBS Sports' gametracker box has the same points, rebounds, assists and team totals. All 118 Indiana points (Siakam 20, Oubre Jr. 18, Nesmith 18, Zubac 14, Nembhard 10, McConnell 10, Furphy 9, Toppin 6, Wesley 5, Nance Jr. 5, Slawson 3) and all 114 Utah points (Markkanen 19, Thomas 18, George 17, Jackson Jr. 15, Bailey 13, Hayes 12, Sensabaugh 7, Mykhailiuk 6, Collier 4, Okogie 3) add up from the player lines, and the quarter scores (27–34–36–21 to 17–32–34–31) add up to the final; halftime 61–49 matches Yahoo Sports. Free throws (27 of 34 to 16 of 20), rebounds (48–39), threes (13 of 30 to 14 of 41) and steals (7–3, DigestSports) are team totals. Fast-break points (13–0) are from AP (ABC News) and TalkBasket. Indiana's 20-point lead (84–64 at 5:05 of the third) is from CBS Sports' play-by-play and AP; Utah never led (Indiana opened 10–0, and Yahoo Sports' Pacers story says Utah had a chance at its first lead only in the final minute), so the Jazz's biggest lead is 0. Field-goal splits that differ between the two boxes (Markkanen, George) are left out. The record and conference rank are from the site's standings after Saturday's games.",
+  "Pascal Siakam had 20 points, 5 rebounds and 8 assists; Aaron Nesmith and Kelly Oubre Jr. scored 18 each and Ivica Zubac had 14 points and 14 rebounds (box; AP). Indiana led 101–83 early in the fourth; Utah got within 110–109 on Cam Thomas's step-back three with 1:51 left and 113–112 on his three-point play with 1:19 left (CBS play-by-play; Yahoo Sports). Siakam's and Oubre's free throws closed it (AP). Thomas scored 16 of his 18 in the final 17 minutes; Lauri Markkanen had 19 and Keyonte George 17 (AP). Utah was without Darryn Peterson, Jusuf Nurkic and Josh Green, and Indiana without Tyrese Haliburton (AP). Indiana is 8–3 in December and 3–1 on its road trip (Yahoo Sports); Utah fell to 8–24 (Yahoo Sports). Next: Indiana finishes the five-game trip at Denver on Sunday, Dec 27, 8:00 PM ET (AP; site schedule); Utah visits Sacramento on Sunday.",
+  "The play of the game is an original illustration of Kelly Oubre Jr.'s three: CBS Sports' play-by-play has Thomas's step-back three for 110–109 at 1:51 and then Oubre's three, assisted by Siakam, for 113–109 at 1:33; Yahoo Sports' Pacers story says Siakam found Oubre in the corner, and its Jazz story has Oubre's three answering Thomas. It is drawn with the house pull-up template from the corner-three distance; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Kelly Oubre Jr.'s listed 6-foot-7 and 210 pounds with No. 10 (Wikipedia), arms at body proportion (no wingspan from a named source), in Indiana's road kit. He has no look in kit/looks.json yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Pacers vs Jazz NBA Box Score, Dec 26, 2026",
+   "https://digestsports.com/nba/games/pacers-vs-jazz-2026-12-26/",
+   "Full player box score, team totals, line score"
+  ],
+  [
+   "CBS Sports: Indiana Pacers vs. Utah Jazz gametracker, Dec 26, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261226_IND@UTA/",
+   "Second box score, fourth-quarter play-by-play, Oubre's three at 1:33, the 20-point lead"
+  ],
+  [
+   "AP via ABC News: Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
+   "https://abcnews.com/Sports/wireStory/pacers-beat-jazz-118-114-pascal-siakam-scores-139190962",
+   "Stat lines, 20-point lead, fast-break points, late free throws, injuries, next games"
+  ],
+  [
+   "Yahoo Sports: Jazz Nearly Erase 20-Point Deficit but Fall Short Against Pacers",
+   "https://sports.yahoo.com/nba/articles/jazz-nearly-erase-20-point-010139439.html",
+   "Quarter and halftime scores, the late Utah run, Oubre's answer, Utah's record"
+  ],
+  [
+   "Yahoo Sports: How Siakam and the Pacers Kept Rolling in Utah",
+   "https://sports.yahoo.com/nba/articles/siakam-pacers-kept-rolling-utah-011344867.html",
+   "Siakam's corner pass to Oubre, 8–3 in December, 3–1 on the trip, Utah's first-lead chance"
+  ],
+  [
+   "TalkBasket: Pacers hold off Jazz comeback to win by four",
+   "https://www.talkbasket.net/236532-pacers-hold-off-jazz-comeback-to-win-by-four",
+   "Fast-break points, Thomas's late scoring"
+  ],
+  [
+   "Wikipedia: Kelly Oubre Jr.",
+   "https://en.wikipedia.org/wiki/Kelly_Oubre_Jr.",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

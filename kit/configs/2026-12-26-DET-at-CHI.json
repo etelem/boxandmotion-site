@@ -1,0 +1,206 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Sat, Dec 26, 2026',\n    us: 115, them: 106, record: '18–13', usName: 'Pistons', themName: 'Bulls',\n    quarters: [[36, 30], [27, 28], [28, 25], [24, 23]],\n    leadUs: 12, leadThem: 5,\n    star: {name: 'Isaiah Joe', stats: [['Points', 28, 30], ['Threes', 7, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Isaiah Joe', pts: 28, note: '10 of 17 · 7 of 13 from three'},\n      {name: 'Ronald Holland II', pts: 16, note: 'off the bench · 7 of 8'},\n      {name: 'Duncan Robinson', pts: 16, note: 'three with 44 seconds left'},\n      {name: 'Ausar Thompson', pts: 12, note: 'assisted the go-ahead three'},\n      {name: 'Daniss Jenkins', pts: 9, note: '13 assists'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 13, them: 5},\n      {label: 'Points from three', us: 39, them: 15},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 32, them: 49},\n      {label: 'Points in the paint', us: 50, them: 64},\n    ],\n    next: {opp: 'vs Trail Blazers', when: 'Sun, Dec 27, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Isaiah Joe's three off Ausar Thompson's pass with 4:10 left that put Detroit back ahead 103–101, 23 seconds after Josh Giddey's floater had given Chicago its only second-half lead. Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Joe puts them ahead",
+  "subP": "Joe from three, 4:10 left",
+  "subL": "Isaiah Joe off Ausar Thompson’s pass, Bulls up 101–100 with 4:10 left",
+  "m0": "Bulls +1",
+  "m1": "Pistons +2",
+  "num": "7",
+  "cap1": "Joe from three. Pistons by 2.",
+  "cap2": "103–101. His next three made it 108–103.",
+  "clock": [
+   253,
+   250
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pistons at Bulls Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 115, Bulls 106 · Dec 26, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pistons at', 'Bulls'] : ['Pistons at Bulls']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Joe made 7 threes. Down 1', 'late, then a 15–5 finish.'] : ['Isaiah Joe made 7 threes, and the Pistons closed on a 15–5 run after falling behind 101–100 with 4:33 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended a four-game road trip'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 5 at the half,', 'closed on a 15–5 run'] : ['Pistons up 63–58 at the half, behind 101–100 with 4:33 left, then closed on a 15–5 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, Bulls ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Joe: 28 points,', '7 of 13 from three'] : ['Isaiah Joe: 28 points, 7 of 13 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['A season high, and the', 'go-ahead three at 4:10.'] : ['Isaiah Joe scored a season-high 28 on 10 of 17 shooting, including the go-ahead three with 4:10 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Joe and Holland:', '44 of the 115'] : ['Isaiah Joe and Ronald Holland II combined for 44 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three,', 'lost the boards'] : ['Won it from three, despite losing the boards 49–32']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bulls in gray. Detroit made 13', 'threes to Chicago’s 5.'] : ['Bulls in gray. Detroit made 13 of 35 threes to Chicago’s 5 of 27.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Trail Blazers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Won without Cunningham, Duren.', 'Next: Portland at home Sunday.'] : ['Detroit won without Cade Cunningham and Jalen Duren and hosts Portland on Sunday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 115 · Bulls 106 · Dec 26'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Joe puts them ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Joe'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 360 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 115 to 106 road win over the Bulls: Isaiah Joe's three off Ausar Thompson's pass with 4 minutes 10 seconds left that put Detroit back ahead 103 to 101, quarter-by-quarter scoring with a 15 to 5 finish, Joe's season-high 28 points with 7 threes, the top scorers, how Detroit won from three, and the next game.",
+ "figure": {
+  "player": "Isaiah Joe",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.8875,
+  "label": "Isaiah Joe, listed 6-4, 165 lb, No. 7 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Norman Powell",
+   21,
+   "9 of 17"
+  ],
+  [
+   "Nic Claxton",
+   18,
+   "15 rebounds · 7 of 7"
+  ]
+ ],
+ "notes": [
+  "Box score: CBS Sports' gametracker player lines (captured with 44 seconds left, at 111–104) plus the last points from Field Level Media: Paul Reed and Duncan Robinson made the closing free throws (115–104) and Norman Powell scored Chicago's last basket (115–106). That gives all 115 Detroit points (Joe 28, Holland II 16, Robinson 16, Thompson 12, Jenkins 9, Reed 8, Smith 8, Okorie 8, Huerter 7, Green 3, Collins 0) and all 106 Chicago points (Powell 21, Claxton 18, Buzelis 15, Jones 15, Giddey 11, Hield 8, Wilson 8, Essengue 7, Okoro 3, Collins 0), matching Field Level Media, the Detroit Free Press (Yahoo Sports) and NerdSports (Reed 8, Powell 21). The quarter scores (36–27–28–24 to 30–28–25–23) add up to the final and match NerdSports and CBS Sports. Threes (13 of 35 to 5 of 27) are from NerdSports and add up from the play-by-play; rebounds (32–49) from NerdSports and the Detroit Free Press; paint points (50–64) from NerdSports and Field Level Media. Detroit's biggest lead, 12 (86–74 late in the third), is from CBS Sports' play-by-play and the Free Press; Chicago's, 5, from DigestSports and the play-by-play (12–17 in the first). Turnovers are left out (NerdSports 7, the Free Press 6). The record and conference rank are from the site's standings after Saturday's games.",
+  "Isaiah Joe scored a season-high 28 on 10 of 17, 7 of 13 from three; Ronald Holland II added 16 and 8 rebounds off the bench and Daniss Jenkins had 13 assists (Field Level Media; NerdSports; Detroit Free Press). Detroit led 63–58 at the half and 91–83 after three (NerdSports). Chicago's 18–7 run ended with Josh Giddey's floater for 101–100 with 4:33 left, the Bulls' only second-half lead (Field Level Media; Detroit Free Press). Joe's three at 4:10 put Detroit back ahead; after a 103–103 tie, Holland's baseline layup (2:50) and Joe's corner three (2:21) made it 108–103, and Robinson's three made it 111–104 with 44.3 seconds left (CBS play-by-play; Field Level Media). Nic Claxton had 18 points and 15 rebounds on 7 of 7 and Norman Powell 21 for Chicago, which missed 7 of 10 free throws in the fourth (Field Level Media). Detroit played without Cade Cunningham and Jalen Duren and lost John Collins to a left ankle injury in the opening seconds (Field Level Media; Detroit Free Press). The win ended a four-game road trip (Yahoo Sports). Next: Detroit hosts Portland on Sunday, Dec 27, 7:00 PM ET (Detroit Free Press); Chicago, 13–18, hosts Atlanta on Tuesday (NerdSports).",
+  "The play of the game is an original illustration of Isaiah Joe's go-ahead three: CBS Sports' play-by-play has Giddey's floater for 100–101 at 4:33 and Joe's three, assisted by Ausar Thompson, for 103–101 at 4:10 (the Detroit Free Press has it at the 4:11 mark). The shot's spot and distance aren't reported, so it is drawn with the house pull-up template from about 25 feet; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Isaiah Joe's listed 6-foot-4 and 165 pounds with No. 7 (RealGM), arms at body proportion (no wingspan from a named source), in Detroit's road kit. He has no look in kit/looks.json yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Detroit Pistons vs. Chicago Bulls gametracker, Dec 26, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261226_DET@CHI/",
+   "Player lines, play-by-play (Joe's three at 4:10, the 12-point lead), quarter scores"
+  ],
+  [
+   "Field Level Media via WBBW: Isaiah Joe, Pistons separate late to beat Bulls",
+   "https://www.wbbw.com/2026/12/26/isaiah-joe-pistons-separate-late-to-beat-bulls/",
+   "Stat lines, Giddey's go-ahead floater at 4:33, the late sequence, closing free throws, paint points, injuries"
+  ],
+  [
+   "Detroit Free Press via Yahoo Sports: Isaiah Joe steps up with 28 points, leads Pistons to road win over Bulls",
+   "https://sports.yahoo.com/nba/articles/isaiah-joe-steps-28-points-035524638.html",
+   "The 18–7 Bulls run, Joe's threes at 4:11 and 2:20, rebounds, next games"
+  ],
+  [
+   "Yahoo Sports: Pistons end four-game road trip with victory over Bulls",
+   "https://sports.yahoo.com/nba/articles/pistons-end-four-game-road-033716873.html",
+   "12-point lead cut to one, Joe's back-to-back threes, Reed's 8 points, road trip"
+  ],
+  [
+   "NerdSports: Pistons Beat Bulls 115-106 Behind Isaiah Joe's 28 Points",
+   "https://nerdsports.com/2026/12/26/pistons-bulls-isaiah-joe-game-recap/",
+   "Quarter scores, team threes, rebounds and paint points, records, next games"
+  ],
+  [
+   "DigestSports: Pistons vs Bulls NBA Box Score, Dec 26, 2026",
+   "https://digestsports.com/nba/games/pistons-vs-bulls-2026-12-26/",
+   "Chicago's biggest lead, third-quarter player lines"
+  ],
+  [
+   "RealGM: Isaiah Joe",
+   "https://basketball.realgm.com/player/Isaiah-Joe/Bio/132164",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
