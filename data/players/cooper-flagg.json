@@ -1,0 +1,159 @@
+{
+ "slug": "cooper-flagg",
+ "name": "Cooper Flagg",
+ "team": "DAL",
+ "published": "2026-12-26",
+ "week": "Week of Dec 19",
+ "lede": "Three games, three Mavericks wins: 48 on 18-of-24 shooting to beat Chicago in his last game as a teenager, 29 to close out Golden State, then 39 with a career-high 15 assists at Sacramento.",
+ "dek": "38.7 a night this week, and the pull-up he stops short for: 15 to 17 feet, up over people.",
+ "bio": "No. 32 · Mavericks · 6-10 · 2nd NBA season",
+ "card": "38.7 points a game this week",
+ "stats": [
+  [
+   "38.7",
+   "points per game"
+  ],
+  [
+   "3",
+   "games, all wins"
+  ],
+  [
+   "48",
+   "week high"
+  ],
+  [
+   "61.0%",
+   "from the field (36 of 59)"
+  ]
+ ],
+ "move": {
+  "kicker": "His go-to",
+  "title": "The stop-short pull-up",
+  "text": "Late in games Dusty May runs “very simple actions to get Flagg on the left side of the floor,” and Flagg says the idea is “limited space, limited dribbles”: stop short and “raise up over people” instead of going all the way to the rim (Dallas Sports Journal, Nov 10). May says he can “square in the air from 15, 17 feet”; Dwyane Wade calls him “an assassin from 15 to 17 feet” (Dallas Sports Journal, Nov 20). The Smoking Cuban had him at 46.2 percent on mid-range jumpers through 18 games, with “extreme elevation in the midrange” (Nov 27).",
+  "anim": "cooper-flagg-riseup.html",
+  "steps": [
+   [
+    "Downhill",
+    "He attacks his man, who is still on his hip."
+   ],
+   [
+    "Stop short",
+    "15 to 17 feet out, on limited dribbles."
+   ],
+   [
+    "The rise",
+    "He squares in the air and goes up over the contest."
+   ]
+  ]
+ },
+ "log": [
+  [
+   "Dec 23",
+   "at Kings",
+   "W 117–111",
+   39,
+   7,
+   15,
+   "9–18",
+   "2–6"
+  ],
+  [
+   "Dec 22",
+   "at Warriors",
+   "W 128–118",
+   29,
+   8,
+   7,
+   "9–17",
+   "3–7"
+  ],
+  [
+   "Dec 19",
+   "vs. Bulls",
+   "W 128–107",
+   48,
+   7,
+   8,
+   "18–24",
+   "2–5"
+  ]
+ ],
+ "note": "Dallas played three times this week (no game on Christmas). Free throws: 10 of 12, 8 of 9 and 19 of 23, the 23 attempts a career high (AP). He turned 20 on Dec 21 (107.5 The Game). The Mavericks are 18–11.",
+ "sources": [
+  [
+   "CBS Sports: Bulls vs. Mavericks gametracker, Dec 19, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261219_CHI@DAL/",
+   "Dec 19 line: 48 pts, 7 reb, 8 ast, 18–24 FG, 2–5 3PT, 10–12 FT"
+  ],
+  [
+   "StatChasers: Bulls vs Mavericks box score, Dec 19, 2026",
+   "https://statchasers.com/nba/chicago-bulls-vs-dallas-mavericks/2026-12-19/",
+   "Dec 19 line check"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks rout Bulls as Cooper Flagg pours in 48 points",
+   "https://dallassportsjournal.com/dallas-mavericks-chicago-bulls-cooper-flagg-48-points-recap/",
+   "Written check: 48 points"
+  ],
+  [
+   "107.5 The Game: Mavericks cruise past Bulls behind Cooper Flagg's 48 points",
+   "https://www.1075thegame.com/2026/12/19/mavericks-cruise-past-bulls-behind-cooper-flaggs-48-points/",
+   "Written check: 48 points; last game as a teenager, turned 20 on Dec 21"
+  ],
+  [
+   "FSRoundup: Mavericks vs Warriors box score, Dec 22, 2026",
+   "https://www.fsroundup.com/nba/game/dallas-mavericks-at-golden-state-warriors-2026-12-22",
+   "Dec 22 line: 29 pts, 8 reb, 7 ast, 9–17 FG, 3–7 3PT, 8–9 FT"
+  ],
+  [
+   "TalkBasket: Cooper Flagg scores 29 as Mavericks beat Warriors",
+   "https://www.talkbasket.net/235775-cooper-flagg-scores-29-as-mavericks-beat-warriors",
+   "Written check: 29 points"
+  ],
+  [
+   "StatMuse: Mavericks 117, Kings 111, Dec 23, 2026",
+   "https://www.statmuse.com/nba/game/12-23-2026-dal-at-sac-78997",
+   "Dec 23 line: 39 pts, 7 reb, 15 ast, 9–18 FG, 2–6 3PT, 19–23 FT"
+  ],
+  [
+   "AP via Yahoo Sports: Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
+   "https://sports.yahoo.com/nba/articles/cooper-flaggs-39-points-career-061129252.html",
+   "Written check: 39 points, career-high 15 assists, career-high 23 free-throw attempts"
+  ],
+  [
+   "Dallas Sports Journal: Cooper Flagg explains mid-range game behind 43-point night (Nov 10)",
+   "https://dallassportsjournal.com/cooper-flagg-mid-range-43-points-pacers/",
+   "The move: May's late-game actions, “limited space, limited dribbles”, “raise up over people”, “square in the air from 15, 17 feet”"
+  ],
+  [
+   "Dallas Sports Journal: Dwyane Wade on Cooper Flagg's go-to midrange shot (Nov 20)",
+   "https://dallassportsjournal.com/dwyane-wade-cooper-flagg-midrange-late-game-kyrie-irving/",
+   "The move: gets to his spot and rises; “an assassin from 15 to 17 feet”"
+  ],
+  [
+   "The Smoking Cuban: Cooper Flagg's shooting has quietly taken a major leap (Nov 27)",
+   "https://thesmokingcuban.com/cooper-flagg-shooting-quietly-taken-major-leap-for-mavericks",
+   "The move: squares to the rim, “extreme elevation in the midrange”; 46.2% on mid-range jumpers through 18 games"
+  ],
+  [
+   "Kicks & Grips: Cooper Flagg's comfort zone is fueling his All-Star-level leap (Dec 15)",
+   "https://kicksandgrips.com/news/cooper-flagg-s-comfort-zone-is-fueling-his-all-star-level-leap",
+   "The move: “raise up and use my height and length”"
+  ],
+  [
+   "RealGM: Cooper Flagg player profile",
+   "https://basketball.realgm.com/player/Cooper-Flagg/Summary/196882",
+   "Listed 6-10, 205 lb, No. 32, 2025 draft (figure build)"
+  ],
+  [
+   "Wikipedia: Cooper Flagg",
+   "https://en.wikipedia.org/wiki/Cooper_Flagg",
+   "Listed 6-10, 205 lb; born Dec 21, 2006"
+  ],
+  [
+   "Basketball-Reference: Cooper Flagg",
+   "https://www.basketball-reference.com/players/f/flaggco01.html",
+   "Lists 6-9; shoots right; 2nd season"
+  ]
+ ]
+}
