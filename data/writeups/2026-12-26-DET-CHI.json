@@ -1,0 +1,103 @@
+{
+ "headline": "Isaiah Joe's season-high 28 takes Chicago",
+ "dek": "Isaiah Joe made 7 threes, and the Pistons closed on a 15–5 run after falling behind 101–100 with 4:33 left.",
+ "three": [
+  [
+   "Isaiah Joe: 28 points, 7 of 13 from three",
+   "Isaiah Joe scored a season-high 28 on 10 of 17 shooting, including the go-ahead three with 4:10 left."
+  ],
+  [
+   "Pistons up 63–58 at the half, behind 101–100 with 4:33 left, then closed on a 15–5 run",
+   "Isaiah Joe and Ronald Holland II combined for 44 of 115."
+  ],
+  [
+   "Won it from three, despite losing the boards 49–32",
+   "Threes made 13–5; points from three 39–15. Detroit made 13 of 35 threes to Chicago’s 5 of 27."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   13,
+   5
+  ],
+  [
+   "Points from three",
+   39,
+   15
+  ],
+  [
+   "Rebounds",
+   32,
+   49
+  ],
+  [
+   "Points in the paint",
+   50,
+   64
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Isaiah Joe",
+   "DET",
+   "10 of 17, 7 of 13 from three",
+   28
+  ],
+  [
+   "Ronald Holland II",
+   "DET",
+   "off the bench, 7 of 8",
+   16
+  ],
+  [
+   "Duncan Robinson",
+   "DET",
+   "three with 44 seconds left",
+   16
+  ],
+  [
+   "Ausar Thompson",
+   "DET",
+   "assisted the go-ahead three",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   27,
+   28,
+   24
+  ],
+  "home": [
+   30,
+   28,
+   25,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-DET-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Norman Powell",
+    "CHI",
+    "9 of 17",
+    21
+   ],
+   [
+    "Nic Claxton",
+    "CHI",
+    "15 rebounds · 7 of 7",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

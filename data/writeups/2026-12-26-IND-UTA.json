@@ -1,0 +1,109 @@
+{
+ "headline": "Pacers hold on after Utah cuts a 20-point lead to 1",
+ "dek": "Indiana led by 20 in the second half, then held on after Utah got within 113–112 with 1:19 left.",
+ "three": [
+  [
+   "Pascal Siakam: 20 points and 8 assists",
+   "Pascal Siakam made 6 of 6 at the line and found Kelly Oubre Jr. in the corner for the late three."
+  ],
+  [
+   "Pacers up 61–49 at the half and 97–83 after three, then held off Utah’s 31–21 fourth quarter",
+   "Six Pacers scored in double figures."
+  ],
+  [
+   "Won it at the line and on the break",
+   "Free throws made 27–16; fast-break points 13–0. Indiana made 27 of 34 free throws to Utah’s 16 of 20 and had 13 fast-break points to none."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   27,
+   16
+  ],
+  [
+   "Fast-break points",
+   13,
+   0
+  ],
+  [
+   "Rebounds",
+   48,
+   39
+  ],
+  [
+   "Steals",
+   7,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Pascal Siakam",
+   "IND",
+   "6 of 16, 8 assists",
+   20
+  ],
+  [
+   "Kelly Oubre Jr.",
+   "IND",
+   "5 of 8, 6 of 6 at the line",
+   18
+  ],
+  [
+   "Aaron Nesmith",
+   "IND",
+   "4 of 5 from three",
+   18
+  ],
+  [
+   "Ivica Zubac",
+   "IND",
+   "14 rebounds",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   34,
+   36,
+   21
+  ],
+  "home": [
+   17,
+   32,
+   34,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-IND-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Lauri Markkanen",
+    "UTA",
+    "8 rebounds · 6 of 6 at the line",
+    19
+   ],
+   [
+    "Cam Thomas",
+    "UTA",
+    "off the bench · 16 in the last 17 minutes",
+    18
+   ],
+   [
+    "Keyonte George",
+    "UTA",
+    "8 assists",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

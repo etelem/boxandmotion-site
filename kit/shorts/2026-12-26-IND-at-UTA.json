@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-26-IND-UTA.html",
+  "team": "IND",
+  "home": false,
+  "number": "10",
+  "player": "Kelly Oubre Jr.",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 1.0128,
+    "ape": 1.0,
+    "mass": 0.982
+  },
+  "build_note": "Listed 6-7, 210 lb, No. 10 (Wikipedia); no wingspan from a named source",
+  "kicker": "PACERS 118 · JAZZ 114 · DEC 26",
+  "hook": [
+    "Kelly Oubre Jr. from the corner.",
+    "Utah had cut 20 to 1."
+  ],
+  "clock": "Q4 · 1:33",
+  "us": "IND",
+  "them": "UTA",
+  "score_before": [
+    110,
+    109
+  ],
+  "score_make": [
+    113,
+    109
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Pacers by 4, off Siakam's pass.",
+    "Utah never got the lead."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Pacers",
+    "them": "Jazz",
+    "us_pts": 118,
+    "them_pts": 114
+  },
+  "star": {
+    "name": "Pascal Siakam",
+    "big": 20,
+    "big_label": "points",
+    "lines": [
+      "8 assists",
+      "6 of 6 at the line"
+    ]
+  },
+  "story": "Indiana led by 20 in the second half. Utah got within 113–112 with 1:19 left before the Pacers closed it at the line.",
+  "aria": "Animated Short: Kelly Oubre Jr.'s corner three off Pascal Siakam's pass with 1 minute 33 seconds left that made it 113–109 in the Pacers' 118–114 win at Utah, after the Jazz had cut a 20-point lead to one. Siakam had 20 points, 8 assists and 6 of 6 at the line. An original illustration, not traced from footage, not to scale."
+}
