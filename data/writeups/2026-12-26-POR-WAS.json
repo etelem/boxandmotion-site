@@ -1,0 +1,103 @@
+{
+ "headline": "Dybantsa's 25 and Riley's late burst beat Portland",
+ "dek": "Ja Morant scored 35 in his return, but AJ Dybantsa, Will Riley and Alex Sarr each scored 24 or more for Washington.",
+ "three": [
+  [
+   "AJ Dybantsa: 25 points, 15 of 16 at the line",
+   "AJ Dybantsa scored 17 in the first half, 13 of 13 at the line, and tied his career high of 25."
+  ],
+  [
+   "Wizards up 64–56 at the half; after Portland cut it to 72–71, Will Riley scored 11 in the last 2:36 of the third",
+   "AJ Dybantsa, Will Riley and Alex Sarr combined for 73 of 123."
+  ],
+  [
+   "Won it at the line and from three",
+   "Free throws made 26–19; threes made 15–10. Washington made 26 free throws to Portland’s 19, and 15 threes to 10."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   26,
+   19
+  ],
+  [
+   "Threes made",
+   15,
+   10
+  ],
+  [
+   "Assists",
+   29,
+   23
+  ],
+  [
+   "Offensive rebounds",
+   9,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "WAS",
+  "POR"
+ ],
+ "top": [
+  [
+   "AJ Dybantsa",
+   "WAS",
+   "15 of 16 at the line, tied his career high",
+   25
+  ],
+  [
+   "Alex Sarr",
+   "WAS",
+   "4 of 7 from three, 4 blocks",
+   24
+  ],
+  [
+   "Will Riley",
+   "WAS",
+   "season high, 11 in the last 2:36 of the 3rd",
+   24
+  ],
+  [
+   "Trae Young",
+   "WAS",
+   "10 assists, 4 steals",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   34,
+   28,
+   29
+  ],
+  "home": [
+   36,
+   28,
+   31,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-POR-at-WAS.json",
+ "loser": {
+  "top": [
+   [
+    "Ja Morant",
+    "POR",
+    "9 assists · season high in his return",
+    35
+   ],
+   [
+    "Donovan Clingan",
+    "POR",
+    "14 rebounds · 4 blocks",
+    22
+   ]
+  ],
+  "source": "box score"
+ }
+}

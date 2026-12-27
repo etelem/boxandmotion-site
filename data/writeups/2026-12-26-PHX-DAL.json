@@ -1,0 +1,109 @@
+{
+ "headline": "Flagg's 41 and 15 lead a Dallas comeback",
+ "dek": "Dallas came back from 14 down late in the third, and Cooper Flagg had 41 points and 15 assists.",
+ "three": [
+  [
+   "Cooper Flagg: 41 points, 15 assists",
+   "Cooper Flagg, who turned 20 on Monday, is the youngest player in NBA history with 40 points and 15 assists in a game."
+  ],
+  [
+   "Mavericks down 89–84 after three, closed on a 15–2 run and made their last nine shots",
+   "Cooper Flagg and Santi Aldama combined for 59 of 117."
+  ],
+  [
+   "Won it at the line and in the paint",
+   "Free throws made 27–10; assists 28–20. Dallas made 27 free throws to Phoenix’s 10 and scored 46 in the paint to 40."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   27,
+   10
+  ],
+  [
+   "Assists",
+   28,
+   20
+  ],
+  [
+   "Points in the paint",
+   46,
+   40
+  ],
+  [
+   "Threes made",
+   10,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "PHX"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "15 assists, 15 of 16 at the line",
+   41
+  ],
+  [
+   "Santi Aldama",
+   "DAL",
+   "3 of 4 from three off the bench",
+   18
+  ],
+  [
+   "Caleb Martin",
+   "DAL",
+   "the tying three at 2:02",
+   13
+  ],
+  [
+   "Daniel Gafford",
+   "DAL",
+   "the go-ahead alley-oop at 1:29",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   26,
+   34,
+   20
+  ],
+  "home": [
+   29,
+   23,
+   32,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-PHX-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Devin Booker",
+    "PHX",
+    "11 of 19 · passed Scottie Pippen on the all-time list",
+    31
+   ],
+   [
+    "Mikal Bridges",
+    "PHX",
+    "7 of 13 · 4 assists",
+    16
+   ],
+   [
+    "Jordan Goodwin",
+    "PHX",
+    "3 of 7 from three off the bench",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

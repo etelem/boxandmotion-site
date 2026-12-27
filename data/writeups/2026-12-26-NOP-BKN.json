@@ -1,0 +1,109 @@
+{
+ "headline": "Brown's late threes lift the Nets past New Orleans",
+ "dek": "Brooklyn made 16 threes to New Orleans’ 5, and Julius Randle scored 33 in a game with 14 lead changes.",
+ "three": [
+  [
+   "Julius Randle: 33 points, 9 rebounds",
+   "Julius Randle went 12 of 24, tied his season high and passed to Mikel Brown Jr. for the go-ahead three with 2:14 left."
+  ],
+  [
+   "Nets up 57–55 at the half; after New Orleans led 104–103, Mikel Brown Jr. hit two threes in the last 2:14",
+   "Julius Randle, Trey Murphy III and Mikel Brown Jr. combined for 83 of 113."
+  ],
+  [
+   "Won it from three-point range",
+   "Threes made 16–5; assists 24–15. Brooklyn made 16 threes to New Orleans’ 5; the Pelicans won the paint 54–20."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   16,
+   5
+  ],
+  [
+   "Assists",
+   24,
+   15
+  ],
+  [
+   "Points in the paint",
+   20,
+   54
+  ],
+  [
+   "Fast-break points",
+   11,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Julius Randle",
+   "BKN",
+   "9 rebounds, tied his season high",
+   33
+  ],
+  [
+   "Trey Murphy III",
+   "BKN",
+   "4 of 7 from three, 7 of 7 at the line",
+   27
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "5 of 10 from three, 13 in the 4th",
+   23
+  ],
+  [
+   "Tyler Bilodeau",
+   "BKN",
+   "2 of 6 from three",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   28,
+   22,
+   33
+  ],
+  "home": [
+   28,
+   29,
+   24,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-NOP-at-BKN.json",
+ "loser": {
+  "top": [
+   [
+    "Zion Williamson",
+    "NOP",
+    "12 of 23 · 3 steals",
+    29
+   ],
+   [
+    "Michael Porter Jr.",
+    "NOP",
+    "9 rebounds · 8 of 8 at the line",
+    19
+   ],
+   [
+    "Saddiq Bey",
+    "NOP",
+    "8 rebounds off the bench",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

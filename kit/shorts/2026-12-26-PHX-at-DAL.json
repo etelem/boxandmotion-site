@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-26-PHX-DAL.html",
+  "team": "DAL",
+  "home": true,
+  "number": "16",
+  "player": "Caleb Martin",
+  "play_type": "jumper",
+  "three": true,
+  "build": {"tall": 0.9872, "ape": 1.0, "mass": 0.9828},
+  "build_note": "Listed 6-5, 205 lb, No. 16 (RealGM); no sourced wingspan",
+  "kicker": "MAVERICKS 117 · SUNS 109 · DEC 26",
+  "hook": ["Caleb Martin,", "down 3 with 2:02 left"],
+  "clock": "Q4 · 2:02",
+  "us": "DAL",
+  "them": "PHX",
+  "score_before": [106, 109],
+  "score_make": [109, 109],
+  "stamp": "TIES IT",
+  "beat": ["Tied 109–109. Flagg found him.", "Dallas closed on a 15–2 run."],
+  "final": {"label": "FINAL", "us": "Mavericks", "them": "Suns", "us_pts": 117, "them_pts": 109},
+  "star": {
+    "name": "Cooper Flagg",
+    "big": 41,
+    "big_label": "points, 15 assists",
+    "lines": ["Youngest ever with 40 and 15", "Dallas came back from 14 down"]
+  },
+  "story": "Dallas trailed by 14 late in the third. Cooper Flagg kicked it out to Caleb Martin for the tying three with 2:02 left, and the Mavericks closed on a 15–2 run as Flagg finished with 41 points and 15 assists.",
+  "aria": "Animated Short: Caleb Martin's three-pointer with 2 minutes 2 seconds left, off Cooper Flagg's pass, tying it 109–109 after Phoenix led 109–106. The Mavericks beat the Suns 117–109; Flagg had 41 points and 15 assists, the youngest player ever with a 40-point, 15-assist game. An original illustration, not traced from footage, not to scale."
+}
