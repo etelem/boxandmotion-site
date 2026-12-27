@@ -1,0 +1,252 @@
+{
+ "team": "BKN",
+ "D": "  const D = {\n    date: 'Sat, Dec 26, 2026',\n    us: 113, them: 110, record: '12–19', usName: 'Nets', themName: 'Pelicans',\n    quarters: [[28, 27], [29, 28], [24, 22], [32, 33]],\n    leadUs: 10, leadThem: 3,\n    star: {name: 'Julius Randle', stats: [['Points', 33, 35], ['Rebounds', 9, 10], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Julius Randle', pts: 33, note: '9 rebounds · tied his season high'},\n      {name: 'Trey Murphy III', pts: 27, note: '4 of 7 from three · 7 of 7 at the line'},\n      {name: 'Mikel Brown Jr.', pts: 23, note: '5 of 10 from three · 13 in the 4th'},\n      {name: 'Tyler Bilodeau', pts: 9, note: '2 of 6 from three'},\n      {name: 'Egor Demin', pts: 9, note: '6 of 6 at the line'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 16, them: 5},\n      {label: 'Assists', us: 24, them: 15},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 20, them: 54},\n      {label: 'Fast-break points', us: 11, them: 23},\n    ],\n    next: {opp: 'at Knicks', when: 'Sun, Dec 27, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Mikel Brown Jr.'s 24-foot three with 2:14 left, from Julius Randle, breaking a 104–104 tie, 107–104. Drawn with the house pull-up template from the play-by-play and the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Brown’s go-ahead three",
+  "subP": "Brown from 24 feet, 2:14 left",
+  "subL": "Mikel Brown Jr. from three, tied 104–104 with 2:14 left",
+  "m0": "Tied",
+  "m1": "Nets +3",
+  "num": "0",
+  "cap1": "Brown’s three. Nets +3.",
+  "cap2": "107–104. Brooklyn never trailed again.",
+  "clock": [
+   137,
+   134
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pelicans at Nets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nets 113, Pelicans 110 · Dec 26, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pelicans at', 'Nets'] : ['Pelicans at Nets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['16 threes to 5.', 'Randle scored 33.'] : ['Brooklyn made 16 threes to New Orleans’ 5, and Julius Randle scored 33 in a game with 14 lead changes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'31 straight games with 10+ threes'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nets up 2 at the half,', 'Brown’s two late threes'] : ['Nets up 57–55 at the half; after New Orleans led 104–103, Mikel Brown Jr. hit two threes in the last 2:14']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nets ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nets’ margin underneath. Up 81–77 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Randle: 33 points,', '9 rebounds'] : ['Julius Randle: 33 points, 9 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 24, and the pass', 'for the go-ahead three.'] : ['Julius Randle went 12 of 24, tied his season high and passed to Mikel Brown Jr. for the go-ahead three with 2:14 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Randle, Murphy and Brown:', '83 of the 113'] : ['Julius Randle, Trey Murphy III and Mikel Brown Jr. combined for 83 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from', 'three-point range'] : ['Won it from three-point range']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. Brooklyn made', '16 threes to New Orleans’ 5.'] : ['Pelicans in gray. Brooklyn made 16 threes to New Orleans’ 5; the Pelicans won the paint 54–20.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Knicks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Brooklyn has made 10+ threes', 'in 31 straight games.'] : ['Brooklyn has made 10 or more threes in 31 straight games, a franchise record.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nets 113 · Pelicans 110 · Dec 26'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brown’s go-ahead three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Randle'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nets' 113 to 110 home win over the Pelicans: Mikel Brown Jr.'s three-pointer with 2 minutes 14 seconds left that broke a 104 to 104 tie, quarter-by-quarter scoring in a game with 14 lead changes, Julius Randle's 33 points and 9 rebounds, the top scorers, how the Nets won from three, and the next game.",
+ "figure": {
+  "player": "Mikel Brown Jr.",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.9524,
+  "label": "Mikel Brown Jr., listed 6-4, 190 lb, No. 0 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Zion Williamson",
+   29,
+   "12 of 23 · 3 steals"
+  ],
+  [
+   "Michael Porter Jr.",
+   19,
+   "9 rebounds · 8 of 8 at the line"
+  ],
+  [
+   "Saddiq Bey",
+   17,
+   "8 rebounds off the bench"
+  ]
+ ],
+ "notes": [
+  "Box score and play-by-play from Digest Sports (final) for Brooklyn's 113–110 home win over New Orleans on Saturday, Dec 26, 2026. All 113 Brooklyn points (33+27+23+9+9+6+3+2+1+0+0+0) and all 110 New Orleans points (29+19+17+15+11+8+6+3+2+0+0) add up from the player lines, and the quarter scores (28–29–24–32 to 27–28–22–33) add up to the final. Team totals: field goals 34 of 82 and 36 of 82, threes 16 of 45 and 5 of 20, free throws 29 of 33 and 33 of 42, assists 24–15 (Digest Sports; the 36-of-82, 45 threes, assists and paint, fast-break and second-chance points also from Pelicans On SI; New Orleans' 5 of 20 from Field Level Media). Points in the paint 54–20 and fast-break points 23–11 for New Orleans are from Pelicans On SI. Biggest leads: Brooklyn 10 at 20–10 in the first (Sportbusy play-by-play; SB Nation says the Nets led by double digits in the first), New Orleans 3 (Pelicans On SI; 70–67 in the third on Sportbusy). The record, conference rank and the Knicks' record are from the site's standings after Saturday's games.",
+  "Julius Randle scored 33, tying his season high, with 9 rebounds (CBS Sports/RotoWire; SB Nation via Yahoo Sports; Field Level Media). Trey Murphy III scored 27 against his former team and Mikel Brown Jr. had 23 with 5 threes, 13 of them in the fourth (CBS Sports/RotoWire; Field Level Media). There were 14 lead changes and 18 ties (Field Level Media). New Orleans went ahead 104–103 on Jeremiah Fears' free throws with 2:41 left (Digest play-by-play). Zion Williamson scored 29 and Michael Porter Jr. 19 in his first game against Brooklyn since the December trade (CBS Sports/RotoWire; Pelicans On SI). Brooklyn has made 10 or more threes in 31 straight games, a franchise record, and New Orleans has lost seven straight (AP via theScore). Next: Brooklyn plays at the Knicks on Sunday, New Orleans at Toronto on Monday (Sportbusy; Basketball-Reference).",
+  "The play of the game is an original illustration of Mikel Brown Jr.'s go-ahead three: Field Level Media and the New York Post (via Yahoo Sports) have it with 2:14 left and the Nets never trailing again, Julius Randle with the assist (New York Post; CBS Sports/RotoWire); the Digest Sports play-by-play has his 24-foot jumper from Randle at 2:14 for 107–104, after a 104–104 tie, and SB Nation describes his two late threes as deep, from the right wing. The move before the shot isn't described, so it is the house drawing of a three from just beyond the arc. The board goes from tied to Nets +3. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Brooklyn Nets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Mikel Brown Jr.'s listed 6-foot-4 and 190 pounds with No. 0 (RealGM), arms at the default length (no sourced wingspan), in the Nets' home kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Pelicans vs Nets NBA Box Score, Dec 26, 2026",
+   "https://digestsports.com/nba/games/pelicans-vs-nets-2026-12-26/",
+   "Final player box score, team totals, line score, fourth-quarter play-by-play (the go-ahead three at 2:14, the finish)"
+  ],
+  [
+   "theScore (AP): Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+   "https://www.thescore.com/nba/news/3693512/julius-randle-scores-33-leads-nets-to-113-110-win-over-pelicans",
+   "Final, late sequence, threes streak, Pelicans' skid, next games"
+  ],
+  [
+   "Yahoo Sports (New York Post): Nets hold off Pelicans for win in first showdown since blockbuster trade",
+   "https://sports.yahoo.com/nba/articles/nets-hold-off-pelicans-win-022217480.html",
+   "Record, Randle's assist, the 2:14 go-ahead three"
+  ],
+  [
+   "Field Level Media: Julius Randle, Nets outlast Pelicans after back-and-forth battle",
+   "https://fieldlevelmedia.com/nba/julius-randle-nets-outlast-pelicans-after-back-and-forth-battle/",
+   "Go-ahead three at 2:14, Brown's fourth quarter, shooting, lead changes and ties"
+  ],
+  [
+   "Yahoo Sports (SB Nation): Nets beat Pelicans and returning Michael Porter Jr. in gutsy 113-110 win",
+   "https://sports.yahoo.com/nba/articles/nets-beat-pelicans-returning-michael-015446659.html",
+   "Quarter flow, Brown's right-wing threes, final possession"
+  ],
+  [
+   "SI (Pelicans On SI): 5 Things the Box Score Won't Tell You About the Pelicans Loss to the Nets",
+   "https://www.si.com/nba/pelicans/onsi/5-things-the-box-score-won-t-tell-you-about-the-pelicans-loss-to-the-nets",
+   "Paint, fast-break and second-chance points, assists, biggest lead"
+  ],
+  [
+   "Sportbusy: New Orleans Pelicans at Brooklyn Nets, Dec 26, 2026",
+   "https://www.sportbusy.com/games/nba/14330460-new-orleans-pelicans-at-brooklyn-nets-2026-12-26/",
+   "Running score for the first-quarter lead"
+  ],
+  [
+   "CBS Sports (RotoWire): Julius Randle matches season high with 33 points",
+   "https://www.cbssports.com/fantasy/basketball/news/nets-julius-randle-matches-season-high-with-33-points/",
+   "Randle's line"
+  ],
+  [
+   "CBS Sports (RotoWire): Mikel Brown drains five triples in win",
+   "https://www.cbssports.com/fantasy/basketball/news/nets-mikel-brown-drains-five-triples-in-win/",
+   "Brown's line"
+  ],
+  [
+   "CBS Sports (RotoWire): Zion Williamson scores 29 points in loss",
+   "https://www.cbssports.com/fantasy/basketball/news/pelicans-zion-williamson-scores-29-points-in-loss/",
+   "Final, Williamson's line"
+  ],
+  [
+   "Sportbusy: Brooklyn Nets at New York Knicks, Dec 27, 2026",
+   "https://www.sportbusy.com/games/nba/14330468-brooklyn-nets-at-new-york-knicks-2026-12-27/",
+   "Next game time"
+  ],
+  [
+   "RealGM: Mikel Brown Jr.",
+   "https://basketball.realgm.com/player/Mikel-Brown-Jr/Bio/198014",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
