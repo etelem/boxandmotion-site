@@ -1,0 +1,103 @@
+{
+ "headline": "Bane leads the Magic back from 13",
+ "dek": "Desmond Bane scored 29 as Orlando came back from 13 down to win by 10.",
+ "three": [
+  [
+   "Desmond Bane: 29 points and 6 assists",
+   "9 of 16 from the field and 8 of 8 at the line; his 28-foot three with 1:50 left made it 91–82."
+  ],
+  [
+   "Magic down 53–43 at the half, won the third 28–13 and the fourth 23–18",
+   "Desmond Bane and Anthony Black combined for 47 of 94."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 12–4; free throws made 18–10. Orlando made 12 of 43 threes to Toronto’s 4 of 31, and 18 free throws to 10."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   12,
+   4
+  ],
+  [
+   "Free throws made",
+   18,
+   10
+  ],
+  [
+   "Blocks",
+   8,
+   6
+  ],
+  [
+   "Field goals made",
+   32,
+   35
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "TOR"
+ ],
+ "top": [
+  [
+   "Desmond Bane",
+   "ORL",
+   "9 of 16, 8 of 8 FT, 6 assists",
+   29
+  ],
+  [
+   "Anthony Black",
+   "ORL",
+   "7 rebounds, 6 assists, 2 blocks",
+   18
+  ],
+  [
+   "Tristan da Silva",
+   "ORL",
+   "3 of 8 from three",
+   17
+  ],
+  [
+   "Jalen Suggs",
+   "ORL",
+   "7 rebounds, 4 steals",
+   8
+  ]
+ ],
+ "linescore": {
+  "away": [
+   22,
+   31,
+   13,
+   18
+  ],
+  "home": [
+   25,
+   18,
+   28,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-TOR-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "RJ Barrett",
+    "TOR",
+    "12 of 21 · 9 rebounds",
+    28
+   ],
+   [
+    "Immanuel Quickley",
+    "TOR",
+    "6 assists · 4 steals",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

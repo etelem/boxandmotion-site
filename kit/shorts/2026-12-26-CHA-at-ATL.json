@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-26-CHA-ATL.html",
+ "team": "CHA",
+ "home": false,
+ "number": "0",
+ "player": "Naz Reid",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0385,
+  "ape": 1.0772,
+  "mass": 1.0874
+ },
+ "build_note": "Listed 6-9, 264 lb (RealGM), No. 0 (Sports Illustrated); 7-3.25 wingspan (2019 draft combine via Topend Sports)",
+ "kicker": "HORNETS 111 · HAWKS 107 · DEC 26",
+ "hook": [
+  "Naz Reid",
+  "goes ahead, 1:05 left"
+ ],
+ "clock": "Q4 · 1:05",
+ "us": "CHA",
+ "them": "ATL",
+ "score_before": [
+  106,
+  107
+ ],
+ "score_make": [
+  108,
+  107
+ ],
+ "stamp": "GO-AHEAD",
+ "beat": [
+  "Hornets by 1, 1:05 left.",
+  "The Hawks never scored again."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hornets",
+  "them": "Hawks",
+  "us_pts": 111,
+  "them_pts": 107
+ },
+ "star": {
+  "name": "Naz Reid",
+  "big": 31,
+  "big_label": "points, a season high",
+  "lines": [
+   "12 of 18 from the field",
+   "10 rebounds"
+  ]
+ },
+ "story": "Down 107–106, Naz Reid got into the lane and hit an 11-foot floater with 1:05 left. Charlotte never trailed again, and Reid finished with a season-high 31.",
+ "aria": "Animated Short: Naz Reid's 11-foot floater with 1:05 left that put the Hornets ahead 108–107 at Atlanta. Charlotte won 111–107; Reid scored a season-high 31 with 10 rebounds. An original illustration, not traced from footage, not to scale."
+}

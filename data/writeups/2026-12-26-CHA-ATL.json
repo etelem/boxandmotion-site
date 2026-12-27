@@ -1,0 +1,109 @@
+{
+ "headline": "Reid's late floater takes Atlanta",
+ "dek": "Naz Reid scored a season-high 31 and hit the go-ahead floater as Charlotte won by 4.",
+ "three": [
+  [
+   "Naz Reid: 31 points and 10 rebounds, a season high",
+   "12 of 18 from the field and 3 of 7 from three; his floater with 1:05 left put Charlotte ahead for good."
+  ],
+  [
+   "Hornets down 66–62 at the half, won the third 30–23 and held on in the fourth",
+   "Naz Reid and Dennis Schröder combined for 51 of 111."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 17–10; bench points 32–13. Charlotte made 17 threes to Atlanta’s 10, and its bench outscored Atlanta’s 32–13."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   10
+  ],
+  [
+   "Bench points",
+   32,
+   13
+  ],
+  [
+   "Free throws made",
+   14,
+   9
+  ],
+  [
+   "Field goals made",
+   40,
+   44
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "ATL"
+ ],
+ "top": [
+  [
+   "Naz Reid",
+   "CHA",
+   "12 of 18, 10 rebounds, the go-ahead floater",
+   31
+  ],
+  [
+   "Dennis Schröder",
+   "CHA",
+   "7 of 12, 5 assists",
+   20
+  ],
+  [
+   "Brandon Miller",
+   "CHA",
+   "7 assists, 5 rebounds",
+   19
+  ],
+  [
+   "Sion James",
+   "CHA",
+   "off the bench, 5 of 6, the late steal",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   26,
+   30,
+   19
+  ],
+  "home": [
+   37,
+   29,
+   23,
+   18
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-26-CHA-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Onyeka Okongwu",
+    "ATL",
+    "11 of 16 · 8 rebounds",
+    29
+   ],
+   [
+    "Dyson Daniels",
+    "ATL",
+    "14 rebounds · 3 steals",
+    22
+   ],
+   [
+    "Luguentz Dort",
+    "ATL",
+    "4 of 7 from three",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

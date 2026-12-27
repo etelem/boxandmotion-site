@@ -1,0 +1,191 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Sat, Dec 26, 2026',\n    us: 94, them: 84, record: '16–14', usName: 'Magic', themName: 'Raptors',\n    quarters: [[25, 22], [18, 31], [28, 13], [23, 18]],\n    leadUs: 12, leadThem: 13,\n    star: {name: 'Desmond Bane', stats: [['Points', 29, 30], ['Rebounds', 2, 5], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Desmond Bane', pts: 29, note: '9 of 16 · 8 of 8 FT · 6 assists'},\n      {name: 'Anthony Black', pts: 18, note: '7 rebounds · 6 assists · 2 blocks'},\n      {name: 'Tristan da Silva', pts: 17, note: '3 of 8 from three'},\n      {name: 'Jalen Suggs', pts: 8, note: '7 rebounds · 4 steals'},\n      {name: 'Wendell Carter Jr.', pts: 7, note: '12 rebounds'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 12, them: 4},\n      {label: 'Free throws made', us: 18, them: 10},\n      {label: 'Blocks', us: 8, them: 6},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 32, them: 35},\n    ],\n    next: {opp: 'vs Bucks', when: 'Sun, Dec 27, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Desmond Bane's 28-foot three off Anthony Black's pass with 1:50 left that made it 91–82, after Toronto had cut an 88–82 lead to six. An original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Bane from 28",
+  "subP": "Bane from deep, 1:50 left",
+  "subL": "Desmond Bane from 28 feet off Anthony Black’s pass, Magic up 88–82 with 1:50 left",
+  "m0": "Magic +6",
+  "m1": "Magic +9",
+  "num": "3",
+  "cap1": "Bane from 28. Magic by 9.",
+  "cap2": "91–82 with 1:50 left, after Toronto cut it to six.",
+  "clock": [
+   114,
+   110
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Raptors at Magic Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 94, Raptors 84 · Dec 26, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Raptors at', 'Magic'] : ['Raptors at Magic']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Bane 29, down 13 to up 10.', 'Magic by 10.'] : ['Desmond Bane scored 29 as Orlando came back from 13 down to win by 10.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won the second half 51–31'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic down 10 at the half,', 'won the third 28–13'] : ['Magic down 53–43 at the half, won the third 28–13 and the fourth 23–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Magic ${D.leadUs}, Raptors ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Bane: 29 points,', '6 assists'] : ['Desmond Bane: 29 points and 6 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 16, 8 of 8 at the line.', 'The 28-footer at 1:50.'] : ['9 of 16 from the field and 8 of 8 at the line; his 28-foot three with 1:50 left made it 91–82.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Bane and Black:', '47 of the 94'] : ['Desmond Bane and Anthony Black combined for 47 of 94']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Raptors in gray. Orlando made', '12 threes to 4 of 31.'] : ['Raptors in gray. Orlando made 12 of 43 threes to Toronto’s 4 of 31, and 18 free throws to 10.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–27';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Toronto made 4 of 31', 'from three.'] : ['Toronto made 4 of 31 threes.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 94 · Raptors 84 · Dec 26'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bane from 28'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Bane'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 40;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 94 to 84 home win over Toronto: Desmond Bane's 28-foot three with 1:50 left that made it 91 to 82, quarter-by-quarter scoring as Orlando came back from 13 down in the first half and won the third quarter 28 to 13, Bane's 29 points with 8 of 8 at the line, the top scorers, how Orlando won it from three and at the line, and the next game.",
+ "figure": {
+  "player": "Desmond Bane",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0,
+  "label": "Desmond Bane, listed 6-6, 215 lb (Wikipedia), No. 3; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "RJ Barrett",
+   28,
+   "12 of 21 · 9 rebounds"
+  ],
+  [
+   "Immanuel Quickley",
+   17,
+   "6 assists · 4 steals"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports for the Magic's 94–84 win over Toronto on Dec 26, 2026. All 94 Orlando points and all 84 Toronto points add up from the player lines, and the quarters (25–18–28–23 to 22–31–13–18) add up to the final; Roundtable Sports has the same halftime (53–43 Toronto). Team threes (12 of 43 to 4 of 31), free throws (18 of 20 to 10 of 17) and field goals (32 of 84 to 35 of 90) are Digest Sports' team totals; Toronto's 35 of 90 and 4 of 31 match Roundtable Sports and Ball Exclusives, and Orlando's 8 blocks match Roundtable Sports. Bane's line (29 points, 9 of 16, 3 of 9 from three, 8 of 8 at the line, 6 assists) matches Roundtable Sports and Ball Exclusives; Black's 18, 7 and 6, da Silva's 17 and Barrett's 28 and 9 match AP. Rebound totals differ between sources (51–46 or 61–54), so they aren't used. Orlando's record (16–14) is from Ball Exclusives and matches the site's standings plus this win; Milwaukee's 5–27 from Ball Exclusives and the site's standings.",
+  "Orlando's early lead reached 12 (AP; 24–12 in the first quarter in the Digest Sports play-by-play). Toronto won the second quarter 31–18 and led by 13, 53–40, late in the half (AP; Digest Sports), and 53–43 at the break (Roundtable Sports). Orlando opened the second half on a 9–2 run to make it 55–52, took its first lead since early in the second quarter on Tristan da Silva's three, 66–64, and closed the third on a 10–2 run to lead 71–66 (AP). Toronto went back in front 74–73 with 8:25 left after a 9–0 run (Digest Sports); Jamal Cain's three made it 79–74 (AP). Orlando led 88–82 with 2:08 left (Digest Sports) after Toronto had cut it to six (Ball Exclusives), then Bane's three made it 91–82 with 1:50 left and his drive in the final minute made it a 10-point game (AP; Ball Exclusives). Orlando won the second half 51–31. Kevin Porter Jr. left in the first quarter with right hip soreness; Jakob Poeltl returned for Toronto after missing three games (AP). Toronto has lost six of eight (AP). Next: Orlando hosts Milwaukee on Sunday, Dec 27, at 6:00 PM ET; Toronto hosts New Orleans on Monday (AP; site schedule).",
+  "The play of the game is an original illustration of Desmond Bane's 28-foot three: AP has the 28-footer for a 91–82 lead with 1:50 left, Ball Exclusives that it came off Anthony Black's pass after Toronto cut the lead to six, and the Digest Sports play-by-play has 88–82 at 2:08. So the board goes from Magic +6 to Magic +9. The house jumper template is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Desmond Bane's listed 6-foot-6 and 215 pounds (Wikipedia) with No. 3, arms at the default length (no sourced wingspan), in the Magic's home kit. He has no look on file yet, so he is drawn in the kit with our default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Raptors vs Magic NBA Box Score, Dec 26, 2026",
+   "https://digestsports.com/nba/games/raptors-vs-magic-2026-12-26/",
+   "Player box for both teams, team totals, quarter scores, play-by-play (24–12, 53–40, 74–73 at 8:25, 88–82 at 2:08)"
+  ],
+  [
+   "AP via InfoNews: Bane scores 29, Black adds 18 to lead Magic to 94-84 win over Raptors",
+   "https://infonews.ca/news/8018903/bane-scores-29-black-adds-18-to-lead-magic-to-94-84-win-over-raptors/",
+   "Bane's 28-footer at 1:50 (91–82), runs, biggest leads, lines, injuries, next games"
+  ],
+  [
+   "Ball Exclusives: Desmond Bane hits 28-footer, late layup to seal Magic comeback",
+   "https://ballexclusives.com/watch-desmond-bane-hits-28-footer-late-layup-to-seal-magic-comeback/",
+   "Black's pass, lead cut to six, record 16–14, Bucks 5–27, shooting"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Magic Use Ferocious Defensive Effort to Defeat Raptors, 94-84",
+   "https://sports.yahoo.com/nba/articles/magic-ferocious-defensive-effort-defeat-033209248.html",
+   "Halftime 53–43, second half 51–31, blocks, Bane's line"
+  ]
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Sat, Dec 26, 2026',\n    us: 111, them: 107, record: '12–18', usName: 'Hornets', themName: 'Hawks',\n    quarters: [[36, 37], [26, 29], [30, 23], [19, 18]],\n    star: {name: 'Naz Reid', stats: [['Points', 31, 35], ['Rebounds', 10, 15], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Naz Reid', pts: 31, note: '12 of 18 · 10 rebounds · the go-ahead floater'},\n      {name: 'Dennis Schröder', pts: 20, note: '7 of 12 · 5 assists'},\n      {name: 'Brandon Miller', pts: 19, note: '7 assists · 5 rebounds'},\n      {name: 'Sion James', pts: 15, note: 'off the bench · 5 of 6 · the late steal'},\n      {name: 'Royce O’Neale', pts: 8, note: 'off the bench · 2 of 4 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 17, them: 10},\n      {label: 'Bench points', us: 32, them: 13},\n      {label: 'Free throws made', us: 14, them: 9},\n    ],\n    gaps: [\n      {label: 'Field goals made', us: 40, them: 44},\n      {label: 'Steals', us: 5, them: 9},\n      {label: 'Offensive rebounds', us: 9, them: 11},\n    ],\n    next: {opp: 'at Heat', when: 'Sun, Dec 27, 6:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Naz Reid's 11-foot floater with 1:05 left (AP; Roundtable Sports has 1:10) that turned a 107–106 Atlanta lead into 108–107 Charlotte; the Hawks didn't score again. Drawn with the house template as a floater in the lane: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Reid’s floater",
+  "subP": "Reid in the lane, 1:05 left",
+  "subL": "Naz Reid in the lane, Hawks up 107–106 with 1:05 left",
+  "m0": "Hawks +1",
+  "m1": "Hornets +1",
+  "num": "0",
+  "cap1": "Reid’s floater. Hornets by 1.",
+  "cap2": "108–107 with 1:05 left. They never trailed again.",
+  "clock": [
+   69,
+   65
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hornets at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 111, Hawks 107 · Dec 26, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hornets at', 'Hawks'] : ['Hornets at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Reid 31 and the go-ahead', 'floater. Hornets by 4.'] : ['Naz Reid scored a season-high 31 and hit the go-ahead floater as Charlotte won by 4.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'7 wins in their last 8'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets down 4 at the half,', 'won the third 30–23'] : ['Hornets down 66–62 at the half, won the third 30–23 and held on in the fourth']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "The lead changed hands 21 times"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Reid: 31 points,', '10 rebounds'] : ['Naz Reid: 31 points and 10 rebounds, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 18, 3 of 7 from three.', 'Floater with 1:05 left.'] : ['12 of 18 from the field and 3 of 7 from three; his floater with 1:05 left put Charlotte ahead for good.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Reid and Schröder:', '51 of the 111'] : ['Naz Reid and Dennis Schröder combined for 51 of 111']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off the bench'] : ['Won it from three and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hawks in gray. Charlotte made', '17 threes to 10; bench 32–13.'] : ['Hawks in gray. Charlotte made 17 threes to Atlanta’s 10, and its bench outscored Atlanta’s 32–13.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Atlanta won the first two', 'meetings by 47 and 14.'] : ['Atlanta had won the first two meetings this season by 47 and 14.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 111 · Hawks 107 · Dec 26'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Reid’s floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Reid'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 111 to 107 win at Atlanta: Naz Reid's floater with 1:05 left that turned a 107 to 106 deficit into a 108 to 107 lead, quarter-by-quarter scoring as Charlotte trailed 66 to 62 at the half and won the third 30 to 23, Reid's season-high 31 points and 10 rebounds, the top scorers, how Charlotte won it from three and off the bench, and the next game.",
+ "figure": {
+  "player": "Naz Reid",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0772,
+  "mass": 1.0874,
+  "label": "Naz Reid, listed 6-9, 264 lb (RealGM), No. 0 (Sports Illustrated); 7-3.25 wingspan (2019 draft combine via Topend Sports)"
+ },
+ "loser_top": [
+  [
+   "Onyeka Okongwu",
+   29,
+   "11 of 16 · 8 rebounds"
+  ],
+  [
+   "Dyson Daniels",
+   22,
+   "14 rebounds · 3 steals"
+  ],
+  [
+   "Luguentz Dort",
+   19,
+   "4 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse for the Hornets' 111–107 win at Atlanta on Dec 26, 2026. All 111 Charlotte points and all 107 Atlanta points add up from the player lines, and the quarters (36–26–30–19 to 37–29–23–18) add up to the final; NerdSports and AP have the same halftime (66–62 Atlanta) and end of the third (92–89 Charlotte). Team threes (17 of 37 to 10 of 37), free throws (14 of 17 to 9 of 10), field goals (40 of 80 to 44 of 94), steals (5–9) and offensive rebounds (9–11) are StatMuse's team totals; bench points (32–13) are summed from the StatMuse player lines (Christian Anderson started, his first career start per AP) and match NerdSports. Reid's line (31 points, 12 of 18, 3 of 7 from three, 10 rebounds) matches AP and ClutchPoints; Schröder's 20 and 5, Miller's 19 and 7 assists and Sion James' 15 match AP and NerdSports; Okongwu's 29 and 8, Daniels' 22 and 14 and Dort's 19 with four threes match AP. Turnovers differ between sources (Charlotte 15 or 16), points in the paint have only one source, and the biggest leads differ from source to source, so none of those are used. Charlotte's record (12–18, 11th in the East) is from NerdSports, ClutchPoints and Roundtable Sports; Miami's record is from the site's standings.",
+  "Charlotte closed the first quarter within one, 37–36, and trailed 66–62 at the half after Onyeka Okongwu scored Atlanta's last five points of the half (SB Nation via Yahoo; NerdSports). The Hornets won the third quarter 30–23 to lead 92–89 (AP; NerdSports). The lead changed hands 21 times (NerdSports; ByteWire News). Kingston Flemings' driving layup with 1:41 left put Atlanta up 107–106, the Hawks' last points (Roundtable Sports via Yahoo). Reid's floater made it 108–107; Sion James came up with a steal with 10 seconds left and Charlotte up one (AP), Reid made two free throws for 110–107 (Roundtable Sports; AP), Nickeil Alexander-Walker missed a tying three from the top of the key with 6.9 seconds left, and Reid grabbed the rebound and made one of two free throws with 4 seconds left for the final (AP; Roundtable Sports). Charlotte won for the seventh time in eight games; Atlanta had won the first two meetings by 47 and 14; Reid's 31 was a season high; Jalen Johnson missed his fifth straight game for Atlanta with a sprained left ankle (AP). Next: Charlotte plays at Miami on Sunday, Dec 27, at 6:00 PM ET; Atlanta plays at San Antonio on Sunday (AP; site schedule).",
+  "The play of the game is an original illustration of Naz Reid's go-ahead basket: AP has the go-ahead basket with 1:05 to play, and Roundtable Sports has an 11-foot floater that made it 108–107 after Flemings' layup made it 107–106 (Roundtable gives 1:10 for the floater; the clock here follows AP). So the board goes from Hawks +1 to Hornets +1. The house drive-and-floater drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Naz Reid's listed 6-foot-9 and 264 pounds (RealGM) with No. 0 (Sports Illustrated), arms scaled to the 7-foot-3¼ wingspan measured at the 2019 draft combine (Topend Sports), in the Hornets' away kit. He has no look on file yet, so he is drawn in the kit with our default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Hornets 111-107 Hawks (Dec 26, 2026)",
+   "https://www.statmuse.com/nba/game/12-26-2026-cha-at-atl-79000",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "AP via WRAL: Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
+   "https://www.wral.com/news/ap/90771-naz-reid-scores-season-high-31-points-hits-late-go-ahead-basket-as-hornets-edge-hawks-111-107/",
+   "Go-ahead basket at 1:05, James' steal, the missed three at 6.9, lines, 7 of 8, first two meetings, next games"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Hawks Fall 111-107 to Hornets After Late Turnover",
+   "https://sports.yahoo.com/nba/articles/hawks-fall-111-107-hornets-005600856.html",
+   "Flemings' layup at 1:41 (107–106), Reid's 11-foot floater (108–107), the closing free throws"
+  ],
+  [
+   "NerdSports: Hornets Defeat Hawks 111-107 Behind Naz Reid's 31 Points",
+   "https://nerdsports.com/2026/12/26/hornets-hawks-recap-naz-reid/",
+   "Quarter scores, bench points, 21 lead changes, records"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Hawks struggle in the clutch, lose 111-107 to Hornets",
+   "https://sports.yahoo.com/nba/articles/hawks-struggle-clutch-lose-111-231639112.html",
+   "Halftime, Okongwu's five to end the half"
+  ],
+  [
+   "ClutchPoints: Hornets' Naz Reid gets All-Star endorsement from Dennis Schröder after torching Hawks",
+   "https://clutchpoints.com/nba/charlotte-hornets/hornets-news-naz-reid-gets-all-star-endorsement-dennis-schroder-torching-hawks",
+   "Reid's line, record 12–18, 11th in the East"
+  ],
+  [
+   "ByteWire News: Hornets Beat Hawks 111-107 at State Farm Arena",
+   "https://bytewire.news/hornets-beat-hawks-111-107-state-farm-arena/",
+   "21 lead changes"
+  ],
+  [
+   "RealGM: Naz Reid",
+   "https://basketball.realgm.com/player/Naz-Reid/Timeline/81698",
+   "Height and weight for the figure"
+  ],
+  [
+   "Sports Illustrated: Naz Reid, Grayson Allen, other Hornets newcomers pick jersey numbers",
+   "https://www.si.com/nba/hornets/onsi/naz-reid-grayson-allen-other-hornets-newcomers-pick-jersey-numbers",
+   "Number for the figure"
+  ],
+  [
+   "Topend Sports: 2019 NBA draft combine results",
+   "https://www.topendsports.com/sport/basketball/testing-draft-results-2019.htm",
+   "Wingspan for the figure"
+  ]
+ ]
+}
