@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-27-PHI-LAC.html",
+  "team": "PHI",
+  "home": false,
+  "number": "0",
+  "player": "Tyrese Maxey",
+  "play_type": "jumper",
+  "three": true,
+  "build": {"tall": 0.9487, "ape": 1.0541, "mass": 0.9902},
+  "build_note": "Listed 6-2, 200 lb (Basketball-Reference), No. 0 (2kratings); 6-6 wingspan (2020 draft combine via Sportskeeda)",
+  "kicker": "76ERS 119 · CLIPPERS 117 · DEC 27",
+  "hook": ["Tyrese Maxey,", "down 2 with 4:42 left"],
+  "clock": "Q4 · 4:42",
+  "us": "PHI",
+  "them": "LAC",
+  "score_before": [102, 104],
+  "score_make": [105, 104],
+  "stamp": "GO-AHEAD",
+  "beat": ["Step-back three. 76ers by 1.", "They never trailed again."],
+  "final": {"label": "FINAL", "us": "76ers", "them": "Clippers", "us_pts": 119, "them_pts": 117},
+  "star": {
+    "name": "Tyrese Maxey",
+    "big": 39,
+    "big_label": "points, a season high",
+    "lines": ["15 of 24 from the field", "7 threes, 8 assists"]
+  },
+  "story": "Down 104–102 with 4:42 left, Tyrese Maxey hit a 28-foot step-back three. He hit another 21 seconds later, Philadelphia never trailed again, and Maxey finished with a season-high 39.",
+  "aria": "Animated Short: Tyrese Maxey's 28-foot step-back three with 4:42 left that put the 76ers ahead 105–104 at the Clippers. Philadelphia won 119–117; Maxey scored a season-high 39 with seven threes. An original illustration, not traced from footage, not to scale."
+}

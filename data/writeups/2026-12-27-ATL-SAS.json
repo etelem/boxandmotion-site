@@ -1,0 +1,84 @@
+{
+ "headline": "Harper and a 25–2 run, without Wembanyama",
+ "dek": "Dylan Harper scored 26 and a 25–2 run in the second put San Antonio away without Victor Wembanyama.",
+ "three": [
+  [
+   "Dylan Harper: 26 points, a game high, and 8 assists",
+   "11 of 19 from the field and 4 of 9 from three, with Victor Wembanyama and De’Aaron Fox out."
+  ],
+  [
+   "Spurs up 65–41 at the half after a 25–2 run in the second",
+   "Dylan Harper and Stephon Castle combined for 50 of 132."
+  ],
+  [
+   "Won it from three and with 34 assists",
+   "Threes made 22–9; assists 34–20. San Antonio made 22 threes to Atlanta’s 9 and had 34 assists to 20."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   22,
+   9
+  ],
+  [
+   "Assists",
+   34,
+   20
+  ],
+  [
+   "Points in the paint",
+   42,
+   38
+  ],
+  [
+   "Free throws made",
+   16,
+   23
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "ATL"
+ ],
+ "top": [],
+ "linescore": {
+  "away": [
+   19,
+   22,
+   31,
+   24
+  ],
+  "home": [
+   28,
+   37,
+   38,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-ATL-at-SAS.json",
+ "loser": {
+  "top": [
+   [
+    "Jalen Wilson",
+    "ATL",
+    "off the bench · 10 of 10 at the line",
+    16
+   ],
+   [
+    "Kingston Flemings",
+    "ATL",
+    "5 assists · 3 steals",
+    13
+   ],
+   [
+    "Dyson Daniels",
+    "ATL",
+    "8 rebounds",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

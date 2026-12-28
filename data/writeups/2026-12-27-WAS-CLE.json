@@ -1,0 +1,84 @@
+{
+ "headline": "Mitchell's 34 and a 39–20 third",
+ "dek": "Donovan Mitchell scored 34 and James Harden 29 as Cleveland won the third quarter 39–20.",
+ "three": [
+  [
+   "Donovan Mitchell: 34 points, 15 of them in the fourth",
+   "14 of 24 from the field and 5 of 12 from three; his and-one floater with 4:54 left made it 108–96."
+  ],
+  [
+   "Cavaliers up 53–52 at the half, opened the third on a 12–0 run and won it 39–20",
+   "Donovan Mitchell and James Harden combined for 63 of 123."
+  ],
+  [
+   "More shots made and more trips to the line",
+   "Field goals made 47–39; free throws made 17–8. Cleveland made 47 shots to Washington’s 39 and 17 free throws to 8."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   47,
+   39
+  ],
+  [
+   "Free throws made",
+   17,
+   8
+  ],
+  [
+   "Steals",
+   11,
+   8
+  ],
+  [
+   "Threes made",
+   12,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "WAS"
+ ],
+ "top": [],
+ "linescore": {
+  "away": [
+   29,
+   23,
+   20,
+   32
+  ],
+  "home": [
+   30,
+   23,
+   39,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-WAS-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Trae Young",
+    "WAS",
+    "13 assists · 19 in the fourth",
+    24
+   ],
+   [
+    "Anthony Davis",
+    "WAS",
+    "10 of 17 · 10 rebounds",
+    22
+   ],
+   [
+    "Bub Carrington",
+    "WAS",
+    "4 of 5 from three",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "headline": "Maxey's 39 and the go-ahead step-back",
+ "dek": "Tyrese Maxey scored a season-high 39 and hit the go-ahead step-back three with 4:42 left as Philadelphia won by 2.",
+ "three": [
+  [
+   "Tyrese Maxey: 39 points, a season high",
+   "15 of 24 from the field and 7 of 14 from three; his step-back three with 4:42 left put Philadelphia ahead for good."
+  ],
+  [
+   "76ers up 61–58 at the half, closed the game on a 24–17 run",
+   "Tyrese Maxey and Anfernee Simons combined for 56 of 119."
+  ],
+  [
+   "Made more shots and won the glass",
+   "Field goals made 43–40; rebounds 45–43. Philadelphia made 43 shots to the Clippers’ 40 and outrebounded them 45–43."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   43,
+   40
+  ],
+  [
+   "Rebounds",
+   45,
+   43
+  ],
+  [
+   "Blocks",
+   6,
+   2
+  ],
+  [
+   "Threes made",
+   19,
+   20
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "LAC"
+ ],
+ "top": [],
+ "linescore": {
+  "away": [
+   34,
+   27,
+   28,
+   30
+  ],
+  "home": [
+   30,
+   28,
+   27,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-PHI-at-LAC.json",
+ "loser": {
+  "top": [
+   [
+    "Brook Lopez",
+    "LAC",
+    "6 of 10 from three · 9 rebounds",
+    21
+   ],
+   [
+    "Keaton Wagler",
+    "LAC",
+    "5 rebounds · 5 assists",
+    19
+   ],
+   [
+    "Kobe Sanders",
+    "LAC",
+    "5 of 7 from three",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

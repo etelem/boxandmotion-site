@@ -1,0 +1,84 @@
+{
+ "headline": "Porter's 27 sinks his old team",
+ "dek": "Kevin Porter Jr. scored a season-high 27 against the team that released him, and Orlando pulled away with a 17–2 run in the third.",
+ "three": [
+  [
+   "Kevin Porter Jr.: 27 points off the bench, a season high",
+   "10 of 15 from the field and 4 of 5 from three, against the Bucks, who released him in October."
+  ],
+  [
+   "Magic up 54–47 at the half, then a 17–2 run in the third; they won the quarter 34–19",
+   "Kevin Porter Jr. and Anthony Black scored 47 off the bench."
+  ],
+  [
+   "Won it in the paint and off the bench",
+   "Points in the paint 50–36; bench points 54–48. Orlando outscored Milwaukee 50–36 in the paint, and its bench outscored the Bucks’ 54–48."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   50,
+   36
+  ],
+  [
+   "Bench points",
+   54,
+   48
+  ],
+  [
+   "Threes made",
+   14,
+   10
+  ],
+  [
+   "Blocks",
+   7,
+   1
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "MIL"
+ ],
+ "top": [],
+ "linescore": {
+  "away": [
+   24,
+   23,
+   19,
+   26
+  ],
+  "home": [
+   31,
+   23,
+   34,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-MIL-at-ORL.json",
+ "loser": {
+  "top": [
+   [
+    "Kel’el Ware",
+    "MIL",
+    "11 rebounds",
+    16
+   ],
+   [
+    "Kasparas Jakučionis",
+    "MIL",
+    "off the bench · 5 steals · 6 assists",
+    16
+   ],
+   [
+    "Brayden Burries",
+    "MIL",
+    "off the bench · 5 of 9",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}
