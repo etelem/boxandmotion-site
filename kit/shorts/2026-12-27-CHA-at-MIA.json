@@ -1,0 +1,57 @@
+{
+ "out": "short-2026-12-27-CHA-MIA.html",
+ "team": "CHA",
+ "home": false,
+ "number": "2",
+ "player": "Grant Williams",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.041
+ },
+ "build_note": "Listed 6-7, 236 lb, No. 2 (RealGM); no wingspan from a named source",
+ "kicker": "HORNETS 129 · HEAT 123 · DEC 27",
+ "hook": [
+  "Grant Williams' and-one.",
+  "Down 22, now ahead."
+ ],
+ "clock": "Q3 · 7:45",
+ "us": "CHA",
+ "them": "MIA",
+ "score_before": [
+  73,
+  74
+ ],
+ "score_make": [
+  75,
+  74
+ ],
+ "score_ft": [
+  76,
+  74
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "+1 at the line.",
+  "Charlotte's first lead."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hornets",
+  "them": "Heat",
+  "us_pts": 129,
+  "them_pts": 123
+ },
+ "star": {
+  "name": "Brandon Miller",
+  "big": 33,
+  "big_label": "points on 10-of-20 shooting",
+  "lines": [
+   "9 of 9 at the line",
+   "Hornets won the third 38–19"
+  ]
+ },
+ "story": "Miami led by 22 in the second quarter. Charlotte took its first lead on Grant Williams' and-one at 7:45 of the third, won the quarter 38–19 and held on.",
+ "aria": "Animated Short: Grant Williams drives into the lane with 7:45 left in the third quarter, Hornets down 74–73, and makes a floater through Giannis Antetokounmpo's foul, then the free throw for a 76–74 lead, Charlotte's first of the game after trailing by 22. Hornets win 129–123; Brandon Miller scored 33. An original illustration, not traced from footage, not to scale."
+}

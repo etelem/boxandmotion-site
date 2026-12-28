@@ -1,0 +1,103 @@
+{
+ "headline": "Hornets come back from 22 down in Miami",
+ "dek": "Charlotte came back from 22 down, won the third quarter 38–19, and Brandon Miller scored 33.",
+ "three": [
+  [
+   "Brandon Miller: 33 points, 9 of 9 at the line",
+   "10 of 20 from the field, 4 of 10 from three, 5 rebounds and 4 assists."
+  ],
+  [
+   "Hornets down 68–64 at the half after trailing by 22, then won the third quarter 38–19",
+   "Brandon Miller and Grayson Allen combined for 57 of 129."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 19–16; free throws made 28–23. Charlotte made 19 threes to Miami’s 16 and 28 free throws to 23."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   19,
+   16
+  ],
+  [
+   "Free throws made",
+   28,
+   23
+  ],
+  [
+   "Assists",
+   23,
+   31
+  ],
+  [
+   "Offensive rebounds",
+   4,
+   10
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Brandon Miller",
+   "CHA",
+   "10 of 20, 9 of 9 at the line",
+   33
+  ],
+  [
+   "Grayson Allen",
+   "CHA",
+   "4 of 9 from three, 6 rebounds",
+   24
+  ],
+  [
+   "Grant Williams",
+   "CHA",
+   "4 of 7 from three, the go-ahead and-one",
+   19
+  ],
+  [
+   "Dennis Schröder",
+   "CHA",
+   "6 of 10, 7 assists",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   37,
+   38,
+   27
+  ],
+  "home": [
+   38,
+   30,
+   19,
+   36
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-CHA-at-MIA.json",
+ "loser": {
+  "top": [
+   [
+    "Giannis Antetokounmpo",
+    "MIA",
+    "11 rebounds · 5 assists",
+    27
+   ],
+   [
+    "Bam Adebayo",
+    "MIA",
+    "9 of 14 · 9 rebounds · 6 assists",
+    26
+   ]
+  ],
+  "source": "box score"
+ }
+}

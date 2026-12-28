@@ -1,0 +1,109 @@
+{
+ "headline": "Murray's 38 carries Denver past Indiana",
+ "dek": "Jamal Murray scored 38, Nikola Jokić had 24 points and 12 assists, and Denver never trailed.",
+ "three": [
+  [
+   "Jamal Murray: 38 points on 14-of-25 shooting",
+   "Murray scored 11 in the first seven minutes of the fourth quarter, including the three for 109–87."
+  ],
+  [
+   "Nuggets up 58–42 at the half and 88–71 after three, then won the fourth 37–31",
+   "Jamal Murray and Nikola Jokić combined for 62 of 125."
+  ],
+  [
+   "Won it on turnovers and at the line",
+   "Points off turnovers 22–8; free throws made 25–11. Denver scored 22 points off turnovers to Indiana’s 8 and made 25 free throws to 11."
+  ]
+ ],
+ "battle": [
+  [
+   "Points off turnovers",
+   22,
+   8
+  ],
+  [
+   "Free throws made",
+   25,
+   11
+  ],
+  [
+   "Steals",
+   12,
+   3
+  ],
+  [
+   "Rebounds",
+   47,
+   43
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "IND"
+ ],
+ "top": [
+  [
+   "Jamal Murray",
+   "DEN",
+   "14 of 25, 4 of 9 from three",
+   38
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "12 assists, 0 turnovers",
+   24
+  ],
+  [
+   "Julian Strawther",
+   "DEN",
+   "off the bench, 7 of 7 at the line",
+   18
+  ],
+  [
+   "Christian Braun",
+   "DEN",
+   "4 of 6, 3 steals",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   19,
+   29,
+   31
+  ],
+  "home": [
+   38,
+   20,
+   30,
+   37
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-IND-at-DEN.json",
+ "loser": {
+  "top": [
+   [
+    "Jay Huff",
+    "IND",
+    "off the bench · 9 of 13 · 3 threes",
+    21
+   ],
+   [
+    "Kelly Oubre Jr.",
+    "IND",
+    "3 of 8 from three",
+    14
+   ],
+   [
+    "Ivica Zubac",
+    "IND",
+    "11 rebounds",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}
