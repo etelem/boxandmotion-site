@@ -1271,6 +1271,25 @@ body = f'''<section><p class="k">Standings · after {S['updated'].replace('after
 <section><div class="tabs" data-tabs="conf" style="margin-bottom:16px"><button class="pill on" data-tab="East">East</button><button class="pill" data-tab="West">West</button></div>{panes}</section>'''
 page("teams/index.html", "Teams · Box & Motion Hoops", body, active="Teams")
 
+def team_calendar(R, c):
+    """A team's season as month calendars (newest first): opponent and W/L on each game day, tap for the game page."""
+    by = {g["date"]: g for g in team_games(c)}
+    out = []
+    for ym in sorted({d[:7] for d in by}, reverse=True):
+        y, m = map(int, ym.split("-"))
+        first = datetime.date(y, m, 1)
+        nxt = datetime.date(y + (m == 12), m % 12 + 1, 1)
+        cells, w, l = ['<span></span>'] * first.weekday(), 0, 0
+        for day in range(1, (nxt - first).days + 1):
+            d = f"{ym}-{day:02d}"; g = by.get(d)
+            if not g: cells.append(f'<span class="off">{day}</span>'); continue
+            r, sc, opp = result_for(g, c); w += r == "W"; l += r == "L"
+            o = ("@" + g["home"]) if c == g["away"] else g["away"]
+            lab = E(f"{WEEKDAY(d)}: {r} {sc} {opp}")
+            cells.append(f'<a class="{"win" if r == "W" else "loss"}" href="{R}games/{g["slug"]}/index.html" title="{lab}" aria-label="{lab}"><small>{day}</small><b class="op">{o}</b><b class="wl">{r}</b></a>')
+        out.append(f'<div class="card pad cal tcal"><p class="k">{first.strftime("%B %Y")}<span>{w}–{l}</span></p><div class="cal-g">{"".join(f"<b>{x}</b>" for x in "MTWTFSS")}{"".join(cells)}</div></div>')
+    return f'<div class="cal-row">{"".join(out)}</div>'
+
 # ---- team pages ----
 for c, t in T.items():
     R = "../../"
@@ -1282,14 +1301,15 @@ for c, t in T.items():
 <a href="{R}odds/index.html"><span class="n">{O[c]['top6']}%</span><br><span style="opacity:.8">top-6 odds · {chg(O[c]['chg']) if O[c]['chg'] else 'no change'} this week →</span></a>
 <div><span class="n">{O[c]['wins']}</span><br><span style="opacity:.8">projected wins</span></div>
 {f'<div><span class="n" style="font-size:22px">Next</span><br><span style="opacity:.85">{E(nx)}</span></div>' if nx else ''}</div></div></section>'''
-    cards = "".join(hf_card(g, R) for g in team_games(c))
+    cards = "".join(hf_card(g, R) for g in team_games(c)[:3])
     learn = [x for x in LEARN if (x[3].endswith("· " + t["name"]) or (c == "LAL" and "Luka" in x[2]))]
     for m in MOVES:
         if m["team"] == c and not any(x[4].endswith(m["slug"] + "/index.html") for x in learn):
             learn.append((m["published"], "move", m["title"], f"Signature move · {m['player']}", f'moves/{m["slug"]}/index.html', _thumb(m["anim"])))
     learn_html = ('<div class="lib">' + "".join(learn_card(R, x) for x in learn) + '</div>') if learn else f'<div class="card pad empty"><b>Moves and plays coming</b><p class="dim" style="margin:6px 0 0">When a {E(t["name"])} player or coach does something worth seeing again, we draw it. Follow the {E(t["name"])} to see it first.</p></div>'
-    body = f'''<section><div class="shead"><div><p class="k">Every game · newest first</p><h2 class="h2">Games.</h2></div></div>
-<div class="hfgrid">{cards or '<p class="dim">No games yet.</p>'}</div></section>
+    body = f'''<section class="tfirst"><div class="shead"><div><p class="k">Final</p><h2 class="h2">Latest.</h2></div></div>
+<div class="hfgrid latest">{cards or '<p class="dim">No games yet.</p>'}</div></section>
+{f'<section id="season"><div class="shead"><div><p class="k">Game by game</p><h2 class="h2">The season.</h2><p class="lead">Tap a date for that game. @ means away. Games since {WEEKDAY(GAMES[0]["date"])}.</p></div></div>{team_calendar(R, c)}</section>' if cards else ''}
 <section><div class="shead"><div><p class="k">Players and coach</p><h2 class="h2">Drawn.</h2></div></div>{learn_html}</section>'''
     page(f"teams/{t['slug']}/index.html", f"{t['city']} {t['name']} · Box & Motion Hoops", body, active="Teams",
          desc=f"{t['city']} {t['name']}: record, playoff odds, every game's story and the plays that decided them.", band=band)

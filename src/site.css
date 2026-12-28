@@ -236,6 +236,17 @@ tr.fav .bar{background:rgba(255,255,255,.25)}tr.fav .bar span{background:#fff}
 .cal-g a i{width:5px;height:5px;border-radius:50%;background:var(--or);margin-top:2px}
 .cal-g a:hover{background:rgba(255,90,31,.2)}
 .cal-g a.on{background:var(--or);color:#fff}.cal-g a.on i{background:#fff}
+/* team pages: the season as calendars */
+.tfirst{padding-top:28px}
+.tcal .cal-g{grid-template-columns:repeat(7,minmax(0,1fr))}.tcal .cal-g .off,.tcal .cal-g a{min-width:0}
+.tcal .k{display:flex;justify-content:space-between}
+.tcal .cal-g a{aspect-ratio:4/5;gap:1px;line-height:1.15}.tcal .cal-g .off{aspect-ratio:4/5}
+.tcal .cal-g a small{font-size:11px;font-weight:500;color:var(--dim)}
+.tcal .cal-g a b{padding:0;color:inherit}.tcal .cal-g .op{font-size:10.5px;font-weight:700;letter-spacing:-.02em}.tcal .cal-g .wl{font-size:13px;font-weight:800}
+.tcal .cal-g .win{background:rgba(255,90,31,.17)}.tcal .cal-g .loss{background:#f1f2f4}.tcal .cal-g .loss b{color:#5d636d}
+.tcal .cal-g .win:hover{background:rgba(255,90,31,.3)}.tcal .cal-g .loss:hover{background:#e4e6ea}
+@media(max-width:350px){.tcal{padding:16px 12px}.tcal .cal-g{gap:3px}.tcal .cal-g .op{font-size:9.5px}}
+@media(max-width:640px){.hfgrid.latest>:nth-child(n+2){display:none}}
 
 /* game page */
 .gh1{font-family:'Archivo',sans-serif;font-stretch:70%;font-weight:800;text-transform:uppercase;font-size:clamp(44px,7vw,92px);line-height:.92;letter-spacing:-.005em;margin:16px 0 12px;max-width:17ch}
