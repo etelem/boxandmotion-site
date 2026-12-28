@@ -1,0 +1,235 @@
+{
+ "team": "NYK",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 115, them: 106, record: '16–16', usName: 'Knicks', themName: 'Nets',\n    quarters: [[29, 36], [27, 24], [31, 22], [28, 24]],\n    leadUs: 21, leadThem: 7,\n    star: {name: 'Jalen Brunson', stats: [['Points', 27, 30], ['Rebounds', 3, 5], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Jalen Brunson', pts: 27, note: '7 assists · 8 of 9 at the line'},\n      {name: 'Mikal Bridges', pts: 27, note: '11 of 24 · two three-point plays'},\n      {name: 'Karl-Anthony Towns', pts: 24, note: '13 rebounds · 8 of 8 at the line'},\n      {name: 'OG Anunoby', pts: 14, note: '3 blocks · the last Knicks basket'},\n      {name: 'Jose Alvarado', pts: 7, note: 'off the bench · 4 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 46, them: 32},\n      {label: 'Fast-break points', us: 21, them: 10},\n      {label: 'Points off turnovers', us: 21, them: 5},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 13, them: 18},\n      {label: 'Rebounds', us: 42, them: 44},\n    ],\n    next: {opp: 'at Jazz', when: 'Wed, Dec 30, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jalen Brunson's 13-foot turnaround jumper from the baseline with 1:23 left, the Knicks' first basket in more than four minutes, ending Brooklyn's 15-0 run at 111-105 and making it 113-105. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Brunson stops the run",
+  "subP": "Brunson on the baseline, 1:23 left",
+  "subL": "Jalen Brunson on the baseline, Nets on a 15–0 run, Knicks up 111–105 with 1:23 left",
+  "m0": "Knicks +6",
+  "m1": "Knicks +8",
+  "num": "11",
+  "cap1": "Brunson’s turnaround. Knicks by 8.",
+  "cap2": "It ended a 15–0 Nets run. Anunoby sealed it at 37.6.",
+  "clock": [
+   85,
+   83
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nets at Knicks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Knicks 115, Nets 106 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nets at', 'Knicks'] : ['Nets at Knicks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['A 21–2 run, then', 'a 15–0 scare.'] : ['The Knicks pulled away with a 21–2 run in the fourth, gave back 15 straight, and Jalen Brunson stopped it with 1:23 left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Knicks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a four-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Knicks down 4 at the half,', 'pulled away on a 21–2 run'] : ['Knicks trailed 60–56 at the half, led 87–82 after three, then pulled away on a 21–2 run in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Knicks ${D.leadUs}, Nets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Knicks’ margin underneath. Won the third 31–22."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Brunson: 27', 'and 7 assists'] : ['Jalen Brunson: 27 points and 7 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 9 at the line.', 'The jumper that ended the run.'] : ['9 of 20, 8 of 9 at the line, and the turnaround that ended Brooklyn’s 15–0 run.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Brunson and Bridges:', '54 of the 115'] : ['Jalen Brunson and Mikal Bridges combined for 54 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the break'] : ['Won it in the paint and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in gray. New York scored 46', 'in the paint to 32.'] : ['Nets in gray. New York scored 46 in the paint to 32 and 21 off turnovers to 5.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–24';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The Knicks have beaten', 'the Nets 16 straight times.'] : ['The Knicks have now beaten the Nets 16 straight times.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Knicks 115 · Nets 106 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brunson stops the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Brunson'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 200 : 240) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Knicks' 115 to 106 home win over the Nets: Jalen Brunson's turnaround jumper from the baseline with 1 minute 23 seconds left that ended Brooklyn's 15 to 0 run and made it 113 to 105, quarter-by-quarter scoring as New York came back from 60 to 56 down at the half and pulled away on a 21 to 2 run, Brunson's 27 points and 7 assists, the top scorers, how the Knicks won in the paint and on the break, and the next game.",
+ "figure": {
+  "player": "Jalen Brunson",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.027,
+  "mass": 0.9651,
+  "label": "Jalen Brunson, listed 6-2, 190 lb (Wikipedia), No. 11; 6-4 wingspan at the 2018 draft combine (NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Julius Randle",
+   23,
+   "9 of 21 · 3 of 3 from three"
+  ],
+  [
+   "Day'Ron Sharpe",
+   11,
+   "8 rebounds · 6 assists · 5 of 6"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com (final) for New York's 115–106 home win over Brooklyn on Sunday, Dec 27, 2026. All 115 New York points (27+27+24+14+7+6+3+3+2+2+0+0) and all 106 Brooklyn points (23+11+10+10+9+9+8+8+7+6+3+2+0+0) add up from the player lines, and the quarter scores (29–27–31–28 to 36–24–22–24) add up to the final. Team totals (Covers): field goals 42 of 85 and 38 of 91, threes 13 of 40 and 18 of 47, free throws 18 of 20 and 12 of 21, rebounds 42–44, assists 28–26, points in the paint 46–32, fast-break points 21–10. Points off turnovers 21–5 are from Hoops Nightly and the New York Post (via The Express Gazette). Biggest leads (Knicks 21, Nets 7) are from Covers; the 21-point lead matches the 111–90 score with 5:31 left in the New York Daily News and New York Post. The record, conference rank and the Jazz's record are from the site's standings after Sunday's games.",
+  "Jalen Brunson and Mikal Bridges each scored 27 and Karl-Anthony Towns had 24 points and 13 rebounds; Julius Randle led Brooklyn with 23 (AP via ABC News). Brooklyn led 36–29 after one and 60–56 at the half; New York led 87–82 after three (Covers line score). Egor Dëmin's three cut it to 90–88 with 11:06 left, then the Knicks went on a 21–2 run, capped by Brunson's step-back jumper for 111–90 with 5:31 left (New York Daily News via Yahoo Sports; New York Post via The Express Gazette). Brooklyn's reserves then scored 15 straight, Tyler Bilodeau's three cutting it to 111–105 with 1:48 left (New York Daily News; Razón y Saber; NetsDaily via Yahoo Sports). OG Anunoby blocked two shots on one possession and scored off a Brunson feed with 37.6 seconds left (New York Daily News). The win ended New York's four-game losing streak and was its 16th straight over Brooklyn (AP). Next: the Knicks visit Utah on Wednesday, the Nets visit Portland on Tuesday (AP; Covers).",
+  "The play of the game is an original illustration of Jalen Brunson's turnaround jumper from the baseline with 1:23 left, the Knicks' first basket in more than four minutes: the New York Daily News calls it a turnaround jumper with 1:23 left, NetsDaily a baseline fadeaway that ended the run, and Winonbetonline a 13-foot jumper from the baseline that beat the shot clock with 83 seconds left. The Nets' run was 15–0 and ended at 111–105, so the jumper made it 113–105; the Knicks' only other points were Anunoby's basket at 37.6 (final 115). The board goes from Knicks +6 to Knicks +8. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New York Knicks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jalen Brunson's listed 6-foot-2 and 190 pounds with No. 11 (Wikipedia), arms scaled to the 6-foot-4 wingspan measured at the 2018 draft combine (NBADraft.net), in New York's home kit with his look from the look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Nets vs Knicks matchup and box score, Dec 27, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388936",
+   "Final player box score, line score, team totals, paint and fast-break points, biggest leads"
+  ],
+  [
+   "ABC News (AP): Knicks beat the Nets for the 16th straight time, win 115-106 to end their 4-game skid",
+   "https://abcnews.com/Sports/wireStory/knicks-beat-nets-16th-straight-time-win-115-139202101",
+   "Star lines, the 21–2 run, the streaks, next games"
+  ],
+  [
+   "Yahoo Sports (New York Daily News): Knicks survive unlikely late scare from Nets reserves",
+   "https://sports.yahoo.com/nba/articles/knicks-survive-unlikely-scare-nets-015500432.html",
+   "90–88 to 111–90 at 5:31, the Nets' run to six at 1:48, Brunson's turnaround at 1:23, Anunoby's blocks and basket at 37.6"
+  ],
+  [
+   "Yahoo Sports (NetsDaily): Nets fall apart in second half and drop 16th straight to Knicks",
+   "https://sports.yahoo.com/nba/articles/nets-fall-apart-second-half-022932228.html",
+   "The 15–0 run by the reserves, Brunson's baseline fadeaway that ended it"
+  ],
+  [
+   "The Express Gazette (New York Post): Knicks defeat Nets 115-106 for 16th straight win in series",
+   "https://www.express-gazette.com/sports/knicks-defeat-nets-115-106-for-16th-straight-win-in-series-332959",
+   "Third-quarter runs, 90–88 with 11:06 left, the 21–2 run, 111–90 at 5:31, points off turnovers"
+  ],
+  [
+   "Razón y Saber: Knicks beat Nets 115–106",
+   "https://www.razonysaber.com/en/2026/nba/nets-knicks-match-report-december-27-2026/",
+   "111–105 at 1:48 on Bilodeau's three, the 1:23 turnaround"
+  ],
+  [
+   "Winonbetonline: New York Knicks 115-106 Brooklyn Nets",
+   "https://winonbetonline.com/new-york-knicks-115-106-brooklyn-nets",
+   "Brunson's 13-foot baseline jumper with 83 seconds left"
+  ],
+  [
+   "Hoops Nightly: Knicks Pull Away in the Third Quarter and Hold Off Nets 115-106",
+   "https://hoopsnightly.com/games/2026-12-27-bkn-at-nyk/story",
+   "Quarter scores, points off turnovers, record and rank"
+  ],
+  [
+   "Ball Exclusives: Mikal Bridges' over-the-backboard and-one",
+   "https://ballexclusives.com/watch-mikal-bridges-drops-and-1-over-the-backboard-in-knicks-win-over-nets",
+   "Bridges' two three-point plays before halftime"
+  ],
+  [
+   "Covers: New York Knicks schedule",
+   "https://www.covers.com/sport/basketball/nba/teams/main/new-york-knicks",
+   "Next game: at Utah, Dec 30, 9:00 PM ET"
+  ],
+  [
+   "Wikipedia: Jalen Brunson",
+   "https://en.wikipedia.org/wiki/Jalen_Brunson",
+   "Height, weight, number"
+  ],
+  [
+   "NBADraft.net: Jalen Brunson",
+   "https://www.nbadraft.net/players/jalen-brunson/",
+   "2018 combine wingspan"
+  ]
+ ]
+}

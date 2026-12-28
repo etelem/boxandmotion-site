@@ -1,0 +1,227 @@
+{
+ "team": "GSW",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 105, them: 104, record: '16–16', usName: 'Warriors', themName: 'Timberwolves',\n    quarters: [[33, 16], [22, 32], [20, 31], [30, 25]],\n    leadUs: 20, leadThem: 6,\n    star: {name: 'Yaxel Lendeborg', stats: [['Points', 28, 30], ['Rebounds', 11, 15], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Yaxel Lendeborg', pts: 28, note: '11 rebounds · 6 of 6 at the line'},\n      {name: 'Stephen Curry', pts: 23, note: '5 of 12 from three · 8 rebounds'},\n      {name: 'Gui Santos', pts: 14, note: '10 rebounds · 4 of 7 from three'},\n      {name: 'Brandin Podziemski', pts: 12, note: '4 assists · 3 steals'},\n      {name: 'Draymond Green', pts: 8, note: '3 of 3 · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 17, them: 10},\n      {label: 'Free throws made', us: 18, them: 12},\n      {label: 'Steals', us: 14, them: 7},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 34, them: 54},\n      {label: 'Field goals made', us: 35, them: 41},\n    ],\n    next: {opp: 'at Suns', when: 'Mon, Dec 28, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Yaxel Lendeborg's three from the right corner with 48 seconds left, cutting Minnesota's lead to 104–103; he then blocked LaMelo Ball's shot and made the tying and go-ahead free throws with 26 seconds left. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Lendeborg’s corner three",
+  "subP": "Lendeborg from the corner, 48 left",
+  "subL": "Yaxel Lendeborg from the corner, Timberwolves up 104–100 with 48 seconds left",
+  "m0": "Wolves +4",
+  "m1": "Wolves +1",
+  "num": "1",
+  "cap1": "Lendeborg’s three. 104–103.",
+  "cap2": "He blocked Ball, then won it at the line with 26 left.",
+  "clock": [
+   51,
+   48
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Warriors 105, Timberwolves 104 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Warriors'] : ['Timberwolves at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 4 late, won by 1.', 'Lendeborg: 28 and 11.'] : ['Golden State trailed 104–100 inside the last minute and won by one. Yaxel Lendeborg had 28 points and 11 rebounds.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Warriors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a three-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Warriors down 4 after three,', 'won the fourth 30–25'] : ['Warriors led by 20 in the second, trailed 79–75 after three and won the fourth 30–25']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Warriors ${D.leadUs}, Timberwolves ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Warriors’ margin underneath. Down 79–75 after three."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Lendeborg: 28 points,', '11 rebounds'] : ['Yaxel Lendeborg: 28 points, 11 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['The last five Warriors', 'points were his.'] : ['Yaxel Lendeborg scored the Warriors’ last five points: a three with 48 seconds left and two free throws with 26 left.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Lendeborg and Curry:', '51 of the 105'] : ['Yaxel Lendeborg and Stephen Curry combined for 51 of 105']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Timberwolves in gray. Golden State', 'made 17 threes to Minnesota’s 10.'] : ['Timberwolves in gray. Golden State made 17 threes to Minnesota’s 10 and forced 19 turnovers.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Suns’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '15–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Curry hyperextended his', 'right knee late; MRI next.'] : ['Stephen Curry hyperextended his right knee in the final three minutes and will get an MRI.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Warriors 105 · Timberwolves 104 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Lendeborg’s corner three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Lendeborg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 215, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 247, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Warriors' 105 to 104 home win over the Timberwolves: Yaxel Lendeborg's three from the right corner with 48 seconds left that cut Minnesota's lead to 104 to 103 before his tying and go-ahead free throws, quarter-by-quarter scoring as Golden State led by 20, fell behind after three and won the fourth, Lendeborg's 28 points and 11 rebounds, the top scorers, how the Warriors won from three and at the line, and the next game.",
+ "figure": {
+  "player": "Yaxel Lendeborg",
+  "home": true,
+  "tall": 1.0385,
+  "ape": 1.0864,
+  "mass": 1.0518,
+  "label": "Yaxel Lendeborg, listed 6-9, 247 lb, No. 1 (RealGM); 7-4 wingspan at the 2025 NBA Draft Combine (On3)"
+ },
+ "loser_top": [
+  [
+   "Jaden McDaniels",
+   22,
+   "10 of 18 · 5 rebounds"
+  ],
+  [
+   "Rudy Gobert",
+   17,
+   "14 rebounds · 6 of 8"
+  ],
+  [
+   "LaMelo Ball",
+   15,
+   "6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com (final) for Golden State's 105–104 home win over Minnesota on Sunday, Dec 27, 2026. All 105 Golden State points (28+23+14+12+8+7+4+4+3+2+0) and all 104 Minnesota points (22+17+15+11+11+8+7+5+4+4) add up from the player lines, and the quarter scores (33–22–20–30 to 16–32–31–25) add up to the final. Team totals (Covers): field goals 35 of 96 and 41 of 87, threes 17 of 49 and 10 of 32, free throws 18 of 20 and 12 of 19, steals 14–7, turnovers 11–19, points in the paint 34–54, biggest leads Warriors 20, Timberwolves 6; the Martinez Tribune and AP have the same shooting lines and stat lines. The record, conference rank and the Suns' record are from the site's standings after Sunday's games.",
+  "Yaxel Lendeborg had 28 points (9 of 16, 6 of 6 at the line) and 11 rebounds; Stephen Curry 23, Gui Santos 14 and 10 rebounds (Covers; AP via theScore and WRAL; Martinez Tribune). Golden State went on a 14–0 run late in the first quarter to lead 32–13 and led by 20 in the second; Minnesota trailed 55–48 at the half, tied it 58–58 on Rudy Gobert's putback early in the third and took a 75–73 lead late in the third, its first since the opening moments (AP). The Warriors had lost three straight and six of seven (AP). Curry hyperextended his right knee grabbing a rebound in the final three minutes, returned, and will have an MRI and miss Monday's game at Phoenix (AP; The Sports Leader). Jonathan Kuminga left seven seconds into the third with a right shoulder injury; Anthony Edwards did not play (AP; Martinez Tribune). Gobert's 17 and 14 was his fifth straight double-double (AP). Next: Golden State at Phoenix and Minnesota at Denver, both Monday (AP).",
+  "The play of the game is an original illustration of Yaxel Lendeborg's three: AP says the Warriors trailed 104–100 with less than a minute left and Lendeborg's 3-pointer cut it to one with 48 seconds left; The Sports Leader places it in the right corner (with 47 seconds left; AP's 48 is used). On Minnesota's next trip he blocked LaMelo Ball's shot and was fouled at the other end, making the tying and go-ahead free throws with 26 seconds left (AP; The Sports Leader has 25). Ayo Dosunmu missed a jumper, then stole Lendeborg's outlet pass and missed from about 35 feet at the buzzer (AP). The move isn't described, so it is the house drawing of a three from beyond the arc. The board goes from Timberwolves +4 to Timberwolves +1. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Golden State Warriors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Yaxel Lendeborg's listed 6-foot-9 and 247 pounds with No. 1 (RealGM), arms scaled to the 7-foot-4 wingspan he measured at the 2025 NBA Draft Combine (On3), in the Warriors' home kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Timberwolves vs Warriors matchup and box score, Dec 27, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388941",
+   "Final player box score, line score, team totals, paint points, biggest leads"
+  ],
+  [
+   "theScore (AP): Lendeborg scores 28 points, hits key free throws, to lift Warriors to 105-104 win over Timberwolves",
+   "https://www.thescore.com/nba/news/3694447/lendeborg-scores-28-points-hits-key-free-throws-to-lift-warriors-to-105-104-win-over-timberwolves",
+   "The three at 0:48, the block, the free throws at 0:26, runs, streak, injuries, next games"
+  ],
+  [
+   "WRAL (AP): Lendeborg scores 28 points as Warriors beat T'Wolves 105-104",
+   "https://wral.com/news/ap/fe727-lendeborg-scores-28-points-hits-key-free-throws-to-lift-warriors-to-105-104-win-over-timberwolves",
+   "Same AP story (check of the clocks and quotes)"
+  ],
+  [
+   "The Sports Leader: NBA roundup: Stephen Curry injured in Warriors' tight win over Wolves",
+   "https://www.thesportsleader.com/2026/12/27/nba-roundup-stephen-curry-injured-in-warriors-tight-win-over-wolves/",
+   "Right-corner three, Dosunmu's three for 104–100, Curry's injury"
+  ],
+  [
+   "Martinez Tribune: Lendeborg, hobbled Curry help Warriors hold off Timberwolves",
+   "https://martineztribune.com/2026/12/27/lendeborg-hobbled-curry-help-warriors-hold-off-timberwolves/",
+   "Stat lines, shooting, records, first-quarter run"
+  ],
+  [
+   "RealGM: Yaxel Lendeborg",
+   "https://basketball.realgm.com/player/Yaxel-Lendeborg/NBA/177627",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "On3: Michigan at NBA Draft Combine: Measurements for Vladislav Goldin, Danny Wolf, Yaxel Lendeborg",
+   "https://www.on3.com/teams/michigan-wolverines/news/michigan-at-combine-measurements-for-vlad-goldin-danny-wolf-yaxel-lendeborg",
+   "Wingspan for the figure"
+  ]
+ ]
+}

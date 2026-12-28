@@ -1,0 +1,232 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 119, them: 102, record: '18–14', usName: 'Thunder', themName: 'Rockets',\n    quarters: [[31, 27], [25, 33], [32, 19], [31, 23]],\n    leadUs: 20, leadThem: 7,\n    star: {name: 'Jared McCain', stats: [['Points', 29, 30], ['Threes made', 5, 10], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Jared McCain', pts: 29, note: '10 of 16 · 21 after halftime'},\n      {name: 'Nikola Topić', pts: 20, note: 'career high · 5 of 5 from three'},\n      {name: 'Bennett Stirtz', pts: 19, note: '8 assists · 3 of 8 from three'},\n      {name: 'Aday Mara', pts: 13, note: '6 rebounds · 3 blocks'},\n      {name: 'Kenrich Williams', pts: 10, note: '4 of 8 · 2 steals'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 18, them: 5},\n      {label: 'Field goals made', us: 43, them: 33},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 15, them: 31},\n      {label: 'Rebounds', us: 40, them: 47},\n    ],\n    next: {opp: 'vs Bucks', when: 'Tue, Dec 29, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jared McCain's three with 6:55 left, his third in 89 seconds (8:24, 7:28, 6:55, with one by Bennett Stirtz in between), making it 103–86. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "McCain’s third three",
+  "subP": "McCain from three, 6:55 left",
+  "subL": "Jared McCain from three, Thunder up 100–86 with 6:55 left",
+  "m0": "Thunder +14",
+  "m1": "Thunder +17",
+  "num": "3",
+  "cap1": "McCain’s third three in 89 seconds. 103–86.",
+  "cap2": "Oklahoma City led by as many as 20.",
+  "clock": [
+   418,
+   415
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Thunder at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 119, Rockets 102 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Thunder at', 'Rockets'] : ['Thunder at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Eight players out.', 'McCain 29, Topić 20.'] : ['Eight rotation players out, and the Thunder won by 17: Jared McCain had 29, Nikola Topić a career-high 20.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Third straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder down 7 in the 3rd,', 'won the 2nd half 63–42'] : ['Thunder down 69–62 in the third, won the second half 63–42']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Thunder ${D.leadUs}, Rockets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’s margin underneath. Down 60–56 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['McCain: 29 points,', '5 threes'] : ['Jared McCain: 29 points, 5 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['21 of his 29', 'after halftime.'] : ['Jared McCain scored 21 of his 29 after halftime, on 10 of 16 shooting.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['McCain and Topić:', '49 of the 119'] : ['Jared McCain and Nikola Topić combined for 49 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it', 'from three'] : ['Won it from three']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in gray. OKC made', '18 threes to Houston’s 5.'] : ['Rockets in gray. Oklahoma City made 18 of 36 threes, Houston 5 of 26.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bucks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '5–28';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Without Gilgeous-Alexander,', 'Caruso and Hartenstein.'] : ['Without Shai Gilgeous-Alexander, Alex Caruso and Isaiah Hartenstein.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 119 · Rockets 102 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'McCain’s third three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'McCain'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 200, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 232, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 119 to 102 road win over the Rockets: Jared McCain's three-pointer with 6 minutes 55 seconds left, his third in 89 seconds, that made it 103 to 86, quarter-by-quarter scoring as Oklahoma City came back from 7 down in the third and won the second half 63 to 42, McCain's 29 points with five threes, the top scorers, how the Thunder won it from three, and the next game.",
+ "figure": {
+  "player": "Jared McCain",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.0,
+  "mass": 0.9778,
+  "label": "Jared McCain, listed 6-2, 195 lb, No. 3 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Alperen Şengün",
+   36,
+   "18 rebounds · 13 of 27"
+  ],
+  [
+   "Kevin Durant",
+   18,
+   "6 of 14"
+  ]
+ ],
+ "notes": [
+  "Thunder box score from Yahoo Sports (final) for Oklahoma City's 119–102 win at Houston on Sunday, Dec 27, 2026. All 119 Thunder points (29+20+19+13+10+10+8+8+2) add up from the player lines, and the team totals are field goals 43 of 88, threes 18 of 36, free throws 15 of 22, 40 rebounds, 22 assists (Yahoo Sports). A full Rockets player box score could not be reached, so Houston's numbers come from the written stories: 33 of 81 from the field and 5 of 26 from three (AP via theScore; Around Prague), 31 free throws made (NerdSports; Razón y Saber; IBTimes), 47 rebounds (NerdSports; Razón y Saber); those totals add up to Houston's 102. The quarter scores (31–25–32–31 to 27–33–19–23) are from Yahoo Sports and Daily Thunder and add up to the final. Bench points are left off because sources disagree (48–15 or 48–16). Biggest leads: Thunder 20 and Rockets 7 (AP via theScore). The record, conference rank and the Bucks' record are from the site's standings after Sunday's games (18–14, 8th in the West, as IBTimes also has it).",
+  "Oklahoma City played without Shai Gilgeous-Alexander (right ankle sprain), Isaiah Hartenstein, Alex Caruso and Jaylin Williams, plus Jalen Williams, Chet Holmgren, Ajay Mitchell and Cason Wallace (AP via theScore; 95.3 The Score). Houston led 60–56 at the half after an 11–2 run and by as many as seven in the third; the Thunder answered with a 12–2 burst, Houston tied it at 74, and a 12–1 run put Oklahoma City ahead for good (AP via theScore; Razón y Saber). Jared McCain scored 29 on 10-of-16 shooting with five threes, 21 after halftime; Nikola Topić had a career-high 20 off the bench, 5 of 5 from three, 11 in the third; Bennett Stirtz had 19 and 8 assists (AP via theScore; Yahoo Sports box score). Alperen Şengün had 36 points and 18 rebounds; Kevin Durant 18 on 6-of-14 (AP via theScore). It was the Thunder's third straight win (IBTimes; the site's results). Next: Oklahoma City hosts Milwaukee on Tuesday at 8:00 PM ET (Razón y Saber; IBTimes; Sportbusy for the time).",
+  "The play of the game is an original illustration of Jared McCain's three with 6:55 left: IBTimes (AP) says he hit 3-pointers with 8:24, 7:28 and 6:55 left, with another by Stirtz in between, to make it 103-86, and Razón y Saber lists the same three clocks. The score before it (100–86) follows from the 103–86 after it. The spot and the move aren't described, so it is the house drawing of a three from just beyond the arc. The board goes from Thunder +14 to Thunder +17. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jared McCain's listed 6-foot-2 and 195 pounds with No. 3 (RealGM), arms at the default length (no sourced wingspan), in the Thunder's road kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Yahoo Sports: Oklahoma City Thunder 119 - Houston Rockets 102, box score",
+   "https://sports.yahoo.com/nba/oklahoma-city-thunder-houston-rockets-2026122710/",
+   "Final, line score, Thunder player box score and team totals"
+  ],
+  [
+   "theScore (AP): McCain scores 29 as injury-depleted Thunder beat Rockets",
+   "https://www.thescore.com/nba/news/3694228/mc-cain-scores-29-as-injury-depleted-thunder-beat-rockets",
+   "Game flow, runs, biggest leads, injuries, Houston shooting, star lines"
+  ],
+  [
+   "IBTimes: Thunder Without Shai Gilgeous-Alexander Shock Rockets 119-102",
+   "https://www.ibtimes.com.au/depleted-thunder-stun-rockets-mccain-topic-1882065",
+   "McCain's threes at 8:24, 7:28 and 6:55 to make it 103-86, records, streak, next games"
+  ],
+  [
+   "Razón y Saber: Thunder beat Rockets 119–102",
+   "https://www.razonysaber.com/en/2026/nba/thunder-rockets-match-report-december-27-2026/",
+   "Play clocks check, Houston's 69–62 lead, free throws and rebounds"
+  ],
+  [
+   "Daily Thunder: Scoreboard, Thunder beat Rockets",
+   "https://www.dailythunder.com/scoreboard-0022600446-thunder-rockets/",
+   "Line score check, threes 18 of 36 vs 5 of 26"
+  ],
+  [
+   "NerdSports: Thunder Beat Rockets 119-102 Behind McCain's 29",
+   "https://nerdsports.com/2026/12/27/thunder-rockets-mccain-game-recap/",
+   "Houston free throws and rebounds, second-half score"
+  ],
+  [
+   "95.3 The Score: Nikola Topic, Jared McCain guide depleted Thunder past Rockets",
+   "https://www.953thescore.com/2026/12/27/nikola-topic-jared-mccain-guide-depleted-thunder-past-rockets/",
+   "Rockets' lines (Thompson, Eason), injuries"
+  ],
+  [
+   "Sportbusy: Milwaukee Bucks at Oklahoma City Thunder, Dec 29",
+   "https://www.sportbusy.com/games/nba/14330486-milwaukee-bucks-at-oklahoma-city-thunder-2026-12-29/",
+   "Next game time"
+  ],
+  [
+   "RealGM: Jared McCain",
+   "https://basketball.realgm.com/player/Jared-McCain/FAQ/161548",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

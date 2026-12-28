@@ -1,0 +1,211 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 104, them: 97, record: '19–13', usName: 'Pistons', themName: 'Blazers',\n    quarters: [[34, 14], [31, 26], [22, 25], [17, 32]],\n    leadUs: 32, leadThem: 3,\n    star: {name: 'Ausar Thompson', stats: [['Points', 10, 15], ['Rebounds', 15, 20], ['Assists', 9, 10]]},\n    scorers: [\n      {name: 'Kevin Huerter', pts: 19, note: 'off the bench · 7 of 11, 4 of 6 from three'},\n      {name: 'Paul Reed', pts: 15, note: '11 rebounds · 3 blocks'},\n      {name: 'Ronald Holland II', pts: 15, note: '5 of 8 · 5 of 8 at the line'},\n      {name: 'Isaiah Joe', pts: 13, note: '4 steals · 6 of 6 at the line'},\n      {name: 'Duncan Robinson', pts: 12, note: '4 threes'},\n    ],\n    edges: [\n      {label: 'Steals', us: 15, them: 7},\n      {label: 'Points in the paint', us: 44, them: 38},\n      {label: 'Assists', us: 29, them: 23},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 12, them: 13},\n      {label: 'Blocks', us: 7, them: 9},\n    ],\n    next: {opp: 'vs Pelicans', when: 'Wed, Dec 30, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Daniss Jenkins' layup with 50 seconds left that made it 104–94, after Portland had cut a 32-point deficit to 102–94 and Toumani Camara missed a three. Drawn with the house template as a finish in the lane: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Jenkins’ layup",
+  "subP": "Jenkins in the lane, 0:50 left",
+  "subL": "Daniss Jenkins in the lane, Pistons up 102–94 with 50 seconds left",
+  "m0": "Pistons +8",
+  "m1": "Pistons +10",
+  "num": "24",
+  "cap1": "Jenkins’ layup. Pistons by 10.",
+  "cap2": "104–94 with 50 seconds left.",
+  "clock": [
+   53,
+   50
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Trail Blazers at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 104, Trail Blazers 97 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Trail Blazers at', 'Pistons'] : ['Trail Blazers at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Up 48–17 early, then held', 'off a 32–17 fourth.'] : ['Detroit led 48–17 early, then held off Portland’s 32–17 fourth quarter.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 25 at the half,', 'held on through a 32–17 4th'] : ['Pistons led 65–40 at the half and 87–65 after three, then held on through a 32–17 fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons ${D.leadUs}, Blazers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Thompson: 10 points,', '15 rebounds, 9 assists'] : ['Ausar Thompson: 10 points, 15 rebounds, 9 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['One assist short', 'of a triple-double.'] : ['Ausar Thompson finished one assist short of a triple-double.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Pistons scored', 'in double figures'] : ['Six Pistons scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on steals', 'and in the paint'] : ['Won it on steals and in the paint']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Blazers in gray. Detroit had', '15 steals to Portland’s 7.'] : ['Blazers in gray. Detroit had 15 steals to Portland’s 7 and scored 44 points in the paint to 38.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pelicans’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '8–25';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Played without Cunningham,', 'Duren and Collins.'] : ['Detroit played without Cade Cunningham, Jalen Duren and John Collins.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 104 · Blazers 97 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Jenkins’ layup'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Thompson'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 104 to 97 home win over the Trail Blazers: Daniss Jenkins' layup with 50 seconds left that made it 104 to 94, quarter-by-quarter scoring as Detroit built a 32-point lead and held off a 32 to 17 Portland fourth quarter, Ausar Thompson's 10 points, 15 rebounds and 9 assists, the top scorers, how the Pistons won on steals and in the paint, and the next game.",
+ "figure": {
+  "player": "Daniss Jenkins",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.8875,
+  "label": "Daniss Jenkins, listed 6-4, 165 lb, No. 24 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Toumani Camara",
+   24,
+   "11 rebounds · 6 of 14 from three"
+  ],
+  [
+   "Jrue Holiday",
+   15,
+   "5 of 9 · 3 of 7 from three"
+  ],
+  [
+   "Scoot Henderson",
+   14,
+   "off the bench · 6 of 8 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com (final) for Detroit's 104–97 home win over Portland on Sunday, Dec 27, 2026. All 104 Detroit points (19+15+15+13+12+10+9+5+4+2+0) and all 97 Portland points (24+15+14+13+12+10+3+2+2+2+0) add up from the player lines, and the quarter scores (34–31–22–17 to 14–26–25–32) add up to the final; theScore has the same line score. Team totals (Covers): field goals 36 of 89 and 32 of 78, threes 12 of 35 and 13 of 43, free throws 20 of 26 and 20 of 29, assists 29–23, steals 15–7, blocks 7–9, points in the paint 44–38. Sources disagree on total rebounds and turnovers, so neither is on the page. Biggest leads (Pistons 32, Blazers 3) are from Covers; AP has Detroit up 48–17 less than 17 minutes in, and Roundtable Sports says Portland's only lead was Camara's opening three. The record, conference rank and the Pelicans' record are from the site's standings after Sunday's games.",
+  "Ausar Thompson had 10 points, 15 rebounds and 9 assists, one assist short of a triple-double; Paul Reed had 15 points and 11 rebounds, Kevin Huerter a team-high 19 off the bench, and six Pistons scored in double figures (AP via theScore). Portland committed nine turnovers in the first quarter that led to 15 Detroit points (AP); Detroit scored 30 points off turnovers (AP via IBTimes; Roundtable Sports via Yahoo Sports). Detroit led 65–40 at the half and 87–65 after three; Portland opened the fourth on a 19–7 run to 94–84 with 5:21 left and got within eight in the final two minutes (AP). Detroit played without Cade Cunningham, Jalen Duren and John Collins, who sprained an ankle in Saturday's win at Chicago; Portland was without Damian Lillard for a 14th straight game, and Donovan Clingan left in the fourth with a right ankle injury (AP). Portland has lost four straight (AP). Next: Detroit hosts New Orleans on Wednesday, Portland hosts Brooklyn on Tuesday (AP).",
+  "The play of the game is an original illustration of Daniss Jenkins' layup: AP says that with Portland within eight in the final two minutes, Camara missed a 3-pointer and Jenkins' layup made it 104–94 with 50 seconds left, so the score before was 102–94. Camara's three with 42 seconds left cut it to seven for the final margin (Roundtable Sports via Yahoo Sports). How he got to the rim isn't described, so it is the house drawing of a finish in the lane. The board goes from Pistons +8 to Pistons +10. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Daniss Jenkins' listed 6-foot-4 and 165 pounds with No. 24 (RealGM), arms at the default length (no sourced wingspan), in the Pistons' home kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Trail Blazers vs Pistons matchup and box score, Dec 27, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388939",
+   "Final player box score, line score, team totals, paint points, biggest leads, conference rank"
+  ],
+  [
+   "theScore: Trail Blazers at Pistons game page",
+   "https://beta.thescore.com/nba/event/2463093",
+   "Line score check, records"
+  ],
+  [
+   "theScore (AP): Reed and Thompson lead short-handed Pistons to 104-97 win over slumping Trail Blazers",
+   "https://beta.thescore.com/nba/news/3694380/reed-and-thompson-lead-short-handed-pistons-to-104-97-win-over-slumping-trail-blazers",
+   "48–17 lead, halftime and third-quarter scores, the fourth-quarter run, Jenkins' layup at 0:50, absences, streaks, next games"
+  ],
+  [
+   "IBTimes: Pistons Blow Most of 30-Point Lead, Still Beat Trail Blazers 104-97",
+   "https://ibtimes.com.au/ausar-thompson-pistons-beat-trail-blazers-1882069",
+   "Thompson one assist short of a triple-double, points off turnovers, conference ranks"
+  ],
+  [
+   "Yahoo Sports (Roundtable Sports): Trail Blazers' Late Rally Falls Short Against Pistons in Fourth Straight Loss",
+   "https://sports.yahoo.com/nba/articles/trail-blazers-rally-falls-short-040430690.html",
+   "Portland's only lead, Camara's three at 0:42, points off turnovers"
+  ],
+  [
+   "Yahoo Sports (Trail Blazers On SI): Blazers Late Surge Not Enough To Erase Deficit",
+   "https://sports.yahoo.com/nba/articles/blazers-surge-not-enough-erase-025043543.html",
+   "Quarter-by-quarter flow, records"
+  ],
+  [
+   "RealGM: Daniss Jenkins",
+   "https://basketball.realgm.com/player/Daniss-Jenkins/Bio/151862",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
