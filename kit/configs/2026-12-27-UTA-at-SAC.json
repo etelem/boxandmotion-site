@@ -1,0 +1,191 @@
+{
+ "team": "UTA",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 122, them: 117, record: '9–24', usName: 'Jazz', themName: 'Kings',\n    quarters: [[39, 26], [36, 34], [22, 33], [25, 24]],\n    leadUs: 19, leadThem: 0,\n    star: {name: 'Lauri Markkanen', stats: [['Points', 25, 30], ['Rebounds', 4, 5], ['Threes made', 6, 10]]},\n    scorers: [\n      {name: 'Lauri Markkanen', pts: 25, note: '6 of 11 from three'},\n      {name: 'Keyonte George', pts: 21, note: '14 assists'},\n      {name: 'Ace Bailey', pts: 19, note: '8 of 12 · 5 points in the last 2 minutes'},\n      {name: 'Cam Thomas', pts: 18, note: 'off the bench · 4 FTs in the last 2.5 seconds'},\n      {name: 'Jaxson Hayes', pts: 10, note: '5 of 5 · 3 blocks'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 14, them: 11},\n      {label: 'Assists', us: 34, them: 28},\n      {label: 'Blocks', us: 7, them: 2},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 36, them: 43},\n      {label: 'Free throws made', us: 16, them: 26},\n    ],\n    next: {opp: 'vs Knicks', when: 'Wed, Dec 30, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ace Bailey's 26-foot three off Jaxson Hayes' pass with 1:52 left, after Hayes' offensive rebound: it turned a 113–111 Sacramento lead into 114–113 Utah, and Bailey's putback at 1:19 put the Jazz ahead for good. Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Bailey’s three",
+  "subP": "Bailey from deep, 1:52 left",
+  "subL": "Ace Bailey off Jaxson Hayes’ pass, Kings up 113–111 with 1:52 left",
+  "m0": "Kings +2",
+  "m1": "Jazz +1",
+  "num": "19",
+  "cap1": "Bailey from 26 feet. Jazz by 1.",
+  "cap2": "114–113. His putback at 1:19 put Utah ahead for good.",
+  "clock": [
+   115,
+   112
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Jazz at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Jazz 122, Kings 117 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Jazz at', 'Kings'] : ['Jazz at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Up 19, caught late, then', 'Bailey’s 5 in 33 seconds.'] : ['Utah led by 19 in the first half, Sacramento caught up in the fourth, and Ace Bailey scored five points in 33 seconds to win it.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Jazz improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'2nd straight road win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Jazz up 15 at the half,', 'won the fourth 25–24'] : ['Jazz up 75–60 at the half, lost the third 33–22, then won the fourth 25–24']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Jazz ${D.leadUs} (70–51)"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Jazz’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Markkanen: 25 points,', '6 of 11 from three'] : ['Lauri Markkanen: 25 points, 6 of 11 from three']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['7 of 13 from the field,', '5 of 5 at the line.'] : ['7 of 13 from the field, 6 of 11 from three and 5 of 5 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Jazz in', 'double figures'] : ['Six Jazz players scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the pass'] : ['Won it from three and with the extra pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Utah made 14 threes', 'to 11, with 34 assists to 28.'] : ['Kings in gray. Utah made 14 threes to Sacramento’s 11 and had 34 assists on 46 baskets to the Kings’ 28.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'12th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Knicks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Sacramento’s fourth straight', 'loss. Utah hosts New York next.'] : ['It was Sacramento’s fourth straight loss. Utah hosts New York next.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Jazz 122 · Kings 117 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bailey’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Markkanen'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Jazz's 122 to 117 road win over the Kings: Ace Bailey's 26-foot three off Jaxson Hayes' pass with 1 minute 52 seconds left that turned a 113 to 111 deficit into a 114 to 113 lead, quarter-by-quarter scoring as Utah led by 15 at the half and Sacramento came back in the third, Lauri Markkanen's 25 points and six threes, the top scorers, how Utah won it from three and with the extra pass, and the next game.",
+ "figure": {
+  "player": "Ace Bailey",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 0.9465,
+  "label": "Ace Bailey, listed 6-9, 200 lb, No. 19 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   37,
+   "13 of 24 · 7 of 8 at the line"
+  ],
+  [
+   "Domantas Sabonis",
+   25,
+   "10 of 10 · 12 rebounds · 7 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports for Utah's 122–117 win at Sacramento on Sunday, Dec 27, 2026 (Golden 1 Center). All 122 Utah points (Markkanen 25, George 21, Bailey 19, Thomas 18, Mykhailiuk 10, Hayes 10, Jackson Jr. 7, Collier 7, Okogie 5, Sensabaugh 0, Filipowski 0) and all 117 Sacramento points (Acuff Jr. 37, Sabonis 25, LaVine 19, Hunter 9, Achiuwa 8, Monk 7, Raynaud 6, Vincent 3, Plowden 3, Cardwell 0, Sharp 0) add up from the player lines, and the quarter scores (39–36–22–25 to 26–34–33–24) add up to the final; halftime 75–60 matches NerdSports and AP (15 at the break). Threes (14 to 11), assists (34–28), rebounds (36–43) and free throws (16 of 19 to 26 of 29) are team totals from DigestSports; NerdSports has the same threes, assists and rebounds. Blocks (7–2) are from DigestSports. Utah's 19-point lead (70–51 with 3:03 left in the second) is from AP and SportNewsAfrica; the Kings' biggest lead isn't given by a source, so only Utah's is shown. The record is from the site's standings after Sunday's games.",
+  "Lauri Markkanen scored 25 with six threes, Keyonte George had 21 points and 14 assists, Ace Bailey 19 on 8-of-12 shooting and Cam Thomas 18 off the bench (box; AP). Sabonis made all 10 of his shots and Darius Acuff Jr. scored 37 for Sacramento (AP; SportNewsAfrica). Sacramento took its first lead since the opening minutes at 103–102 on Precious Achiuwa's fast-break dunk at 7:36 of the fourth (AP; SportNewsAfrica). Thomas made four free throws in the last 2.5 seconds (AP; DigestSports play-by-play). Sacramento lost its fourth straight (AP). Utah was without Darryn Peterson (AP). Next: Sacramento hosts Philadelphia on Tuesday; Utah hosts New York on Wednesday (AP).",
+  "The play of the game is an original illustration of Ace Bailey's three: DigestSports' play-by-play has Acuff's layup for 111–113 at 2:10, Achiuwa's block on George, Hayes' offensive rebound and Bailey's 26-foot three, assisted by Hayes, for 114–113 at 1:52, then Bailey's putback for 116–115 at 1:19; SportNewsAfrica has Hayes finding Bailey for the three that gave Utah a 114–113 lead and the putback for 116–115 with 1:19 left, and AP has Bailey's basket at 1:19 putting Utah ahead. It is drawn with the house pull-up template from the 26-foot distance; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Utah Jazz or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Ace Bailey's listed 6-foot-9 and 200 pounds with No. 19 (RealGM), arms at body proportion (no wingspan from a named source), in Utah's road kit. He has no look in kit/looks.json yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Jazz vs Kings NBA Box Score, Dec 27, 2026",
+   "https://digestsports.com/nba/games/jazz-vs-kings-2026-12-27/",
+   "Full player box score, team totals, line score, fourth-quarter play-by-play (Bailey’s three at 1:52)"
+  ],
+  [
+   "AP via KUTV: Jazz withstand late rally by the NBA-worst Kings and beat Sacramento 122-117",
+   "https://kutv.com/news/local/jazz-withstand-late-rally-by-the-nba-worst-kings-and-beat-sacramento-122-117",
+   "Stat lines, 19-point lead, Bailey’s basket at 1:19, Thomas’ free throws, Kings’ streak, next games"
+  ],
+  [
+   "SportNewsAfrica: Ace Bailey lifts Jazz past Kings 122-117",
+   "https://sportnewsafrica.com/en/news/nba-ace-bailey-lifts-jazz-past-kings-122-117/",
+   "The late sequence: Hayes to Bailey for 114–113, putback for 116–115"
+  ],
+  [
+   "NerdSports: Jazz Beat Kings 122-117 Behind Markkanen’s 25 Points",
+   "https://nerdsports.com/2026/12/27/jazz-kings-recap-markkanen-acuff/",
+   "Quarter and halftime scores, team totals"
+  ]
+ ]
+}

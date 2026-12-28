@@ -1,0 +1,201 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 129, them: 123, record: '13–18', usName: 'Hornets', themName: 'Heat',\n    quarters: [[27, 38], [37, 30], [38, 19], [27, 36]],\n    leadUs: 19, leadThem: 22,\n    star: {name: 'Brandon Miller', stats: [['Points', 33, 35], ['Rebounds', 5, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: 'Brandon Miller', pts: 33, note: '10 of 20 · 9 of 9 at the line'},\n      {name: 'Grayson Allen', pts: 24, note: '4 of 9 from three · 6 rebounds'},\n      {name: 'Grant Williams', pts: 19, note: '4 of 7 from three · the go-ahead and-one'},\n      {name: 'Dennis Schröder', pts: 17, note: '6 of 10 · 7 assists'},\n      {name: 'Tidjane Salaün', pts: 11, note: 'off the bench · 3 of 4 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 19, them: 16},\n      {label: 'Free throws made', us: 28, them: 23},\n    ],\n    gaps: [\n      {label: 'Assists', us: 23, them: 31},\n      {label: 'Offensive rebounds', us: 4, them: 10},\n    ],\n    next: {opp: 'vs Magic', when: 'Tue, Dec 29, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Grant Williams' driving floater through Giannis Antetokounmpo's foul with 7:45 left in the third, then the free throw: it turned a 74–73 Miami lead into 76–74, Charlotte's first lead of the game after trailing by 22. Drawn with the house drive-and-floater template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Williams’ and-one",
+  "subP": "Williams in the lane, 7:45 left in the 3rd",
+  "subL": "Grant Williams in the lane, Heat up 74–73 with 7:45 left in the third",
+  "m0": "Heat +1",
+  "m1": "Hornets +2",
+  "num": "2",
+  "cap1": "Williams’ and-one. Hornets by 2.",
+  "cap2": "76–74: their first lead, after trailing by 22.",
+  "clock": [
+   468,
+   465
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hornets at Heat Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 129, Heat 123 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hornets at', 'Heat'] : ['Hornets at Heat']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 22, then won the', 'third 38–19. Miller: 33.'] : ['Charlotte came back from 22 down, won the third quarter 38–19, and Brandon Miller scored 33.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'8 wins in their last 9'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets down 4 at the half,', 'won the third 38–19'] : ['Hornets down 68–64 at the half after trailing by 22, then won the third quarter 38–19']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Biggest lead: Hornets ${D.leadUs}, Heat ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Miller: 33 points,', '9 of 9 at the line'] : ['Brandon Miller: 33 points, 9 of 9 at the line']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 20, 4 of 10 from three,', '5 rebounds, 4 assists.'] : ['10 of 20 from the field, 4 of 10 from three, 5 rebounds and 4 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Miller and Allen:', '57 of the 129'] : ['Brandon Miller and Grayson Allen combined for 57 of 129']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. Charlotte made 19', 'threes to 16, 28 FTs to 23.'] : ['Heat in gray. Charlotte made 19 threes to Miami’s 16 and 28 free throws to 23.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Magic’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–14';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami’s third straight loss.', 'Charlotte hosts Orlando next.'] : ['It was Miami’s third straight loss. Charlotte hosts Orlando next.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 129 · Heat 123 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Williams’ and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Miller'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 129 to 123 win at Miami: Grant Williams' driving floater and free throw with 7 minutes 45 seconds left in the third quarter that gave Charlotte its first lead, 76 to 74, after trailing by 22, quarter-by-quarter scoring as the Hornets won the third 38 to 19, Brandon Miller's 33 points, the top scorers, how Charlotte won it from three and at the line, and the next game.",
+ "figure": {
+  "player": "Grant Williams",
+  "home": false,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 1.041,
+  "label": "Grant Williams, listed 6-7, 236 lb, No. 2 (RealGM); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Giannis Antetokounmpo",
+   27,
+   "11 rebounds · 5 assists"
+  ],
+  [
+   "Bam Adebayo",
+   26,
+   "9 of 14 · 9 rebounds · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports for Charlotte's 129–123 win at Miami on Sunday, Dec 27, 2026 (Kaseya Center). All 129 Charlotte points (Miller 33, Allen 24, Williams 19, Schröder 17, Salaün 11, James 8, Anderson 7, Kalkbrenner 6, Steinbach 4, O'Neale 0) and all 123 Miami points (Antetokounmpo 27, Adebayo 26, Thompson 16, Larsson 13, Mitchell 11, Portis 11, Conwell 9, Wiggins 8, Jovic 2, Smith 0) add up from the player lines, and the quarter scores (27–37–38–27 to 38–30–19–36) add up to the final; CBS Sports' gametracker has the same line score, field goals (41 of 80 to 42 of 85), threes (19 of 41 to 16 of 41), assists (23–31) and offensive rebounds (4–10). Free throws made (28 to 23) agree in both; CBS lists Charlotte's attempts as 30 and DigestSports as 32, so attempts are left out. Total rebounds differ between the two (38–38 vs 46–46) and are left out. Antetokounmpo's 11 rebounds and Adebayo's 9 are from DigestSports and NerdSports (Hoops Nightly has 10 each). Miami's 22-point lead (62–40, 6:20 of the second quarter) is from CBS Sports' play-by-play and Yahoo Sports; Charlotte's 19-point lead (110–91, 9:46 of the fourth) from CBS Sports' play-by-play and Field Level Media. The record is from the site's standings after Sunday's games.",
+  "Brandon Miller led all scorers with 33 on 10-of-20 shooting and 9 of 9 at the line; Grayson Allen had 24 with four threes, Grant Williams 19 with four threes, Dennis Schröder 17 with 7 assists (box; Field Level Media). Charlotte closed the first half on a 24–6 run to trail 68–64, took its first lead at 75–74 with 7:45 left in the third and won the quarter 38–19 (Yahoo Sports; NerdSports). Miami got within five in the final minute (CBS play-by-play: Conwell's three for 125–120 at 0:38) before Charlotte closed it at the line. Charlotte has won eight of nine (Field Level Media); Miami lost its third straight (Yahoo Sports; Field Level Media). Charlotte was without Coby White and Moussa Diabaté (Field Level Media; Yahoo Sports). Next: Charlotte hosts Orlando on Tuesday; Miami hosts Dallas (NerdSports; site schedule).",
+  "The play of the game is an original illustration of Grant Williams' and-one: CBS Sports' play-by-play has Allen's free throw for 73–74 at 8:01 of the third, then Williams' 'two point driving floating jump shot' for 75–74 at 7:45 with Antetokounmpo's shooting foul and the free throw for 76–74; Yahoo Sports has Charlotte's first lead at 75–74 with 7:45 left in the third. It is drawn with the house drive-and-floater template; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Grant Williams' listed 6-foot-7 and 236 pounds with No. 2 (RealGM), arms at body proportion (no wingspan from a named source), in Charlotte's road kit. He has no look in kit/looks.json yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Hornets vs Heat NBA Box Score, Dec 27, 2026",
+   "https://digestsports.com/nba/games/hornets-vs-heat-2026-12-27/",
+   "Full player box score, team totals, line score"
+  ],
+  [
+   "CBS Sports: Charlotte Hornets vs. Miami Heat gametracker, Dec 27, 2026",
+   "https://www.cbssports.com/nba/gametracker/NBA_20261227_CHA@MIA/",
+   "Second box score, third-quarter play-by-play (Williams’ and-one at 7:45), the 22- and 19-point leads, late plays"
+  ],
+  [
+   "Yahoo Sports: Heat blows 22-point lead to drop third straight game in loss to Hornets",
+   "https://sports.yahoo.com/nba/articles/heat-blows-22-point-lead-015040383.html",
+   "22-point lead, 24–6 run, first lead 75–74 at 7:45 of the third, Miami’s streak"
+  ],
+  [
+   "Field Level Media: Hornets flip big deficit into comeback win over Heat",
+   "https://fieldlevelmedia.com/nba/hornets-flip-big-deficit-into-comeback-win-over-heat/",
+   "Stat lines, 19-point lead, eight wins in nine, injuries"
+  ],
+  [
+   "NerdSports: Hornets 129, Heat 123: Brandon Miller Leads Charlotte Rally",
+   "https://nerdsports.com/2026/12/27/hornets-heat-brandon-miller-game-recap/",
+   "Halftime 68–64, records, next games"
+  ],
+  [
+   "RealGM: Grant Williams bio",
+   "https://basketball.realgm.com/player/Grant-Williams/Bio/89395",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
