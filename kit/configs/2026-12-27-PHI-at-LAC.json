@@ -1,0 +1,246 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 119, them: 117, record: '21–11', usName: '76ers', themName: 'Clippers',\n    quarters: [[34, 30], [27, 28], [28, 27], [30, 32]],\n    star: {name: \"Tyrese Maxey\", stats: [['Points', 39, 40], ['Threes', 7, 10], ['Assists', 8, 10]]},\n    scorers: [\n      {name: \"Tyrese Maxey\", pts: 39, note: \"15 of 24 · 7 threes · 8 assists\"},\n      {name: \"Anfernee Simons\", pts: 17, note: \"off the bench · 5 threes\"},\n      {name: \"VJ Edgecombe\", pts: 16, note: \"4 of 7 from three · the three at 1:50\"},\n      {name: \"Joel Embiid\", pts: 16, note: \"10 rebounds · back from an ankle sprain\"},\n      {name: \"Jaylen Brown\", pts: 12, note: \"8 rebounds · 2 steals\"},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 43, them: 40},\n      {label: 'Rebounds', us: 45, them: 43},\n      {label: 'Blocks', us: 6, them: 2},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 19, them: 20},\n      {label: 'Free throws made', us: 14, them: 17},\n      {label: 'Offensive rebounds', us: 7, them: 10},\n    ],\n    next: {opp: 'at Kings', when: 'Tue, Dec 29, 10:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tyrese Maxey's 28-foot step-back three with 4:42 left that turned a 104–102 Clippers lead into 105–104 Philadelphia; the 76ers never trailed again. Drawn with the house pull-up template: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Maxey’s step-back",
+  "subP": "Maxey from 28 feet, 4:42 left",
+  "subL": "Tyrese Maxey from 28 feet, Clippers up 104–102 with 4:42 left",
+  "m0": "Clippers +2",
+  "m1": "76ers +1",
+  "num": "0",
+  "cap1": "Maxey’s step-back three. 76ers by 1.",
+  "cap2": "105–104 with 4:42 left. They never trailed again.",
+  "clock": [
+   286,
+   282
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Clippers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 119, Clippers 117 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Clippers'] : ['76ers at Clippers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Maxey 39, and the go-ahead', 'step-back three at 4:42.'] : ['Tyrese Maxey scored a season-high 39 and hit the go-ahead step-back three with 4:42 left as Philadelphia won by 2.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'2–0 on a five-game trip'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers up 3 at the half,', 'closed on a 24–17 run'] : ['76ers up 61–58 at the half, closed the game on a 24–17 run']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Biggest lead: 76ers 9, Clippers 11"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Maxey: 39 points,', 'a season high'] : ['Tyrese Maxey: 39 points, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['15 of 24, 7 of 14 from three.', 'Step-back three at 4:42.'] : ['15 of 24 from the field and 7 of 14 from three; his step-back three with 4:42 left put Philadelphia ahead for good.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Maxey and Simons:', '56 of the 119'] : ['Tyrese Maxey and Anfernee Simons combined for 56 of 119']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Made more shots', 'and won the glass'] : ['Made more shots and won the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Philadelphia made', '43 shots to 40; rebounds 45–43.'] : ['Clippers in gray. Philadelphia made 43 shots to the Clippers’ 40 and outrebounded them 45–43.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '4–26';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Third stop on a', 'five-game road trip.'] : ['Third stop on a five-game road trip.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 119 · Clippers 117 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Maxey’s step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Maxey'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 119 to 117 win at the Clippers: Tyrese Maxey's 28-foot step-back three with 4:42 left that turned a 104 to 102 deficit into a 105 to 104 lead, quarter-by-quarter scoring as Philadelphia led 61 to 58 at the half and closed on a 24 to 17 run, Maxey's season-high 39 points with 7 threes, the top scorers, how Philadelphia made more shots and won the glass, and the next game.",
+ "figure": {
+  "player": "Tyrese Maxey",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.0541,
+  "mass": 0.9902,
+  "label": "Tyrese Maxey, listed 6-2, 200 lb (Basketball-Reference), No. 0 (2kratings); 6-6 wingspan (2020 draft combine via Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Brook Lopez",
+   21,
+   "6 of 10 from three · 9 rebounds"
+  ],
+  [
+   "Keaton Wagler",
+   19,
+   "5 rebounds · 5 assists"
+  ],
+  [
+   "Kobe Sanders",
+   15,
+   "5 of 7 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers (marked final) for the 76ers' 119–117 win at the Clippers on Dec 27, 2026; mysportsurge's final box has the same lines. All 119 Philadelphia points and all 117 Clippers points add up from the player lines, and the quarters (34–27–28–30 to 30–28–27–32) add up to the final; NerdSports has the same quarters, and AP and Bleacher Report have the same halftime (61–58) and end of the third (89–85). Field goals (43 of 86 to 40 of 91), threes (19 of 41 to 20 of 46) and free throws (14 of 15 to 17 of 24) match Covers, mysportsurge, AP and NerdSports; rebounds (45–43), offensive rebounds (7–10) and blocks (6–2) are the Covers and mysportsurge team totals. Maxey's 39 was a season high, topping 38 on Oct 31 (AP; Bleacher Report), with a season-best seven threes (AP). Second-chance points and lead changes had no usable source, so they are not used. Philadelphia's record and conference rank are from the site's standings; the biggest leads (76ers 9, Clippers 11) are from Covers, the Clippers' also from AP via IBTimes.",
+  "The Clippers led 30–19 in the first before Philadelphia's 19–0 run across the first and second quarters (AP; Bleacher Report); Maxey had 17 in the first quarter (Sixers Wire) and 22 at the half, 61–58 (AP). The 76ers led 89–85 after three. The Clippers went on an 11–0 run to lead 100–95, and Kobe Sanders' three put them up 104–102 with 5:01 left, their last lead (AP). Maxey hit back-to-back threes, first from the left side, then the right after Jaylen Brown's steal, 21 seconds apart; the second made it 108–104 with 4:21 left (AP; Bleacher Report). VJ Edgecombe's 26-foot three off Joel Embiid's pass made it 115–109 with 1:50 left (Bleacher Report), Embiid made four free throws in the final minute (AP), and Brook Lopez's sixth three with about two seconds left made it 119–117 (Bleacher Report; BlasterPost). LeBron James sat out with lower-back sciatica, and Embiid returned from a left ankle sprain (AP; NBC Sports Philadelphia). Philadelphia is 2–0 on a five-game trip (AP). Next: Philadelphia plays at Sacramento on Tuesday, Dec 29; the Clippers play at Indiana on Tuesday (AP; Covers; site schedule).",
+  "The play of the game is an original illustration of Tyrese Maxey's go-ahead three: Bleacher Report and BlasterPost have a 28-foot step-back three, AP has it from the left side as the first of two threes, the second making it 108–104 with 4:21 left, 21 seconds later (Bleacher Report; BlasterPost), which puts this one at 4:42 (Razón y Saber has the same clock). Sanders' three had made it 104–102 Clippers with 5:01 left (AP). So the board goes from Clippers +2 to 76ers +1. The house pull-up drawing is used for the step-back; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Tyrese Maxey's listed 6-foot-2 and 200 pounds (Basketball-Reference) with No. 0 (2kratings), arms scaled to the 6-foot-6 wingspan measured at the 2020 draft combine (Sportskeeda), in the 76ers' away kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: 76ers vs Clippers game overview and box score, Dec 27, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388943",
+   "Player box for both teams, team totals, quarter scores, biggest leads"
+  ],
+  [
+   "mysportsurge: Philadelphia 76ers vs LA Clippers Final Score 119-117 (Dec 27, 2026)",
+   "https://mysportsurge.us.com/nba/philadelphia-76ers-vs-la-clippers-17386",
+   "Second full box and line score"
+  ],
+  [
+   "AP via Yahoo Sports: Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
+   "https://sports.yahoo.com/nba/articles/maxey-erupts-39-points-76ers-043505716.html",
+   "Halftime, the 19–0 run, Sanders' three at 5:01, Maxey's back-to-back threes and 108–104 at 4:21, season highs, injuries, the trip, next games"
+  ],
+  [
+   "AP via theScore: Maxey erupts for 39 points as 76ers edge scrappy Clippers",
+   "https://www.thescore.com/nba/news/3694459/maxey-erupts-for-39-points-as-76-ers-edge-scrappy-clippers",
+   "First from the left side; the game-ending 24–17 run"
+  ],
+  [
+   "Bleacher Report: 76ers Beat Clippers With LeBron Out, Box Score Stats, Highlights",
+   "https://bleacherreport.com/articles/25549700-76ers-beat-clippers-lebron-out-box-score-stats-highlights-brown-maxey-top-players",
+   "The 28-foot step-back, 21 seconds to the next three, Edgecombe's three at 1:50, previous season high"
+  ],
+  [
+   "BlasterPost: Clippers 76ers: Maxey scores 39 in 119-117 win",
+   "https://blasterpost.com/a/clippers-76ers-sixers-win-maxey-lebron-out",
+   "Second source for the step-back and the closing clocks"
+  ],
+  [
+   "Razón y Saber: 76ers vence 119–117 a Clippers",
+   "https://www.razonysaber.com/nba/sixers-clippers-cronica-27-diciembre-2026/",
+   "4:42 clock on the go-ahead three"
+  ],
+  [
+   "IBTimes: Tyrese Maxey Erupts for Season-High 39 as 76ers Survive Clippers 119-117",
+   "https://www.ibtimes.com.au/tyrese-maxey-76ers-beat-clippers-119-117-1882075",
+   "108–104 at 4:21, the Clippers' biggest lead"
+  ],
+  [
+   "NerdSports: 76ers Edge Clippers 119-117 Behind Maxey's 39 Points",
+   "https://nerdsports.com/2026/12/27/76ers-clippers-recap-maxey-39-points/",
+   "Quarter scores"
+  ],
+  [
+   "Sixers Wire via Yahoo Sports: 3 biggest takeaways for Sixers following win over Clippers",
+   "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103107987.html",
+   "Maxey's 17 in the first quarter"
+  ],
+  [
+   "NBC Sports Philadelphia: Sixers vs. Clippers live updates",
+   "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-clippers-live-updates-west-coast/777028/",
+   "LeBron James out, Embiid back"
+  ],
+  [
+   "Basketball-Reference: Tyrese Maxey",
+   "https://www.basketball-reference.com/players/m/maxeyty01.html",
+   "Height and weight for the figure"
+  ],
+  [
+   "2kratings: Tyrese Maxey",
+   "https://www.2kratings.com/tyrese-maxey",
+   "Number for the figure"
+  ],
+  [
+   "Sportskeeda: What are Tyrese Maxey's Combine Measurements?",
+   "https://www.sportskeeda.com/basketball/tyrese-maxey-combine-measurements",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 113, them: 92, record: '17–14', usName: 'Magic', themName: 'Bucks',\n    quarters: [[31, 24], [23, 23], [34, 19], [25, 26]],\n    star: {name: \"Kevin Porter Jr.\", stats: [['Points', 27, 30], ['Rebounds', 8, 10], ['Assists', 4, 5]]},\n    scorers: [\n      {name: \"Kevin Porter Jr.\", pts: 27, note: \"off the bench · 10 of 15 · 4 of 5 from three\"},\n      {name: \"Anthony Black\", pts: 20, note: \"off the bench · 9 of 9 at the line\"},\n      {name: \"Desmond Bane\", pts: 19, note: \"6 of 11 · 3 threes\"},\n      {name: \"Tristan da Silva\", pts: 16, note: \"7 of 13\"},\n      {name: \"Wendell Carter Jr.\", pts: 13, note: \"8 rebounds · 6 assists\"},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 50, them: 36},\n      {label: 'Bench points', us: 54, them: 48},\n      {label: 'Threes made', us: 14, them: 10},\n      {label: 'Blocks', us: 7, them: 1},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 19, them: 20},\n    ],\n    next: {opp: 'at Hornets', when: 'Tue, Dec 29, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kevin Porter Jr.'s 26-foot left-handed three off Wendell Carter Jr.'s pass with 4:55 left in the third, which closed a 17–2 Orlando run and made it 77–55. Drawn with the house pull-up template: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Porter’s three",
+  "subP": "Porter from 26 feet, 4:55 left in the third",
+  "subL": "Kevin Porter Jr. from 26 feet, Magic up 74–55 with 4:55 left in the third",
+  "m0": "Magic +19",
+  "m1": "Magic +22",
+  "num": "7",
+  "cap1": "Porter’s three. Magic by 22.",
+  "cap2": "77–55, the end of a 17–2 run in the third.",
+  "clock": [
+   299,
+   295
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Magic Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 113, Bucks 92 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Magic'] : ['Bucks at Magic']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Porter 27 against his old', 'team. A 17–2 run in the third.'] : ['Kevin Porter Jr. scored a season-high 27 against the team that released him, and Orlando pulled away with a 17–2 run in the third.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Won 3 of 4 on the homestand'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic up 7 at the half,', 'won the third 34–19'] : ['Magic up 54–47 at the half, then a 17–2 run in the third; they won the quarter 34–19']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Biggest lead: Magic 29"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Porter: 27 points,', 'a season high'] : ['Kevin Porter Jr.: 27 points off the bench, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 15, 4 of 5 from three,', 'against his former team.'] : ['10 of 15 from the field and 4 of 5 from three, against the Bucks, who released him in October.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Porter and Black:', '47 off the bench'] : ['Kevin Porter Jr. and Anthony Black scored 47 off the bench']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and off the bench'] : ['Won it in the paint and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Orlando scored 50 in', 'the paint to 36; bench 54–48.'] : ['Bucks in gray. Orlando outscored Milwaukee 50–36 in the paint, and its bench outscored the Bucks’ 54–48.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Charlotte won the last', 'meeting, on Dec 23.'] : ['Charlotte won the teams’ last meeting, on Dec 23.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 113 · Bucks 92 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Porter’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Porter'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 113 to 92 win over Milwaukee: Kevin Porter Jr.'s 26-foot three with 4:55 left in the third that capped a 17 to 2 run for a 77 to 55 lead, quarter-by-quarter scoring as Orlando led 54 to 47 at the half and won the third 34 to 19, Porter's season-high 27 points off the bench, the top scorers, how Orlando won it in the paint and off the bench, and the next game.",
+ "figure": {
+  "player": "Kevin Porter Jr.",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0519,
+  "mass": 0.978,
+  "label": "Kevin Porter Jr., listed 6-5, 203 lb (Basketball-Reference), No. 7 (Magic signing story via Yahoo Sports); 6-9 wingspan (2019 draft combine via HoopsMatic)"
+ },
+ "loser_top": [
+  [
+   "Kel’el Ware",
+   16,
+   "11 rebounds"
+  ],
+  [
+   "Kasparas Jakučionis",
+   16,
+   "off the bench · 5 steals · 6 assists"
+  ],
+  [
+   "Brayden Burries",
+   16,
+   "off the bench · 5 of 9"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports (marked final) for the Magic's 113–92 win over Milwaukee on Dec 27, 2026; every Bucks line also matches the Yahoo Sports box. All 113 Orlando points and all 92 Milwaukee points add up from the player lines, and the quarters (31–23–34–25 to 24–23–19–26) add up to the final; NerdSports and VAVEL have the same quarters. Threes (14 of 42 to 10 of 36), free throws (19 of 21 to 20 of 26) and blocks (7–1) are the box's team totals; points in the paint (50–36) are from NerdSports, Hoops Nightly, the Orlando Sentinel and Sports Illustrated; Orlando's bench points (54) are from Sports Illustrated and match the player lines, and Milwaukee's (48) are summed from the box. Porter's line (27 points, 10 of 15, 4 of 5 from three, 8 rebounds) matches the box and AP; it was a season high (AP). Turnovers differ between sources, so they are not used. Orlando's record and conference rank are from the site's standings; the biggest lead, 29, is from Hoops Nightly, the Orlando Sentinel and Orlando Magic Daily.",
+  "Orlando led 31–24 after one quarter and 54–47 at the half after Milwaukee closed the second on a 7–0 run (Brew Hoop; NerdSports). The Bucks got within 60–53 early in the third; Orlando answered with a 17–2 run (AP) that Porter closed with a three at 4:55 for 77–55, and led 88–66 after three. Milwaukee scored the first 8 points of the fourth to get within 88–74 (AP); Desmond Bane's step-back three at 6:24 made it 100–76 (Field Level Media), and Porter's and-one and three made it 108–79, the biggest lead. Porter, released by the Bucks on Oct. 19 and signed by Orlando on Nov. 25, scored 18 in the first half (AP; Orlando Sentinel). The Magic won three of four on the homestand (AP); the Bucks lost their 10th straight (AP; Field Level Media). Next: Orlando plays at Charlotte on Tuesday, Dec 29, at 7:00 PM ET; Charlotte won the teams' last meeting on Dec 23 (Orlando Sentinel; FL Teams); Milwaukee plays at Oklahoma City on Tuesday (AP).",
+  "The play of the game is an original illustration of Kevin Porter Jr.'s three: the DigestSports play-by-play has his 26-foot three-point jumper, assisted by Wendell Carter Jr., with 4:55 left in the third for 77–55, and AP and TalkBasket say his left-handed three closed a 17–2 run. So the board goes from Magic +19 to Magic +22. The house pull-up drawing is used, which shows a dribble into the shot and a right-handed release; the shot actually came off a pass and Porter shoots left-handed. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Kevin Porter Jr.'s listed 6-foot-5 and 203 pounds (Basketball-Reference) with No. 7 (the Magic's signing announcement via Yahoo Sports), arms scaled to the 6-foot-9 wingspan measured at the 2019 draft combine (HoopsMatic), in the Magic's home kit. He has no look on file yet, so he is drawn in the kit with our default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Bucks vs Magic NBA Box Score, Dec 27, 2026",
+   "https://digestsports.com/nba/games/bucks-vs-magic-2026-12-27/",
+   "Player box for both teams, team totals, quarter scores, play-by-play (Porter's three at 4:55 of the third)"
+  ],
+  [
+   "Yahoo Sports: Milwaukee Bucks 92 - Orlando Magic 113 box score",
+   "https://sports.yahoo.com/nba/milwaukee-bucks-orlando-magic-2026122719/",
+   "Bucks box cross-check"
+  ],
+  [
+   "AP via Fox11: Kevin Porter Jr. scores season-best 27 against former team as Magic roll past Bucks 113-92",
+   "https://fox11online.com/sports/bucks-and-nba/kevin-porter-jr-scores-season-best-27-against-former-team-as-magic-roll-past-bucks-113-92",
+   "The left-handed three that closed the 17–2 run, season high, release and signing dates, streaks, next games"
+  ],
+  [
+   "Orlando Sentinel via Yahoo Sports: Beede's Breakdown: Magic lean on defense, handle business against Bucks",
+   "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-lean-defense-012900057.html",
+   "Points in the paint, biggest lead, Porter's first half"
+  ],
+  [
+   "Field Level Media via GMA: Kevin Porter Jr. scores season-best 27 as Magic defeat Bucks",
+   "https://www.gmanetwork.com/news/sports/basketball/1013940/nba-kevin-porter-jr-scores-season-best-27-as-magic-defeat-bucks/story/",
+   "Bane's step-back at 6:24, the Bucks' skid"
+  ],
+  [
+   "Hoops Nightly: Magic Blow It Open in the Third, Beat Bucks 113-92",
+   "https://hoopsnightly.com/games/2026-12-27-mil-at-orl/story",
+   "Points in the paint, biggest lead"
+  ],
+  [
+   "NerdSports: Magic 113, Bucks 92: Kevin Porter Jr. Scores 27",
+   "https://nerdsports.com/2026/12/27/magic-bucks-kevin-porter-game-recap/",
+   "Quarter scores, halftime, points in the paint"
+  ],
+  [
+   "Brew Hoop via Yahoo Sports: Magic 113, Bucks 92",
+   "https://sports.yahoo.com/nba/articles/magic-113-bucks-92-starting-015036275.html",
+   "First-half runs, the 7–0 close to the half"
+  ],
+  [
+   "Sports Illustrated: How Kevin Porter Jr. Fueled Magic Against His Former Team",
+   "https://www.si.com/nba/magic/onsi/how-kevin-porter-jr-fueled-magic-against-his-former-team-01mawysnas9h",
+   "Bench points, points in the paint"
+  ],
+  [
+   "TalkBasket: Kevin Porter Jr. punishes former team as Magic rout Bucks",
+   "https://www.talkbasket.net/236720-kevin-porter-jr-punishes-former-team-as-magic-rout-bucks",
+   "Second source for the left-handed three"
+  ],
+  [
+   "FL Teams: Magic Blow Out Bucks for First Back-to-Back Home Wins of 2026",
+   "https://flteams.com/2026/12/27/magic-blow-out-bucks-for-first-back-to-back-home-wins-of-2026/",
+   "Dec 23 loss at Charlotte"
+  ],
+  [
+   "Basketball-Reference: Kevin Porter Jr.",
+   "https://www.basketball-reference.com/players/p/porteke02.html",
+   "Height and weight for the figure"
+  ],
+  [
+   "Yahoo Sports: Orlando Magic sign free agent guard Kevin Porter Jr.",
+   "https://sports.yahoo.com/nba/articles/orlando-magic-sign-free-agent-230437381.html",
+   "Number for the figure"
+  ],
+  [
+   "HoopsMatic: 2019 draft combine database",
+   "https://hoopsmatic.com/prospect-database?player=kevin-porter-jr",
+   "Wingspan for the figure"
+  ]
+ ]
+}

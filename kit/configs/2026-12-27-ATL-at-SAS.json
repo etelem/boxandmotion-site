@@ -1,0 +1,236 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 132, them: 96, record: '28–6', usName: 'Spurs', themName: 'Hawks',\n    quarters: [[28, 19], [37, 22], [38, 31], [29, 24]],\n    star: {name: \"Dylan Harper\", stats: [['Points', 26, 30], ['Rebounds', 4, 5], ['Assists', 8, 10]]},\n    scorers: [\n      {name: \"Dylan Harper\", pts: 26, note: \"11 of 19 · 8 assists\"},\n      {name: \"Stephon Castle\", pts: 24, note: \"9 of 13 at the line\"},\n      {name: \"Carter Bryant\", pts: 21, note: \"off the bench · a career high\"},\n      {name: \"Devin Vassell\", pts: 11, note: \"7 rebounds · 5 assists\"},\n      {name: \"Julian Champagnie\", pts: 11, note: \"3 threes · 8 rebounds\"},\n    ],\n    edges: [\n      {label: 'Threes made', us: 22, them: 9},\n      {label: 'Assists', us: 34, them: 20},\n      {label: 'Points in the paint', us: 42, them: 38},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 16, them: 23},\n    ],\n    next: {opp: 'at Grizzlies', when: 'Tue, Dec 29, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Dylan Harper's floater with 3:29 left in the second quarter that made it 57–29 and capped a 25–2 San Antonio run. Drawn with the house template as a floater in the lane: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Harper’s floater",
+  "subP": "Harper in the lane, 3:29 left in the half",
+  "subL": "Dylan Harper in the lane, Spurs up 55–29 with 3:29 left in the half",
+  "m0": "Spurs +26",
+  "m1": "Spurs +28",
+  "num": "2",
+  "cap1": "Harper’s floater. Spurs by 28.",
+  "cap2": "57–29, the end of a 25–2 run in the second.",
+  "clock": [
+   213,
+   209
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Hawks at Spurs Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 132, Hawks 96 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Hawks at', 'Spurs'] : ['Hawks at Spurs']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Harper 26, a 25–2 run,', 'and the Spurs by 36.'] : ['Dylan Harper scored 26 and a 25–2 run in the second put San Antonio away without Victor Wembanyama.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'5 straight wins, 11 of the last 12'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 24 at the half', 'after a 25–2 run'] : ['Spurs up 65–41 at the half after a 25–2 run in the second']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Biggest lead: Spurs 38, Hawks 2"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Harper: 26 points,', '8 assists'] : ['Dylan Harper: 26 points, a game high, and 8 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 19, 4 of 9 from three,', 'with Wembanyama out.'] : ['11 of 19 from the field and 4 of 9 from three, with Victor Wembanyama and De’Aaron Fox out.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Harper and Castle:', '50 of the 132'] : ['Dylan Harper and Stephon Castle combined for 50 of 132']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the pass'] : ['Won it from three and with 34 assists']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hawks in gray. San Antonio made', '22 threes to 9; assists 34–20.'] : ['Hawks in gray. San Antonio made 22 threes to Atlanta’s 9 and had 34 assists to 20.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Grizzlies’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '22–12';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Opens a four-game', 'road trip.'] : ['Opens a four-game road trip.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 132 · Hawks 96 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Harper’s floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Harper'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 132 to 96 win over Atlanta: Dylan Harper's floater with 3:29 left in the second quarter that capped a 25 to 2 run for a 57 to 29 lead, quarter-by-quarter scoring as San Antonio led 65 to 41 at the half, Harper's 26 points and 8 assists, the top scorers, how San Antonio won it from three and with 34 assists, and the next game.",
+ "figure": {
+  "player": "Dylan Harper",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0714,
+  "mass": 1.0065,
+  "label": "Dylan Harper, listed 6-5, 215 lb (Basketball-Reference), No. 2 (Basketball-Reference); 6-10.5 wingspan (2025 draft combine via Basketnews)"
+ },
+ "loser_top": [
+  [
+   "Jalen Wilson",
+   16,
+   "off the bench · 10 of 10 at the line"
+  ],
+  [
+   "Kingston Flemings",
+   13,
+   "5 assists · 3 steals"
+  ],
+  [
+   "Dyson Daniels",
+   13,
+   "8 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from the Sports Illustrated scoreboard (marked final) for the Spurs' 132–96 win over Atlanta on Dec 27, 2026. All 132 San Antonio points and all 96 Atlanta points add up from the player lines, and the quarters (28–37–38–29 to 19–22–31–24) add up to the final; AP, Roundtable Sports and NerdSports have the same score after one (28–19), at the half (65–41) and after three (103–72). Threes (22 of 52 to 9 of 40) are from the box and match FOX Sports, Roundtable Sports and the San Antonio Express-News; free throws (16 of 24 to 23 of 27) and points in the paint (42–38) are from FOX Sports, the paint also from Hoops Nightly; assists (34–20) are summed from the box and match Roundtable Sports, NerdSports and Hoops Nightly. Harper's line (26 points, 11 of 19, 4 of 9 from three, 8 assists) is from the box; Carter Bryant's 21 was a career high (Roundtable Sports; Express-News). Offensive rebounds differ between sources and Atlanta's bench points weren't reported, so neither is used. San Antonio's record and conference rank are from the site's standings; the biggest lead, 38, is from Roundtable Sports, the Express-News and IBTimes, and Atlanta's, 2, from Roundtable Sports and Hoops Nightly.",
+  "San Antonio led 28–19 after one quarter, which Harper ended with a 60-foot bank shot at the horn (Roundtable Sports; San Antonio Express-News). From 32–27 in the second, the Spurs went on a 25–2 run that included 19 straight points (IBTimes; Roundtable Sports); Harper's floater with 3:29 left made it 57–29, and San Antonio led 65–41 at the half. Harper opened the third with a three and the lead reached 77–46 by 9:40 and 103–72 after three (Roundtable Sports). Victor Wembanyama (left ankle), De'Aaron Fox and Keldon Johnson (hamstrings) were out for San Antonio, and Atlanta had seven players out on the second night of a back-to-back (AP via Inquirer; IBTimes; Roundtable Sports). San Antonio won its fifth straight and 11th in 12 (KMJ; IBTimes). Next: San Antonio plays at Memphis on Tuesday, Dec 29, the first of four road games; Atlanta hosts Chicago on Tuesday (AP via Inquirer; Gameday Atlanta; site schedule).",
+  "The play of the game is an original illustration of Dylan Harper's floater: Roundtable Sports has his floater with 3:29 left in the second making it 57–29, the end of a run from 32–27 that IBTimes and Roundtable Sports give as 25–2. So the board goes from Spurs +26 to Spurs +28. The house drive-and-floater drawing is used, with a right-handed release (Harper is left-handed); the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Dylan Harper's listed 6-foot-5 and 215 pounds (Basketball-Reference) with No. 2 (Basketball-Reference), arms scaled to the 6-foot-10½ wingspan measured at the 2025 draft combine (Basketnews), in the Spurs' home kit. He has no look on file yet, so he is drawn in the kit with our default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Sports Illustrated: Atlanta Hawks vs San Antonio Spurs Final Score & Box Score, December 27, 2026",
+   "https://www.si.com/nba/scoreboard/hawks-vs-spurs-12-27-2026-1933",
+   "Player box for both teams, quarter scores, assists"
+  ],
+  [
+   "FOX Sports: Hawks vs. Spurs box score, Dec 27, 2026",
+   "https://www.foxsports.com/nba/atlanta-hawks-vs-san-antonio-spurs-dec-27-2026-game-boxscore-106973?tab=boxscore",
+   "Team shooting, points in the paint"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Dylan Harper Scores 26 As Spurs Beat Hawks 132-96",
+   "https://sports.yahoo.com/nba/articles/dylan-harper-scores-26-spurs-024819412.html",
+   "Harper's floater at 3:29 (57–29), the end of the first quarter, biggest lead, Bryant's career high"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Hawks Fall 132-96 to Spurs After 25-2 Second-Quarter Run",
+   "https://sports.yahoo.com/nba/articles/hawks-fall-132-96-spurs-034037455.html",
+   "The 25–2 run, Atlanta's absences"
+  ],
+  [
+   "San Antonio Express-News via Yahoo Sports: 3 Takeaways as Slash Brothers spoil Kingston Flemings' homecoming",
+   "https://sports.yahoo.com/nba/articles/3-takeaways-slash-brothers-spoil-061821882.html",
+   "Harper's heave at the horn, biggest lead, threes"
+  ],
+  [
+   "IBTimes: No Wembanyama, No Problem: Dylan Harper Leads Spurs' 132-96 Rout",
+   "https://www.ibtimes.com.au/spurs-rout-hawks-without-victor-wembanyama-1882067",
+   "25–2 from 32–27, biggest lead, injuries, streak"
+  ],
+  [
+   "Inquirer.net (with AP): Dylan Harper steps up as Spurs crush Hawks without Wembanyama",
+   "https://usa.inquirer.net/219346/dylan-harper-steps-up-as-spurs-crush-hawks-without-wembanyama",
+   "Injuries, the road trip"
+  ],
+  [
+   "KMJ Now: Dylan Harper lifts Wemby-less Spurs past Hawks",
+   "https://www.kmjnow.com/2026/12/27/dylan-harper-lifts-wemby-less-spurs-past-hawks/",
+   "Streaks"
+  ],
+  [
+   "Hoops Nightly: Spurs hit 22 threes and bury Hawks 132-96",
+   "https://hoopsnightly.com/games/2026-12-27-atl-at-sas/story",
+   "Points in the paint, assists, Atlanta's biggest lead"
+  ],
+  [
+   "NerdSports: Spurs 132, Hawks 96: Dylan Harper Leads San Antonio",
+   "https://nerdsports.com/2026/12/27/spurs-hawks-recap-dylan-harper/",
+   "Quarter scores, team shooting"
+  ],
+  [
+   "Basketball-Reference: Dylan Harper",
+   "https://www.basketball-reference.com/players/h/harpedy01.html",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Basketnews: 2025 NBA Draft Combine measurements",
+   "https://basketnews.com/news-224506-nba-draft-combine-2025.html",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "team": "CLE",
+ "D": "  const D = {\n    date: 'Sun, Dec 27, 2026',\n    us: 123, them: 104, record: '15–17', usName: 'Cavaliers', themName: 'Wizards',\n    quarters: [[30, 29], [23, 23], [39, 20], [31, 32]],\n    star: {name: \"Donovan Mitchell\", stats: [['Points', 34, 35], ['Rebounds', 4, 5], ['Assists', 5, 10]]},\n    scorers: [\n      {name: \"Donovan Mitchell\", pts: 34, note: \"14 of 24 · 15 in the fourth\"},\n      {name: \"James Harden\", pts: 29, note: \"9 of 9 at the line · 7 assists\"},\n      {name: \"Evan Mobley\", pts: 17, note: \"7 of 14 · 6 rebounds\"},\n      {name: \"Jarrett Allen\", pts: 16, note: \"6 of 9 · 10 rebounds\"},\n      {name: \"Sam Merrill\", pts: 10, note: \"8 rebounds\"},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 47, them: 39},\n      {label: 'Free throws made', us: 17, them: 8},\n      {label: 'Steals', us: 11, them: 8},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 12, them: 18},\n      {label: 'Bench points', us: 17, them: 26},\n      {label: 'Offensive rebounds', us: 8, them: 9},\n    ],\n    next: {opp: 'at Celtics', when: 'Mon, Dec 28, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Donovan Mitchell's floater with 4:54 left, fouled by Bub Carrington, right after Trae Young's four-point play had cut Cleveland's lead to 105–96; the basket and free throw made it 108–96. Drawn with the house template as a floater in the lane: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Mitchell’s and-one",
+  "subP": "Mitchell in the lane, 4:54 left",
+  "subL": "Donovan Mitchell in the lane, Cavaliers up 105–96 with 4:54 left",
+  "m0": "Cavaliers +9",
+  "m1": "Cavaliers +11",
+  "num": "45",
+  "cap1": "Mitchell’s and-one floater. Cavaliers by 12.",
+  "cap2": "108–96 with 4:54 left, after Washington had cut it to 9.",
+  "clock": [
+   298,
+   294
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Wizards at Cavaliers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Cavaliers 123, Wizards 104 · Dec 27, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Wizards at', 'Cavaliers'] : ['Wizards at Cavaliers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Mitchell 34, Harden 29.', 'A 39–20 third.'] : ['Donovan Mitchell scored 34 and James Harden 29 as Cleveland won the third quarter 39–20.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Cavaliers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 straight wins, a season high'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Cavaliers up 1 at the half,', 'won the third 39–20'] : ['Cavaliers up 53–52 at the half, opened the third on a 12–0 run and won it 39–20']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Biggest lead: Cavaliers 20, Wizards 9"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Cavaliers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Mitchell: 34 points,', '15 in the fourth'] : ['Donovan Mitchell: 34 points, 15 of them in the fourth']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 of 24, 5 of 12 from three.', 'And-one floater at 4:54.'] : ['14 of 24 from the field and 5 of 12 from three; his and-one floater with 4:54 left made it 108–96.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Mitchell and Harden:', '63 of the 123'] : ['Donovan Mitchell and James Harden combined for 63 of 123']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['More shots made, more', 'trips to the line'] : ['More shots made and more trips to the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in gray. Cleveland made', '47 shots to 39, 17 free throws to 8.'] : ['Wizards in gray. Cleveland made 47 shots to Washington’s 39 and 17 free throws to 8.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Celtics’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '23–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second night of', 'a back-to-back.'] : ['Second night of a back-to-back, on NBC and Peacock.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Cavaliers 123 · Wizards 104 · Dec 27'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Mitchell’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Mitchell'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 205, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 237, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Cavaliers' 123 to 104 win over Washington: Donovan Mitchell's and-one floater with 4:54 left that made it 108 to 96, quarter-by-quarter scoring as Cleveland led 53 to 52 at the half and won the third 39 to 20, Mitchell's 34 points, the top scorers, how Cleveland won it with more shots made and more free throws, and the next game.",
+ "figure": {
+  "player": "Donovan Mitchell",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.1081,
+  "mass": 1.0267,
+  "label": "Donovan Mitchell, listed 6-2, 215 lb (Basketball-Reference), No. 45 (Basketball-Reference); 6-10 wingspan (2017 draft combine via Card Chronicle)"
+ },
+ "loser_top": [
+  [
+   "Trae Young",
+   24,
+   "13 assists · 19 in the fourth"
+  ],
+  [
+   "Anthony Davis",
+   22,
+   "10 of 17 · 10 rebounds"
+  ],
+  [
+   "Bub Carrington",
+   14,
+   "4 of 5 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from DigestSports (marked final) for the Cavaliers' 123–104 win over Washington on Dec 27, 2026. All 123 Cleveland points and all 104 Washington points add up from the player lines, and the quarters (30–23–39–31 to 29–23–20–32) add up to the final; CBS Sports and NerdSports have the same quarters. Team field goals (47 of 88 to 39 of 90), threes (12 of 34 to 18 of 43), free throws (17 of 22 to 8 of 9), steals (11–8) and offensive rebounds (8–9) are the box's team totals and match CBS Sports; bench points (17–26) are summed from the player lines and match CBS Sports. Mitchell's 34 on 14 of 24 matches Roundtable Sports, NerdSports and wire.report; his 15 in the fourth is from AP and Roundtable Sports. Points in the paint have only one source and turnovers differ between sources, so neither is used. Cleveland's record and conference rank are from the site's standings; the biggest leads (Cleveland 20 at the end of the third, Washington 9 in the second) are from DigestSports, Roundtable Sports and AP.",
+  "Cleveland led 30–29 after one quarter. Washington went up 46–37 in the second; Cleveland answered with a 12–0 run (wire.report) and took the lead for good on an Evan Mobley free throw with 2:41 left in the half (Roundtable Sports), 53–52 at halftime (AP). The Cavaliers scored the first 12 points of the third (AP) and won the quarter 39–20 for a 92–72 lead. Washington cut it to 10 in the fourth; Mitchell scored 10 straight, Trae Young's four-point play at 5:18 made it 105–96, and Mitchell's and-one floater at 4:54 made it 108–96 (CBS Sports play-by-play; Roundtable Sports). James Harden had 29 with 9 of 9 free throws, his 796th career 20-point game, tying Carmelo Anthony for ninth in NBA history (AP). Cleveland won its fourth straight, a season high, and its 19th straight regular-season game against Washington (AP). Anthony Davis returned for Washington after missing two games (AP). Next: Cleveland plays at Boston on Monday, Dec 28, at 8:00 PM ET, the second night of a back-to-back; Washington plays at Toronto on Wednesday (AP; Yahoo Sports; site schedule).",
+  "The play of the game is an original illustration of Donovan Mitchell's and-one: the CBS Sports play-by-play has his two-point floating jump shot with 4:54 left, Bub Carrington's shooting foul and the made free throw, and Roundtable Sports has \"a floater and a free throw\" answering Young's four-point play. So the board goes from Cavaliers +9 to Cavaliers +11, and the free throw makes it 108–96. The house drive-and-floater drawing is used; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Cleveland Cavaliers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Donovan Mitchell's listed 6-foot-2 and 215 pounds (Basketball-Reference) with No. 45 (Basketball-Reference), arms scaled to the 6-foot-10 wingspan measured at the 2017 draft combine (Card Chronicle), in the Cavaliers' home kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "DigestSports: Wizards vs Cavaliers NBA Box Score, Dec 27, 2026",
+   "https://digestsports.com/nba/games/wizards-vs-cavaliers-2026-12-27/",
+   "Player box for both teams, team totals, quarter scores, biggest leads"
+  ],
+  [
+   "CBS Sports: Wizards at Cavaliers gametracker, Dec 27, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261227_WAS@CLE/",
+   "Quarter scores, team totals, bench points, fourth-quarter play-by-play (Mitchell's and-one at 4:54)"
+  ],
+  [
+   "AP via ABC News: Cavaliers extend winning streak to season-high 4 games with 123-104 victory over Wizards",
+   "https://abcnews.com/Sports/wireStory/cavaliers-extend-winning-streak-season-high-4-games-139201695",
+   "Halftime, the 12–0 start to the third, streak, Harden's milestone, next games"
+  ],
+  [
+   "AP via 95.3 The Score: Cavaliers win 19th straight meeting with Wizards",
+   "https://www.953thescore.com/2026/12/27/cavaliers-win-19th-straight-meeting-with-wizards/",
+   "19 straight against Washington, biggest lead"
+  ],
+  [
+   "Roundtable Sports via Yahoo Sports: Donovan Mitchell Scores 34 as Cavs Beat Wizards 123-104",
+   "https://sports.yahoo.com/nba/articles/donovan-mitchell-scores-34-cavs-032104320.html",
+   "Lead for good at 2:41 of the second, the floater and free throw, Mitchell's 15 in the fourth"
+  ],
+  [
+   "wire.report: Donovan Mitchell scores 34 as Cavaliers pull away from Wizards, 123-104",
+   "https://wire.report/article/wsh-cle-recap-2026-12-28",
+   "46–37 and the 12–0 run in the second"
+  ],
+  [
+   "Yahoo Sports: Cavs extend winning streak to four games with decisive victory over Wizards",
+   "https://sports.yahoo.com/nba/articles/cavs-extend-winning-streak-four-024354701.html",
+   "Records, Boston tip time"
+  ],
+  [
+   "NerdSports: Cavaliers Beat Wizards 123-104 Behind Mitchell's 34",
+   "https://nerdsports.com/2026/12/27/cavaliers-wizards-recap-mitchell-34-points/",
+   "Quarter scores"
+  ],
+  [
+   "Basketball-Reference: Donovan Mitchell",
+   "https://www.basketball-reference.com/players/m/mitchdo01.html",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Card Chronicle: Donovan Mitchell's measurements impress at NBA Draft combine",
+   "https://www.cardchronicle.com/2017/5/12/15628680/donovan-mitchell-nba-draft-combine-numbers",
+   "Wingspan for the figure"
+  ]
+ ]
+}
