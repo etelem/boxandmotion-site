@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-27-MIN-GSW.html",
+  "team": "GSW",
+  "home": true,
+  "number": "1",
+  "player": "Yaxel Lendeborg",
+  "play_type": "jumper",
+  "three": true,
+  "build": {"tall": 1.0385, "ape": 1.0864, "mass": 1.0518},
+  "build_note": "Listed 6-9, 247 lb, No. 1 (RealGM); 7-4 wingspan at the 2025 NBA Draft Combine (On3)",
+  "kicker": "WARRIORS 105 · TIMBERWOLVES 104 · DEC 27",
+  "hook": ["Yaxel Lendeborg,", "down 4 with 48 seconds left"],
+  "clock": "Q4 · 0:48",
+  "us": "GSW",
+  "them": "MIN",
+  "score_before": [100, 104],
+  "score_make": [103, 104],
+  "stamp": "THREE",
+  "beat": ["Corner three. 104–103.", "Then a block, and both free throws."],
+  "final": {"label": "FINAL", "us": "Warriors", "them": "Wolves", "us_pts": 105, "them_pts": 104},
+  "star": {
+    "name": "Yaxel Lendeborg",
+    "big": 28,
+    "big_label": "points, 11 rebounds",
+    "lines": ["Warriors’ last 5 points, all his", "Go-ahead free throws with 26 left"]
+  },
+  "story": "Golden State trailed 104–100 inside the last minute. Yaxel Lendeborg hit a three from the right corner with 48 seconds left, blocked LaMelo Ball's shot, and made the tying and go-ahead free throws with 26 seconds left. He finished with 28 points and 11 rebounds.",
+  "aria": "Animated Short: Yaxel Lendeborg's three-pointer from the right corner with 48 seconds left, cutting Minnesota's lead to 104–103, before his block on LaMelo Ball and the tying and go-ahead free throws with 26 seconds left. The Warriors beat the Timberwolves 105–104; Lendeborg had 28 points and 11 rebounds. An original illustration, not traced from footage, not to scale."
+}

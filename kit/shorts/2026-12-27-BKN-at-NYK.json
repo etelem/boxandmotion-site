@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-27-BKN-NYK.html",
+  "team": "NYK",
+  "home": true,
+  "number": "11",
+  "player": "Jalen Brunson",
+  "play_type": "jumper",
+  "three": false,
+  "build": {"tall": 0.9487, "ape": 1.027, "mass": 0.9651},
+  "build_note": "Listed 6-2, 190 lb, No. 11 (Wikipedia); 6-4 wingspan at the 2018 draft combine (NBADraft.net)",
+  "kicker": "KNICKS 115 · NETS 106 · DEC 27",
+  "hook": ["Jalen Brunson,", "Nets on a 15–0 run"],
+  "clock": "Q4 · 1:23",
+  "us": "NYK",
+  "them": "BKN",
+  "score_before": [111, 105],
+  "score_make": [113, 105],
+  "stamp": "ENDS THE RUN",
+  "beat": ["Knicks by 8, from the baseline.", "Anunoby sealed it with 37.6 left."],
+  "final": {"label": "FINAL", "us": "Knicks", "them": "Nets", "us_pts": 115, "them_pts": 106},
+  "star": {
+    "name": "Jalen Brunson",
+    "big": 27,
+    "big_label": "points, 7 assists",
+    "lines": ["16th straight win over Brooklyn", "Snapped a four-game skid"]
+  },
+  "story": "The Knicks led by 21 before Brooklyn's reserves scored 15 straight to make it 111–105 with 1:48 left. Jalen Brunson stopped it with a turnaround jumper from the baseline with 1:23 to go, and New York won 115–106 for its 16th straight win over the Nets.",
+  "aria": "Animated Short: Jalen Brunson's turnaround jumper from the baseline with 1 minute 23 seconds left, ending Brooklyn's 15 to 0 run and making it 113–105. The Knicks beat the Nets 115–106; Brunson had 27 points and 7 assists. An original illustration, not traced from footage, not to scale."
+}

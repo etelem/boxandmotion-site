@@ -1,0 +1,109 @@
+{
+ "headline": "Pistons build a 32-point lead and hold off Portland",
+ "dek": "Detroit led 48–17 early, then held off Portland’s 32–17 fourth quarter.",
+ "three": [
+  [
+   "Ausar Thompson: 10 points, 15 rebounds, 9 assists",
+   "Ausar Thompson finished one assist short of a triple-double."
+  ],
+  [
+   "Pistons led 65–40 at the half and 87–65 after three, then held on through a 32–17 fourth",
+   "Six Pistons scored in double figures."
+  ],
+  [
+   "Won it on steals and in the paint",
+   "Steals 15–7; points in the paint 44–38. Detroit had 15 steals to Portland’s 7 and scored 44 points in the paint to 38."
+  ]
+ ],
+ "battle": [
+  [
+   "Steals",
+   15,
+   7
+  ],
+  [
+   "Points in the paint",
+   44,
+   38
+  ],
+  [
+   "Assists",
+   29,
+   23
+  ],
+  [
+   "Threes made",
+   12,
+   13
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "POR"
+ ],
+ "top": [
+  [
+   "Kevin Huerter",
+   "DET",
+   "off the bench, 7 of 11, 4 of 6 from three",
+   19
+  ],
+  [
+   "Paul Reed",
+   "DET",
+   "11 rebounds, 3 blocks",
+   15
+  ],
+  [
+   "Ronald Holland II",
+   "DET",
+   "5 of 8, 5 of 8 at the line",
+   15
+  ],
+  [
+   "Isaiah Joe",
+   "DET",
+   "4 steals, 6 of 6 at the line",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   14,
+   26,
+   25,
+   32
+  ],
+  "home": [
+   34,
+   31,
+   22,
+   17
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-POR-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Toumani Camara",
+    "POR",
+    "11 rebounds · 6 of 14 from three",
+    24
+   ],
+   [
+    "Jrue Holiday",
+    "POR",
+    "5 of 9 · 3 of 7 from three",
+    15
+   ],
+   [
+    "Scoot Henderson",
+    "POR",
+    "off the bench · 6 of 8 at the line",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

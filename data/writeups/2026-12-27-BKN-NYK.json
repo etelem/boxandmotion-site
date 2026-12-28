@@ -1,0 +1,103 @@
+{
+ "headline": "Brunson stops the Nets’ late run",
+ "dek": "The Knicks pulled away with a 21–2 run in the fourth, gave back 15 straight, and Jalen Brunson stopped it with 1:23 left.",
+ "three": [
+  [
+   "Jalen Brunson: 27 points and 7 assists",
+   "9 of 20, 8 of 9 at the line, and the turnaround that ended Brooklyn’s 15–0 run."
+  ],
+  [
+   "Knicks trailed 60–56 at the half, led 87–82 after three, then pulled away on a 21–2 run in the fourth",
+   "Jalen Brunson and Mikal Bridges combined for 54 of 115."
+  ],
+  [
+   "Won it in the paint and on the break",
+   "Points in the paint 46–32; fast-break points 21–10. New York scored 46 in the paint to 32 and 21 off turnovers to 5."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   46,
+   32
+  ],
+  [
+   "Fast-break points",
+   21,
+   10
+  ],
+  [
+   "Points off turnovers",
+   21,
+   5
+  ],
+  [
+   "Threes made",
+   13,
+   18
+  ]
+ ],
+ "battle_labels": [
+  "NYK",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Jalen Brunson",
+   "NYK",
+   "7 assists, 8 of 9 at the line",
+   27
+  ],
+  [
+   "Mikal Bridges",
+   "NYK",
+   "11 of 24, two three-point plays",
+   27
+  ],
+  [
+   "Karl-Anthony Towns",
+   "NYK",
+   "13 rebounds, 8 of 8 at the line",
+   24
+  ],
+  [
+   "OG Anunoby",
+   "NYK",
+   "3 blocks, the last Knicks basket",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   36,
+   24,
+   22,
+   24
+  ],
+  "home": [
+   29,
+   27,
+   31,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-BKN-at-NYK.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "9 of 21 · 3 of 3 from three",
+    23
+   ],
+   [
+    "Day'Ron Sharpe",
+    "BKN",
+    "8 rebounds · 6 assists · 5 of 6",
+    11
+   ]
+  ],
+  "source": "box score"
+ }
+}

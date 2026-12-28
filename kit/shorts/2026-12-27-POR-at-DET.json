@@ -1,0 +1,28 @@
+{
+ "out": "short-2026-12-27-POR-DET.html",
+ "team": "DET",
+ "home": true,
+ "number": "24",
+ "player": "Daniss Jenkins",
+ "play_type": "drive",
+ "build": {"tall": 0.9744, "ape": 1.0, "mass": 0.8875},
+ "build_note": "Listed 6-4, 165 lb, No. 24 (RealGM); no sourced wingspan",
+ "kicker": "PISTONS 104 · BLAZERS 97 · DEC 27",
+ "hook": ["Daniss Jenkins,", "up 8 with 50 seconds left"],
+ "clock": "Q4 · 0:50",
+ "us": "DET",
+ "them": "POR",
+ "score_before": [102, 94],
+ "score_make": [104, 94],
+ "stamp": "LAYUP",
+ "beat": ["Pistons by 10, 50 seconds left.", "Detroit had led by 32."],
+ "final": {"label": "FINAL", "us": "Pistons", "them": "Blazers", "us_pts": 104, "them_pts": 97},
+ "star": {
+  "name": "Ausar Thompson",
+  "big": 10,
+  "big_label": "points, 15 rebounds",
+  "lines": ["9 assists, one short of a triple-double", "Six Pistons in double figures"]
+ },
+ "story": "Detroit led by 32 before Portland's fourth-quarter rally got within eight. Daniss Jenkins' layup with 50 seconds left made it 104–94.",
+ "aria": "Animated Short: Daniss Jenkins' layup with 50 seconds left that made it 104–94 Pistons, after Portland had cut a 32-point deficit to 8. Pistons beat the Trail Blazers 104–97; Ausar Thompson had 10 points, 15 rebounds and 9 assists. An original illustration, not traced from footage, not to scale."
+}

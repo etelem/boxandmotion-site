@@ -1,0 +1,103 @@
+{
+ "headline": "McCain and Topić carry a short-handed Thunder",
+ "dek": "Eight rotation players out, and the Thunder won by 17: Jared McCain had 29, Nikola Topić a career-high 20.",
+ "three": [
+  [
+   "Jared McCain: 29 points, 5 threes",
+   "Jared McCain scored 21 of his 29 after halftime, on 10 of 16 shooting."
+  ],
+  [
+   "Thunder down 69–62 in the third, won the second half 63–42",
+   "Jared McCain and Nikola Topić combined for 49 of 119."
+  ],
+  [
+   "Won it from three",
+   "Threes made 18–5; field goals made 43–33. Oklahoma City made 18 of 36 threes, Houston 5 of 26."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   5
+  ],
+  [
+   "Field goals made",
+   43,
+   33
+  ],
+  [
+   "Free throws made",
+   15,
+   31
+  ],
+  [
+   "Rebounds",
+   40,
+   47
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Jared McCain",
+   "OKC",
+   "10 of 16, 21 after halftime",
+   29
+  ],
+  [
+   "Nikola Topić",
+   "OKC",
+   "career high, 5 of 5 from three",
+   20
+  ],
+  [
+   "Bennett Stirtz",
+   "OKC",
+   "8 assists, 3 of 8 from three",
+   19
+  ],
+  [
+   "Aday Mara",
+   "OKC",
+   "6 rebounds, 3 blocks",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   31,
+   25,
+   32,
+   31
+  ],
+  "home": [
+   27,
+   33,
+   19,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-OKC-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Alperen Şengün",
+    "HOU",
+    "18 rebounds · 13 of 27",
+    36
+   ],
+   [
+    "Kevin Durant",
+    "HOU",
+    "6 of 14",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

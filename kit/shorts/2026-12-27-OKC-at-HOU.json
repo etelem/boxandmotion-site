@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-27-OKC-HOU.html",
+  "team": "OKC",
+  "home": false,
+  "number": "3",
+  "player": "Jared McCain",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.0,
+    "mass": 0.9778
+  },
+  "build_note": "Listed 6-2, 195 lb, No. 3 (RealGM); no sourced wingspan",
+  "kicker": "THUNDER 119 · ROCKETS 102 · DEC 27",
+  "hook": [
+    "Jared McCain,",
+    "three threes in 89 seconds"
+  ],
+  "clock": "Q4 · 6:55",
+  "us": "OKC",
+  "them": "HOU",
+  "score_before": [
+    100,
+    86
+  ],
+  "score_make": [
+    103,
+    86
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Third three in 89 seconds.",
+    "OKC won with 8 rotation players out."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Thunder",
+    "them": "Rockets",
+    "us_pts": 119,
+    "them_pts": 102
+  },
+  "star": {
+    "name": "Jared McCain",
+    "big": 29,
+    "big_label": "points, 5 threes",
+    "lines": [
+      "21 of them after halftime",
+      "Nikola Topić added a career-high 20"
+    ]
+  },
+  "story": "Without Shai Gilgeous-Alexander and seven other rotation players, Oklahoma City came back from 7 down in the third. Jared McCain hit threes at 8:24, 7:28 and 6:55 to make it 103–86 and finished with 29.",
+  "aria": "Animated Short: Jared McCain's three-pointer with 6 minutes 55 seconds left, his third in 89 seconds, making it 103–86 after the Thunder led 100–86. The Thunder beat the Rockets 119–102; McCain had 29 points with five threes. An original illustration, not traced from footage, not to scale."
+}

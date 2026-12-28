@@ -1,0 +1,109 @@
+{
+ "headline": "Lendeborg’s late three and free throws lift the Warriors",
+ "dek": "Golden State trailed 104–100 inside the last minute and won by one. Yaxel Lendeborg had 28 points and 11 rebounds.",
+ "three": [
+  [
+   "Yaxel Lendeborg: 28 points, 11 rebounds",
+   "Yaxel Lendeborg scored the Warriors’ last five points: a three with 48 seconds left and two free throws with 26 left."
+  ],
+  [
+   "Warriors led by 20 in the second, trailed 79–75 after three and won the fourth 30–25",
+   "Yaxel Lendeborg and Stephen Curry combined for 51 of 105."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 17–10; free throws made 18–12. Golden State made 17 threes to Minnesota’s 10 and forced 19 turnovers."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   17,
+   10
+  ],
+  [
+   "Free throws made",
+   18,
+   12
+  ],
+  [
+   "Steals",
+   14,
+   7
+  ],
+  [
+   "Points in the paint",
+   34,
+   54
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Yaxel Lendeborg",
+   "GSW",
+   "11 rebounds, 6 of 6 at the line",
+   28
+  ],
+  [
+   "Stephen Curry",
+   "GSW",
+   "5 of 12 from three, 8 rebounds",
+   23
+  ],
+  [
+   "Gui Santos",
+   "GSW",
+   "10 rebounds, 4 of 7 from three",
+   14
+  ],
+  [
+   "Brandin Podziemski",
+   "GSW",
+   "4 assists, 3 steals",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   16,
+   32,
+   31,
+   25
+  ],
+  "home": [
+   33,
+   22,
+   20,
+   30
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-27-MIN-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Jaden McDaniels",
+    "MIN",
+    "10 of 18 · 5 rebounds",
+    22
+   ],
+   [
+    "Rudy Gobert",
+    "MIN",
+    "14 rebounds · 6 of 8",
+    17
+   ],
+   [
+    "LaMelo Ball",
+    "MIN",
+    "6 assists",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}
