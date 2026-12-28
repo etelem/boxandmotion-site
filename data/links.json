@@ -285,9 +285,17 @@
   "highlights": "EATx4YY06K4"
  },
  "2026-12-27-UTA-SAC": {
-  "highlights": "rgHIX5XOlx8"
+  "highlights": "rgHIX5XOlx8",
+  "moment": {
+   "x": "https://x.com/nba/status/2137424353700487400"
+  }
  },
  "2026-12-27-OKC-HOU": {
   "highlights": "HZxiPq0oLX0"
+ },
+ "2026-12-27-MIN-GSW": {
+  "moment": {
+   "x": "https://x.com/nba/status/2137415500594651196"
+  }
  }
 }
