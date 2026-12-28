@@ -1154,7 +1154,10 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(hd[0])}</h3>' + (f'<p>{E(hd[1])}</p>' if hd[1] else "")
               + f'<div class="cs-phone"><video data-mv src="{R}reels/{g["key"]}/moment.mp4" poster="{R}reels/{g["key"]}/moment.jpg" muted loop playsinline preload="none" aria-label="The play of the game, drawn in motion"></video></div>{foot}</section>')
     m = (links or {}).get("moment")
-    xm = re.match(r"https://(?:x|twitter)\.com/nba/status/(\d+)", (m or {}).get("x") or "")
+    # official accounts only; add a team's own handle here when a clip comes from the team
+    X_BY = {"nba": "NBA", "detroitpistons": "Pistons"}
+    xm = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", (m or {}).get("x") or "")
+    if xm and xm.group(1).lower() not in X_BY: xm = None
     if xm:
         # the real play: the NBA's own post on X, loaded in X's player only after a tap (nothing downloaded)
         pl = (c or {}).get("play") if isinstance((c or {}).get("play"), dict) else {}
@@ -1163,12 +1166,20 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
             strip = (f'<div class="mo-strip"><span>{E(pl["m0"])}</span><span class="mo-ar" aria-hidden="true">→</span>'
                      f'<b style="color:{tw}">{E(pl["m1"])}</b>' + (f'<span class="mo-when">{E(pl["subP"])}</span>' if pl.get("subP") else "") + '</div>')
         how = f'<p class="mo-how">{E(pl["cap2"])}</p>' if pl.get("cap2") else ""
+        by = X_BY[xm.group(1).lower()]
+        # "title": the clip is a highlight, not the play that decided the game. The card takes the clip's own title and the
+        # deciding play stays below as text, so the page never calls another play the deciding one.
+        other = m.get("title")
+        if other:
+            strip = ""
+            how = f'<p class="mo-how" style="margin-top:14px"><b>The play that decided it:</b> {E(pl["subP"])}.' + (f' {E(pl["cap2"])}' if pl.get("cap2") else "") + '</p>' if pl.get("subP") else ""
+        head, chip, say = (other, "HIGHLIGHT", "Watch the clip") if other else ((pname or "The play") + ".", "THE REAL PLAY", "Watch the real play")
         fb = (f'{R}reels/{g["key"]}/index.html?embed=1&clip=play&hold=1{q}' if "play" in sc else "")
-        mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E((pname or "The play") + ".")}</h3>'
-              f'<div class="mo-x" data-xid="{xm.group(1)}" data-fallback="{E(fb)}">'
-              f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{T[w]["c1"]} 0%,{T[w]["dark"]} 70%,#111214 100%)" aria-label="Play the real play: the NBA&#39;s post of it on X">'
-              f'{COURT}<span class="pchip">THE REAL PLAY · NBA ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
-              f'<span class="pcap"><b>Watch the real play</b><span>The NBA&#39;s clip on X.</span></span></button></div>'
+        mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(head)}</h3>'
+              f'<div class="mo-x" data-xid="{xm.group(2)}" data-by="{E(by)}" data-fallback="{E(fb)}"' + (f' data-fbtitle="{E((pname or "The play") + ".")}"' if other else "") + '>'
+              f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{T[w]["c1"]} 0%,{T[w]["dark"]} 70%,#111214 100%)" aria-label="{say}: the {E(poss(by)).replace("’", "&#39;")} post on X">'
+              f'{COURT}<span class="pchip">{chip} · {E(by.upper())} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
+              f'<span class="pcap"><b>{say}</b><span>The {E(poss(by)).replace("’", "&#39;")} clip on X.</span></span></button></div>'
               f'{strip}{how}' + (f'<div class="cs-rfoot">{short_link}</div>' if short_link else "") + '</section>')
     elif m and m.get("id") and m.get("start") is not None and m.get("end"):
         # the real play: the NBA's own YouTube video, cued to the moment, in YouTube's player after a tap
