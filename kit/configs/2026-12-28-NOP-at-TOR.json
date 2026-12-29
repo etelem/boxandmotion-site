@@ -1,0 +1,231 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Mon, Dec 28, 2026',\n    us: 108, them: 95, record: '13–19', usName: 'Raptors', themName: 'Pelicans',\n    quarters: [[27, 26], [28, 26], [31, 17], [22, 26]],\n    leadUs: 23, leadThem: 7,\n    star: {name: 'RJ Barrett', stats: [['Points', 27, 30], ['Rebounds', 4, 5], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'RJ Barrett', pts: 27, note: '10 of 20 · 10 in the third'},\n      {name: 'Immanuel Quickley', pts: 23, note: '15 in the third · 3 of 8 from three'},\n      {name: 'Jakob Poeltl', pts: 20, note: '10 of 11 · 9 rebounds'},\n      {name: 'Collin Murray-Boyles', pts: 14, note: '13 rebounds · 5 offensive'},\n      {name: \"Ja'Kobe Walter\", pts: 9, note: '3 of 8 from three'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 60, them: 48},\n      {label: 'Rebounds', us: 47, them: 38},\n      {label: 'Offensive rebounds', us: 15, them: 9},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 14, them: 16},\n      {label: 'Blocks', us: 3, them: 9},\n    ],\n    next: {opp: 'vs Wizards', when: 'Wed, Dec 30, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Immanuel Quickley's step-back three over Terance Mann with 2 seconds left in the third quarter, the last of his seven points in the final 1:30 of the quarter, that made it 86–69 Toronto going into the fourth. Drawn with the house pull-up template from the written accounts (the step-back itself is not drawn): an original illustration, not traced from footage, not to scale.\n",
+  "head": "Quickley’s step-back",
+  "subP": "Quickley from deep, 0:02 left in the 3rd",
+  "subL": "Immanuel Quickley over Terance Mann, Raptors up 83–69 with 2 seconds left in the third",
+  "m0": "Raptors +14",
+  "m1": "Raptors +17",
+  "num": "5",
+  "cap1": "Quickley’s step-back three. Raptors by 17.",
+  "cap2": "86–69 after three. 15 of his 23 came in the third.",
+  "clock": [
+   5,
+   2
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Pelicans at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 108, Pelicans 95 · Dec 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Pelicans at', 'Raptors'] : ['Pelicans at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Barrett 27, Quickley 15 in', 'a 31–17 third quarter.'] : ['RJ Barrett scored 27 and Immanuel Quickley had 15 of his 23 in a 31–17 third quarter.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a three-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors up 3 at the half,', 'won the third 31–17'] : ['Raptors up 55–52 at the half, opened the third on a 19–2 run and won it 31–17']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Barrett: 27 points,', '10 of 20 shooting'] : ['RJ Barrett: 27 points on 10 of 20 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['4 rebounds, 5 assists,', '10 points in the third.'] : ['RJ Barrett had 4 rebounds and 5 assists, with 10 of his 27 points in the third quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Barrett, Quickley, Poeltl:', '70 of the 108'] : ['RJ Barrett, Immanuel Quickley and Jakob Poeltl combined for 70 of 108']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. Toronto scored 29', 'off 21 New Orleans turnovers.'] : ['Pelicans in gray. Toronto scored 29 points off 21 New Orleans turnovers.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'12th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–21';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['New Orleans’ eighth straight loss.', 'Toronto hosts Washington next.'] : ['It was New Orleans’ eighth straight loss. Toronto hosts Washington next.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 108 · Pelicans 95 · Dec 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Quickley’s step-back'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Barrett'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 108 to 95 home win over the Pelicans: Immanuel Quickley's step-back three with 2 seconds left in the third that made it 86 to 69, quarter-by-quarter scoring as Toronto opened the second half on a 19 to 2 run and won the third 31 to 17, RJ Barrett's 27 points, the top scorers, how the Raptors won in the paint and on the glass, and the next game.",
+ "figure": {
+  "player": "Immanuel Quickley",
+  "home": true,
+  "tall": 0.9615,
+  "ape": 1.0,
+  "mass": 0.9587,
+  "label": "Immanuel Quickley, listed 6-3, 190 lb, No. 5 (Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Saddiq Bey",
+   16,
+   "off the bench · 6 of 11"
+  ],
+  [
+   "Jalen Green",
+   14,
+   "5 of 5 at the line"
+  ],
+  [
+   "Jeremiah Fears",
+   14,
+   "6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse (final) for Toronto's 108–95 home win over New Orleans on Monday, Dec 28, 2026. All 108 Toronto points (27+23+20+14+9+6+5+2+2+0+0+0+0) and all 95 New Orleans points (16+14+14+12+10+6+6+6+4+3+2+2+0+0) add up from the player lines, and the quarter scores (27–28–31–22 to 26–26–17–26) add up to the final; the CBS Sports scoreboard has the same line score. Team totals (StatMuse): rebounds 47–38, offensive rebounds 15–9, threes 10 of 36 and 9 of 23, free throws 14 of 25 and 16 of 21, blocks 3–9. Points in the paint 60–48 (Yahoo Sports, NerdSports). Sources disagree on Toronto's field-goal attempts and on Immanuel Quickley's assists (10 or 11), so neither is on the page. Biggest leads: Toronto 23 (IBTimes, Raptors Republic, FinChannel; the Pelicans scored the last 10 points of the game from 108–85), New Orleans 7 at 50–43 in the second quarter after a Trendon Watford three (FinChannel; theScore 1260). The record, conference rank and the Wizards' record are from the site's standings after Monday's games.",
+  "RJ Barrett scored 27 with 10 in the third quarter; Quickley had 15 of his 23 in the third with three threes; Jakob Poeltl had 20 on 10 of 11, and Collin Murray-Boyles 14 points and 13 rebounds (AP via FOX Sports). Toronto led 55–52 at the half, opened the third on a 19–2 run over its first 4:05, and outscored New Orleans 31–17 in the quarter; Herb Jones' dunk with 7:11 left was New Orleans' first basket of the half (AP). Toronto scored 29 points off 21 New Orleans turnovers (AP). Zion Williamson fouled out with 12. It was New Orleans' eighth straight loss and 11th in 12 games; Toronto snapped a three-game losing streak (AP; NBC Sports). Toronto played without Scottie Barnes for a sixth straight game (AP). Next: Toronto hosts Washington and New Orleans visits Detroit, both on Wednesday (AP).",
+  "The play of the game is an original illustration of Immanuel Quickley's three: Raptors Republic describes him scoring seven points in the last 1:30 of the third and hitting a step-back three over Terance Mann with 2 seconds left; theScore 1260 has him scoring Toronto's final seven points of the quarter and Toronto up 86–69 after three, which StatMuse's and CBS's line scores confirm, so the score before was 83–69. It is drawn with the house pull-up template; the step-back itself is not drawn. The board goes from Raptors +14 to Raptors +17. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Immanuel Quickley's listed 6-foot-3 and 190 pounds with No. 5 (Wikipedia), arms at the default length (no sourced wingspan), in the Raptors' home kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Pelicans at Raptors box score, Dec 28, 2026",
+   "https://www.statmuse.com/nba/game/12-28-2026-nop-at-tor-79019",
+   "Final player box score, line score, team totals"
+  ],
+  [
+   "CBS Sports: NBA scoreboard, Dec 28, 2026",
+   "https://www.cbssports.com/nba/scoreboard/",
+   "Line score check"
+  ],
+  [
+   "FOX Sports (AP): Barrett scores 27 points as Raptors win 108-95, hand slumping Pelicans 11th loss in 12",
+   "https://www.foxsports.com/articles/nba/barrett-scores-27-points-as-raptors-win-10895-hand-slumping-pelicans-11th-loss-in-12",
+   "Halftime, 19–2 run, Jones' dunk at 7:11, Barrett's and Quickley's third quarter, points off turnovers, streaks, Barnes, next games"
+  ],
+  [
+   "theScore 1260: RJ Barrett helps Raptors run away from Pelicans in second half",
+   "https://www.thescore1260.com/2026/12/28/rj-barrett-helps-raptors-run-away-from-pelicans-in-second-half/",
+   "Quarter-by-quarter flow, Watford's three for the 7-point lead, Quickley's last seven points of the third, 86–69"
+  ],
+  [
+   "Raptors Republic: Murray-Boyles erases Zion Williamson as Raptors power past Pelicans",
+   "https://raptorsrepublic.com/2026/12/28/murray-boyles-erases-zion-williamson-as-raptors-power-past-pelicans",
+   "Quickley's step-back three over Mann with 2 seconds left, the 23-point lead"
+  ],
+  [
+   "FinChannel: Pelicans vs Raptors, a 19–2 Toronto run sends New Orleans to its eighth straight loss",
+   "https://finchannel.com/pelicans-vs-raptors-a-19-2-toronto-run-sends-new-orleans-to-its-eighth-straight-loss/146395/sport/2026/12/",
+   "New Orleans' 50–43 lead, third-quarter scores, 103–85 at 3:22"
+  ],
+  [
+   "IBTimes: Raptors snap losing streak as RJ Barrett scores 27",
+   "https://www.ibtimes.com.au/raptors-end-losing-streak-beat-pelicans-1882231",
+   "23-point lead, the Pelicans' last 10 points, records and conference ranks"
+  ],
+  [
+   "Yahoo Sports: 5 things the box score won't tell you about the Pelicans' loss to the Raptors",
+   "https://sports.yahoo.com/nba/articles/5-things-box-score-wont-032904620.html",
+   "Points in the paint, offensive rebounds, Herb Jones' steals and blocks"
+  ],
+  [
+   "NerdSports: Raptors beat Pelicans 108-95 behind Barrett's 27 points",
+   "https://nerdsports.com/2026/12/28/raptors-pelicans-game-recap-barrett-2026/",
+   "Paint and fast-break points, records, next games"
+  ],
+  [
+   "Plain Text Sports: Toronto Raptors 2026-27",
+   "https://plaintextsports.com/nba/2026-2027/teams/toronto-raptors",
+   "Next game time and the Wizards' record"
+  ],
+  [
+   "Wikipedia: Immanuel Quickley",
+   "https://en.wikipedia.org/wiki/Immanuel_Quickley",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

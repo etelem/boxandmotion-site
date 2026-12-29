@@ -1,0 +1,231 @@
+{
+ "team": "MIN",
+ "D": "  const D = {\n    date: 'Mon, Dec 28, 2026',\n    us: 113, them: 101, record: '22–12', usName: 'Timberwolves', themName: 'Nuggets',\n    quarters: [[31, 22], [37, 27], [18, 24], [27, 28]],\n    leadUs: 25, leadThem: 0,\n    star: {name: 'Rudy Gobert', stats: [['Points', 17, 20], ['Rebounds', 20, 25], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'Jaden McDaniels', pts: 25, note: '12 of 21 · 4 assists'},\n      {name: 'Rudy Gobert', pts: 17, note: '20 rebounds · 6 assists'},\n      {name: 'Ayo Dosunmu', pts: 16, note: '9 rebounds · 3 blocks'},\n      {name: 'LaMelo Ball', pts: 14, note: '7 assists'},\n      {name: 'Johni Broome', pts: 10, note: 'off the bench · 5 of 6'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 56, them: 37},\n      {label: 'Assists', us: 36, them: 24},\n      {label: 'Field goals made', us: 44, them: 37},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 13},\n      {label: 'Steals', us: 9, them: 11},\n    ],\n    next: {opp: 'vs Nuggets', when: 'Thu, Dec 31, 4:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Rudy Gobert's 23-foot jumper from the wing off LaMelo Ball's inbounds pass with 5:26 left, right after his own three-point play: his right shoe was on the 3-point line, so his first career three became a two, and it made it 100–88 Minnesota. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Gobert from 23 feet",
+  "subP": "Gobert from the wing, 5:26 left",
+  "subL": "Rudy Gobert from the wing, Wolves up 98–88 with 5:26 left",
+  "m0": "Wolves +10",
+  "m1": "Wolves +12",
+  "num": "27",
+  "cap1": "Gobert from 23 feet. Wolves by 12.",
+  "cap2": "100–88. A toe on the line: two, not his first three.",
+  "clock": [
+   329,
+   326
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Timberwolves at Nuggets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Timberwolves 113, Nuggets 101 · Dec 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Timberwolves at', 'Nuggets'] : ['Timberwolves at Nuggets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['McDaniels 25, Gobert 17 and 20.', 'Up 25, then held on.'] : ['Jaden McDaniels scored 25, Rudy Gobert had 17 points and 20 rebounds, and Minnesota held on after leading by 25.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Timberwolves improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Ended Denver’s 4-game streak'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Timberwolves up 19 at the half,', 'held Denver off after'] : ['Timberwolves up 68–49 at the half, then held Denver off after it got within 7']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Timberwolves ${D.leadUs} (59–34)"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Timberwolves’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Gobert: 17 points,', '20 rebounds'] : ['Rudy Gobert: 17 points, 20 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 assists, 5 of 7 shooting,', 'and a toe from his first three.'] : ['Rudy Gobert added 6 assists on 5 of 7 shooting, and came a toe away from his first career three.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['McDaniels and Gobert:', '42 of the 113'] : ['Jaden McDaniels and Rudy Gobert combined for 42 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass,', '56 rebounds to 37'] : ['Won it on the glass, 56 rebounds to 37']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nuggets in gray. Denver shot 38.9%;', 'Cameron Johnson went 0 for 9.'] : ['Nuggets in gray. Denver shot 38.9% from the field, and Cameron Johnson went 0 for 9.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'4th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '18–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Without Edwards and Kuminga.', 'Hosts Denver on Thursday.'] : ['Minnesota played without Anthony Edwards and Jonathan Kuminga. It hosts Denver on Thursday.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Timberwolves 113 · Nuggets 101 · Dec 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Gobert from 23 feet'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Gobert'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 318 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 262, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 294, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Timberwolves' 113 to 101 win at Denver: Rudy Gobert's 23-foot jumper with 5:26 left that made it 100 to 88, a toe on the 3-point line away from his first career three, quarter-by-quarter scoring as Minnesota led by 25 in the first half and held on, Gobert's 17 points and 20 rebounds, the top scorers, how the Timberwolves won on the glass, and the next game.",
+ "figure": {
+  "player": "Rudy Gobert",
+  "home": false,
+  "tall": 1.0897,
+  "ape": 1.0882,
+  "mass": 1.0494,
+  "label": "Rudy Gobert, listed 7-1, 258 lb, No. 27 (RealGM; Wikipedia), 7-8½ wingspan at the 2013 NBA Draft Combine (Wikipedia)"
+ },
+ "loser_top": [
+  [
+   "Nikola Jokić",
+   32,
+   "12 of 26 · 4 threes · 2 assists"
+  ],
+  [
+   "Jamal Murray",
+   19,
+   "9 assists · 7 of 21"
+  ],
+  [
+   "Christian Braun",
+   16,
+   "4 of 4 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse (final) for Minnesota's 113–101 win at Denver on Monday, Dec 28, 2026. All 113 Minnesota points (25+17+16+14+10+8+8+7+5+3) and all 101 Denver points (32+19+16+9+8+7+3+3+2+2+0+0+0+0) add up from the player lines, and the quarter scores (31–37–18–27 to 22–27–24–28) add up to the final; the CBS Sports scoreboard and NerdSports have the same line score. Team totals (StatMuse): field goals 44 of 90 and 37 of 95, threes 11 of 35 and 13 of 35, free throws 14 of 18 each, rebounds 56–37, assists 36–24, steals 9–11, blocks 5–8. Sources disagree on Minnesota's turnovers (21 or 23), so they are not on the page. Biggest lead: Minnesota 25 at 59–34 in the second quarter (AP; KMJ). The page doesn't give Denver's biggest lead because no source states it. The record, conference rank and the Nuggets' record are from the site's standings after Monday's games.",
+  "Jaden McDaniels scored 25; Rudy Gobert had 17 points and 20 rebounds; Nikola Jokić had 32 points, 7 rebounds and a season-low 2 assists; Jamal Murray had 19 points and 9 assists; Cameron Johnson went 0 for 9; Denver shot 38.9% and its four-game winning streak ended (AP via ABC News and CBS Sports). Minnesota led 68–49 at the half; Christian Braun's three straight threes to open the fourth cut it to 89–82; Gobert's three-point play and his long two made it 100–88, and Trey Lyles' corner three finished an 8–0 run (KMJ). Minnesota played without Anthony Edwards and Jonathan Kuminga (sprained right shoulder); Donte DiVincenzo had 8 points in his second game back from an Achilles tear; Denver waived DeMar DeRozan before the game. Both teams were on the second night of a back-to-back, and they meet again Thursday in Minnesota (AP).",
+  "The play of the game is an original illustration of Rudy Gobert's long two: Yahoo Sports has it with 5:26 left and Minnesota up 98–88, a 23-footer from the wing off LaMelo Ball's inbounds pass; AP (via FOX Sports) has it a 23-footer in the fourth right after his three-point play, with his right shoe on the line, so it counted for two (he is 0 for 26 on regular-season threes in his career); KMJ has the three-point play and the long two making it 100–88. It is drawn with the house pull-up template. The board goes from Wolves +10 to Wolves +12. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Minnesota Timberwolves or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Rudy Gobert's listed 7-foot-1 and 258 pounds with No. 27 (RealGM; Wikipedia), arms scaled to his 7-foot-8½ wingspan at the 2013 NBA Draft Combine (Wikipedia), in the Timberwolves' road kit. He has no look on file yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Timberwolves at Nuggets box score, Dec 28, 2026",
+   "https://www.statmuse.com/nba/game/12-28-2026-min-at-den-79022",
+   "Final player box score, line score, team totals"
+  ],
+  [
+   "CBS Sports: NBA scoreboard, Dec 28, 2026",
+   "https://www.cbssports.com/nba/scoreboard/",
+   "Line score check"
+  ],
+  [
+   "ABC News (AP): Jaden McDaniels scores 25, Rudy Gobert grabs 20 rebounds as Timberwolves beat Nuggets 113-101",
+   "https://abcnews.com/Sports/wireStory/jaden-mcdaniels-scores-25-rudy-gobert-grabs-20-139228694",
+   "Star lines, 25-point lead, Denver within 7, absences, streak, next game"
+  ],
+  [
+   "CBS Sports (AP): Jaden McDaniels, Rudy Gobert lead Timberwolves past Nuggets",
+   "https://www.cbssports.com/nba/news/jaden-mcdaniels-rudy-gobert-lead-timberwolves-past-nuggets/",
+   "Second copy of the AP story"
+  ],
+  [
+   "KMJ: Short-handed Timberwolves dominate glass, end Nuggets' win streak",
+   "https://www.kmjnow.com/2026/12/28/short-handed-timberwolves-dominate-glass-end-nuggets-win-streak/",
+   "Game flow, 59–34, halftime, Braun's threes, 100–88, Lyles' corner three"
+  ],
+  [
+   "Yahoo Sports: Refs gotta read the room: Rudy Gobert's would-be first career 3-pointer gets ruled a 2",
+   "https://sports.yahoo.com/nba/articles/refs-gotta-read-room-toe-092111388.html",
+   "The jumper at 5:26, 98–88, Ball's inbounds pass, 23 feet from the wing, records"
+  ],
+  [
+   "FOX Sports (AP): A toe away: Rudy Gobert's long-awaited first NBA 3-pointer gets wiped out",
+   "https://www.foxsports.com/articles/nba/a-toe-away-rudy-goberts-longawaited-first-nba-3pointer-gets-wiped-out-with-sneaker-on-the-line",
+   "Shoe on the line, the three-point play before it, career 0 for 26"
+  ],
+  [
+   "NerdSports: Timberwolves beat Nuggets 113-101 behind McDaniels, Gobert",
+   "https://nerdsports.com/2026/12/28/timberwolves-nuggets-game-recap-december-2026/",
+   "Line score check, records"
+  ],
+  [
+   "Plain Text Sports: Minnesota Timberwolves 2026-27",
+   "https://plaintextsports.com/nba/2026-2027/teams/minnesota-timberwolves",
+   "Next game time, record, conference rank, the Nuggets' record"
+  ],
+  [
+   "RealGM: Rudy Gobert",
+   "https://basketball.realgm.com:443/player/Rudy-Gobert/Summary/25858",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Wikipedia (via Wikiwand): Rudy Gobert",
+   "https://wikiwand.com/en/articles/Rudy_Gobert",
+   "Height, weight, 2013 combine wingspan for the figure"
+  ]
+ ]
+}

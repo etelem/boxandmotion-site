@@ -1,0 +1,109 @@
+{
+ "headline": "Barrett and Quickley hand New Orleans an eighth straight loss",
+ "dek": "RJ Barrett scored 27 and Immanuel Quickley had 15 of his 23 in a 31–17 third quarter.",
+ "three": [
+  [
+   "RJ Barrett: 27 points on 10 of 20 shooting",
+   "RJ Barrett had 4 rebounds and 5 assists, with 10 of his 27 points in the third quarter."
+  ],
+  [
+   "Raptors up 55–52 at the half, opened the third on a 19–2 run and won it 31–17",
+   "RJ Barrett, Immanuel Quickley and Jakob Poeltl combined for 70 of 108."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 60–48; rebounds 47–38. Toronto scored 29 points off 21 New Orleans turnovers."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   48
+  ],
+  [
+   "Rebounds",
+   47,
+   38
+  ],
+  [
+   "Offensive rebounds",
+   15,
+   9
+  ],
+  [
+   "Free throws made",
+   14,
+   16
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "NOP"
+ ],
+ "top": [
+  [
+   "RJ Barrett",
+   "TOR",
+   "10 of 20, 10 in the third",
+   27
+  ],
+  [
+   "Immanuel Quickley",
+   "TOR",
+   "15 in the third, 3 of 8 from three",
+   23
+  ],
+  [
+   "Jakob Poeltl",
+   "TOR",
+   "10 of 11, 9 rebounds",
+   20
+  ],
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "13 rebounds, 5 offensive",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   26,
+   17,
+   26
+  ],
+  "home": [
+   27,
+   28,
+   31,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-28-NOP-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Saddiq Bey",
+    "NOP",
+    "off the bench · 6 of 11",
+    16
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "5 of 5 at the line",
+    14
+   ],
+   [
+    "Jeremiah Fears",
+    "NOP",
+    "6 assists",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

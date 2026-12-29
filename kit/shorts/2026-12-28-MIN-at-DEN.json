@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-28-MIN-DEN.html",
+  "team": "MIN",
+  "home": false,
+  "number": "27",
+  "player": "Rudy Gobert",
+  "play_type": "jumper",
+  "three": false,
+  "build": {"tall": 1.0897, "ape": 1.0882, "mass": 1.0494},
+  "build_note": "Listed 7-1, 258 lb, No. 27 (RealGM; Wikipedia); 7-8½ wingspan at the 2013 NBA Draft Combine (Wikipedia)",
+  "kicker": "TIMBERWOLVES 113 · NUGGETS 101 · DEC 28",
+  "hook": ["Rudy Gobert from 23 feet.", "0 for 26 from three, career."],
+  "clock": "Q4 · 5:26",
+  "us": "MIN",
+  "them": "DEN",
+  "score_before": [98, 88],
+  "score_make": [100, 88],
+  "stamp": "TOE ON THE LINE",
+  "beat": ["Wolves by 12.", "Right shoe on the line: a two."],
+  "final": {"label": "FINAL", "us": "Wolves", "them": "Nuggets", "us_pts": 113, "them_pts": 101},
+  "star": {
+    "name": "Rudy Gobert",
+    "big": 20,
+    "big_label": "rebounds, 17 points",
+    "lines": ["6 assists, 5 of 7 shooting", "Ended Denver's 4-game streak"]
+  },
+  "story": "Minnesota led 98–88 with 5:26 left at Denver. Off LaMelo Ball's inbounds pass, Rudy Gobert caught it on the wing and hit a 23-foot jumper, right after his own three-point play. He thought it was his first career three, but his right shoe was on the line, so it counted for two: 100–88. He finished with 17 points and 20 rebounds.",
+  "aria": "Animated Short: Rudy Gobert's 23-foot catch-and-shoot jumper from the wing off LaMelo Ball's inbounds pass with 5 minutes 26 seconds left, making it 100–88; his right shoe was on the 3-point line, so his first career three counted as a two. The Timberwolves beat the Nuggets 113–101; Gobert had 17 points and 20 rebounds. An original illustration, not traced from footage, not to scale."
+}
