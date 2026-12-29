@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-28-CLE-BOS.html",
+ "team": "BOS",
+ "home": true,
+ "number": "11",
+ "player": "Payton Pritchard",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9359,
+  "ape": 1.0411,
+  "mass": 0.9844
+ },
+ "build_note": "Listed 6-1, 195 lb, No. 11 (RealGM); 6-4 wingspan (Sportskeeda)",
+ "kicker": "CELTICS 134 · CAVALIERS 120 · DEC 28",
+ "hook": [
+  "Payton Pritchard",
+  "beats the buzzer"
+ ],
+ "clock": "Q3 · 0:00.0",
+ "us": "BOS",
+ "them": "CLE",
+ "score_before": [
+  93,
+  93
+ ],
+ "score_make": [
+  95,
+  93
+ ],
+ "stamp": "BUZZER-BEATER",
+ "beat": [
+  "Celtics by 2 after three.",
+  "Then a 23–7 run to open the 4th."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Celtics",
+  "them": "Cavaliers",
+  "us_pts": 134,
+  "them_pts": 120
+ },
+ "star": {
+  "name": "Payton Pritchard",
+  "big": 28,
+  "big_label": "points off the bench",
+  "lines": [
+   "7 of 12 from three",
+   "Celtics: 12 straight wins"
+  ]
+ },
+ "story": "Cleveland led by 7 in the third. Boston pulled away in the 4th.",
+ "aria": "Animated Short: Payton Pritchard's floater at the third-quarter buzzer that broke a 93 to 93 tie against Cleveland. Celtics win 134 to 120, their 12th straight. An original illustration, not traced from footage, not to scale."
+}

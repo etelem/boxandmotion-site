@@ -1,0 +1,109 @@
+{
+ "headline": "Pritchard's 28 off the bench makes it 12 straight",
+ "dek": "Payton Pritchard hit 7 threes off the bench for 28 as Boston won its 12th straight.",
+ "three": [
+  [
+   "Payton Pritchard: 28 points off the bench",
+   "10 of 16 from the field, 7 of 12 from three and 5 assists, plus the floater at the third-quarter buzzer."
+  ],
+  [
+   "Celtics up 60–56 at the half, opened the 4th on a 23–7 run",
+   "Payton Pritchard and Jayson Tatum combined for 50 of 134."
+  ],
+  [
+   "Won it from three and off the bench",
+   "Threes made 21–16; assists 33–24. Boston’s bench outscored Cleveland’s 56–26."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   21,
+   16
+  ],
+  [
+   "Assists",
+   33,
+   24
+  ],
+  [
+   "Fast-break points",
+   21,
+   7
+  ],
+  [
+   "Bench points",
+   56,
+   26
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "CLE"
+ ],
+ "top": [
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 7 of 12 from three",
+   28
+  ],
+  [
+   "Jayson Tatum",
+   "BOS",
+   "7 assists, 8 of 10 at the line",
+   22
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "8 rebounds, 6 assists, 5 steals",
+   20
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "7 of 9, 7 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   30,
+   37,
+   27
+  ],
+  "home": [
+   31,
+   29,
+   35,
+   39
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-28-CLE-at-BOS.json",
+ "loser": {
+  "top": [
+   [
+    "James Harden",
+    "CLE",
+    "9 of 10 at the line",
+    24
+   ],
+   [
+    "Donovan Mitchell",
+    "CLE",
+    "5 assists",
+    24
+   ],
+   [
+    "Evan Mobley",
+    "CLE",
+    "8 rebounds · 5 assists",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
