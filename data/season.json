@@ -1,9 +1,9 @@
 {
- "updated": "after Sun, Dec 27 games",
- "updated_short": "Sun, Dec 27",
+ "updated": "after Mon, Dec 28 games",
+ "updated_short": "Mon, Dec 28",
  "standings": {
   "BOS": [
-   23,
+   24,
    8
   ],
   "PHI": [
@@ -32,7 +32,7 @@
   ],
   "CLE": [
    15,
-   17
+   18
   ],
   "IND": [
    14,
@@ -47,7 +47,7 @@
    18
   ],
   "TOR": [
-   12,
+   13,
    19
   ],
   "BKN": [
@@ -74,12 +74,12 @@
    22,
    9
   ],
-  "MEM": [
+  "MIN": [
    22,
    12
   ],
-  "MIN": [
-   21,
+  "MEM": [
+   22,
    12
   ],
   "DAL": [
@@ -88,7 +88,7 @@
   ],
   "DEN": [
    18,
-   12
+   13
   ],
   "OKC": [
    18,
@@ -98,13 +98,13 @@
    17,
    15
   ],
-  "GSW": [
+  "PHX": [
    16,
    16
   ],
-  "PHX": [
-   15,
-   16
+  "GSW": [
+   16,
+   17
   ],
   "UTA": [
    9,
@@ -112,7 +112,7 @@
   ],
   "NOP": [
    8,
-   25
+   26
   ],
   "LAC": [
    6,
@@ -142,14 +142,14 @@
   "SAS": 1,
   "LAL": 2,
   "HOU": 3,
-  "MEM": 4,
-  "MIN": 5,
+  "MIN": 4,
+  "MEM": 5,
   "DAL": 6,
   "DEN": 7,
   "OKC": 8,
   "POR": 9,
-  "GSW": 10,
-  "PHX": 11,
+  "PHX": 10,
+  "GSW": 11,
   "UTA": 12,
   "NOP": 13,
   "LAC": 14,
@@ -3227,35 +3227,41 @@
    "CLE",
    123,
    ""
+  ],
+  [
+   "2026-12-28",
+   "CLE",
+   120,
+   "BOS",
+   134,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "GSW",
+   107,
+   "PHX",
+   110,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "MIN",
+   113,
+   "DEN",
+   101,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "NOP",
+   95,
+   "TOR",
+   108,
+   ""
   ]
  ],
  "upcoming": [
-  [
-   "Mon, Dec 28",
-   "7:30 PM",
-   "NOP",
-   "TOR"
-  ],
-  [
-   "Mon, Dec 28",
-   "8:00 PM",
-   "CLE",
-   "BOS",
-   "NBC/Peacock"
-  ],
-  [
-   "Mon, Dec 28",
-   "9:00 PM",
-   "GSW",
-   "PHX"
-  ],
-  [
-   "Mon, Dec 28",
-   "10:30 PM",
-   "MIN",
-   "DEN",
-   "NBC/Peacock"
-  ],
   [
    "Tue, Dec 29",
    "7:00 PM",
@@ -3311,6 +3317,44 @@
    "HOU",
    "LAL",
    "NBC/Peacock"
+  ],
+  [
+   "Wed, Dec 30",
+   "7:00 PM",
+   "NOP",
+   "DET"
+  ],
+  [
+   "Wed, Dec 30",
+   "7:30 PM",
+   "WAS",
+   "TOR",
+   "NBA TV"
+  ],
+  [
+   "Wed, Dec 30",
+   "8:00 PM",
+   "BOS",
+   "CHI"
+  ],
+  [
+   "Wed, Dec 30",
+   "9:00 PM",
+   "NYK",
+   "UTA"
+  ],
+  [
+   "Wed, Dec 30",
+   "9:00 PM",
+   "PHI",
+   "PHX"
+  ],
+  [
+   "Wed, Dec 30",
+   "10:00 PM",
+   "HOU",
+   "GSW",
+   "NBA TV"
   ]
  ],
  "linescores": {
