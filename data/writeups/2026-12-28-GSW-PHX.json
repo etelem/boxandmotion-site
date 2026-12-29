@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 32 holds off the Warriors",
+ "dek": "Devin Booker scored 32 and the Suns held on after leading by 23.",
+ "three": [
+  [
+   "Devin Booker: 32 points, 5 threes",
+   "Devin Booker scored 17 of Phoenix’s first 21 points and had 25 by halftime."
+  ],
+  [
+   "Suns up 60–47 at the half, led by 23 in the third, then held on by 3",
+   "Devin Booker and Dejounte Murray combined for 55 of 110."
+  ],
+  [
+   "Won it on extra shots, 92 to 83",
+   "Field goals made 43–39; steals 12–8. Golden State turned it over 17 times."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   43,
+   39
+  ],
+  [
+   "Steals",
+   12,
+   8
+  ],
+  [
+   "Threes made",
+   12,
+   10
+  ],
+  [
+   "Rebounds",
+   37,
+   43
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "GSW"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "12 of 19, 5 threes",
+   32
+  ],
+  [
+   "Dejounte Murray",
+   "PHX",
+   "10 of 17, 6 assists",
+   23
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "9 rebounds",
+   21
+  ],
+  [
+   "Ryan Dunn",
+   "PHX",
+   "7 rebounds",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   21,
+   33,
+   27
+  ],
+  "home": [
+   21,
+   39,
+   31,
+   19
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-28-GSW-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Brandon Williams",
+    "GSW",
+    "career high · 13 of 15 FT in 22 minutes",
+    34
+   ],
+   [
+    "Georges Niang",
+    "GSW",
+    "7 of 9 · season high",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}
