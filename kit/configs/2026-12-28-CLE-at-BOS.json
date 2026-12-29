@@ -1,0 +1,246 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Mon, Dec 28, 2026',\n    us: 134, them: 120, record: '24–8', usName: 'Celtics', themName: 'Cavaliers',\n    quarters: [[31, 26], [29, 30], [35, 37], [39, 27]],\n    leadUs: 18, leadThem: 7,\n    star: {name: 'Payton Pritchard', stats: [['Points', 28, 30], ['Threes', 7, 10], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Payton Pritchard', pts: 28, note: 'off the bench · 7 of 12 from three'},\n      {name: 'Jayson Tatum', pts: 22, note: '7 assists · 8 of 10 at the line'},\n      {name: 'Paul George', pts: 20, note: '8 rebounds · 6 assists · 5 steals'},\n      {name: 'Neemias Queta', pts: 16, note: '7 of 9 · 7 rebounds'},\n      {name: 'Derrick White', pts: 12, note: '7 assists'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 21, them: 16},\n      {label: 'Assists', us: 33, them: 24},\n      {label: 'Fast-break points', us: 21, them: 7},\n      {label: 'Bench points', us: 56, them: 26},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 19, them: 26},\n    ],\n    next: {opp: 'at Bulls', when: 'Wed, Dec 30, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Payton Pritchard's floater at the third-quarter buzzer that broke a 93–93 tie; Boston led the rest of the way. An original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Pritchard beats the buzzer",
+  "subP": "Pritchard in the lane, end of the 3rd",
+  "subL": "Payton Pritchard in the lane, tied 93–93 at the end of the 3rd",
+  "m0": "Tied",
+  "m1": "Celtics +2",
+  "num": "11",
+  "cap1": "Pritchard’s floater at the buzzer. Celtics by 2.",
+  "cap2": "95–93 after three. Then a 23–7 run to open the 4th.",
+  "clock": [
+   2.0,
+   0.0
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Cavaliers at Celtics Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 134, Cavaliers 120 · Dec 28, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Cavaliers at', 'Celtics'] : ['Cavaliers at Celtics']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Pritchard 28 off the bench.', '12 straight wins.'] : ['Payton Pritchard hit 7 threes off the bench for 28 as Boston won its 12th straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'12 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 4 at the half,', 'opened the 4th on a 23–7 run'] : ['Celtics up 60–56 at the half, opened the 4th on a 23–7 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Cavaliers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Pritchard: 28 points', 'off the bench'] : ['Payton Pritchard: 28 points off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['10 of 16, 7 of 12 from three,', '5 assists.'] : ['10 of 16 from the field, 7 of 12 from three and 5 assists, plus the floater at the third-quarter buzzer.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Pritchard and Tatum:', '50 of the 134'] : ['Payton Pritchard and Jayson Tatum combined for 50 of 134']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and off the bench'] : ['Won it from three and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Cavaliers in gray. Boston’s bench', 'outscored Cleveland’s 56–26.'] : ['Cavaliers in gray. Boston’s bench outscored Cleveland’s 56–26.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Ended Cleveland’s four-game streak.', 'Next: a six-game road trip.'] : ['Ended Cleveland’s four-game win streak. Next: a six-game road trip, starting in Chicago.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 134 · Cavaliers 120 · Dec 28'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Pritchard beats the buzzer'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Pritchard'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 134 to 120 win over the Cavaliers: Payton Pritchard's floater at the third-quarter buzzer that broke a 93 to 93 tie, quarter-by-quarter scoring as Boston led 60 to 56 at the half and opened the fourth on a 23 to 7 run, Pritchard's 28 points off the bench with 7 threes, the top scorers, how Boston won it from three and off the bench, and the next game.",
+ "figure": {
+  "player": "Payton Pritchard",
+  "home": true,
+  "tall": 0.9359,
+  "ape": 1.0411,
+  "mass": 0.9844,
+  "label": "Payton Pritchard, listed 6-1, 195 lb, No. 11 (RealGM); 6-4 wingspan (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "James Harden",
+   24,
+   "9 of 10 at the line"
+  ],
+  [
+   "Donovan Mitchell",
+   24,
+   "5 assists"
+  ],
+  [
+   "Evan Mobley",
+   21,
+   "8 rebounds · 5 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from BBN Times' box-score analysis of Boston's 134–120 home win over Cleveland on Dec 28, 2026. All 134 Boston points and all 120 Cleveland points add up from the player lines, as do the shooting totals (47 of 94, 21 of 51 from three, 19 of 29 FT for Boston; 39 of 84, 16 of 45, 26 of 33 for Cleveland), rebounds (42–39) and assists (33–24). Field goals and threes match Field Level Media; threes and assists match NerdSports; the lines of Pritchard, Tatum, George, Queta, White, Harden, Mitchell, Mobley, Watson and Merrill match NerdSports, Field Level Media and The Boston Globe. Quarter scores (31–29–35–39 to 26–30–37–27) are from NerdSports and BBN Times; halftime 60–56 and 95–93 after three also from The Boston Globe. Fast-break points (21–7) are from NerdSports and BBN Times; bench points (56–26) from BBN Times and Field Level Media. Biggest leads: Boston 18, 118–100 with 7:05 left (The Boston Globe; Field Level Media); Cleveland 7 in the third quarter (Field Level Media; Flashscore; beIN Sports). Records and ranks are from the site's standings.",
+  "Pritchard scored 11 in the first quarter, the last three on a corner three with 2.8 seconds left for 31–26 (The Boston Globe). Peyton Watson's three with 5:45 left in the third gave Cleveland its first lead, 74–73 (The Boston Globe), and the Cavaliers went up by seven before Boston closed the quarter on a 13–4 run (Field Level Media; BBN Times). Pritchard opened the fourth with a step-back three for 98–93; Derrick White, Paul George and Jordan Walsh hit threes, Pritchard and Walsh added more, and Neemias Queta's dunk made it 118–100 with 7:05 left: Boston made six of its first seven threes of the quarter, all with Jayson Tatum on the bench (The Boston Globe). Bleacher Report calls it a 23–7 run to open the fourth. Cleveland got within nine with just over three minutes left (Field Level Media). It was Boston's 12th straight win, its longest regular-season streak since 16 in 2017-18, and ended Cleveland's four-game streak (Field Level Media; Bleacher Report). Next: Boston starts a six-game road trip at Chicago on Wednesday; Cleveland hosts the Clippers on Thursday (Field Level Media).",
+  "The play of the game is an original illustration of Payton Pritchard's shot at the end of the third quarter: Field Level Media calls it a buzzer-beating floater that gave Boston a 95–93 lead going into the fourth, and The Boston Globe a buzzer-beater in the lane for 95–93. A two-point shot to 95–93 means it was tied 93–93, so the board goes from Tied to Celtics +2. How much time was left when he started his move isn't reported: the clock on the board runs down the last 2 seconds as an illustration. The defender isn't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Pritchard's listed 6-foot-1 and 195 pounds, No. 11 (RealGM), with a 6-foot-4 wingspan (Sportskeeda), in the Celtics' home kit with his proposed look (lighter skin tone). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "BBN Times: Cavaliers vs Celtics: Pritchard Hits 7 Threes as Boston Wins 12th Straight, 134-120",
+   "https://www.bbntimes.com/society/cavaliers-vs-celtics-pritchard-hits-7-threes-as-boston-wins-12th-straight-134-120-box-score-analysis",
+   "Player box for both teams, team totals, quarter scores, bench and fast-break points"
+  ],
+  [
+   "NerdSports: Celtics Beat Cavaliers 134-120 Behind Pritchard's 28",
+   "https://nerdsports.com/2026/12/28/celtics-cavaliers-pritchard-28-game-recap/",
+   "Quarter scores, top stat lines, threes, assists, fast-break points, records, next games"
+  ],
+  [
+   "The Boston Globe: Hot fourth-quarter shooting carries Celtics to 12th straight win",
+   "https://www.bostonglobe.com/2026/12/28/sports/nba-game-score-celtics-cavaliers-td-garden/",
+   "The buzzer-beater for 95–93, the fourth-quarter threes, 118–100 at 7:05, Watson's three, halftime"
+  ],
+  [
+   "Field Level Media via Yardbarker: Payton Pritchard nets 28 off the bench, sparks Celtics past Cavaliers",
+   "https://www.yardbarker.com/nba/articles/payton_pritchard_nets_28_off_the_bench_sparks_celtics_past_cavaliers/s1_17045_44771621",
+   "Buzzer-beating floater, the 13–4 run, 18-point lead at 7:05, team shooting"
+  ],
+  [
+   "Field Level Media via World of Sports: Celtics beat Cavaliers 134-120 for 12th straight win",
+   "https://worldofsports.io/a/nba/pritchard-leads-celtics-past-cavaliers-for-12th-straight-win-5295-23128-1798528207",
+   "Streak, bench points, Cleveland within nine, next games"
+  ],
+  [
+   "Bleacher Report: Cavs vs. Celtics Game Recap, Box Score, Stats & Highlights",
+   "https://bleacherreport.com/articles/25550074-cavs-vs-celtics-game-recap-box-score-stats-highlights-harden-tatum-mitchell-george",
+   "23–7 run to open the fourth, records, East standing"
+  ],
+  [
+   "Flashscore: Celtics continue to roll with 12th straight win as Pritchard shines",
+   "https://www.flashscore.co.za/news/nba-recap-december-28-2026/4hwjXiKa/",
+   "Cleveland's seven-point lead, the night's other scores"
+  ],
+  [
+   "beIN Sports: Celtics beat Cavaliers for 12th straight win",
+   "https://www.beinsports.com/en-mena/basketball/nba/articles-video/celtics-beat-cavaliers-for-12th-straight-win-2026-12-29",
+   "Cleveland's seven-point lead, second source for the top lines"
+  ],
+  [
+   "RealGM: Payton Pritchard",
+   "https://basketball.realgm.com/player/Payton-Pritchard/FAQ/59506",
+   "Listed height, weight, No. 11"
+  ],
+  [
+   "Sportskeeda: How much is Payton Pritchard's wingspan?",
+   "https://www.sportskeeda.com/basketball/payton-pritchard-wingspan",
+   "Wingspan"
+  ]
+ ]
+}
