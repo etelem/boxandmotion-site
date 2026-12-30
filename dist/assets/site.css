@@ -994,3 +994,29 @@ tr.fav .bar span{background:#fff}
   .cs.flow .sd:has(>.ct)>.sd-rs{grid-area:5/2/6/3;align-self:start}
 }
 @media(min-width:1100px){.hfgrid.latest{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* With him / without him (Dec 30): the inked court you can switch, then what changed (src/onoff.js, data/onoff) */
+.crumbs+.oo{margin-top:-36px}
+.oo{display:grid;gap:14px}.oo *{min-width:0}.oo-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.oo .h1{font-size:clamp(38px,10.4vw,72px);margin:4px 0 10px}.oo .lead{max-width:40ch}
+.oo-stage{border-radius:28px;overflow:hidden;background:#1d3566;align-self:start}.oo-stage canvas{display:block;width:100%;aspect-ratio:400/438;cursor:pointer;touch-action:manipulation}
+.oo-ctl{display:grid;gap:12px;align-content:start}
+.oo-sw{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border-radius:999px;padding:5px}
+.oo-sw button{border:0;background:none;border-radius:999px;min-height:52px;font:650 18px 'Archivo',sans-serif;color:var(--ink);cursor:pointer}.oo-sw [aria-pressed=true]{background:var(--ink);color:#fff}
+.oo-sw.min button{min-height:44px;font-size:15px}.oo-sw.min [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(17,18,20,.15)}
+.oo button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.oo-say{margin:6px 0 0;min-height:5.4em;font-size:17px}.oo-say b{display:block;font:650 21px/1.2 'Archivo',sans-serif;margin-bottom:4px}
+.oo-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0}.oo-key i{display:inline-block;width:13px;height:13px;border-radius:50%;border:2px solid #0c0720;background:#f57c1f;vertical-align:-1px;margin-right:6px}.oo-key i.m{background:#f6e3c4;opacity:.75}
+.oo-credit{margin:0;font-size:15px}.oo-credit a{color:var(--or-ink)}
+.oo-snd{flex:none;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 14px 'Archivo',sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.oo-snd.on{background:#111214;border-color:#111214;color:#fff}.oo-snd .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}.oo-snd .eq i{display:block;width:3px;height:5px;border-radius:2px;background:var(--or)}
+.oo-snd.on.live .eq i{animation:eqb .9s ease-in-out infinite}.oo-snd.on .eq i:nth-child(2){animation-delay:-.3s}.oo-snd.on .eq i:nth-child(3){animation-delay:-.6s}
+@media(prefers-reduced-motion:reduce){.oo-snd.on .eq i{animation:none!important;height:10px}}
+.oo-ch{display:grid;gap:34px;margin-top:24px}.oo-ch h3{font:600 22px 'Archivo',sans-serif;letter-spacing:-.02em;margin:12px 0 4px}.oo-ch p{margin:0}
+.oo-pair{display:flex;align-items:center;gap:12px;font:800 62px/1 'Archivo',sans-serif;font-stretch:75%;letter-spacing:-.02em}.oo-pair s{text-decoration:none;color:#8d929b}.oo-pair em{font-style:normal;color:var(--or)}.oo-pair svg{width:26px;flex:none}.oo-ch .oo-lab{font-size:14px;margin-top:4px}
+.oo-yr{background:var(--ink);color:#fff;border-radius:34px;padding:clamp(26px,5vw,52px);display:grid;gap:26px}.oo-yr p{color:#c3c7cf;margin:0;max-width:34ch;font-size:17px}
+.oo-row{display:grid;grid-template-columns:74px 1fr;align-items:center;gap:12px;margin:10px 0;font-variant-numeric:tabular-nums}.oo-bar{height:46px;border-radius:0 12px 12px 0;background:#4a4f59;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;font:800 22px 'Archivo',sans-serif}.oo-row:last-child .oo-bar{background:var(--or);color:#111214}
+.oo-two{display:grid;gap:44px}.oo-two p{margin:12px 0 0;font-size:17px;max-width:56ch}
+.oo-tb{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}.oo-tb th,.oo-tb td{padding:12px 4px;border-bottom:1px solid var(--line);text-align:right;font-size:16px}.oo-tb th{font-size:14px;font-weight:500;color:var(--dim);vertical-align:bottom}.oo-tb th:first-child,.oo-tb td:first-child{text-align:left;padding-left:0}.oo-tb td:not(:first-child){white-space:nowrap}.oo-tb b{color:var(--or-ink)}
+@media(min-width:900px){.oo{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:48px;grid-template-rows:auto 1fr}.oo-stage{grid-row:1/3;grid-column:1}.oo-head{grid-column:2}.oo-ctl{grid-column:2;gap:16px}.oo .h1{font-size:clamp(46px,5vw,66px)}
+  .oo-ch{grid-template-columns:repeat(3,1fr);gap:40px}.oo-yr{grid-template-columns:1fr 1.25fr;align-items:center}.oo-two{grid-template-columns:1fr 1.15fr;gap:72px}}

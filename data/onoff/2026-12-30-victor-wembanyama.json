@@ -1,0 +1,26 @@
+{
+ "slug": "victor-wembanyama", "player": "Victor Wembanyama", "last": "Wembanyama", "team": "SAS",
+ "published": "2026-12-30T16:00", "through": "Dec 29", "anim": "onoff-victor-wembanyama.html",
+ "title": "Take Wembanyama off the floor",
+ "headline": ["Take Wembanyama", "off the floor."],
+ "lede": "The Spurs are an NBA-best 29-6. Watch 100 shots move when he sits.",
+ "dek": "Tap him off the floor and watch 100 shots move. With him, the Spurs win their minutes by 20.2 per 100 possessions. Without him, they lose them.",
+ "figure": {"num": "1", "skin": "#7a5038", "hs": "tousled", "hair": "#16110d", "strand": "#2b2019", "mass": 0.86, "scale": 0.52, "kit": {"j": "#f4f6f8", "j2": "#15171c", "n": "#15171c", "no": "#c4ced4", "s": "#f4f6f8", "ac": "#15171c"}},
+ "margin": {"on": 20.2, "off": -1.3},
+ "shots": {
+  "def": {"on": {"pts": 100.5, "heat": 0, "f": [27.1, 23.5, 11.0, 10.1, 28.3], "a": [58.2, 37.5, 33.5, 35.9, 32.5]},
+          "off": {"pts": 117.3, "heat": 0.78, "f": [32.4, 25.0, 7.8, 9.8, 25.0], "a": [64.2, 45.1, 48.9, 31.1, 37.7]}},
+  "ofn": {"on": {"pts": 120.7, "heat": 1, "f": [36.4, 15.2, 9.1, 12.6, 26.7], "a": [69.1, 42.1, 44.2, 36.2, 34.9]},
+          "off": {"pts": 116.0, "heat": 0.43, "f": [26.4, 28.6, 6.6, 12.1, 26.3], "a": [66.2, 43.8, 29.8, 32.2, 34.9]}}},
+ "changes": [
+  {"on": "27", "off": "32", "label": "opponents’ shots at the rim, per 100", "title": "The rim", "text": "They get there more, and make 64% instead of 58%."},
+  {"on": "36%", "off": "46%", "label": "opponents’ accuracy on midrange shots", "title": "The in-between shot", "text": "With him on, they settle for more long twos and miss two of every three. With him off, those start to fall."},
+  {"on": "36", "off": "26", "label": "the Spurs’ own shots at the rim, per 100", "title": "Their own easy ones", "text": "San Antonio gives up ten shots at the rim, and short midrange shots take their place."}],
+ "seasons": {"title": "Bigger every year", "text": "How much better the Spurs are per 100 possessions with Wembanyama on the floor than off it.", "rows": [["2023-24", 6.7], ["2024-25", 10.2], ["2025-26", 15.2], ["2026-27", 21.5]]},
+ "caveat": {"title": "Is it all him?", "text": ["Probably not. His biggest lineups are with the Spurs’ other regulars, so some of the credit is theirs.", "One fairer test keeps the other four the same. With Castle, Harper, Vassell and Champagnie, opponents have an effective field goal percentage of 52.7% with Wembanyama at center, and 52.7% with Luke Kornet. That’s shooting only, over small samples: 240 possessions and 115."]},
+ "sources": [["Cleaning the Glass: Victor Wembanyama on/off", "https://cleaningtheglass.com/stats/player/5213/onoff", "Points per 100 possessions, shot zones and accuracy, 2023-24 to 2026-27"],
+             ["Cleaning the Glass: Spurs lineups", "https://cleaningtheglass.com/stats/team/27/lineups?on=5213", "Possessions (2,005 with him, 1,259 without) and the five-man groups"]],
+ "short": {"total": 18.2, "poster": 2.3,
+  "events": [[3.0, "def", "off"], [8.0, "ofn", "on"], [11.3, "ofn", "off"], [14.6, "def", "on"]],
+  "beats": [[-1, 4.2, "TAKE WEMBANYAMA", "OFF THE FLOOR."], [4.3, 7.9, "OPPONENTS’ RIM SHOTS", "27 → 32 PER 100"], [8.3, 11.2, "THE SPURS WITH HIM", "36 RIM SHOTS PER 100"], [11.7, 14.5, "THE SPURS WITHOUT HIM", "26 RIM SHOTS PER 100"], [15.0, 18.2, "A 21.5-POINT SWING", "HIS BIGGEST YET"]]}
+}

@@ -288,6 +288,11 @@ if os.path.isdir("data/whatchanged"):
     for fn in sorted(os.listdir("data/whatchanged")):
         if fn.endswith(".json"): WHY.append(json.load(open(f"data/whatchanged/{fn}")))
 WHY.sort(key=lambda x: x["published"], reverse=True)
+ONOFF = []   # "With him / without him" (Dec 30): one star, 100 shots by zone, what moves when he leaves the floor (kit/make_onoff.py)
+if os.path.isdir("data/onoff"):
+    for fn in sorted(os.listdir("data/onoff")):
+        if fn.endswith(".json"): ONOFF.append(json.load(open(f"data/onoff/{fn}")))
+ONOFF.sort(key=lambda x: x["published"], reverse=True)
 
 def _thumb(anim):
     j = os.path.splitext(anim)[0] + ".jpg"
@@ -302,9 +307,10 @@ LEARN = ([("2026-11-07", "report", "Luka Dončić: 40 a night", "Scouting report
          + [(x["published"], "xo", x["title"], "X's & O's · the playbook", f'xo/{x["slug"]}/index.html', _thumb(x["anim"])) for x in XO]
          + [(P["published"], "report", P["name"], f"Scouting report · {T[P['team']]['name']}", f'players/{P["slug"]}/index.html', _thumb(P["move"]["anim"])) for P in PLAYERS]
          + [(x["published"], "trend", x["title"], f"Trend board · {T[x['team']]['name']}", f'trends/{x["slug"]}/index.html', _thumb(x["anim"])) for x in TRENDS]
-         + [(x["published"], "why", x["title"], f"What changed · {T[x['team']]['name']}", f'changed/{x["slug"]}/index.html', _thumb(x["anim"]) if x.get("anim") else None) for x in WHY])
+         + [(x["published"], "why", x["title"], f"What changed · {T[x['team']]['name']}", f'changed/{x["slug"]}/index.html', _thumb(x["anim"]) if x.get("anim") else None) for x in WHY]
+         + [(x["published"], "onoff", x["title"], f"With / without · {T[x['team']]['name']}", f'without/{x["slug"]}/index.html', _thumb(x["anim"])) for x in ONOFF])
 LEARN.sort(key=lambda x: x[0], reverse=True)
-KINDS = [("all", "All"), ("move", "Moves"), ("xo", "X’s & O’s"), ("board", "Coach’s board"), ("trend", "Trends"), ("why", "What changed"), ("report", "Scouting reports")]
+KINDS = [("all", "All"), ("onoff", "With / without"), ("move", "Moves"), ("xo", "X’s & O’s"), ("board", "Coach’s board"), ("trend", "Trends"), ("why", "What changed"), ("report", "Scouting reports")]
 # the library as a feed on home (owner, Nov 15): each piece is its own section with its animation playing (?short=1 = the vertical cut)
 FEED_INFO = {}   # href -> (anim file, one line)
 for m in MOVES: FEED_INFO[f'moves/{m["slug"]}/index.html'] = (m["anim"], m.get("dek", ""))
@@ -314,8 +320,9 @@ for b in BOARDS: FEED_INFO.setdefault(f'coaches/{b["coach_slug"]}/index.html', (
 for P in PLAYERS: FEED_INFO[f'players/{P["slug"]}/index.html'] = (P["move"]["anim"], P.get("dek", ""))
 for x in WHY:
     if x.get("anim"): FEED_INFO[f'changed/{x["slug"]}/index.html'] = (x["anim"], x.get("dek", ""))
+for x in ONOFF: FEED_INFO[f'without/{x["slug"]}/index.html'] = (x["anim"], x.get("dek", ""))
 FEED_INFO.setdefault("players/luka-doncic/index.html", ("luka-stepback.html", "40 a night, and the step-back three that gets him there."))
-KIND_WORD = {"move": "Watch the move", "xo": "Break down the play", "board": "See the play", "trend": "See the answer", "why": "See what changed", "report": "Read the report"}
+KIND_WORD = {"onoff": "Take him off", "move": "Watch the move", "xo": "Break down the play", "board": "See the play", "trend": "See the answer", "why": "See what changed", "report": "Read the report"}
 def feed_item(R, item):
     pub, kind, title, sub, href, img = item
     anim, dek = FEED_INFO.get(href, (None, ""))
@@ -506,6 +513,7 @@ client = {"teams": {c: {"name": T[c]["name"], "city": T[c]["city"], "slug": T[c]
           "last": last_line(c), "next": next_game(c)} for c in T}}
 open(f"{OUT}/assets/data.js", "w").write("window.BM=" + json.dumps(client, ensure_ascii=False) + ";")
 shutil.copy("src/site.css", f"{OUT}/assets/site.css"); shutil.copy("src/site.js", f"{OUT}/assets/site.js")
+if ONOFF: open(f"{OUT}/assets/onoff.js", "w").write("(()=>{\n" + open("src/onoff-ink.js").read() + open("src/onoff.js").read() + "})();\n")
 
 # ---- home ----
 R = ""
@@ -1530,6 +1538,35 @@ for x in WHY:
 <div class="row">{short_btn(x.get("youtube"))}<a class="pill" href="{R}teams/{t['slug']}/index.html">{E(t['name'])} page →</a><a class="pill" href="{R}learn/index.html">More in the Film Room →</a></div>
 {closer(R)}'''
     page(f"changed/{x['slug']}/index.html", f"{x['title']} · Box & Motion Hoops", body, active="Learn", desc=x["dek"])
+
+# ---- "With him / without him" (data/onoff/*.json): the interactive court (src/onoff.js) plus what changed, in words and big numbers ----
+OO_ARR = '<svg viewBox="0 0 26 14" aria-label="to"><path d="M1 7h22M17 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>'
+OO_ZONES = ["At the rim", "Short midrange", "Long midrange", "Corner threes", "Threes above the break"]
+for x in ONOFF:
+    t = T[x["team"]]; a, b = x["shots"]["def"]["on"], x["shots"]["def"]["off"]; r0 = lambda v: int(v + .5)
+    pay = json.dumps({k: x[k] for k in ("player", "through", "figure", "margin", "shots")} | {"nick": t["name"]}, ensure_ascii=False).replace("</", "<\\/")
+    ch = "".join(f'<div><p class="oo-pair"><s>{E(q["on"])}</s>{OO_ARR}<em>{E(q["off"])}</em></p><p class="dim oo-lab">{E(q["label"])}</p><h3>{E(q["title"])}</h3><p class="dim">{E(q["text"])}</p></div>' for q in x["changes"])
+    Y = x["seasons"]; top = max(v for _, v in Y["rows"])
+    yr = "".join(f'<div class="oo-row"><span>{E(y)}</span><div class="oo-bar" style="width:{v / top * 100:.1f}%">+{v}</div></div>' for y, v in Y["rows"])
+    tb = "".join(f'<tr><td>{z}</td><td>{r0(a["f"][i])} → <b>{r0(b["f"][i])}</b></td><td>{r0(a["a"][i])} → <b>{r0(b["a"][i])}</b></td></tr>' for i, z in enumerate(OO_ZONES))
+    body = f'''{learn_crumbs(R, f'<a href="{R}teams/{t["slug"]}/index.html">{E(t["name"])}</a>', "<span>With / without</span>")}
+<section class="oo" data-onoff><script type="application/json">{pay}</script>
+<div class="oo-head"><div class="oo-top"><p class="k">With him / without him</p><button type="button" class="oo-snd" data-k="snd" data-src="{R}audio/courtside-breakbeat.mp3" aria-pressed="false" aria-label="Turn music on"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">Music</span></button></div>
+<h1 class="h1">{E(x["headline"][0])}<br><b>{E(x["headline"][1])}</b></h1><p class="lead">{E(x["lede"])}</p></div>
+<div class="oo-stage"><canvas role="img" aria-label="Inked half court with 100 shots drawn by zone. {E(x["player"])} stands at the rim and runs off when you choose Without him. Data: Cleaning the Glass."></canvas></div>
+<div class="oo-ctl"><div class="oo-sw" role="group" aria-label="{E(x["last"])} on or off the floor"><button type="button" data-k="on" aria-pressed="true">With him</button><button type="button" data-k="off" aria-pressed="false">Without him</button></div>
+<div class="oo-sw min" role="group" aria-label="Whose shots"><button type="button" data-k="def" aria-pressed="true">Opponents’ shots</button><button type="button" data-k="ofn" aria-pressed="false">{E(t["name"])}’ shots</button></div>
+<p class="oo-say" data-k="say" aria-live="polite"></p>
+<p class="oo-key dim"><span><i></i>Goes in</span><span><i class="m"></i>Misses</span><span>Numbers = shots out of 100 from each zone</span></p>
+<p class="oo-credit">Data: <a href="{E(x["sources"][0][1])}" target="_blank" rel="noopener">Cleaning the Glass</a>, through {E(x["through"])}</p></div></section>
+<section><h2 class="h2">What changes when he sits.</h2><div class="oo-ch">{ch}</div></section>
+<section class="oo-yr"><div><h2 class="h2">{E(Y["title"])}.</h2><p>{E(Y["text"])}</p></div><div>{yr}</div></section>
+<section class="oo-two"><div><h2 class="h2">{E(x["caveat"]["title"])}</h2>{"".join(f"<p>{E(p)}</p>" for p in x["caveat"]["text"])}</div>
+<div><h2 class="h2">Zone by zone.</h2><table class="oo-tb"><thead><tr><th>Opponents’ shots,<br>with him → <b>without</b></th><th>Share of<br>shots, %</th><th>Go in, %</th></tr></thead><tbody>{tb}</tbody></table></div></section>
+{sources_toggle(x["sources"], note=f"Regular season through {x['through']}, without garbage time. Cleaning the Glass lists his on-court numbers and the on/off difference, so most “without” numbers here are one minus the other. Original illustration, not to scale: each ball is in the right zone, and its exact spot there is ours.")}
+<div class="row">{short_btn(x.get("youtube"))}<a class="pill" href="{R}teams/{t['slug']}/index.html">{E(t['name'])} page →</a><a class="pill" href="{R}learn/index.html">More in the Film Room →</a></div>
+{closer(R)}<script defer src="{R}assets/onoff.js"></script>'''
+    page(f"without/{x['slug']}/index.html", f"{x['player']} on/off: {x['title']} · Box & Motion Hoops", body, active="Learn", desc=x["dek"] + " Data: Cleaning the Glass.")
 
 # ---- coach: Redick ----
 body = f'''{learn_crumbs(R, f'<a href="{R}teams/lakers/index.html">Lakers</a>', "<span>JJ Redick</span>")}

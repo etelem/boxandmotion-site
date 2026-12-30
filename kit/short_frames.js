@@ -47,6 +47,7 @@ const FPS = 30, HOLD = process.env.HOLD != null ? +process.env.HOLD : 0, XF = 0.
   // snapshot of the opening frame, laid over the page during the loop-back blend
   if (L && !L.native) await p.evaluate((st) => { window.__A.render(st); const w = document.querySelector('.wrap');
     const c = w.cloneNode(true); c.id = 'bmopen'; c.querySelectorAll('#slowtag,#bmstrip').forEach((n) => n.remove());
+    { const from = w.querySelectorAll('canvas'); c.querySelectorAll('canvas').forEach((n, i) => n.getContext('2d').drawImage(from[i], 0, 0)); }   // a cloned canvas comes out blank: copy its pixels
     const cs = getComputedStyle(w), bs = getComputedStyle(document.body), src = (cs.backgroundImage !== 'none' || cs.backgroundColor !== 'rgba(0, 0, 0, 0)') ? cs : bs;
     Object.assign(c.style, {position: 'absolute', left: 0, top: 0, width: w.offsetWidth + 'px', height: w.offsetHeight + 'px', margin: 0, opacity: 0, pointerEvents: 'none',
       backgroundColor: src.backgroundColor === 'rgba(0, 0, 0, 0)' ? '#111214' : src.backgroundColor, backgroundImage: src.backgroundImage, backgroundSize: src.backgroundSize});
