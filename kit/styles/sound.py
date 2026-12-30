@@ -81,21 +81,24 @@ if MOVE in('drive','reverse','eurostep'): fx(bounce(.62),MK-.625,.75); fx(bell(8
 if MOVE=='dunk': fx(clunk(),MK-.02,1.5,0,.4); fx(boom(1.2,48),MK-.01,.9,0,.3)
 fx(swish(),MK-.04,.8 if MOVE=='dunk' else 1.7,0,.35); fx(boom(1.6),MK,1.2,0,.35); fx(whoosh(.9,5000,300,.15),MK,.7)
 hit=lambda a,g=1:(fx(kick(1.1,46,.2),a+.06,.8*g),fx(clap(),a+.06,.5*g))
-for a in(MK+.12,MK+.43,7.62,8.16,15-1.25,14.0625,14.375): hit(a)
+SC=ARC=='scout'
+for a in((MK+.12,MK+.43,7.56,9.44,11.31,14.6,15.22,15.84) if SC else (MK+.12,MK+.43,7.62,8.16,15-1.25,14.0625,14.375)): hit(a)
 fx(whoosh(.3,300,3000),7.35,.6); LD=6.4 if MOVE=='floater' else 6.68; fx(bounce(1.3),LD if STAY else 7.52,.6);
 if STAY: fx(lp(kick(.8,60,.08,60),900),LD,1.1); fx(squeak(.9),LD+.04,.3,-.1)   # he lands under the rim
 if MOVE=='reverse': fx(whoosh(.5,250,4200,.5),3.7,.7,.2,.3)   # the cut to behind the glass
 if MOVE=='dunk': fx(whoosh(.42,350,5200,.8),MK+.14,1.,0,.2)   # the ball coming at the lens
 fx(whoosh(.4,2500,300),9.2,.6)
-if ARC=='quarters':
+if SC:   # scouting report: the three steps, then his week
+    fx(bell(79,1.),10.4,.3,.2,.4); fx(bell(88,1.4),13.74,.4,.1,.8); fx(whoosh(.7,400,3500,.35),13.75,.6,.2,.4); fx(whoosh(.35,300,3000),11.0,.5); fx(whoosh(.35,300,3000),14.1,.6)
+elif ARC=='quarters':
     for i in range(BARS-1): z=9.375+.15+i*2.1/(BARS-1); fx(kick(.9,46,.14),z,.7); fx(clap(),z,.35); fx(bell(67+i*3,.9),z,.32,-.4+.8*i/max(1,BARS-2),.4)
 elif ARC=='comeback':
     for i in range(CNT): fx(kick(.6,55,.08,40),9.475+i*.08,.45); fx(bell(55-i,.4),9.475+i*.08,.2,-.5+(i%3)*.5,.4)
     for k,(z,n) in enumerate(((.9375,72),(1.5625,76),(2.1,79))): fx(bell(n,1.),9.375+z,.4,0,.5); fx(kick(.9,46,.14),9.375+z,.7); fx(clap(),9.375+z,.4)
-else:
+elif CNT:
     for i in range(CNT): z=9.475+i*1.9/CNT; fx(bell(60-i,.5),z,.3,-.5+(i%3)*.5,.4); fx(kick(.6,55,.08,40),z,.5)
 fx(riser(.6,200,5000),11.27,.8); fx(boom(1.6),11.875,1.2,0,.4); hit(12.25,.8); fx(bell(86,1.6),11.875,.35,0,.6)
-fx(whoosh(.5,250,6000,.5),13.2,.8,0,.4); fx(boom(.7,46),16.875,.9); fx(clap(),16.95,.5); fx(clap(),17.2,.45); hit(17.5,.7); hit(17.78,.9)
+SC or fx(whoosh(.5,250,6000,.5),13.2,.8,0,.4); fx(boom(.7,46),16.875,.9); fx(clap(),16.95,.5); fx(clap(),17.2,.45); hit(17.5,.7); hit(17.78,.9)
 fx(whoosh(.4,2500,300),19.2,.5); fx(whoosh(.4,300,2500,.8),22.25,.4)
 n=int(SR*2.4); q=np.arange(n)/SR; I=np.stack([lp(rng.standard_normal(n),5000) for _ in range(2)],1)*np.exp(-q/.5)[:,None]; I/=np.sqrt((I**2).sum(0)); rv=np.stack([fftconvolve(wet[:,k],I[:,k])[:len(wet)] for k in(0,1)],1)
 n0=int(S['t0']*SR); mx=np.tanh((music+(dry+rv)[:N]*.55)*.95); mx*=.9/np.max(np.abs(mx)); wavfile.write(OUT,SR,(mx[n0:]*np.minimum(1,np.arange(len(mx)-n0)/400)[:,None]*32767).astype(np.int16))
