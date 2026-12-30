@@ -1155,7 +1155,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
               + f'<div class="cs-phone"><video data-mv src="{R}reels/{g["key"]}/moment.mp4" poster="{R}reels/{g["key"]}/moment.jpg" muted loop playsinline preload="none" aria-label="The play of the game, drawn in motion"></video></div>{foot}</section>')
     m = (links or {}).get("moment")
     # official accounts only; add a team's own handle here when a clip comes from the team
-    X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers"}
+    X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers", "atlhawks": "Hawks", "hornets": "Hornets"}
     xm = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", (m or {}).get("x") or "")
     if xm and xm.group(1).lower() not in X_BY: xm = None
     if xm:
