@@ -1067,21 +1067,21 @@ def side_section(i, kick, h3, txt, rows, color, other_rows, other_name, lo, cap_
     parts.append(who_led(scorer_rows, color, d_who))
     return "".join(parts) + "</section>"
 
-# official accounts only; add a team's own handle here when a clip comes from the team
-X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers", "atlhawks": "Hawks", "hornets": "Hornets"}
+# official accounts only: the NBA and the 30 teams
+X_BY = {"nba": "NBA", "atlhawks": "Hawks", "celtics": "Celtics", "brooklynnets": "Nets", "hornets": "Hornets", "chicagobulls": "Bulls", "cavs": "Cavaliers", "dallasmavs": "Mavericks", "nuggets": "Nuggets", "detroitpistons": "Pistons", "warriors": "Warriors", "houstonrockets": "Rockets", "pacers": "Pacers", "laclippers": "Clippers", "lakers": "Lakers", "memgrizz": "Grizzlies", "miamiheat": "Heat", "bucks": "Bucks", "timberwolves": "Timberwolves", "pelicansnba": "Pelicans", "nyknicks": "Knicks", "okcthunder": "Thunder", "orlandomagic": "Magic", "sixers": "76ers", "suns": "Suns", "trailblazers": "Trail Blazers", "sacramentokings": "Kings", "spurs": "Spurs", "raptors": "Raptors", "utahjazz": "Jazz", "washwizards": "Wizards"}
 def x_post(url):
     """(post id, account name) for an official account's post on X, else None"""
     m = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", url or "")
     return (m.group(2), X_BY[m.group(1).lower()]) if m and m.group(1).lower() in X_BY else None
 
-def star_clip(g, L):
-    """The star's own plays (links.json "star"): sits inside his night section, so the deciding play keeps its own spot."""
-    p = x_post(((L or {}).get("star") or {}).get("x"))
+def x_clip(g, L, key="star", label="STAR PLAYER HIGHLIGHTS"):
+    """One X clip from links.json. "star" sits inside his night section, so the deciding play keeps its own spot."""
+    p = x_post(((L or {}).get(key) or {}).get("x"))
     if not p: return ""
     t = T[g["win"]]; by = E(p[1]); of = E(poss(p[1])).replace("’", "&#39;")
     return (f'<div class="mo-x" data-xid="{p[0]}" data-by="{by}" data-fallback="">'
             f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{t["c1"]} 0%,{t["dark"]} 70%,#111214 100%)" aria-label="Watch the clip: the {of} post on X">'
-            f'{COURT}<span class="pchip">STAR PLAYER HIGHLIGHTS · {by.upper()} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
+            f'{COURT}<span class="pchip">{label} · {by.upper()} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
             f'<span class="pcap"><b>Watch the clip</b><span>The {of} clip on X.</span></span></button></div>')
 
 def star_section(i, g, f, color, clip=""):
@@ -1136,7 +1136,12 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         src = f"{R}reels/{g['key']}/index.html?embed=1&clip={sid}&hold=1{q}"
         return (f'<section class="cs-card reel" data-card="{{i}}"><div class="cs-kick">{E(kick)}</div><h3 class="sr-only">{E(h3)}</h3>'
                 f'<div class="cs-reel"><iframe data-src="{src}" title="{E(kick)}: {E(h3)}" tabindex="-1"></iframe></div>{foot}</section>')
+    def own(key, kick):
+        # "game" (a package of the whole game) and "coach" (a coach speaking about this game): a card of their own, title required
+        t = ((links or {}).get(key) or {}).get("title"); cl_ = x_clip(g, links, key, kick.upper()) if t else ""
+        return f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">{E(kick)}</div><h3>{E(t)}</h3>{cl_}</section>' if cl_ else ""
     secs.append(scene("Final score", "final", f"{W} {ws}, {L} {lsc}"))
+    secs.append(own("game", "Highlights"))
     fh = FLOW_HEAD.get(g["key"])
     fl = scene("Game of runs · score by quarter", "flow", "Score by quarter")
     if fl and fh:
@@ -1158,7 +1163,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
     final_txt = f"Enough to win {ws}–{lsc}." if ws - lsc <= 5 else ""
     secs.append(side_section("{i}", f"How the {W} won it", h3w, "", won, cw, lost, L, False, True, wtop, W, final_txt))
     # a star clip goes in the page's star section; one of another player ("title" set) gets its own card, still before the moment
-    st = (links or {}).get("star") or {}; sclip = star_clip(g, links)
+    st = (links or {}).get("star") or {}; sclip = x_clip(g, links)
     ss = star_section("{i}", g, f, cw, "" if st.get("title") else sclip)
     secs.append(ss)
     if sclip and st.get("title"):
@@ -1220,6 +1225,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E((pname or "The play") + ".")}</h3>'
               + (f'<p>{E(pdesc)}</p>' if pdesc else "") + f'<div class="cs-phone"><iframe data-src="{clip}" title="The play of the game, drawn" allow="autoplay"></iframe></div>{foot}</section>')
     secs.append(mo)
+    secs.append(own("coach", "Coaches corner"))
     ltop = [r for r in ((f.get("loser") or {}).get("top") or []) if r[1] == l]
     zl, exl = _pick(lost, "", always_extra=True)
     words = [ZONE_WORD[z] for z, *_ in zl] + [EXTRA[lb][1] for lb, *_ in exl]
