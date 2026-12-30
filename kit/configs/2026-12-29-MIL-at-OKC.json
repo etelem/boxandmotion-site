@@ -1,0 +1,225 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 116, them: 104, record: '19–14', usName: 'Thunder', themName: 'Bucks',\n    quarters: [[30, 25], [32, 22], [26, 30], [28, 27]],\n    leadUs: 24, leadThem: 4,\n    star: {name: 'Shai Gilgeous-Alexander', stats: [['Points', 40, 45], ['Rebounds', 2, 5], ['Assists', 9, 10]]},\n    scorers: [\n      {name: 'Shai Gilgeous-Alexander', pts: 40, note: '17 of 25 · 9 assists'},\n      {name: 'Isaiah Hartenstein', pts: 16, note: '7 of 8 · 8 rebounds'},\n      {name: 'Jared McCain', pts: 16, note: '3 threes'},\n      {name: 'Aday Mara', pts: 13, note: 'off the bench · 11 rebounds'},\n      {name: 'Bennett Stirtz', pts: 13, note: 'off the bench · 3 threes'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 42, them: 34},\n      {label: 'Field goals made', us: 43, them: 36},\n      {label: 'Steals', us: 9, them: 6},\n      {label: 'Fast-break points', us: 11, them: 8},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 13, them: 17},\n      {label: 'Rebounds', us: 34, them: 38},\n    ],\n    next: {opp: 'vs Heat', when: 'Thu, Dec 31, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Shai Gilgeous-Alexander's layup with 5.9 seconds left in the first half that made it 62–47 at the break and gave him 17. Drawn with the house template as a finish in the lane: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Shai before the half",
+  "subP": "Shai in the lane, 5.9 left in the 2nd",
+  "subL": "Shai Gilgeous-Alexander in the lane, Thunder up 60–47 with 5.9 seconds left in the half",
+  "m0": "Thunder +13",
+  "m1": "Thunder +15",
+  "num": "2",
+  "cap1": "Shai’s layup. Thunder by 15.",
+  "cap2": "62–47 at the half. Then the first 7 points of the 3rd.",
+  "clock": [
+   8.9,
+   5.9
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Thunder Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 116, Bucks 104 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Thunder'] : ['Bucks at Thunder']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Shai scores 40', 'in his return.'] : ['Shai Gilgeous-Alexander scored 40 on 17 of 25 in his return from a sprained ankle.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder up 15 at the half,', 'led by as many as 24'] : ['Thunder up 62–47 at the half, led by as many as 24']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Thunder ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Shai: 40 points', 'on 17 of 25'] : ['Shai Gilgeous-Alexander: 40 points on 17 of 25']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['17 of 25, 3 of 3 from three,', '9 assists, 3 steals.'] : ['17 of 25 from the field, 3 of 3 from three, 9 assists and 3 steals, back from a sprained ankle.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Shai and Hartenstein:', '56 of the 116'] : ['Shai Gilgeous-Alexander and Isaiah Hartenstein combined for 56 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the paint', 'and the steals'] : ['Won the paint and the steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Oklahoma City', 'scored 42 in the paint to 34.'] : ['Bucks in gray. Oklahoma City outscored Milwaukee 42–34 in the paint.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Heat’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Milwaukee has lost 11 straight.', 'OKC: 8 wins in its last 10.'] : ['Milwaukee has lost 11 straight. Oklahoma City has won 8 of its last 10.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 116 · Bucks 104 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Shai before the half'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Shai'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 190, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 222, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 116 to 104 win over the Bucks: Shai Gilgeous-Alexander's layup with 5.9 seconds left in the first half for a 62 to 47 lead, quarter-by-quarter scoring as Oklahoma City led by as many as 24 and held off a 13 to 0 Milwaukee run, Gilgeous-Alexander's 40 points on 17 of 25 with 9 assists in his return from a sprained ankle, the top scorers, how Oklahoma City won the paint and the steals, and the next game.",
+ "figure": {
+  "player": "Shai Gilgeous-Alexander",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0641,
+  "mass": 0.9523,
+  "label": "Shai Gilgeous-Alexander, listed 6-6, 195 lb, 6-11 wingspan (Wikipedia, Basketball-Reference), No. 2"
+ },
+ "loser_top": [
+  [
+   "Brayden Burries",
+   24,
+   "7 of 14 · 3 steals"
+  ],
+  [
+   "Tyler Herro",
+   21,
+   "5 of 9 from three"
+  ],
+  [
+   "Kel'el Ware",
+   17,
+   "10 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' game page for Oklahoma City's 116–104 home win over Milwaukee on Dec 29, 2026, checked line by line against MySportSurge's box score. All 116 Oklahoma City points and all 104 Milwaukee points add up from the player lines, as do the shooting totals (43 of 82, 13 of 31 from three, 17 of 22 FT for Oklahoma City; 36 of 78, 17 of 41, 15 of 19 for Milwaukee), rebounds (34–38), assists (28 each), steals (9–6), points in the paint (42–34) and fast-break points (11–8). Turnovers differ by one between sources (Milwaukee 14 or 15), so they are left out. Quarter scores (30–32–26–28 to 25–22–30–27) are from Covers, MySportSurge, NerdSports and Fox Sports; halftime 62–47 also from the AP. Biggest leads: Oklahoma City 24 (Covers; Yahoo Sports says 'as many as 24'), Milwaukee 4 (Covers). Gilgeous-Alexander's 40 on 17 of 25 and 3 of 3 with 9 assists and 3 steals, Hartenstein's 16 on 7 of 8, McCain's 16, Mara's 13 and 11 off the bench, Burries' 24, Herro's 21 with five threes and Ware's 17 and 10 match the AP and NerdSports. Records and ranks are from the site's standings.",
+  "Gilgeous-Alexander returned from a sprained ankle that kept him out of Sunday's win over Houston (AP). His three made it 55–41 and his layup with 5.9 seconds left made it 62–47 at the half; Oklahoma City opened the third with the first seven points and led 74–51 on his jumper, before Milwaukee went on a 13–0 run, from 7:46 to 4:49 of the third, to make it 74–64 (AP; Wire Report). Aday Mara's three-point play and two Gilgeous-Alexander jumpers pushed it to 82–66; Milwaukee got within 95–88 on Brayden Burries' three, then Gilgeous-Alexander, who checked back in with 7:35 left, hit a 15-footer and a dunk for 99–88, and the Bucks never got closer than eight (AP; Ball Exclusives). In his first four-plus minutes back he scored or assisted on 12 of the Thunder's 14 points (Ball Exclusives). It was his fifth 40-point game of the season (Ball Exclusives; Yahoo Sports). Oklahoma City has won four straight and eight of its last 10; Milwaukee has lost 11 straight (AP; the site's results). Milwaukee won the first meeting, 119–111 on Nov 28. Next: Oklahoma City hosts Miami and Milwaukee visits Atlanta on Thursday (AP; Wire Report).",
+  "The play of the game is an original illustration of Gilgeous-Alexander's layup with 5.9 seconds left in the first half that put Oklahoma City up 62–47 at the break (AP): a two-point basket to 62–47 means the board goes from Thunder +13 to Thunder +15. His bigger fourth-quarter answer (the 15-footer and dunk after 95–88) has no game clock in any written account, so it isn't drawn. How he got to the rim isn't described; it is drawn with the house finish in the lane, and the clock runs its last 3 seconds as an illustration. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Gilgeous-Alexander's listed 6-foot-6 and 195 pounds with arms scaled to his reported 6-foot-11 wingspan (Wikipedia; Basketball-Reference), in the Thunder's home kit with No. 2, with his look on file. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Bucks vs Thunder game overview and player stats, Dec 29, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388953",
+   "Full player box score, team totals, line score, biggest leads, paint and fast-break points"
+  ],
+  [
+   "MySportSurge: Milwaukee Bucks vs Oklahoma City Thunder Final Score 104-116",
+   "https://mysportsurge.us.com/nba/milwaukee-bucks-vs-oklahoma-city-thunder-17397",
+   "Second full box score and line score"
+  ],
+  [
+   "AP via WMTV: Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
+   "https://www.wmtv15news.com/2026/12/30/gilgeous-alexander-scores-40-thunder-beat-bucks-116-104-his-return-injury/",
+   "Halftime, the layup with 5.9 left, 74–51, the 13–0 run, 95–88 to 99–88, streaks, next games"
+  ],
+  [
+   "AP via News 9: Gilgeous-Alexander scores 40 in return as Thunder defeat Bucks 116-104",
+   "https://www.news9.com/oklahoma-city-thunder/gilgeous-alexander-scores-40-in-return-as-thunder-defeat-bucks-116-104",
+   "Second copy of the AP story (55–41 three, scoring sequence)"
+  ],
+  [
+   "NerdSports: Thunder Beat Bucks 116-104 Behind Gilgeous-Alexander's 40",
+   "https://nerdsports.com/2026/12/29/thunder-bucks-recap-gilgeous-alexander-40/",
+   "Quarter scores, top stat lines, paint points, records, next games"
+  ],
+  [
+   "Wire Report: Shai Gilgeous-Alexander scores 40 as Thunder defeat Bucks 116-104",
+   "https://wire.report/article/mil-okc-recap-2026-12-30",
+   "The 13–0 run from 7:46 to 4:49 of the third, injuries, records, next games"
+  ],
+  [
+   "Ball Exclusives: Shai Gilgeous-Alexander vs. Bucks: 40 Points on 17-of-25",
+   "https://ballexclusives.com/watch-shai-gilgeous-alexander-scores-40-on-17-of-25-shooting-vs-bucks",
+   "Checked back in with 7:35 left at 95–88, 12 of 14 points, fifth 40-point game"
+  ],
+  [
+   "Yahoo Sports: Player grades: SGA's 40 points lead Thunder to 116-104 win over Bucks",
+   "https://sports.yahoo.com/nba/articles/player-grades-sgas-40-points-051540043.html",
+   "Lead of as many as 24, 91–85 early in the fourth"
+  ],
+  [
+   "Wikipedia: Shai Gilgeous-Alexander",
+   "https://en.wikipedia.org/wiki/Shai_Gilgeous-Alexander",
+   "Listed height, weight, number and wingspan for the figure"
+  ]
+ ]
+}

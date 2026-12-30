@@ -1,0 +1,29 @@
+{
+  "out": "short-2026-12-29-LAC-IND.html",
+  "team": "IND",
+  "home": true,
+  "number": "10",
+  "player": "Kelly Oubre Jr.",
+  "play_type": "jumper",
+  "three": true,
+  "build": {"tall": 1.0128, "ape": 1.0, "mass": 0.982},
+  "build_note": "Listed 6-7, 210 lb, No. 10 (Wikipedia); no wingspan from a named source",
+  "kicker": "PACERS 120 · CLIPPERS 118 · DEC 29",
+  "hook": ["Kelly Oubre Jr. from the corner.", "Indiana was down 23."],
+  "clock": "Q4 · 6.7",
+  "us": "IND",
+  "them": "LAC",
+  "score_before": [117, 118],
+  "score_make": [120, 118],
+  "stamp": "GAME-WINNER",
+  "beat": ["Pacers by 2, off Toppin's pass.", "Ingram's last shot missed."],
+  "final": {"label": "FINAL", "us": "Pacers", "them": "Clippers", "us_pts": 120, "them_pts": 118},
+  "star": {
+    "name": "Pascal Siakam",
+    "big": 26,
+    "big_label": "points",
+    "lines": ["11 of 16 from the field", "Indiana won the 4th 40–21"]
+  },
+  "story": "The Clippers led by 23 early in the second half and by 15 with 5:17 left. Indiana won the fourth 40–21 and Kelly Oubre Jr. hit a corner three off Obi Toppin's pass with 6.7 seconds left for the win.",
+  "aria": "Animated Short: Kelly Oubre Jr.'s corner three off Obi Toppin's pass with 6.7 seconds left, turning a 118–117 Clippers lead into the Pacers' 120–118 win after Indiana trailed by 23. Pascal Siakam had 26 points on 11 of 16. An original illustration, not traced from footage, not to scale."
+}

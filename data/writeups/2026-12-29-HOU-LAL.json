@@ -1,0 +1,109 @@
+{
+ "headline": "Dončić's 40 carries the Lakers past Houston",
+ "dek": "Luka Dončić scored 40 with 10 assists in his return, and Quentin Grimes went 7 of 7 from three.",
+ "three": [
+  [
+   "Luka Dončić: 40 points and 10 assists",
+   "13 of 26 from the field, 6 threes and 10 assists, back from a bruised right quad."
+  ],
+  [
+   "Lakers up 60–59 at the half, won the second half 71–54",
+   "Luka Dončić and Quentin Grimes combined for 61 of 131."
+  ],
+  [
+   "Won the paint and off the bench",
+   "Points in the paint 54–42; bench points 44–33. L.A.’s bench outscored Houston’s 44–33."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   42
+  ],
+  [
+   "Bench points",
+   44,
+   33
+  ],
+  [
+   "Assists",
+   32,
+   27
+  ],
+  [
+   "Threes made",
+   17,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "10 assists, 6 threes",
+   40
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "off the bench, 7 of 7 from three",
+   21
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "7 assists",
+   19
+  ],
+  [
+   "Jake LaRavia",
+   "LAL",
+   "6 of 8",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   27,
+   32,
+   24,
+   30
+  ],
+  "home": [
+   36,
+   24,
+   34,
+   37
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-HOU-at-LAL.json",
+ "loser": {
+  "top": [
+   [
+    "Alperen Şengün",
+    "HOU",
+    "11 of 12 at the line",
+    28
+   ],
+   [
+    "Reed Sheppard",
+    "HOU",
+    "off the bench · 7 of 9 from three",
+    23
+   ],
+   [
+    "Kevin Durant",
+    "HOU",
+    "0 of 5 from three",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

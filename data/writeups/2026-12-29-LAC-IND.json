@@ -1,0 +1,109 @@
+{
+ "headline": "Oubre's corner three finishes a 23-point comeback",
+ "dek": "Down 23 in the second half, the Pacers won it on Kelly Oubre Jr.’s corner three with 6.7 seconds left.",
+ "three": [
+  [
+   "Pascal Siakam: 26 points on 11 of 16",
+   "11 of 16 from the field, 2 of 3 from three, 3 rebounds and 3 assists."
+  ],
+  [
+   "Pacers down 67–48 at the half, won the fourth 40–21",
+   "Pascal Siakam and Kelly Oubre Jr. combined for 45 of 120."
+  ],
+  [
+   "Won the fourth quarter and the paint",
+   "Fourth-quarter points 40–21; points in the paint 54–44. Indiana outscored L.A. 40–21 in the fourth."
+  ]
+ ],
+ "battle": [
+  [
+   "Fourth-quarter points",
+   40,
+   21
+  ],
+  [
+   "Points in the paint",
+   54,
+   44
+  ],
+  [
+   "Assists",
+   32,
+   24
+  ],
+  [
+   "Points off turnovers",
+   23,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "IND",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Pascal Siakam",
+   "IND",
+   "11 of 16, 3 assists",
+   26
+  ],
+  [
+   "Kelly Oubre Jr.",
+   "IND",
+   "4 of 7 from three, the winner",
+   19
+  ],
+  [
+   "Obi Toppin",
+   "IND",
+   "off the bench, 4 of 7 from three",
+   18
+  ],
+  [
+   "Aaron Nesmith",
+   "IND",
+   "5 assists, 3 steals",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   37,
+   30,
+   21
+  ],
+  "home": [
+   30,
+   18,
+   32,
+   40
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-LAC-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Aaron Gordon",
+    "LAC",
+    "10 rebounds",
+    21
+   ],
+   [
+    "Keaton Wagler",
+    "LAC",
+    "4 of 6 from three",
+    21
+   ],
+   [
+    "Baba Miller",
+    "LAC",
+    "7 of 9 off the bench",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "headline": "Gilgeous-Alexander scores 40 in his return",
+ "dek": "Shai Gilgeous-Alexander scored 40 on 17 of 25 in his return from a sprained ankle.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 40 points on 17 of 25",
+   "17 of 25 from the field, 3 of 3 from three, 9 assists and 3 steals, back from a sprained ankle."
+  ],
+  [
+   "Thunder up 62–47 at the half, led by as many as 24",
+   "Shai Gilgeous-Alexander and Isaiah Hartenstein combined for 56 of 116."
+  ],
+  [
+   "Won the paint and the steals",
+   "Points in the paint 42–34; field goals made 43–36. Oklahoma City outscored Milwaukee 42–34 in the paint."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   42,
+   34
+  ],
+  [
+   "Field goals made",
+   43,
+   36
+  ],
+  [
+   "Steals",
+   9,
+   6
+  ],
+  [
+   "Fast-break points",
+   11,
+   8
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "17 of 25, 9 assists",
+   40
+  ],
+  [
+   "Isaiah Hartenstein",
+   "OKC",
+   "7 of 8, 8 rebounds",
+   16
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "3 threes",
+   16
+  ],
+  [
+   "Aday Mara",
+   "OKC",
+   "off the bench, 11 rebounds",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   22,
+   30,
+   27
+  ],
+  "home": [
+   30,
+   32,
+   26,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-MIL-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Brayden Burries",
+    "MIL",
+    "7 of 14 · 3 steals",
+    24
+   ],
+   [
+    "Tyler Herro",
+    "MIL",
+    "5 of 9 from three",
+    21
+   ],
+   [
+    "Kel'el Ware",
+    "MIL",
+    "10 rebounds",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

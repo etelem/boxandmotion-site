@@ -1,0 +1,220 @@
+{
+ "team": "IND",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 120, them: 118, record: '15–18', usName: 'Pacers', themName: 'Clippers',\n    quarters: [[30, 30], [18, 37], [32, 30], [40, 21]],\n    leadUs: 8, leadThem: 23,\n    star: {name: 'Pascal Siakam', stats: [['Points', 26, 30], ['Rebounds', 3, 5], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Pascal Siakam', pts: 26, note: '11 of 16 · 3 assists'},\n      {name: 'Kelly Oubre Jr.', pts: 19, note: '4 of 7 from three · the winner'},\n      {name: 'Obi Toppin', pts: 18, note: 'off the bench · 4 of 7 from three'},\n      {name: 'Aaron Nesmith', pts: 14, note: '5 assists · 3 steals'},\n      {name: 'Blake Wesley', pts: 12, note: 'off the bench · 4 of 6'},\n    ],\n    edges: [\n      {label: 'Fourth-quarter points', us: 40, them: 21},\n      {label: 'Points in the paint', us: 54, them: 44},\n      {label: 'Assists', us: 32, them: 24},\n      {label: 'Points off turnovers', us: 23, them: 11},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 37, them: 46},\n      {label: 'Second-chance points', us: 13, them: 19},\n    ],\n    next: {opp: 'vs Magic', when: 'Thu, Dec 31, 3:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Kelly Oubre Jr.'s corner three off Obi Toppin's pass with 6.7 seconds left that turned a 118–117 Clippers lead into a 120–118 Pacers win, finishing a comeback from 23 down. Drawn with the house pull-up template from written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Oubre wins it from the corner",
+  "subP": "Oubre in the corner, 6.7 left",
+  "subL": "Kelly Oubre Jr. off Obi Toppin’s pass, Clippers up 118–117 with 6.7 seconds left",
+  "m0": "Clippers +1",
+  "m1": "Pacers +2",
+  "num": "10",
+  "cap1": "Oubre from the corner. Pacers by 2.",
+  "cap2": "120–118 with 6.7 left. Down 23 in the second half.",
+  "clock": [
+   9.7,
+   6.7
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Pacers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pacers 120, Clippers 118 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Pacers'] : ['Clippers at Pacers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Down 23, then Oubre', 'from the corner.'] : ['Down 23 in the second half, the Pacers won it on Kelly Oubre Jr.’s corner three with 6.7 seconds left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pacers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4 wins in the last 6'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pacers down 19 at the half,', 'won the 4th 40–21'] : ['Pacers down 67–48 at the half, won the fourth 40–21']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pacers ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pacers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Siakam: 26 points', 'on 11 of 16'] : ['Pascal Siakam: 26 points on 11 of 16']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 16 from the field,', '3 rebounds, 3 assists.'] : ['11 of 16 from the field, 2 of 3 from three, 3 rebounds and 3 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Siakam and Oubre:', '45 of the 120'] : ['Pascal Siakam and Kelly Oubre Jr. combined for 45 of 120']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the 4th', 'and the paint'] : ['Won the fourth quarter and the paint']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Indiana', 'won the fourth 40–21.'] : ['Clippers in gray. Indiana outscored L.A. 40–21 in the fourth.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Magic’s record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–15';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['L.A.’s fourth blown', '20-point lead this season.'] : ['The Clippers’ fourth blown 20-point lead this season, the most in the NBA.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pacers 120 · Clippers 118 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Oubre wins it from the corner'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Siakam'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 335 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Pacers' 120 to 118 win over the Clippers: Kelly Oubre Jr.'s corner three off Obi Toppin's pass with 6.7 seconds left that won it, quarter-by-quarter scoring as Indiana trailed 67 to 48 at the half and by as many as 23, then won the fourth quarter 40 to 21, Pascal Siakam's 26 points on 11 of 16, the top scorers, how Indiana won the fourth quarter and the paint, and the next game.",
+ "figure": {
+  "player": "Kelly Oubre Jr.",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0,
+  "mass": 0.982,
+  "label": "Kelly Oubre Jr., listed 6-7, 210 lb, No. 10 (Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Aaron Gordon",
+   21,
+   "10 rebounds"
+  ],
+  [
+   "Keaton Wagler",
+   21,
+   "4 of 6 from three"
+  ],
+  [
+   "Baba Miller",
+   19,
+   "7 of 9 off the bench"
+  ]
+ ],
+ "notes": [
+  "Box score from Basketnews' player stats and box score of Indiana's 120–118 home win over the Clippers on Dec 29, 2026. All 120 Indiana points and all 118 Los Angeles points add up from the player lines, as do the shooting totals (45 of 89, 14 of 30 from three, 16 of 20 FT for Indiana; 42 of 89, 14 of 40, 20 of 22 for L.A.), rebounds (37–46) and assists (32–24). Quarter scores (30–18–32–40 to 30–37–30–21), points in the paint (54–44), fast-break, second-chance (13–19) and points off turnovers (23–11) are from the same page; Field Level Media and Yahoo Sports give the 40–21 fourth quarter too. Siakam's 26 (11 of 16, 2 of 3), Oubre's 19 with four threes, Toppin's 18, Nesmith's 14 with 5 rebounds, 5 assists and 3 steals, Zubac's 11 and 11, and the Clippers' lines (Gordon 21 and 10, Wagler 21, Miller 19, Ingram 18 with 0 of 4 from three) match Yahoo Sports' stories. Biggest leads: Indiana 8 (Basketnews); the Clippers 23, early in the second half (Yahoo Sports; Rick Carlisle story). Records and ranks are from the site's standings.",
+  "The Clippers led 67–48 at the half (quarter scores) and by 23 early in the second half; they were still up 15 with 5:17 left and six with 1:46 left (Yahoo Sports). Indiana finished on a 21–6 run over the last five minutes or so (Yahoo Sports). Aaron Nesmith's driving layup cut it to four; Brandon Ingram's three with about a minute left was waved off after replay showed the shot clock had expired; Nesmith then got a backcourt steal and hit a three to make it a one-point game; Ingram missed, and Oubre hit the corner three (Yahoo Sports). L.A. had no timeouts left and Ingram's last shot, with Siakam in his face, hit the backboard and rim (Yahoo Sports). It was the Clippers' fourth blown lead of 20 or more this season, the most in the NBA, and their third straight loss; Indiana has won four of its last six (Yahoo Sports). Indiana also won the first meeting, 132–124 in Los Angeles on Dec 20. Next: the Pacers host Orlando on New Year's Eve (Yahoo Sports).",
+  "The play of the game is an original illustration of Kelly Oubre Jr.'s winning three: Yahoo Sports describes a corner three with 6.7 seconds left (two stories), another Yahoo Sports story a 23-foot three off the baseline off Obi Toppin's pass with the Clippers up 118–117, and a third a go-ahead corner three off a Toppin assist for 120–118. One summary gives 7.7 seconds and one story 'a little over nine seconds'; the board uses 6.7, the time two stories give. Which corner and how Toppin found him aren't described consistently, so the shot is drawn with the house pull-up template; the clock runs its last 3 seconds as an illustration. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Indiana Pacers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Kelly Oubre Jr.'s listed 6-foot-7 and 210 pounds with No. 10 (Wikipedia), arms at body proportion (no wingspan from a named source), in the Pacers' home kit. He has no look in kit/looks.json yet, so he is drawn with the house default. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Basketnews: Indiana Pacers vs LA Clippers 120-118: Player Stats and Box Score",
+   "https://basketnews.com/games/view/127333-indiana-pacers-la-clippers.html",
+   "Player box for both teams, team totals, quarter scores, paint, fast-break, second-chance and points off turnovers, biggest leads"
+  ],
+  [
+   "Yahoo Sports: How the Pacers completed a 23-point comeback to beat the Clippers on a Kelly Oubre 3",
+   "https://sports.yahoo.com/nba/articles/pacers-completed-23-point-comeback-025143780.html",
+   "The 40–21 fourth, the last two minutes (Nesmith's layup, steal and three; Oubre's corner three), records"
+  ],
+  [
+   "Yahoo Sports: Clippers' 23-point collapse overshadows rookie breakouts in loss to Pacers",
+   "https://sports.yahoo.com/nba/articles/clippers-23-point-collapse-overshadows-080000599.html",
+   "23-point lead early in the second half, Oubre's corner three with 6.7 left, Ingram's last shot, Wagler and Miller lines"
+  ],
+  [
+   "Yahoo Sports: Even Rick Carlisle was impressed by Pacers' win over Clippers",
+   "https://sports.yahoo.com/nba/articles/even-rick-carlisle-impressed-pacers-051650187.html",
+   "Down 15 with 5:17 left, three with 6.7 seconds left, Siakam, Nesmith, Oubre lines"
+  ],
+  [
+   "Yahoo Sports: Indiana Pacers shock LA Clippers with insane 23-point second-half comeback",
+   "https://sports.yahoo.com/nba/articles/indiana-pacers-shock-la-clippers-041526252.html",
+   "Toppin's pass, 23-foot three off the baseline from 118–117 down, 9th in the East, next game"
+  ],
+  [
+   "Yahoo Sports: Kelly Oubre Jr. shouts out 'genius' Rick Carlisle after Pacers comeback win over Clippers",
+   "https://sports.yahoo.com/nba/articles/kelly-oubre-jr-shouts-genius-052043874.html",
+   "Corner three off a Toppin assist for 120–118, Ingram's miss at the buzzer, next game"
+  ],
+  [
+   "Yahoo Sports: Clippers make NBA history with 23-point meltdown against Pacers",
+   "https://sports.yahoo.com/nba/breaking-news/article/clippers-make-nba-history-with-23-point-meltdown-against-pacers-033638929.html",
+   "21–6 finish, Ingram's three waved off at 1:07, fourth blown 20-point lead"
+  ],
+  [
+   "Wikipedia: Kelly Oubre Jr.",
+   "https://en.wikipedia.org/wiki/Kelly_Oubre_Jr.",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
