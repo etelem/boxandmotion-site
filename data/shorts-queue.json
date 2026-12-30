@@ -2,6 +2,19 @@
  "_about": "Deep-dive Shorts waiting to be posted. The owner (Dec 24): one Short a day on YouTube and X. The first entry goes out on a morning with no games or no standout game; recap run 1 posts it and removes it here. x_sent = already on X, so YouTube only. See kit/PROCEDURE.md 'The morning's one Short'.",
  "queue": [
   {
+   "kind": "with / without",
+   "added": "2026-12-30",
+   "mp4": "https://boxandmotion.com/anim/onoff-victor-wembanyama.mp4",
+   "mp4_path": "src/anim/onoff-victor-wembanyama.mp4",
+   "page": "boxandmotion.com/without/victor-wembanyama/",
+   "id_file": "data/onoff/2026-12-30-victor-wembanyama.json",
+   "id_field": "youtube",
+   "title": "What happens when Victor Wembanyama sits? 100 shots, with and without him | Box & Motion",
+   "description": "With Victor Wembanyama on the floor, the Spurs outscore opponents by 20.2 points per 100 possessions. Without him, they're outscored by 1.3. Watch 100 shots move when he leaves. Regular season through Dec 29. Data: Cleaning the Glass.",
+   "x_text": "Victor Wembanyama on the floor: Spurs +20.2 per 100 possessions. Off it: −1.3. Watch 100 shots move when he sits. Through Dec 29. Data: Cleaning the Glass.",
+   "hashtags": "#NBA #Shorts #Spurs #Wembanyama"
+  },
+  {
    "kind": "scouting report",
    "added": "2026-12-20",
    "mp4": "https://boxandmotion.com/anim/luka-doncic-floater.mp4",
