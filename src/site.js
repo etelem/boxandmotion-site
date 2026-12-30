@@ -243,7 +243,10 @@
     var say=function(t){ var s=b&&b.querySelector('.pcap span'); if(s) s.textContent=t; };
     var fallback=function(){ if(done) return; done=true; var fb=box.getAttribute('data-fallback'); if(!fb){ say('Couldn’t load the clip. Tap to open it on X.');
         if(b) b.addEventListener('click',function(){ window.open('https://x.com/i/status/'+id,'_blank','noopener'); }); return; }
-      var f=document.createElement('iframe'); f.src=fb; f.title='The play, drawn'; f.className='mo-fb'; box.replaceChildren(f);
+      var f, vid=/\.mp4$/.test(fb);
+      if(vid){ f=document.createElement('video'); f.muted=true; f.loop=true; f.playsInline=true; f.setAttribute('playsinline',''); f.setAttribute('aria-label','The play, drawn in motion'); f.src=fb; if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) f.controls=true; else f.autoplay=true; }
+      else { f=document.createElement('iframe'); f.src=fb; f.title='The play, drawn'; }
+      f.className='mo-fb'+(vid?' mo-fbv':''); box.replaceChildren(f);
       var h=box.parentNode.querySelector('h3'), ft=box.getAttribute('data-fbtitle'); if(h&&ft) h.textContent=ft;
       var k=box.parentNode.querySelector('.cs-kick'); if(k) k.textContent='The moment'; };
     var by=box.getAttribute('data-by')||'NBA'; say('Loading the '+by+(/s$/.test(by)?'’':'’s')+' clip…');

@@ -2,8 +2,8 @@
 
 What gets made (the owner's split, Nov 8, 2026):
 - **Website, every game (redesign, Nov 13):** the game page is headline, scroll story (built from the writeup), the play of the
-  game, then the official highlights. The play is our Short animation if the game has one, otherwise the reel's `play` scene cut
-  into a looping clip (`?clip=play`, done by build.py). The ~66-second reel still gets built (the clip comes from it) but no
+  game, then the official highlights. The play is a real clip when there is one (data/links.json), otherwise the inked drawing
+  (`reels/<key>/moment.mp4`, step 6; the owner, Dec 30), otherwise the reel's `play` scene cut into a looping clip (`?clip=play`, done by build.py). The ~66-second reel still gets built (the clip comes from it) but no
   longer leads the page. Scenes: title, final, drawn play of the game, game flow, star, top scorers, how they won, up next, end card.
 - **YouTube and X, ONE Short a day (the owner, Dec 24, 2026; it was two from Nov 29):** each run still BUILDS one ~27-second,
   play-first Short of its most notable verified game, but no run posts its own. Once the night is published, **run 1 posts
@@ -78,6 +78,13 @@ Game key = `YYYY-MM-DD-AWAY-HOME`, e.g. `2026-11-06-POR-LAL` (team codes from da
    `node shots.js $PWD/out/<key>-copy.html out/<key>-p 1 2 7 12 14.5 21.5 29 36 42 50 58 64`. Look at the frames: nothing clipped or
    overlapping, names and numbers right, the shooter's figure reads as a player. Fix and rebuild once if needed.
 6. **Publish to the site** (from the repo root): `python3 kit/publish_reel.py kit/out/<key>-reel.html <key>`.
+   Then draw its play in the inked style for the game page (the owner, Dec 30, 2026: the inked drawing replaces the old one as the backup to real
+   clips): `python3 kit/make_moment.py <key> [<key> ...]` (about 20 seconds a game; needs `python3 -c "import cv2, playwright, scipy" || pip install
+   --break-system-packages opencv-python-headless playwright scipy`). It reads only the config and saves `reels/<key>/moment.mp4` + `moment.jpg`. First
+   `--stills kit/out/moments.jpg` and look: the right shot type and hand, his number readable, every number the same as the recap's. The line it prints
+   says what it drew. Wrong hand or shot: add `"hand": "left"` or `"move": "stepback"` to the config's `play`. So write `play.comment` the way the script
+   reads it: "<Full Name>'s <shot as the source names it> off <Name>'s pass with <clock> left that made it ...". "SKIP" or "FAILED" = leave it, the page
+   keeps the reel's drawing; never hold a recap for it. Run 1's Short later overwrites the clip of the day's top game.
    Then write the game page's text recap from the same config:
    `python3 kit/make_writeup.py kit/configs/<date>-<AWAY>-at-<HOME>.json "<Headline>"`.
    - The headline is the only new text: short, factual, about who won and how (e.g. "Brunson and Towns take Cleveland",

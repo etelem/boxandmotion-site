@@ -1175,7 +1175,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
     if mo and ph:
         mo = mo.replace(f'<h3 class="sr-only">{E(pname or "The play")}</h3>', f'<h3>{E(ph[0])}</h3><p>{E(ph[1])}</p>', 1)
     # the day's Short in one of the two new styles (Dec 24): its play as a small, silent, looping clip made by
-    # kit/make_styled_short.py --clip; every other game keeps the reel's drawing
+    # kit/make_styled_short.py --clip; from Dec 30 every other game gets one too (kit/make_moment.py). No clip = the reel's drawing
     if os.path.isfile(f"reels/{g['key']}/moment.mp4"):
         hd = ph or ((pname or "The play") + ".", re.split(r" (?:Drawn|An original)\b", pdesc or "")[0])
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(hd[0])}</h3>' + (f'<p>{E(hd[1])}</p>' if hd[1] else "")
@@ -1200,7 +1200,8 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         # "tag": the owner's clip tags (Dec 29), shown as the card's label; no tag keeps "The moment"
         kick = m.get("tag") or "The moment"
         head, chip, say = (other, "HIGHLIGHT", "Watch the clip") if other else ((pname or "The play") + ".", "THE REAL PLAY", "Watch the real play")
-        fb = (f'{R}reels/{g["key"]}/index.html?embed=1&clip=play&hold=1{q}' if "play" in sc else "")
+        # if X can't load: the inked clip when there is one (Dec 30), else the reel's drawing
+        fb = (f'{R}reels/{g["key"]}/moment.mp4' if os.path.isfile(f"reels/{g['key']}/moment.mp4") else f'{R}reels/{g["key"]}/index.html?embed=1&clip=play&hold=1{q}' if "play" in sc else "")
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">{E(kick)}</div><h3>{E(head)}</h3>'
               f'<div class="mo-x" data-xid="{xm[0]}" data-by="{E(by)}" data-fallback="{E(fb)}"' + (f' data-fbtitle="{E((pname or "The play") + ".")}"' if other else "") + '>'
               f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{T[w]["c1"]} 0%,{T[w]["dark"]} 70%,#111214 100%)" aria-label="{say}: the {E(poss(by)).replace("’", "&#39;")} post on X">'

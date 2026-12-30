@@ -23,7 +23,7 @@ HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE); ST=
 from looks import look_for, kit_for, DEFAULT_SKIN, DEFAULT_HAIR, TEAMS
 LX,FPS,END=2.5,30,22.7
 # Players who finish and shoot left-handed: the whole play is mirrored for them.
-LEFT={'Jalen Brunson','James Harden','Julius Randle','Zion Williamson',"De'Aaron Fox",'Domantas Sabonis','RJ Barrett',"D'Angelo Russell",'Miles Bridges','Mike Conley','Isaiah Hartenstein','Baylor Scheierman','Dylan Harper'}
+LEFT={'Jalen Brunson','James Harden','Julius Randle','Zion Williamson',"De'Aaron Fox",'Domantas Sabonis','RJ Barrett',"D'Angelo Russell",'Miles Bridges','Mike Conley','Isaiah Hartenstein','Baylor Scheierman','Dylan Harper','Kelly Oubre Jr.','Kevin Porter Jr.','Brandin Podziemski','Luke Kennard'}
 ACCENT={'MIL':'#35c274','BKN':'#dbe4ee','SAS':'#cfdae6'}
 
 def rgb(h): h=h.lstrip('#'); return [int(h[i:i+2],16)/255 for i in(0,2,4)]

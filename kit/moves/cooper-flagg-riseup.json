@@ -37,5 +37,8 @@
     ]
   ],
   "aria": "Animated illustration of Cooper Flagg's stop-short pull-up: he drives downhill with his defender still on his hip, stops short in the mid-range, 15 to 17 feet from the rim, and rises high for a pull-up jumper over the defender's contest. Afterimages stack under him as he rises, and two dashed lines mark the top of the contest and his higher release. An original drawing, not traced from footage, not to scale.",
-  "kicker": "Scouting report · Cooper Flagg"
+  "kicker": "Scouting report · Cooper Flagg",
+  "styled": "pullup",
+  "hip": true,
+  "range": "15–17 ft"
 }

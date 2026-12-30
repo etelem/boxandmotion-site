@@ -28,7 +28,14 @@ Every game in `data/season.json` dated in those windows. Pull before starting; t
    - Any other move: write `kit/make_<move>.py` modeled on make_stepback.py. Keep its features: the same figure and palette,
      `?embed=1` and `?short=1` modes, `window.__A = {render, build, total}`, the height postMessage, controls, reduced motion,
      a "not traced from footage, not to scale" note and an aria label. Add his trait motion (speed = afterimage trail).
-   Check frames at 1100 px and 400 px wide and in `?short=1`; fix any overlap.
+   Check frames at 1100 px and 400 px wide and in `?short=1`; fix any overlap. (This animation stays on the site page.)
+   - **The Short is drawn in the inked style (the owner, Dec 30, 2026).** Which style goes where: a SCOUTING REPORT is inked (who's hot, and why: his week);
+     a SIGNATURE MOVE is X-ray (how he does it: footwork, balance, release). Make sure he has a look in `kit/looks.json` first; a new one is "proposed" and
+     goes to the owner with the preview. Then, after step 4 below:
+     `python3 kit/make_scout_short.py data/players/<slug>.json kit/moves/<file>.json --stills 1,2.2,3.4,7,8.4,9.2,10.2,11,12,13.4,14.2,16.6,18.6 kit/out/scout.jpg`
+     and look: each step's picture has to show what its caption says, his man is where the words say he is, nothing overlaps, every number matches the page.
+     Then `... --out kit/out/<file>-short.mp4` (about 1 minute). Keys for the move file (`styled`, `hip`, `range`, `windows`, `styled_steps`) are in the script's header.
+     Exit code 3, or a step the drawing can't show (a post-up, a relocation, a block) = make the Short from the old animation (section 3) and say so.
 4. **Write `data/players/<slug>.json`** (example fields):
    ```json
    {"slug": "jalen-brunson", "name": "Jalen Brunson", "team": "NYK", "published": "2026-11-14", "week": "Week of Nov 8",
@@ -60,7 +67,7 @@ Every game in `data/season.json` dated in those windows. Pull before starting; t
    became head coach), dek.
 
 ## 3. Shorts and the newsletter draft
-1. For each animation: `bash kit/short_mp4.sh src/anim/<file>.html kit/out/<file>-short.mp4` (the house standard: opens on the first action, ends on the 3-second Box & Motion end card (YouTube handle, site, newsletter), then blends back into its first frame so it loops).
+1. The scouting report's Short comes from `kit/make_scout_short.py` (section 1). For the board, and for a report that script can't draw: `bash kit/short_mp4.sh src/anim/<file>.html kit/out/<file>-short.mp4` (the house standard: opens on the first action, ends on the 3-second Box & Motion end card (YouTube handle, site, newsletter), then blends back into its first frame so it loops).
    Copy it to `src/anim/<file>.mp4` for the YouTube step below.
 2. **Draft the issue in beehiiv** (publication "Box & Motion", The Sunday Box). Duplicate the newest Sunday Box post and keep
    its design. Title: "The Sunday Box: <hook>". Sections:
