@@ -1,0 +1,103 @@
+{
+ "headline": "Charlotte wins its fifth straight behind Reid's 20 and 10",
+ "dek": "Orlando made 4 of 32 threes, and Naz Reid had 20 points and 10 rebounds.",
+ "three": [
+  [
+   "Naz Reid: 20 points and 10 rebounds",
+   "8 of 14 from the field, 4 of 7 from three, 5 assists and 3 blocks."
+  ],
+  [
+   "Hornets up 50–46 at the half, won the third 29–16",
+   "Naz Reid, Brandon Miller and Christian Anderson combined for 56 of 102."
+  ],
+  [
+   "Won it from three and at the rim",
+   "Threes made 13–4; field goals made 39–30. Orlando made 4 of 32 threes (12.5%); Charlotte made 13 of 33."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   13,
+   4
+  ],
+  [
+   "Field goals made",
+   39,
+   30
+  ],
+  [
+   "Assists",
+   26,
+   19
+  ],
+  [
+   "Blocks",
+   8,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "CHA",
+  "ORL"
+ ],
+ "top": [
+  [
+   "Naz Reid",
+   "CHA",
+   "10 rebounds, 4 of 7 from three",
+   20
+  ],
+  [
+   "Brandon Miller",
+   "CHA",
+   "7 rebounds, 4 of 4 at the line",
+   18
+  ],
+  [
+   "Christian Anderson",
+   "CHA",
+   "off the bench, 7 of 8 at the line",
+   18
+  ],
+  [
+   "Dennis Schröder",
+   "CHA",
+   "6 of 10, 5 assists",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   23,
+   16,
+   17
+  ],
+  "home": [
+   31,
+   19,
+   29,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-ORL-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Kevin Porter Jr.",
+    "ORL",
+    "7 of 13 · 4 assists",
+    19
+   ],
+   [
+    "Nikola Vucevic",
+    "ORL",
+    "7 rebounds",
+    11
+   ]
+  ],
+  "source": "box score"
+ }
+}

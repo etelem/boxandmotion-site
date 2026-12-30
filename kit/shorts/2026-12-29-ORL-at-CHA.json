@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-29-ORL-CHA.html",
+  "team": "CHA",
+  "home": true,
+  "number": "8",
+  "player": "Grayson Allen",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9744,
+    "ape": 1.0428,
+    "mass": 0.9722
+  },
+  "build_note": "Listed 6-4, 198 lb, No. 8 (Wikipedia); 6-7¼ wingspan (2018 combine, Bleacher Report)",
+  "kicker": "HORNETS 102 · MAGIC 79 · DEC 29",
+  "hook": [
+    "Grayson Allen's three",
+    "caps an 11–0 run"
+  ],
+  "clock": "Q3 · 9:06",
+  "us": "CHA",
+  "them": "ORL",
+  "score_before": [
+    56,
+    46
+  ],
+  "score_make": [
+    59,
+    46
+  ],
+  "stamp": "THREE",
+  "beat": [
+    "Off Naz Reid's pass.",
+    "Hornets by 13 with 9:06 left in the 3rd."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Hornets",
+    "them": "Magic",
+    "us_pts": 102,
+    "them_pts": 79
+  },
+  "star": {
+    "name": "Naz Reid",
+    "big": 20,
+    "big_label": "points and 10 rebounds",
+    "lines": [
+      "4 of 7 from three, 3 blocks",
+      "Orlando made 4 of 32 threes"
+    ]
+  },
+  "story": "Orlando cut it to 33–32 in the second. Charlotte led 50–46 at the half, opened the third with 9 straight points and won 102–79, its fifth win in a row.",
+  "aria": "Animated Short: Grayson Allen's 23-foot running three off Naz Reid's pass with 9:06 left in the third quarter that made it 59–46 Hornets and capped an 11–0 run across halftime. Charlotte beats Orlando 102–79; Reid had 20 points and 10 rebounds, and Orlando made 4 of 32 threes. An original illustration, not traced from footage, not to scale."
+}

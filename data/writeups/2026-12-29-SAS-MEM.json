@@ -1,0 +1,103 @@
+{
+ "headline": "Wembanyama returns as the Spurs win their sixth straight",
+ "dek": "Victor Wembanyama came back from an ankle sprain with 25 points and 7 blocks, and the Spurs won their sixth straight.",
+ "three": [
+  [
+   "Victor Wembanyama: 25 points and 7 blocks in 28 minutes",
+   "Back from a sprained left ankle: 8 of 16, 3 of 8 from three, 9 rebounds."
+  ],
+  [
+   "Spurs up 65–35 at the half after a 41–18 second quarter",
+   "Victor Wembanyama, Dylan Harper and Stephon Castle combined for 64 of 123."
+  ],
+  [
+   "Won it by sharing the ball and at the rim",
+   "Field goals made 43–33; assists 33–23. Memphis shot 33 of 94 (35%); San Antonio 43 of 87 (49%)."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   43,
+   33
+  ],
+  [
+   "Assists",
+   33,
+   23
+  ],
+  [
+   "Threes made",
+   16,
+   10
+  ],
+  [
+   "Blocks",
+   11,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "MEM"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "8 of 16, 9 rebounds, 7 blocks",
+   25
+  ],
+  [
+   "Dylan Harper",
+   "SAS",
+   "9 of 16, 6 assists",
+   20
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "6 of 9, 8 assists",
+   19
+  ],
+  [
+   "Carter Bryant",
+   "SAS",
+   "off the bench, 3 of 6 from three",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   41,
+   29,
+   29
+  ],
+  "home": [
+   17,
+   18,
+   41,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-SAS-at-MEM.json",
+ "loser": {
+  "top": [
+   [
+    "Cedric Coward",
+    "MEM",
+    "7 of 15 · 6 rebounds",
+    19
+   ],
+   [
+    "Isaiah Stewart",
+    "MEM",
+    "3 of 5 from three",
+    16
+   ]
+  ],
+  "source": "box score"
+ }
+}

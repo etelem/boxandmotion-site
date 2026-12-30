@@ -1,0 +1,109 @@
+{
+ "headline": "LeBron's triple-double leads a 43-point rout",
+ "dek": "LeBron James had a triple-double in 23 minutes, and the 76ers won by 43.",
+ "three": [
+  [
+   "LeBron James: 16 points, 10 rebounds and 11 assists in 23 minutes",
+   "The oldest player with a triple-double, breaking his own record a day before he turns 42."
+  ],
+  [
+   "76ers led 33–11 after one and 62–32 at the half",
+   "All five starters scored in double figures, led by Dominick Barlow’s 22."
+  ],
+  [
+   "Won it with 33 assists and 13 steals",
+   "Field goals made 44–32; assists 33–22. Sacramento shot 32 of 100 and 9 of 36 from three."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   44,
+   32
+  ],
+  [
+   "Assists",
+   33,
+   22
+  ],
+  [
+   "Threes made",
+   17,
+   9
+  ],
+  [
+   "Steals",
+   13,
+   5
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Dominick Barlow",
+   "PHI",
+   "season high, 2 blocks",
+   22
+  ],
+  [
+   "Joel Embiid",
+   "PHI",
+   "11 rebounds, 8 of 8 at the line",
+   18
+  ],
+  [
+   "Tyrese Maxey",
+   "PHI",
+   "9 assists, 3 of 7 from three",
+   18
+  ],
+  [
+   "LeBron James",
+   "PHI",
+   "10 rebounds, 11 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   29,
+   38,
+   28
+  ],
+  "home": [
+   11,
+   21,
+   25,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-PHI-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "5 assists · 4 of 15",
+    14
+   ],
+   [
+    "Malik Monk",
+    "SAC",
+    "8 assists",
+    14
+   ],
+   [
+    "Maxime Raynaud",
+    "SAC",
+    "6 of 11",
+    12
+   ]
+  ],
+  "source": "box score"
+ }
+}

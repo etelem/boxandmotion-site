@@ -1,0 +1,237 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 123, them: 104, record: '29–6', usName: 'Spurs', themName: 'Grizzlies',\n    quarters: [[24, 17], [41, 18], [29, 41], [29, 28]],\n    leadUs: 32, leadThem: 1,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 25, 30], ['Rebounds', 9, 10], ['Blocks', 7, 10]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 25, note: '8 of 16 · 9 rebounds · 7 blocks'},\n      {name: 'Dylan Harper', pts: 20, note: '9 of 16 · 6 assists'},\n      {name: 'Stephon Castle', pts: 19, note: '6 of 9 · 8 assists'},\n      {name: 'Carter Bryant', pts: 18, note: 'off the bench · 3 of 6 from three'},\n      {name: 'Tobias Harris', pts: 12, note: '7 rebounds'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 43, them: 33},\n      {label: 'Assists', us: 33, them: 23},\n      {label: 'Threes made', us: 16, them: 10},\n      {label: 'Blocks', us: 11, them: 4},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 21, them: 28},\n      {label: 'Steals', us: 3, them: 5},\n    ],\n    next: {opp: 'at Hornets', when: 'Thu, Dec 31, 1:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Carter Bryant's three off Stephon Castle's pass with 11:07 left that made it 97–79, 16 seconds after Cam Spencer's three had cut the lead to 15; the first shot of a 10–0 burst in 40 seconds. Drawn with the house pull-up template: an original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Bryant answers",
+  "subP": "Bryant from three, 11:07 left",
+  "subL": "Carter Bryant off Stephon Castle’s pass, Spurs up 94–79 with 11:07 left",
+  "m0": "Spurs +15",
+  "m1": "Spurs +18",
+  "num": "11",
+  "cap1": "Bryant’s three. Spurs by 18.",
+  "cap2": "Then 10 straight points in 40 seconds.",
+  "clock": [
+   670,
+   667
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Grizzlies Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 123, Grizzlies 104 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Grizzlies'] : ['Spurs at Grizzlies']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama back: 25 points,', '7 blocks. Six wins in a row.'] : ['Victor Wembanyama came back from an ankle sprain with 25 points and 7 blocks, and the Spurs won their sixth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 30 at the half,', 'after a 41–18 second'] : ['Spurs up 65–35 at the half after a 41–18 second quarter']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Grizzlies ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 25 and', '7 blocks in 28 minutes'] : ['Victor Wembanyama: 25 points and 7 blocks in 28 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Back from an ankle sprain:', '8 of 16, 9 rebounds.'] : ['Back from a sprained left ankle: 8 of 16, 3 of 8 from three, 9 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama, Harper, Castle:', '64 of the 123'] : ['Victor Wembanyama, Dylan Harper and Stephon Castle combined for 64 of 123']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it by sharing it', 'and at the rim'] : ['Won it by sharing the ball and at the rim']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Grizzlies in gray. Memphis shot', '33 of 94; San Antonio 43 of 87.'] : ['Grizzlies in gray. Memphis shot 33 of 94 (35%); San Antonio 43 of 87 (49%).']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–18';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Second win in Memphis this month,', 'after 109–91 on Dec 8.'] : ['The Spurs’ second win in Memphis this month, after 109–91 on Dec 8.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 123 · Grizzlies 104 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bryant answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 123 to 104 win at Memphis: Carter Bryant's three with 11:07 left that made it 97 to 79 and started 10 straight points in 40 seconds, quarter-by-quarter scoring as San Antonio led 65 to 35 at the half after a 41 to 18 second quarter, Victor Wembanyama's 25 points, 9 rebounds and 7 blocks in his return from an ankle sprain, the top scorers, how the Spurs won it with 33 assists and 11 blocks, and the next game.",
+ "figure": {
+  "player": "Carter Bryant",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0737,
+  "mass": 1.0116,
+  "label": "Carter Bryant, listed 6-6, 220 lb, No. 11 (RealGM); 6-11¾ wingspan (Bleacher Report draft profile)"
+ },
+ "loser_top": [
+  [
+   "Cedric Coward",
+   19,
+   "7 of 15 · 6 rebounds"
+  ],
+  [
+   "Isaiah Stewart",
+   16,
+   "3 of 5 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Sports Illustrated's scoreboard page (final) for San Antonio's 123–104 win at Memphis on Dec 29, 2026. All 123 San Antonio points and all 104 Memphis points add up from the player lines, as do the shooting totals (43 of 87, 16 of 39 from three, 21 of 23 FT for San Antonio; 33 of 94, 10 of 35 from three, 28 FT made for Memphis), assists (33–23), blocks (11–4) and steals (3–5). Field goals, threes, free throws and assists also match Wire Report; Memphis' free-throw attempts differ between sources (37 or 35), so only made free throws are used. Quarter scores (24–41–29–29 to 17–18–41–28) are from SI, NerdSports and Wire Report. The lines of Wembanyama, Harper, Castle, Bryant, Coward, Stewart and Wells match the AP, NerdSports and IBTimes; Bryant came off the bench (AP; NerdSports). Biggest leads: San Antonio 32, at 74–42 on Julian Champagnie's three with 9:48 left in the third (CBS Sports play-by-play; IBTimes and Sofascore also say 32); Memphis 1, at 3–2 on Jaylen Wells' three at 11:12 of the first (CBS Sports play-by-play). Records and ranks are from the site's standings.",
+  "Castle's reverse layup at 11:01 of the first put San Antonio ahead for good, 4–3 (CBS Sports play-by-play). A 10–0 run in the second quarter went from 27–19 to 37–19 by 8:15 (Wire Report; CBS Sports), and Memphis, which made 2 of its first 22 shots and 22% in the first half, trailed 65–35 at the break, its lowest-scoring half of the season (AP). The Grizzlies won the third 41–29 and Cam Spencer's pull-up three at 11:23 of the fourth cut it to 94–79; Bryant answered at 11:07, Champagnie hit a three and a flagrant free throw at 10:42, and Bryant's alley-oop from Wembanyama plus the free throw at 10:27 made it 104–79 (CBS Sports play-by-play; IBTimes; Ball Exclusives counts 10 points in 40 seconds). Wembanyama returned from a left ankle sprain that kept him out of Sunday's win over Atlanta (AP). It was San Antonio's sixth straight win (AP) and its second in Memphis this month, after 109–91 on Dec 8 (AP). Next: the Spurs play at Charlotte on Thursday at 1:00 PM ET (AP; IBTimes); the Grizzlies play at Orlando on Sunday (AP).",
+  "The play of the game is an original illustration of Carter Bryant's three: the CBS Sports play-by-play has 'Carter Bryant makes three point jump shot (Stephon Castle assists)' at 11:07 of the fourth, from 94–79 to 97–79, 16 seconds after Spencer's three at 11:23. So the board goes from Spurs +15 to Spurs +18. The shot's distance and the defender aren't recorded, so it is drawn as the template's plain pull-up from the three-point line. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Carter Bryant's listed 6-foot-6 and 220 pounds with No. 11 (RealGM), arms scaled to the 6-foot-11¾ wingspan in Bleacher Report's draft profile, in the Spurs' road kit. He has no look on file yet, so he is drawn with the default darker skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Sports Illustrated: San Antonio Spurs vs Memphis Grizzlies Final Score & Box Score, December 29, 2026",
+   "https://www.si.com/nba/scoreboard/spurs-vs-grizzlies-12-29-2026-1946",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "CBS Sports: Spurs vs. Grizzlies gametracker, December 29, 2026",
+   "https://www.cbssports.com/nba/gametracker/live/NBA_20261229_SA@MEM/",
+   "Play-by-play: Bryant's three at 11:07, the 10–0 burst, biggest leads, the second-quarter run"
+  ],
+  [
+   "AP via ABC News: Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104",
+   "https://abcnews.com/Sports/wireStory/wembanyama-returns-ankle-injury-lead-spurs-past-grizzlies-139252508",
+   "Top lines, first-half shooting, halftime, streak, return from injury, next games"
+  ],
+  [
+   "IBTimes: Victor Wembanyama Returns With 25 Points and 7 Blocks as Spurs Beat Grizzlies 123-104",
+   "https://ibtimes.com.au/wembanyama-returns-spurs-beat-grizzlies-1882337",
+   "32-point lead, Spencer's three and the 10–0 burst, Champagnie's flagrant, next game time"
+  ],
+  [
+   "NerdSports: Spurs Beat Grizzlies 123-104 Behind Wembanyama",
+   "https://nerdsports.com/2026/12/29/spurs-grizzlies-wembanyama-game-recap/",
+   "Quarter scores, stat lines, team shooting, records"
+  ],
+  [
+   "Wire Report: Wembanyama, Spurs Pull Away Early to Beat Grizzlies, 123-104",
+   "https://wire.report/article/sa-mem-recap-2026-12-30",
+   "Team shooting, the second-quarter 10–0 run, quarter scores"
+  ],
+  [
+   "Ball Exclusives via Yardbarker: The Grizzlies Took Seven More Shots Than the Spurs and Got 26 Fewer Points From Them",
+   "https://www.yardbarker.com/nba/articles/the_grizzlies_took_seven_more_shots_than_the_spurs_and_got_26_fewer_points_from_them/s1_17668_44776496",
+   "10 points in 40 seconds after 94–79, shot totals"
+  ],
+  [
+   "Sofascore: Wembanyama contre sept tirs et les Spurs battent les Grizzlies 123-104",
+   "https://www.sofascore.com/fr/news/wembanyama-contre-sept-tirs-et-les-spurs-battent-les-grizzlies-123-104",
+   "74–42 biggest lead"
+  ],
+  [
+   "RealGM: Carter Bryant",
+   "https://basketball.realgm.com/player/Carter-Bryant/FAQ/191063",
+   "Listed height, weight, No. 11"
+  ],
+  [
+   "Bleacher Report: 2025 NBA Draft scouting report, Spurs No. 14 pick Carter Bryant",
+   "https://bleacherreport.com/articles/25212151-2025-nba-draft-scouting-report-san-antonio-spurs-no-14-pick-carter-bryant",
+   "Wingspan"
+  ]
+ ]
+}

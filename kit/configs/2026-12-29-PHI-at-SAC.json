@@ -1,0 +1,242 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 128, them: 85, record: '22–11', usName: '76ers', themName: 'Kings',\n    quarters: [[33, 11], [29, 21], [38, 25], [28, 28]],\n    leadUs: 51, leadThem: 1,\n    star: {name: 'LeBron James', stats: [['Points', 16, 20], ['Rebounds', 10, 15], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Dominick Barlow', pts: 22, note: 'season high · 2 blocks'},\n      {name: 'Joel Embiid', pts: 18, note: '11 rebounds · 8 of 8 at the line'},\n      {name: 'Tyrese Maxey', pts: 18, note: '9 assists · 3 of 7 from three'},\n      {name: 'LeBron James', pts: 16, note: '10 rebounds · 11 assists'},\n      {name: 'VJ Edgecombe', pts: 16, note: '3 steals · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 44, them: 32},\n      {label: 'Assists', us: 33, them: 22},\n      {label: 'Threes made', us: 17, them: 9},\n      {label: 'Steals', us: 13, them: 5},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 52, them: 56},\n    ],\n    next: {opp: 'at Suns', when: 'Wed, Dec 30, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "LeBron James' reverse alley-oop dunk off Tyrese Maxey's lob with 9:16 left in the third that made it 68–32; Sacramento called timeout. The template has no dunk, so it is drawn as a plain finish from close range: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "LeBron’s reverse oop",
+  "subP": "LeBron off Maxey’s lob, 9:16 left in the 3rd",
+  "subL": "LeBron James off Tyrese Maxey’s lob, 76ers up 66–32 with 9:16 left in the 3rd",
+  "m0": "76ers +34",
+  "m1": "76ers +36",
+  "num": "23",
+  "cap1": "LeBron’s reverse alley-oop. 76ers by 36.",
+  "cap2": "68–32, and Sacramento called timeout.",
+  "clock": [
+   559,
+   556
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 128, Kings 85 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Kings'] : ['76ers at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['LeBron’s triple-double in', '23 minutes. Won by 43.'] : ['LeBron James had a triple-double in 23 minutes, and the 76ers won by 43.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Three straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers up 30 at the half,', 'after 33–11 in the first'] : ['76ers led 33–11 after one and 62–32 at the half']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "76ers ${D.leadUs}; the Kings led 7–6 early"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['LeBron: 16, 10 and 11', 'in 23 minutes'] : ['LeBron James: 16 points, 10 rebounds and 11 assists in 23 minutes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['Oldest ever with a triple-double,', 'a day before he turns 42.'] : ['The oldest player with a triple-double, breaking his own record a day before he turns 42.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Five starters in double', 'figures. Barlow had 22.'] : ['All five starters scored in double figures, led by Dominick Barlow’s 22']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it with 33 assists', 'and 13 steals'] : ['Won it with 33 assists and 13 steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Sacramento shot', '32 of 100, 9 of 36 from three.'] : ['Kings in gray. Sacramento shot 32 of 100 and 9 of 36 from three.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Suns’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '16–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Biggest win since 135–82 over', 'Charlotte in December 2023.'] : ['Philadelphia’s biggest win since 135–82 over Charlotte in December 2023.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 128 · Kings 85 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'LeBron’s reverse oop'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'LeBron'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 128 to 85 win at Sacramento: LeBron James' reverse alley-oop from Tyrese Maxey with 9:16 left in the third that made it 68 to 32, quarter-by-quarter scoring as Philadelphia led 33 to 11 after one and 62 to 32 at the half, James' triple-double of 16 points, 10 rebounds and 11 assists in 23 minutes, the top scorers, how the 76ers won it with 33 assists and 13 steals, and the next game.",
+ "figure": {
+  "player": "LeBron James",
+  "home": false,
+  "tall": 1.0385,
+  "ape": 1.0,
+  "mass": 1.0582,
+  "label": "LeBron James, listed 6-9, 250 lb (Basketball-Reference, Wikipedia); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Darius Acuff Jr.",
+   14,
+   "5 assists · 4 of 15"
+  ],
+  [
+   "Malik Monk",
+   14,
+   "8 assists"
+  ],
+  [
+   "Maxime Raynaud",
+   12,
+   "6 of 11"
+  ]
+ ],
+ "notes": [
+  "Box score from Box Score Email's Kings page (Philadelphia 128, Sacramento 85, Dec 29, 2026). All 128 Philadelphia points and all 85 Sacramento points add up from the player lines, as do the shooting totals (44 of 93, 17 of 45 from three, 23 of 28 FT for Philadelphia; 32 of 100, 9 of 36, 12 of 18 for Sacramento), rebounds (52–56), assists (33–22) and steals (13–5). Sacramento's 32% and 9 of 36 match Field Level Media; Philadelphia's 33 assists match Field Level Media and Razón y Saber. The lines of James, Barlow, Embiid, Maxey, Edgecombe, Bona (13 rebounds), Acuff, Monk, Raynaud, Sabonis (5 points, 11 rebounds) and LaVine (7 points, 2 of 9) match the AP, Field Level Media and the Sacramento Bee. Barlow's 22 was a season high (Philly Sports Reports; Razón y Saber); the box has him 10 of 15 and Philly Sports Reports 10 of 14, so his shooting isn't used. Quarter scores (33–29–38–28 to 11–21–25–28) are from the box; 33–11 after one and 62–32 at the half match the AP and Field Level Media, 100–57 after three Philly Sports Reports. Biggest lead: Philadelphia 51 in the fourth quarter (AP), 122–71 (Razón y Saber). Sacramento led 7–6 on Zach LaVine's jumper in the fourth minute (Field Level Media); its biggest lead isn't reported beyond that. Records and ranks are from the site's standings.",
+  "After LaVine's jumper, Philadelphia held Sacramento scoreless for 5½ minutes on the way to 22–7 (Field Level Media); VJ Edgecombe started it with a three and a layup (Field Level Media). Philadelphia opened the third on an 11–0 run to 73–32 (Razón y Saber). James finished with 16 points, 10 rebounds and 11 assists in 23 minutes, his 127th career triple-double, and left with 4:07 left in the third (Field Level Media; Sacramento Bee via Yahoo Sports). It broke his own record as the oldest player with a triple-double, in his last game at 41; he turns 42 on Wednesday (AP; Yahoo Sports). Jaylen Brown sat out (AP). The 43-point margin was Philadelphia's largest since 135–82 over Charlotte in December 2023 (Field Level Media), and Sacramento's 85 its season low (Field Level Media). Philadelphia has won three straight, all on a five-game trip (AP; Field Level Media); Sacramento has lost five straight (AP). Next: the 76ers play at Phoenix on Wednesday; the Kings host Brooklyn on Thursday (AP).",
+  "The play of the game is an original illustration of LeBron James' reverse alley-oop: Yahoo Sports reports that Tyrese Maxey lobbed the ball toward the basket with 9:16 left in the third quarter, that James finished it with a reverse alley-oop dunk to make it 68–32, and that Sacramento then called timeout; the AP also describes the reverse alley-oop in the third quarter. A dunk is worth two, so the score before it was 66–32, and the board goes from 76ers +34 to 76ers +36. The template has no dunk or lob, so it is drawn as a plain finish from close range, not the exact play. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to LeBron James's listed 6-foot-9 and 250 pounds (Basketball-Reference, Wikipedia), with arms at the default length because no wingspan from an allowed source was found, in the 76ers' road kit with No. 23 (Wikipedia), with his proposed look from the site's look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Box Score Email: Sacramento Kings box scores and recap",
+   "https://boxscore.email/nba/sac",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "AP via KCRA: LeBron James' triple-double leads the 76ers past the Kings 128-85",
+   "https://www.kcra.com/article/lebron-james-triple-double-leads-the-76ers-past-the-kings-128-85/74815159",
+   "Triple-double age record, reverse alley-oop in the third, 51-point lead, records, next games"
+  ],
+  [
+   "Field Level Media via Yardbarker: LeBron James registers triple-double; 76ers blow out Kings",
+   "https://yardbarker.com/nba/articles/lebron_james_registers_triple_double_76ers_blow_out_kings/s1_17045_44776565",
+   "Quarter and halftime scores, the 22–7 start, 127th triple-double, team shooting, largest win since 2023"
+  ],
+  [
+   "Yahoo Sports: 76ers star LeBron James punishes hapless Kings with epic reverse dunk",
+   "https://sports.yahoo.com/nba/articles/76ers-star-lebron-james-punishes-061751234.html",
+   "The reverse alley-oop from Maxey at 9:16 of the third for 68–32, timeout, 21–11 before the game"
+  ],
+  [
+   "Razón y Saber: 76ers beat Kings 128–85",
+   "https://www.razonysaber.com/en/2026/nba/sixers-kings-match-report-december-29-2026/",
+   "11–0 start to the third, 122–71 biggest lead, records"
+  ],
+  [
+   "Philly Sports Reports: 76ers steamroll Kings by 43 in largest win of season",
+   "https://phillysportsreports.com/2026/12/30/76ers-steamroll-kings-by-43-in-largest-win-of-season/",
+   "100–57 after three, Barlow's season high"
+  ],
+  [
+   "Sacramento Bee via Yahoo Sports: What we learned as Kings' offense goes MIA vs. 76ers",
+   "https://sports.yahoo.com/nba/articles/learned-kings-offense-goes-mia-214531560.html",
+   "Kings lines, James' minutes and exit"
+  ],
+  [
+   "Sports Illustrated: 3 Most Eye-Catching 76ers Box Score Numbers From Blowout Win Over Kings",
+   "https://www.si.com/nba/76ers/onsi/3-most-eye-catching-76ers-box-score-numbers-blowout-win-kings-01mb2ftmtbss",
+   "Record and East standing check"
+  ],
+  [
+   "Basketball-Reference: LeBron James",
+   "https://www.basketball-reference.com/players/j/jamesle01.html",
+   "Height, weight for the figure"
+  ],
+  [
+   "Wikipedia: LeBron James",
+   "https://en.wikipedia.org/wiki/LeBron_James",
+   "Number for the figure"
+  ]
+ ]
+}

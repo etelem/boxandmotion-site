@@ -1,0 +1,225 @@
+{
+ "team": "CHA",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 102, them: 79, record: '14–18', usName: 'Hornets', themName: 'Magic',\n    quarters: [[31, 23], [19, 23], [29, 16], [23, 17]],\n    leadUs: 24, leadThem: 0,\n    star: {name: 'Naz Reid', stats: [['Points', 20, 25], ['Rebounds', 10, 15], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Naz Reid', pts: 20, note: '10 rebounds · 4 of 7 from three'},\n      {name: 'Brandon Miller', pts: 18, note: '7 rebounds · 4 of 4 at the line'},\n      {name: 'Christian Anderson', pts: 18, note: 'off the bench · 7 of 8 at the line'},\n      {name: 'Dennis Schröder', pts: 13, note: '6 of 10 · 5 assists'},\n      {name: 'Moussa Diabaté', pts: 12, note: '6 of 10 · 2 blocks'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 13, them: 4},\n      {label: 'Field goals made', us: 39, them: 30},\n      {label: 'Assists', us: 26, them: 19},\n      {label: 'Blocks', us: 8, them: 2},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 11, them: 15},\n      {label: 'Offensive rebounds', us: 8, them: 14},\n    ],\n    next: {opp: 'vs Spurs', when: 'Thu, Dec 31, 1:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Grayson Allen's 23-foot running three off Naz Reid's pass with 9:06 left in the third that made it 59–46 and capped an 11–0 run across halftime. Drawn with the house pull-up template: an original illustration from the play-by-play; not traced from footage, not to scale.\n",
+  "head": "Allen caps the run",
+  "subP": "Allen from 23 feet, 9:06 left in the 3rd",
+  "subL": "Grayson Allen off Naz Reid’s pass, Hornets up 56–46 with 9:06 left in the 3rd",
+  "m0": "Hornets +10",
+  "m1": "Hornets +13",
+  "num": "8",
+  "cap1": "Allen’s three. Hornets by 13.",
+  "cap2": "59–46: an 11–0 run across the half.",
+  "clock": [
+   549,
+   546
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Magic at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hornets 102, Magic 79 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Magic at', 'Hornets'] : ['Magic at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Orlando made 4 of 32 threes.', 'Reid had 20 and 10.'] : ['Orlando made 4 of 32 threes, and Naz Reid had 20 points and 10 rebounds.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hornets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hornets up 4 at the half,', 'won the third 29–16'] : ['Hornets up 50–46 at the half, won the third 29–16']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hornets ${D.leadUs}. The Magic never led"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hornets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Reid: 20 points,', '10 rebounds'] : ['Naz Reid: 20 points and 10 rebounds']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['8 of 14, 4 of 7 from three,', '5 assists, 3 blocks.'] : ['8 of 14 from the field, 4 of 7 from three, 5 assists and 3 blocks.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Reid, Miller, Anderson:', '56 of the 102'] : ['Naz Reid, Brandon Miller and Christian Anderson combined for 56 of 102']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the rim'] : ['Won it from three and at the rim']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Magic in gray. Orlando made 4', 'of 32 threes; Charlotte 13 of 33.'] : ['Magic in gray. Orlando made 4 of 32 threes (12.5%); Charlotte made 13 of 33.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Spurs’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '29–6';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Beat Orlando twice in a week:', '129–114 in Orlando on Dec 23.'] : ['Charlotte beat Orlando twice in a week, after 129–114 in Orlando on Dec 23.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hornets 102 · Magic 79 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Allen caps the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Reid'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 345 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 180, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 212, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hornets' 102 to 79 win over the Magic: Grayson Allen's 23-foot three with 9:06 left in the third that made it 59 to 46 and capped an 11 to 0 run across halftime, quarter-by-quarter scoring as Charlotte led 50 to 46 at the half and won the third 29 to 16, Naz Reid's 20 points and 10 rebounds, the top scorers, how Orlando made 4 of 32 threes, and the next game.",
+ "figure": {
+  "player": "Grayson Allen",
+  "home": true,
+  "tall": 0.9744,
+  "ape": 1.0428,
+  "mass": 0.9722,
+  "label": "Grayson Allen, listed 6-4, 198 lb, No. 8 (Wikipedia); 6-7¼ wingspan (2018 combine, Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Kevin Porter Jr.",
+   19,
+   "7 of 13 · 4 assists"
+  ],
+  [
+   "Nikola Vucevic",
+   11,
+   "7 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Hoops Nightly's game page (marked final) for Charlotte's 102–79 home win over Orlando on Dec 29, 2026. All 102 Charlotte points and all 79 Orlando points add up from the player lines, as do the shooting totals (39 of 78, 13 of 33 from three, 11 of 15 FT for Charlotte; 30 of 82, 4 of 32, 15 of 25 for Orlando) and assists (26–19). Blocks (8–2) are summed from the player lines; Charlotte's 8 matches NerdSports. Quarter scores (31–19–29–23 to 23–23–16–17) are from Hoops Nightly and NerdSports. The lines of Reid, Miller, Anderson, Porter, Vucevic and Bane match NerdSports; Anderson came off the bench (NerdSports). Offensive rebounds (14 for Orlando, 8 for Charlotte) are from Hoops Nightly's team comparison, with Orlando's 14 also in NerdSports; total rebounds differ between the sources, so they are not used. Biggest lead: Charlotte 24 (Hoops Nightly); Orlando never led (Hoops Nightly: 0 lead changes, 2 ties; its story: Charlotte led from the start). Records and ranks are from the site's standings.",
+  "Orlando's 8–0 run early in the second quarter cut it to 33–32; Christian Anderson's 24-foot three off Dennis Schröder's pass at 9:05 started an 8–0 answer to 41–32 at 7:16 (Digest Sports and Hoops Nightly play-by-play). Sion James' running layup with 18.3 seconds left in the half made it 50–46, and Charlotte opened the third with Moussa Diabaté's dunk, Brandon Miller's pull-up, a Diabaté layup and Allen's three: 11 straight points (Digest Sports; Hoops Nightly). Orlando made 4 of 32 threes; Desmond Bane was 0 of 6 and Tristan da Silva 2 of 10 (box score; Hoops Nightly). It was Charlotte's fifth straight win and its second over Orlando in a week, after 129–114 in Orlando on Dec 23 (the site's results). Next: Charlotte hosts San Antonio on Thursday at 1:00 PM ET (NerdSports; Rookie Wire; IBTimes).",
+  "The play of the game is an original illustration of Grayson Allen's three: the Digest Sports play-by-play has 'Grayson Allen makes 23-foot running jump shot (Naz Reid assists)' at 9:06 of the third, from 56–46 to 59–46, and Hoops Nightly's play log ends Charlotte's 11–0 run at the same clock and score. So the board goes from Hornets +10 to Hornets +13. The defender isn't described; the house pull-up drawing is used for the running jumper. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Charlotte Hornets or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Grayson Allen's listed 6-foot-4 and 198 pounds (Wikipedia; Basketball-Reference lists 6-3) with No. 8 (Wikipedia; Charlotte Hornets On SI), arms scaled to the 6-foot-7¼ wingspan measured at the 2018 draft combine (Bleacher Report), in the Hornets' home kit with his proposed look (lighter skin tone). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Hoops Nightly: Magic 79, Hornets 102 game page",
+   "https://hoopsnightly.com/games/2026-12-29-orl-at-cha",
+   "Player box for both teams, team totals, quarter scores, play log, runs, biggest lead, lead changes"
+  ],
+  [
+   "Digest Sports: Magic vs Hornets NBA Box Score, Dec 29, 2026",
+   "https://digestsports.com/nba/games/magic-vs-hornets-2026-12-29/",
+   "Play-by-play: Allen's three at 9:06 of the third, Anderson's three at 9:05 of the second, the 11–0 run"
+  ],
+  [
+   "Hoops Nightly: Hornets hit 13 threes, hold Magic to 4 of 32 and win by 23",
+   "https://hoopsnightly.com/games/2026-12-29-orl-at-cha/story",
+   "Halftime, led from the start, threes, Reid's and Miller's lines"
+  ],
+  [
+   "NerdSports: Hornets Beat Magic 102-79 Behind Naz Reid's Double-Double",
+   "https://nerdsports.com/2026/12/29/hornets-magic-recap-naz-reid/",
+   "Quarter scores, top lines, team shooting, blocks, Orlando's offensive rebounds, records, next games"
+  ],
+  [
+   "Rookie Wire via Yahoo Sports: Charlotte's defense dominates Orlando as Hornets defeat Magic 102-79",
+   "https://sports.yahoo.com/nba/articles/charlottes-defense-dominates-orlando-hornets-042346222.html",
+   "Next game: Spurs on Thursday"
+  ],
+  [
+   "IBTimes: Victor Wembanyama Returns With 25 Points and 7 Blocks as Spurs Beat Grizzlies 123-104",
+   "https://ibtimes.com.au/wembanyama-returns-spurs-beat-grizzlies-1882337",
+   "Spurs at Charlotte, Thursday 1 p.m. ET"
+  ],
+  [
+   "Wikipedia: Grayson Allen",
+   "https://en.wikipedia.org/wiki/Grayson_Allen",
+   "height 6-4, weight 198, No. 8, current team"
+  ],
+  [
+   "Basketball-Reference: Grayson Allen",
+   "https://www.basketball-reference.com/players/a/allengr01.html",
+   "height 6-3 (conflict), weight 198"
+  ],
+  [
+   "Bleacher Report: Grayson Allen NBA Combine 2018: Measurements, Analysis and Draft Projection",
+   "https://bleacherreport.com/articles/2776543-grayson-allen-nba-combine-2018-measurements-analysis-and-draft-projection",
+   "wingspan 6-7 1/4, 6-4 1/2 in shoes"
+  ],
+  [
+   "Charlotte Hornets On SI: Naz Reid, Grayson Allen, Other Hornets Newcomers Pick Jersey Numbers",
+   "https://www.si.com/nba/hornets/onsi/naz-reid-grayson-allen-other-hornets-newcomers-pick-jersey-numbers",
+   "jersey No. 8"
+  ]
+ ]
+}
