@@ -1,0 +1,222 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 115, them: 99, record: '20–11', usName: 'Mavericks', themName: 'Heat',\n    quarters: [[41, 17], [28, 26], [23, 34], [23, 22]],\n    star: {name: 'Cooper Flagg', stats: [['Points', 39, 40], ['Rebounds', 11, 15], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Cooper Flagg', pts: 39, note: '13 of 29 · 8 of 8 at the line · 0 turnovers'},\n      {name: 'Santi Aldama', pts: 24, note: '4 of 6 from three'},\n      {name: 'Naji Marshall', pts: 15, note: '5 of 8 · 4 assists'},\n      {name: 'Zaccharie Risacher', pts: 13, note: '3 steals'},\n      {name: 'Morez Johnson', pts: 9, note: '6 rebounds'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 42, them: 28},\n      {label: 'Rebounds', us: 43, them: 35},\n      {label: 'Turnovers forced', us: 21, them: 15},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 16, them: 17},\n      {label: 'Fast-break points', us: 9, them: 14},\n    ],\n    next: {opp: 'at Rockets', when: 'Fri, Jan 1', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Naji Marshall's three off Cooper Flagg's pass, Flagg's 10th assist, with 2:53 left that made it 112–97 and finished a 12–0 Dallas run after Miami had cut a 26-point halftime lead to 100–97. Drawn with the house pull-up template from the written accounts (the pass is not drawn): an original illustration, not traced from footage, not to scale.\n",
+  "head": "Flagg’s 10th assist",
+  "subP": "Marshall from three, 2:53 left",
+  "subL": "Naji Marshall off Cooper Flagg's pass, Mavericks up 109–97 with 2:53 left",
+  "m0": "Mavericks +12",
+  "m1": "Mavericks +15",
+  "num": "13",
+  "cap1": "Marshall’s three. Mavericks by 15.",
+  "cap2": "112–97 after a 12–0 run. Flagg’s 10th assist.",
+  "clock": [
+   176,
+   173
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Mavericks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 115, Heat 99 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Mavericks'] : ['Heat at Mavericks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Flagg: 39 points, 11 rebounds,', '10 assists. Fifth straight win.'] : ['Cooper Flagg had 39 points, 11 rebounds and 10 assists for Dallas’ fifth straight win.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Five straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 26 at the half,', 'Miami got within 3 in the 4th'] : ['Mavericks up 69–43 at the half; Miami got within 100–97 in the fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Mavericks 69–43 at the half"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin underneath. Up 24 after one."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Flagg: 39 points,', 'a triple-double'] : ['Cooper Flagg: 39 points, a triple-double']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 rebounds, 10 assists,', 'no turnovers.'] : ['11 rebounds, 10 assists and no turnovers, with 5 of 8 from three.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Flagg, Aldama, Marshall:', '78 of the 115'] : ['Cooper Flagg, Santi Aldama and Naji Marshall combined for 78 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. Dallas outscored', 'Miami 42–28 in the paint.'] : ['Heat in gray. Dallas outscored Miami 42–28 in the paint and won the boards 43–35.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'5th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Rockets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '22–10';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami’s fourth straight loss.', 'Dallas starts a 3-game trip.'] : ['It was Miami’s fourth straight loss. Dallas opens a three-game trip in Houston.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 115 · Heat 99 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Flagg’s 10th assist'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Flagg'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 210, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 242, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ],
+  [
+   "`Biggest lead: Mavericks 69–43 at the half`",
+   "`Mavericks led 69–43 at the half`"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 115 to 99 home win over the Heat: Naji Marshall's three off Cooper Flagg's 10th assist with 2:53 left that made it 112 to 97, quarter-by-quarter scoring as Dallas won the first quarter 41 to 17 and held off Miami's second-half push, Flagg's 39 points, 11 rebounds and 10 assists, the top scorers, how the Mavericks won in the paint and on the glass, and the next game.",
+ "figure": {
+  "player": "Naji Marshall",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0116,
+  "label": "Naji Marshall, listed 6-6, 220 lb, No. 13 (Sportskeeda, citing his NBA profile); no wingspan used"
+ },
+ "loser_top": [
+  [
+   "Bam Adebayo",
+   17,
+   "6 of 12"
+  ],
+  [
+   "Myron Gardner",
+   17,
+   "5 of 9 from three · 3 steals"
+  ],
+  [
+   "Klay Thompson",
+   13,
+   "all in the third quarter"
+  ]
+ ],
+ "notes": [
+  "Box score from SI's scoreboard (final) for Dallas' 115–99 home win over Miami on Tuesday, Dec 29, 2026. All 115 Dallas points (39+24+15+13+9+4+4+3+3+1) and all 99 Miami points (17+17+13+12+11+10+8+6+5+0+0+0) add up from the player lines, and the quarter scores (41–28–23–23 to 17–26–34–22) add up to the final; NerdSports has the same quarters. Team numbers (FOX Sports team stats): rebounds 43–35, threes 16 of 30 and 17 of 37, turnovers 15 and 21, fast-break points 9–14, points in the paint 42–28 (NerdSports has the same paint, rebound and three-point numbers). Sources disagree on Dallas' biggest lead (26 in AP, 27 at 60–33 in VAVEL's live blog, 28 in NerdSports), so it is not shown; the 69–43 halftime score is from the line score. Cooper Flagg's first-half total also differs (26 in AP, 27 in Dallas Sports Journal), so it is not used.",
+  "Cooper Flagg had 39 points on 13 of 29, 5 of 8 from three and 8 of 8 at the line, 11 rebounds, 10 assists, 3 steals, 3 blocks and no turnovers, his second career triple-double (AP via ABC News and NBC Miami; SI box score; Dallas Sports Journal). Miami cut it to 100–97 on Myron Gardner's three with 5:49 left (Dallas Sports Journal; AP has Gardner's back-to-back threes for 100–97); Santi Aldama's three while fouled by Gardner started a five-point possession (AP), and Dallas went on a 12–0 run capped by Naji Marshall's three with 2:53 left for 112–97, Flagg's 10th assist (AP; Dallas Sports Journal). Flagg left after a timeout with 2:28 left with a right biceps issue; X-rays were negative (AP). Klay Thompson scored all 13 of his points in the third quarter (AP). Dallas won its fifth straight; Miami lost its fourth straight (AP; Dallas Sports Journal). The record, conference rank and the Rockets' record are from the site's standings after Tuesday's games.",
+  "The player in the play of the game is drawn to Naji Marshall's listed 6-foot-6 and 220 pounds with No. 13 (Sportskeeda, citing his NBA profile), arms at body proportion (no wingspan used), in the Mavericks' home kit. He has no approved look yet, so he is drawn with the default skin tone and hair. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "SI: Miami Heat vs Dallas Mavericks Final Score & Box Score, December 29, 2026",
+   "https://www.si.com/nba/scoreboard/heat-vs-mavericks-12-29-2026-1945",
+   "Final player box score, line score"
+  ],
+  [
+   "FOX Sports: Heat vs. Mavericks Box Score and Stats, December 29, 2026",
+   "https://www.foxsports.com/nba/miami-heat-vs-dallas-mavericks-dec-29-2026-game-boxscore-106986?tab=boxscore",
+   "Team stats"
+  ],
+  [
+   "ABC News (AP): Cooper Flagg scores 39 in 2nd triple-double as Mavs beat Heat 115-99 after nearly losing big lead",
+   "https://abcnews.com/Sports/wireStory/cooper-flagg-scores-39-2nd-triple-double-mavs-139252969",
+   "Flagg's line, Miami's comeback, Aldama's possession, Marshall's three, injury, streaks, next games"
+  ],
+  [
+   "NBC Miami (AP): Cooper Flagg scores 39 in 2nd triple-double as Mavs beat Heat 115-99",
+   "https://www.nbcmiami.com/news/sports/miami-heat-dallas-mavericks-nba/3905449/",
+   "Second copy of the AP story; Flagg's 10th assist on Marshall's three"
+  ],
+  [
+   "Dallas Sports Journal: Cooper Flagg Makes History As Mavericks Win Fifth Straight",
+   "https://dallassportsjournal.com/dallas-mavericks-miami-heat-recap-december-29-2026/",
+   "19-0 first-quarter run, Gardner's three at 5:49, 12-0 run, Marshall at 2:53, records"
+  ],
+  [
+   "NerdSports: Mavericks Beat Heat 115-99 Behind Flagg's Triple-Double",
+   "https://nerdsports.com/2026/12/29/mavericks-heat-cooper-flagg-triple-double/",
+   "Quarter scores, bench lines, team stats, records, next games"
+  ],
+  [
+   "VAVEL USA: Miami Heat 99-115 Dallas Mavericks live blog",
+   "https://www.vavel.com/en-us/nba/2026/12/29/1285439-heat-vs-mavericks-live-score-updates-stats-and-nba-play-by-play.html",
+   "Second-quarter lead check (not used: sources differ)"
+  ],
+  [
+   "Sportskeeda: Naji Marshall's Wingspan",
+   "https://sportskeeda.com/basketball/naji-marshall-wingspan",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

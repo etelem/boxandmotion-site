@@ -1,0 +1,109 @@
+{
+ "headline": "Flagg's 39-point triple-double makes it five straight",
+ "dek": "Cooper Flagg had 39 points, 11 rebounds and 10 assists for Dallas’ fifth straight win.",
+ "three": [
+  [
+   "Cooper Flagg: 39 points, a triple-double",
+   "11 rebounds, 10 assists and no turnovers, with 5 of 8 from three."
+  ],
+  [
+   "Mavericks up 69–43 at the half; Miami got within 100–97 in the fourth",
+   "Cooper Flagg, Santi Aldama and Naji Marshall combined for 78 of 115."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 42–28; rebounds 43–35. Dallas outscored Miami 42–28 in the paint and won the boards 43–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   42,
+   28
+  ],
+  [
+   "Rebounds",
+   43,
+   35
+  ],
+  [
+   "Turnovers forced",
+   21,
+   15
+  ],
+  [
+   "Threes made",
+   16,
+   17
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Cooper Flagg",
+   "DAL",
+   "13 of 29, 8 of 8 at the line, 0 turnovers",
+   39
+  ],
+  [
+   "Santi Aldama",
+   "DAL",
+   "4 of 6 from three",
+   24
+  ],
+  [
+   "Naji Marshall",
+   "DAL",
+   "5 of 8, 4 assists",
+   15
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "3 steals",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   17,
+   26,
+   34,
+   22
+  ],
+  "home": [
+   41,
+   28,
+   23,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-MIA-at-DAL.json",
+ "loser": {
+  "top": [
+   [
+    "Bam Adebayo",
+    "MIA",
+    "6 of 12",
+    17
+   ],
+   [
+    "Myron Gardner",
+    "MIA",
+    "5 of 9 from three · 3 steals",
+    17
+   ],
+   [
+    "Klay Thompson",
+    "MIA",
+    "all in the third quarter",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

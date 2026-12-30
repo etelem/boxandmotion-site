@@ -1,0 +1,213 @@
+{
+ "team": "POR",
+ "D": "  const D = {\n    date: 'Tue, Dec 29, 2026',\n    us: 132, them: 118, record: '18–15', usName: 'Trail Blazers', themName: 'Nets',\n    quarters: [[29, 28], [42, 30], [29, 34], [32, 26]],\n    leadUs: 18,\n    star: {name: 'Deni Avdija', stats: [['Points', 34, 35], ['Rebounds', 9, 10], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Deni Avdija', pts: 34, note: '13 of 18 · 20 in the first half'},\n      {name: 'Damian Lillard', pts: 24, note: '26 minutes in his return'},\n      {name: 'Jrue Holiday', pts: 23, note: '5 of 11 from three'},\n      {name: 'Donovan Clingan', pts: 13, note: '16 rebounds'},\n      {name: 'Robert Williams III', pts: 12, note: '6 of 7'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 64, them: 34},\n      {label: 'Rebounds', us: 44, them: 39},\n      {label: 'Assists', us: 30, them: 26},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 15, them: 22},\n      {label: 'Offensive rebounds', us: 10, them: 16},\n    ],\n    next: {opp: 'vs Celtics', when: 'Sat, Jan 2', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Deni Avdija's driving floater with 1:38 left that made it 125–118, right after Mikel Brown Jr.'s free throws had cut Portland's lead to five; it started a 9–0 finish. Drawn with the house template as a floater in the lane: an original illustration from the written accounts; not traced from footage, not to scale.\n",
+  "head": "Avdija answers",
+  "subP": "Avdija in the lane, 1:38 left",
+  "subL": "Deni Avdija drives, Trail Blazers up 123–118 with 1:38 left",
+  "m0": "Trail Blazers +5",
+  "m1": "Trail Blazers +7",
+  "num": "8",
+  "cap1": "Avdija’s floater. Blazers by 7.",
+  "cap2": "125–118, then a 9–0 finish. 34 for Avdija.",
+  "clock": [
+   101,
+   98
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nets at Trail Blazers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Trail Blazers 132, Nets 118 · Dec 29, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nets at', 'Trail Blazers'] : ['Nets at Trail Blazers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Avdija scored 34 and Lillard', '24 in his return.'] : ['Deni Avdija scored 34 and Damian Lillard had 24 in his return from a 14-game absence.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Blazers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a four-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Trail Blazers up 13 at the half,', 'closed on a 9–0 run'] : ['Trail Blazers up 71–58 at the half after a 42-point second quarter, closed on a 9–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Trail Blazers ${D.leadUs}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Blazers’ margin underneath. Up 13 at the half."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Avdija: 34 points', 'on 13 of 18'] : ['Deni Avdija: 34 points on 13 of 18 shooting']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 rebounds, 7 assists,', '20 in the first half.'] : ['9 rebounds and 7 assists, with 20 of his 34 in the first half.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Avdija, Lillard, Holiday:', '81 of the 132'] : ['Deni Avdija, Damian Lillard and Jrue Holiday combined for 81 of 132']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the boards'] : ['Won it in the paint and on the boards']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Nets in gray. Portland outscored', 'Brooklyn 64–34 in the paint.'] : ['Nets in gray. Portland outscored Brooklyn 64–34 in the paint; Brooklyn made 22 threes to 15.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Celtics’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '24–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Lillard: 24 in 26 minutes', 'after missing 14 games.'] : ['Damian Lillard scored 24 in 26 minutes after missing 14 games.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Trail Blazers 132 · Nets 118 · Dec 29'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Avdija answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Avdija'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 120 * k, shotX + 80 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 250, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 282, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Trail Blazers' 132 to 118 home win over the Nets: Deni Avdija's driving floater with 1:38 left that made it 125 to 118 and started a 9 to 0 finish, quarter-by-quarter scoring as Portland won the second quarter 42 to 30, Avdija's 34 points, Damian Lillard's 24 in his return, the top scorers, how the Trail Blazers won in the paint and on the boards, and the next game.",
+ "figure": {
+  "player": "Deni Avdija",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 1.0169,
+  "label": "Deni Avdija, listed 6-8, 228 lb (Basketball-Reference, Wikipedia), No. 8; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Julius Randle",
+   26,
+   "10 of 20 · 6 rebounds"
+  ],
+  [
+   "Jordan Poole",
+   17,
+   "7 of 7 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse (final) for Portland's 132–118 home win over Brooklyn on Tuesday, Dec 29, 2026. All 132 Portland points (34+24+23+13+12+11+8+5+2+0) and all 118 Brooklyn points (26+17+14+13+10+9+6+6+6+5+4+2+0+0) add up from the player lines, and the quarter scores (29–42–29–32 to 28–30–34–26) add up to the final; AP has the 71–58 halftime score and the Oregon station JOX has 100–92 after three. Team totals (StatMuse): rebounds 44–39, offensive rebounds 10–16, assists 30–26, threes 15 of 42 and 22 of 41. Points in the paint 64–34 (SI All Blazers; Yahoo). Portland's biggest lead was 18 (KATU, SI All Blazers, JOX; Yahoo has 54–36 with 5:41 left in the half). Brooklyn led early (eight lead changes, KATU) but its biggest lead is not in any source read, so it is not shown.",
+  "Deni Avdija had 34 on 13 of 18, matching his season high, with 9 rebounds, 7 assists and 20 in the first half (AP; JOX; StatMuse). Damian Lillard scored 24 in 26 minutes on 8 of 16 in his first game after missing 14 (AP; Dallas Sports Journal; StatMuse). Jrue Holiday had 23 off the bench on 5 of 11 from three, Donovan Clingan 13 and 16 rebounds (AP; StatMuse). The finish: Mikel Brown Jr.'s free throws cut it to 123–118 with 1:55 left; Avdija drove for a floater at 1:38, set up Ja Morant's alley-oop at 1:16 (127–118, also in KATU), Morant found Clingan for a dunk at 0:45.6 and Lillard hit a 31-footer at 0:13.3 for a 9–0 finish (Dallas Sports Journal; the 125–118 after the floater is that sequence's arithmetic). Brooklyn had cut it to two in the fourth (KATU; Yahoo). Portland snapped a four-game losing streak (AP; JOX). The record, conference rank and the Celtics' record are from the site's standings after Tuesday's games.",
+  "The player in the play of the game is drawn to Deni Avdija's listed 6-foot-8 and 228 pounds with No. 8 (Basketball-Reference; Wikipedia), arms at body proportion (no sourced wingspan), in the Trail Blazers' home kit, with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Nets at Trail Blazers box score, Dec 29, 2026",
+   "https://www.statmuse.com/nba/game/12-29-2026-bkn-at-por-79030",
+   "Final player box score, line score, team totals"
+  ],
+  [
+   "ABC News (AP): Damian Lillard scores 24 points in return as Trail Blazers beat Nets 132-118",
+   "https://abcnews.com/Sports/wireStory/daimian-lillard-scores-24-points-return-trail-blazers-139254518",
+   "Halftime, star lines, Lillard's absence, streak, next games"
+  ],
+  [
+   "Dallas Sports Journal: Damian Lillard Scores 24 On Minutes Limit In Blazers Return",
+   "https://dallassportsjournal.com/damian-lillard-scores-24-return-trail-blazers-beat-nets/",
+   "Fourth-quarter clocks: Brown's free throws, Avdija's floater, the 9-0 finish"
+  ],
+  [
+   "KATU: Dame returns, Trail Blazers trounce Brooklyn, 132-118",
+   "https://katu.com/sports/trail-blazers/dame-returns-trail-blazers-trounce-brooklyn-132-118",
+   "18-point lead, Brooklyn within two, Morant's alley-oop for 127-118 at 1:16, next game"
+  ],
+  [
+   "JOX 94.5: Deni Avdija's season-high 34 points boost Trail Blazers past Nets",
+   "https://www.joxfm.com/2026/12/29/deni-avdijas-season-high-34-points-boost-trail-blazers-past-nets/",
+   "Third-quarter and fourth-quarter scores, 100-92 after three, streaks"
+  ],
+  [
+   "SI (All Blazers): Blazers Outlast Nets in Damian Lillard's Return From Injury",
+   "https://www.si.com/nba/trailblazers/onsi/blazers-outlast-nets-in-damian-lillard-s-return-from-injury",
+   "Points in the paint, fast-break points, 18-point lead"
+  ],
+  [
+   "Yahoo Sports: Nets can't come back vs the Trail Blazers, lose 132-118",
+   "https://sports.yahoo.com/nba/articles/nets-t-come-back-vs-054802652.html",
+   "21-3 run to 54-36, Brooklyn's threes, paint points"
+  ],
+  [
+   "Basketball-Reference: Deni Avdija",
+   "https://www.basketball-reference.com/players/a/avdijde01.html",
+   "Height and weight for the figure"
+  ]
+ ]
+}

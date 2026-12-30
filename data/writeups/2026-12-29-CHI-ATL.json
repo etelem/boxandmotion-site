@@ -1,0 +1,109 @@
+{
+ "headline": "Alexander-Walker's 17 in the fourth hold off the Bulls",
+ "dek": "Nickeil Alexander-Walker scored 17 of his 28 in the fourth, and the Hawks held on by one.",
+ "three": [
+  [
+   "Nickeil Alexander-Walker: 28 points, 17 in the fourth",
+   "Six threes, four of them in the fourth quarter, and 8 of 10 at the line."
+  ],
+  [
+   "Hawks down 13 in the second quarter, won the third 33–22",
+   "Nickeil Alexander-Walker, Dyson Daniels and Kingston Flemings combined for 62 of 112."
+  ],
+  [
+   "Won it on turnovers and on the run",
+   "Points off turnovers 25–13; fast-break points 24–18. Chicago turned it over 21 times, 8 of them by Josh Giddey."
+  ]
+ ],
+ "battle": [
+  [
+   "Points off turnovers",
+   25,
+   13
+  ],
+  [
+   "Fast-break points",
+   24,
+   18
+  ],
+  [
+   "Turnovers forced",
+   21,
+   14
+  ],
+  [
+   "Field goals made",
+   40,
+   41
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "17 in the fourth, 6 of 15 from three",
+   28
+  ],
+  [
+   "Dyson Daniels",
+   "ATL",
+   "15 rebounds, 7 assists, 5 steals",
+   18
+  ],
+  [
+   "Kingston Flemings",
+   "ATL",
+   "7 of 13, 4 steals",
+   16
+  ],
+  [
+   "Onyeka Okongwu",
+   "ATL",
+   "8 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   22,
+   22,
+   39
+  ],
+  "home": [
+   22,
+   22,
+   33,
+   35
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-CHI-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Norman Powell",
+    "CHI",
+    "10 in the last 23 seconds",
+    17
+   ],
+   [
+    "Josh Giddey",
+    "CHI",
+    "11 rebounds · 12 assists · 8 turnovers",
+    15
+   ],
+   [
+    "Matas Buzelis",
+    "CHI",
+    "10 rebounds",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

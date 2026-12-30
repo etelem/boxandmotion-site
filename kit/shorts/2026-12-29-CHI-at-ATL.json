@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-29-CHI-ATL.html",
+ "team": "ATL",
+ "home": true,
+ "number": "7",
+ "player": "Nickeil Alexander-Walker",
+ "play_type": "jumper",
+ "three": true,
+ "build": {
+  "tall": 0.9872,
+  "ape": 1.0584,
+  "mass": 0.9828
+ },
+ "build_note": "Listed 6-5, 205 lb (Basketball-Reference; Wikipedia); 6-9½ wingspan at the 2019 draft combine (NBADraft.net); No. 7 (Basketball-Reference)",
+ "kicker": "HAWKS 112 · BULLS 111 · DEC 29",
+ "hook": [
+  "Nickeil Alexander-Walker,",
+  "his 4th three of the 4th."
+ ],
+ "clock": "Q4 · 2:52",
+ "us": "ATL",
+ "them": "CHI",
+ "score_before": [
+  103,
+  99
+ ],
+ "score_make": [
+  106,
+  99
+ ],
+ "stamp": "THREE",
+ "beat": [
+  "Hawks by 7 with 2:52 left.",
+  "They needed every point: Powell scored 10 in 23 seconds."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Hawks",
+  "them": "Bulls",
+  "us_pts": 112,
+  "them_pts": 111
+ },
+ "star": {
+  "name": "Nickeil Alexander-Walker",
+  "big": 28,
+  "big_label": "points, 17 in the 4th",
+  "lines": [
+   "6 of 15 from three",
+   "Dyson Daniels: 18, 15 rebounds, 5 steals"
+  ]
+ },
+ "story": "Nickeil Alexander-Walker scored 17 of his 28 in the fourth, and his fourth three of the quarter made it 106-99 with 2:52 left. Chicago got within one at the horn.",
+ "aria": "Animated Short: Nickeil Alexander-Walker's 24-foot three with 2:52 left that made it 106 to 99, his fourth three of the fourth quarter. The Hawks held on to beat the Bulls 112 to 111; Alexander-Walker had 28. An original illustration, not traced from footage, not to scale."
+}

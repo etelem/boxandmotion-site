@@ -1,0 +1,103 @@
+{
+ "headline": "Avdija scores 34 as Lillard returns",
+ "dek": "Deni Avdija scored 34 and Damian Lillard had 24 in his return from a 14-game absence.",
+ "three": [
+  [
+   "Deni Avdija: 34 points on 13 of 18 shooting",
+   "9 rebounds and 7 assists, with 20 of his 34 in the first half."
+  ],
+  [
+   "Trail Blazers up 71–58 at the half after a 42-point second quarter, closed on a 9–0 run",
+   "Deni Avdija, Damian Lillard and Jrue Holiday combined for 81 of 132."
+  ],
+  [
+   "Won it in the paint and on the boards",
+   "Points in the paint 64–34; rebounds 44–39. Portland outscored Brooklyn 64–34 in the paint; Brooklyn made 22 threes to 15."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   64,
+   34
+  ],
+  [
+   "Rebounds",
+   44,
+   39
+  ],
+  [
+   "Assists",
+   30,
+   26
+  ],
+  [
+   "Threes made",
+   15,
+   22
+  ]
+ ],
+ "battle_labels": [
+  "POR",
+  "BKN"
+ ],
+ "top": [
+  [
+   "Deni Avdija",
+   "POR",
+   "13 of 18, 20 in the first half",
+   34
+  ],
+  [
+   "Damian Lillard",
+   "POR",
+   "26 minutes in his return",
+   24
+  ],
+  [
+   "Jrue Holiday",
+   "POR",
+   "5 of 11 from three",
+   23
+  ],
+  [
+   "Donovan Clingan",
+   "POR",
+   "16 rebounds",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   30,
+   34,
+   26
+  ],
+  "home": [
+   29,
+   42,
+   29,
+   32
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-29-BKN-at-POR.json",
+ "loser": {
+  "top": [
+   [
+    "Julius Randle",
+    "BKN",
+    "10 of 20 · 6 rebounds",
+    26
+   ],
+   [
+    "Jordan Poole",
+    "BKN",
+    "7 of 7 at the line",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}
