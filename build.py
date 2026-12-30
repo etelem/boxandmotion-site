@@ -1157,10 +1157,12 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
     wtop = [r for r in (f.get("top") or []) if r[1] == w]
     final_txt = f"Enough to win {ws}–{lsc}." if ws - lsc <= 5 else ""
     secs.append(side_section("{i}", f"How the {W} won it", h3w, "", won, cw, lost, L, False, True, wtop, W, final_txt))
-    # a star clip goes in the page's star section; one of another player ("title" set) gets its own card after the moment
+    # a star clip goes in the page's star section; one of another player ("title" set) gets its own card, still before the moment
     st = (links or {}).get("star") or {}; sclip = star_clip(g, links)
     ss = star_section("{i}", g, f, cw, "" if st.get("title") else sclip)
     secs.append(ss)
+    if sclip and st.get("title"):
+        secs.append(f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">Star player highlights</div><h3>{E(st["title"])}</h3>{sclip}</section>')
     short_link = (f'<span class="ytpair cs-short"><a class="pill sm" href="https://youtube.com/shorts/{v}" target="_blank" rel="noopener">▶ Watch on YouTube</a>{sub_btn()}</span>' if v else "")
     foot = f'<div class="cs-rfoot"><p class="cs-fine">Original illustration from written accounts; not traced from footage, not to scale.</p>{short_link}</div>'
     mo = scene("The moment", "play", (pname or "The play"), foot)
@@ -1218,8 +1220,6 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E((pname or "The play") + ".")}</h3>'
               + (f'<p>{E(pdesc)}</p>' if pdesc else "") + f'<div class="cs-phone"><iframe data-src="{clip}" title="The play of the game, drawn" allow="autoplay"></iframe></div>{foot}</section>')
     secs.append(mo)
-    if sclip and st.get("title"):
-        secs.append(f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">Star player highlights</div><h3>{E(st["title"])}</h3>{sclip}</section>')
     ltop = [r for r in ((f.get("loser") or {}).get("top") or []) if r[1] == l]
     zl, exl = _pick(lost, "", always_extra=True)
     words = [ZONE_WORD[z] for z, *_ in zl] + [EXTRA[lb][1] for lb, *_ in exl]
