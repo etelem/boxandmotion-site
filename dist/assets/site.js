@@ -241,17 +241,20 @@
     if(box.getAttribute('data-x-started')) return; box.setAttribute('data-x-started','1');
     var b=box.querySelector('button.player'), id=box.getAttribute('data-xid'), done=false;
     var say=function(t){ var s=b&&b.querySelector('.pcap span'); if(s) s.textContent=t; };
-    var fallback=function(){ if(done) return; done=true; var fb=box.getAttribute('data-fallback'); if(!fb){ say('Couldn’t load the clip. Open it on X.'); return; }
+    var fallback=function(){ if(done) return; done=true; var fb=box.getAttribute('data-fallback'); if(!fb){ say('Couldn’t load the clip. Tap to open it on X.');
+        if(b) b.addEventListener('click',function(){ window.open('https://x.com/i/status/'+id,'_blank','noopener'); }); return; }
       var f=document.createElement('iframe'); f.src=fb; f.title='The play, drawn'; f.className='mo-fb'; box.replaceChildren(f);
       var h=box.parentNode.querySelector('h3'), ft=box.getAttribute('data-fbtitle'); if(h&&ft) h.textContent=ft;
       var k=box.parentNode.querySelector('.cs-kick'); if(k) k.textContent='The moment'; };
     var by=box.getAttribute('data-by')||'NBA'; say('Loading the '+by+(/s$/.test(by)?'’':'’s')+' clip…');
     var go=function(){ window.twttr.widgets.createTweet(id, box, {dnt:true, conversation:'none', align:'center', theme:'light'})
-      .then(function(el){ if(el){ done=true; if(b) b.remove(); } else fallback(); }, fallback); };
+      .then(function(el){ if(done){ if(el) el.remove(); return; } if(el){ done=true; if(b) b.remove(); } else fallback(); }, fallback); };
     setTimeout(fallback, 12000);
     if(window.twttr&&window.twttr.widgets) return go();
-    var s=document.createElement('script'); s.src='https://platform.twitter.com/widgets.js'; s.async=true; s.charset='utf-8';
-    s.onload=function(){ (window.twttr&&window.twttr.ready)?window.twttr.ready(go):fallback(); }; s.onerror=fallback; document.head.appendChild(s);
+    // one script tag, however many clips the page has
+    var s=document.getElementById('x-wjs');
+    if(!s){ s=document.createElement('script'); s.id='x-wjs'; s.src='https://platform.twitter.com/widgets.js'; s.async=true; s.charset='utf-8'; document.head.appendChild(s); }
+    s.addEventListener('load',function(){ (window.twttr&&window.twttr.ready)?window.twttr.ready(go):fallback(); }); s.addEventListener('error',function(){ s.remove(); fallback(); });
   }
   document.addEventListener('click',function(e){ var b=e.target.closest('.mo-x > button.player'); if(b) loadX(b.parentNode); });
   (function(){ var xs=document.querySelectorAll('.mo-x'); if(!xs.length) return;

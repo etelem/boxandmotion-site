@@ -356,18 +356,14 @@
  },
  "2026-12-29-MIL-OKC": {
   "highlights": "_c_VjCpbtSc",
-  "moment": {
-   "x": "https://x.com/NBA/status/2138118584966778929",
-   "title": "Gilgeous-Alexander’s 40-point night.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/NBA/status/2138118584966778929"
   }
  },
  "2026-12-29-ORL-CHA": {
   "highlights": "g84IO0Co1Mg",
-  "moment": {
-   "x": "https://x.com/hornets/status/2138106182946730046",
-   "title": "Reid’s 20 and 10.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/hornets/status/2138106182946730046"
   }
  },
  "2026-12-29-CHI-ATL": {
@@ -379,44 +375,38 @@
  },
  "2026-12-29-MIA-DAL": {
   "highlights": "Rhvhyjy2BzE",
-  "moment": {
-   "x": "https://x.com/NBA/status/2138121780896100402",
-   "title": "Flagg’s 39-point triple-double.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/NBA/status/2138121780896100402"
   }
  },
  "2026-12-29-LAC-IND": {
   "moment": {
    "x": "https://x.com/Pacers/status/2138103298213232692",
    "tag": "Key Moments"
+  },
+  "star": {
+   "x": "https://x.com/Pacers/status/2138115758693769296",
+   "title": "Oubre’s 19 points and the winner."
   }
  },
  "2026-12-29-SAS-MEM": {
-  "moment": {
-   "x": "https://x.com/spurs/status/2138129417343771050",
-   "title": "Wembanyama’s 25 in his return.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/spurs/status/2138129417343771050"
   }
  },
  "2026-12-29-BKN-POR": {
-  "moment": {
-   "x": "https://x.com/trailblazers/status/2138156867172110359",
-   "title": "Avdija’s 34-point night.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/trailblazers/status/2138156867172110359"
   }
  },
  "2026-12-29-PHI-SAC": {
-  "moment": {
-   "x": "https://x.com/NBA/status/2138149426560741597",
-   "title": "LeBron’s triple-double.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/NBA/status/2138149426560741597"
   }
  },
  "2026-12-29-HOU-LAL": {
-  "moment": {
-   "x": "https://x.com/NBA/status/2138160820341108773",
-   "title": "Dončić’s 40 and 10.",
-   "tag": "Star player highlights"
+  "star": {
+   "x": "https://x.com/NBA/status/2138160820341108773"
   }
  }
 }

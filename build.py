@@ -1067,7 +1067,24 @@ def side_section(i, kick, h3, txt, rows, color, other_rows, other_name, lo, cap_
     parts.append(who_led(scorer_rows, color, d_who))
     return "".join(parts) + "</section>"
 
-def star_section(i, g, f, color):
+# official accounts only; add a team's own handle here when a clip comes from the team
+X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers", "atlhawks": "Hawks", "hornets": "Hornets"}
+def x_post(url):
+    """(post id, account name) for an official account's post on X, else None"""
+    m = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", url or "")
+    return (m.group(2), X_BY[m.group(1).lower()]) if m and m.group(1).lower() in X_BY else None
+
+def star_clip(g, L):
+    """The star's own plays (links.json "star"): sits inside his night section, so the deciding play keeps its own spot."""
+    p = x_post(((L or {}).get("star") or {}).get("x"))
+    if not p: return ""
+    t = T[g["win"]]; by = E(p[1]); of = E(poss(p[1])).replace("’", "&#39;")
+    return (f'<div class="mo-x" data-xid="{p[0]}" data-by="{by}" data-fallback="">'
+            f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{t["c1"]} 0%,{t["dark"]} 70%,#111214 100%)" aria-label="Watch the clip: the {of} post on X">'
+            f'{COURT}<span class="pchip">STAR PLAYER HIGHLIGHTS · {by.upper()} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
+            f'<span class="pcap"><b>Watch the clip</b><span>The {of} clip on X.</span></span></button></div>')
+
+def star_section(i, g, f, color, clip=""):
     st = star_stats(g["key"])
     if not st: return ""
     name, stats = st; three = f.get("three") or []
@@ -1089,7 +1106,7 @@ def star_section(i, g, f, color):
     tt = "#" + _toward_ink(color, 4.5).lstrip("#")
     return (f'<section class="cs-card gn" data-card="{i}" style="--tc:{color};--tt:{tt}"><div class="cs-kick">{E(poss(_last(name)))} night</div>'
             f'<h3 class="ph" style="--d:0s">{E(h3)}</h3>' + (f'<p class="ph" style="--d:.1s">{E(txt)}</p>' if txt else "")
-            + f'<div class="gn-row">{rings}</div></section>')
+            + f'<div class="gn-row">{rings}</div>{clip}</section>')
 
 def stand_section(i, g, cw, cl):
     w, l = g["win"], g["lose"]
@@ -1140,7 +1157,10 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
     wtop = [r for r in (f.get("top") or []) if r[1] == w]
     final_txt = f"Enough to win {ws}–{lsc}." if ws - lsc <= 5 else ""
     secs.append(side_section("{i}", f"How the {W} won it", h3w, "", won, cw, lost, L, False, True, wtop, W, final_txt))
-    secs.append(star_section("{i}", g, f, cw))
+    # a star clip goes in the page's star section; one of another player ("title" set) gets its own card after the moment
+    st = (links or {}).get("star") or {}; sclip = star_clip(g, links)
+    ss = star_section("{i}", g, f, cw, "" if st.get("title") else sclip)
+    secs.append(ss)
     short_link = (f'<span class="ytpair cs-short"><a class="pill sm" href="https://youtube.com/shorts/{v}" target="_blank" rel="noopener">▶ Watch on YouTube</a>{sub_btn()}</span>' if v else "")
     foot = f'<div class="cs-rfoot"><p class="cs-fine">Original illustration from written accounts; not traced from footage, not to scale.</p>{short_link}</div>'
     mo = scene("The moment", "play", (pname or "The play"), foot)
@@ -1154,10 +1174,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(hd[0])}</h3>' + (f'<p>{E(hd[1])}</p>' if hd[1] else "")
               + f'<div class="cs-phone"><video data-mv src="{R}reels/{g["key"]}/moment.mp4" poster="{R}reels/{g["key"]}/moment.jpg" muted loop playsinline preload="none" aria-label="The play of the game, drawn in motion"></video></div>{foot}</section>')
     m = (links or {}).get("moment")
-    # official accounts only; add a team's own handle here when a clip comes from the team
-    X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers", "atlhawks": "Hawks", "hornets": "Hornets"}
-    xm = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", (m or {}).get("x") or "")
-    if xm and xm.group(1).lower() not in X_BY: xm = None
+    xm = x_post((m or {}).get("x"))
     if xm:
         # the real play: the NBA's own post on X, loaded in X's player only after a tap (nothing downloaded)
         pl = (c or {}).get("play") if isinstance((c or {}).get("play"), dict) else {}
@@ -1166,7 +1183,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
             strip = (f'<div class="mo-strip"><span>{E(pl["m0"])}</span><span class="mo-ar" aria-hidden="true">→</span>'
                      f'<b style="color:{tw}">{E(pl["m1"])}</b>' + (f'<span class="mo-when">{E(pl["subP"])}</span>' if pl.get("subP") else "") + '</div>')
         how = f'<p class="mo-how">{E(pl["cap2"])}</p>' if pl.get("cap2") else ""
-        by = X_BY[xm.group(1).lower()]
+        by = xm[1]
         # "title": the clip is a highlight, not the play that decided the game. The card takes the clip's own title and the
         # deciding play stays below as text, so the page never calls another play the deciding one.
         other = m.get("title")
@@ -1178,7 +1195,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         head, chip, say = (other, "HIGHLIGHT", "Watch the clip") if other else ((pname or "The play") + ".", "THE REAL PLAY", "Watch the real play")
         fb = (f'{R}reels/{g["key"]}/index.html?embed=1&clip=play&hold=1{q}' if "play" in sc else "")
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">{E(kick)}</div><h3>{E(head)}</h3>'
-              f'<div class="mo-x" data-xid="{xm.group(2)}" data-by="{E(by)}" data-fallback="{E(fb)}"' + (f' data-fbtitle="{E((pname or "The play") + ".")}"' if other else "") + '>'
+              f'<div class="mo-x" data-xid="{xm[0]}" data-by="{E(by)}" data-fallback="{E(fb)}"' + (f' data-fbtitle="{E((pname or "The play") + ".")}"' if other else "") + '>'
               f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{T[w]["c1"]} 0%,{T[w]["dark"]} 70%,#111214 100%)" aria-label="{say}: the {E(poss(by)).replace("’", "&#39;")} post on X">'
               f'{COURT}<span class="pchip">{chip} · {E(by.upper())} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'
               f'<span class="pcap"><b>{say}</b><span>The {E(poss(by)).replace("’", "&#39;")} clip on X.</span></span></button></div>'
@@ -1201,6 +1218,8 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E((pname or "The play") + ".")}</h3>'
               + (f'<p>{E(pdesc)}</p>' if pdesc else "") + f'<div class="cs-phone"><iframe data-src="{clip}" title="The play of the game, drawn" allow="autoplay"></iframe></div>{foot}</section>')
     secs.append(mo)
+    if sclip and st.get("title"):
+        secs.append(f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">Star player highlights</div><h3>{E(st["title"])}</h3>{sclip}</section>')
     ltop = [r for r in ((f.get("loser") or {}).get("top") or []) if r[1] == l]
     zl, exl = _pick(lost, "", always_extra=True)
     words = [ZONE_WORD[z] for z, *_ in zl] + [EXTRA[lb][1] for lb, *_ in exl]

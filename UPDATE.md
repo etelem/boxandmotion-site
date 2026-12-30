@@ -83,6 +83,10 @@ current standings if the first found them stale. The first check also handles qu
    - `postgame` (optional): query `<team> postgame <opponent> <Month D YYYY>`. Store it only when the result is clearly the
      team's own channel or its TV broadcaster, and set `postgame_label` (e.g. "Lakers postgame interviews"). If unsure, leave
      it out: the page then links a YouTube search for that game's postgame interviews.
+   - X clips (added by hand, never by this nightly update): `moment` = the play that decided the game (`x`, `tag` "Key Moments");
+     `star` = the star's own plays (`x`), shown inside his night section so the drawn or real deciding play keeps its spot. Give
+     `star` a `title` only when the clip is of a different player than that section; it then gets its own card.
+     Official accounts only (`X_BY` in build.py).
    Never guess an id. Then run `python3 build.py` again.
 
 4. Delete `data/incoming.json` (and `data/pending/<date>.json` if there is one), then commit and push to `main`:
