@@ -1155,7 +1155,7 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
               + f'<div class="cs-phone"><video data-mv src="{R}reels/{g["key"]}/moment.mp4" poster="{R}reels/{g["key"]}/moment.jpg" muted loop playsinline preload="none" aria-label="The play of the game, drawn in motion"></video></div>{foot}</section>')
     m = (links or {}).get("moment")
     # official accounts only; add a team's own handle here when a clip comes from the team
-    X_BY = {"nba": "NBA", "detroitpistons": "Pistons"}
+    X_BY = {"nba": "NBA", "detroitpistons": "Pistons", "pacers": "Pacers", "spurs": "Spurs", "trailblazers": "Trail Blazers"}
     xm = re.match(r"https://(?:x|twitter)\.com/(\w+)/status/(\d+)", (m or {}).get("x") or "")
     if xm and xm.group(1).lower() not in X_BY: xm = None
     if xm:
@@ -1173,9 +1173,11 @@ def flow_story(g, f, ls, R, clip, pname, pdesc, v, links=None):
         if other:
             strip = ""
             how = f'<p class="mo-how" style="margin-top:14px"><b>The play that decided it:</b> {E(pl["subP"])}.' + (f' {E(pl["cap2"])}' if pl.get("cap2") else "") + '</p>' if pl.get("subP") else ""
+        # "tag": the owner's clip tags (Dec 29), shown as the card's label; no tag keeps "The moment"
+        kick = m.get("tag") or "The moment"
         head, chip, say = (other, "HIGHLIGHT", "Watch the clip") if other else ((pname or "The play") + ".", "THE REAL PLAY", "Watch the real play")
         fb = (f'{R}reels/{g["key"]}/index.html?embed=1&clip=play&hold=1{q}' if "play" in sc else "")
-        mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">The moment</div><h3>{E(head)}</h3>'
+        mo = (f'<section class="cs-card" data-card="{{i}}"><div class="cs-kick">{E(kick)}</div><h3>{E(head)}</h3>'
               f'<div class="mo-x" data-xid="{xm.group(2)}" data-by="{E(by)}" data-fallback="{E(fb)}"' + (f' data-fbtitle="{E((pname or "The play") + ".")}"' if other else "") + '>'
               f'<button type="button" class="player mo-player" style="--team-grad:linear-gradient(135deg,{T[w]["c1"]} 0%,{T[w]["dark"]} 70%,#111214 100%)" aria-label="{say}: the {E(poss(by)).replace("’", "&#39;")} post on X">'
               f'{COURT}<span class="pchip">{chip} · {E(by.upper())} ON X</span><span class="pb"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2L22 13L3 24Z" fill="#111214"/></svg></span>'

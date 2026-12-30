@@ -243,7 +243,8 @@
     var say=function(t){ var s=b&&b.querySelector('.pcap span'); if(s) s.textContent=t; };
     var fallback=function(){ if(done) return; done=true; var fb=box.getAttribute('data-fallback'); if(!fb){ say('Couldn’t load the clip. Open it on X.'); return; }
       var f=document.createElement('iframe'); f.src=fb; f.title='The play, drawn'; f.className='mo-fb'; box.replaceChildren(f);
-      var h=box.parentNode.querySelector('h3'), ft=box.getAttribute('data-fbtitle'); if(h&&ft) h.textContent=ft; };
+      var h=box.parentNode.querySelector('h3'), ft=box.getAttribute('data-fbtitle'); if(h&&ft) h.textContent=ft;
+      var k=box.parentNode.querySelector('.cs-kick'); if(k) k.textContent='The moment'; };
     var by=box.getAttribute('data-by')||'NBA'; say('Loading the '+by+(/s$/.test(by)?'’':'’s')+' clip…');
     var go=function(){ window.twttr.widgets.createTweet(id, box, {dnt:true, conversation:'none', align:'center', theme:'light'})
       .then(function(el){ if(el){ done=true; if(b) b.remove(); } else fallback(); }, fallback); };
