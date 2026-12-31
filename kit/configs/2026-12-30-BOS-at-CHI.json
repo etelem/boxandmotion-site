@@ -1,0 +1,195 @@
+{
+ "team": "BOS",
+ "D": "  const D = {\n    date: 'Wed, Dec 30, 2026',\n    us: 115, them: 100, record: '25–8', usName: 'Celtics', themName: 'Bulls',\n    quarters: [[28, 26], [29, 25], [38, 32], [20, 17]],\n    leadUs: 17, leadThem: 4,\n    star: {name: 'Jayson Tatum', stats: [['Points', 24, 25], ['Rebounds', 6, 10], ['Assists', 10, 15]]},\n    scorers: [\n      {name: 'Payton Pritchard', pts: 27, note: 'off the bench · 5 threes'},\n      {name: 'Paul George', pts: 25, note: '9 of 15 · 4 of 7 from three'},\n      {name: 'Jayson Tatum', pts: 24, note: '10 assists · 18 in the third'},\n      {name: 'Neemias Queta', pts: 11, note: '4 of 4 at the line · 2 blocks'},\n      {name: 'Sam Hauser', pts: 6, note: 'off the bench · the third-quarter buzzer three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 18, them: 14},\n      {label: 'Field goals made', us: 39, them: 31},\n      {label: 'Steals', us: 12, them: 7},\n      {label: 'Rebounds', us: 50, them: 46},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 19, them: 24},\n      {label: 'Assists', us: 19, them: 20},\n    ],\n    next: {opp: 'at Jazz', when: 'Fri, Jan 1, 9:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jayson Tatum's three-point jump shot off Payton Pritchard's pass with 1:57 left in the third that made it 87–78, capping a 13–2 run after Chicago led 76–74. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Tatum from three",
+  "subP": "Tatum from three, 1:57 left in the 3rd",
+  "subL": "Jayson Tatum from three, Celtics up 84–78 with 1:57 left in the third",
+  "m0": "Celtics +6",
+  "m1": "Celtics +9",
+  "num": "0",
+  "cap1": "Tatum from three. Celtics by 9.",
+  "cap2": "A 13–2 run. Up 95–83 after three.",
+  "clock": [
+   120,
+   117
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Celtics at Bulls Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Celtics 115, Bulls 100 · Dec 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Celtics at', 'Bulls'] : ['Celtics at Bulls']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['13 straight, and a', 'perfect December.'] : ['Boston won its 13th straight and finished December unbeaten. Jayson Tatum scored 18 in the third quarter.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Celtics improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'13 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Celtics up 6 at the half,', 'won the third 38–32'] : ['Celtics up 57–51 at the half, won the third 38–32 with a 21–7 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Celtics ${D.leadUs}, Bulls ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Celtics’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Tatum: 24 points', 'and 10 assists'] : ['Jayson Tatum: 24 points and 10 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['18 in the third quarter,', '15 in its last six minutes.'] : ['18 in the third quarter, 15 of them in its last six minutes.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Pritchard and George:', '52 of the 115'] : ['Payton Pritchard and Paul George combined for 52 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and on defense'] : ['Won it from three and on defense']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bulls in gray. Boston made 18 threes', 'and held Chicago to 31 of 89.'] : ['Bulls in gray. Boston made 18 threes to Chicago’s 14 and held the Bulls to 31 of 89.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–25';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Longest win streak since', '16 straight in 2017-18.'] : ['Their longest win streak since 16 straight in 2017-18.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Celtics 115 · Bulls 100 · Dec 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Tatum from three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Tatum'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 175, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 207, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Celtics' 115 to 100 win at Chicago: Jayson Tatum's three off Payton Pritchard's pass with 1:57 left in the third for an 87 to 78 lead, quarter-by-quarter scoring as Boston led 57 to 51 at the half and won the third 38 to 32 with a 21 to 7 run, Tatum's 24 points and 10 assists, the top scorers led by Pritchard's 27 off the bench and Paul George's 25, how Boston won it from three and on defense, and the next game.",
+ "figure": {
+  "player": "Jayson Tatum",
+  "home": false,
+  "tall": 1.0256,
+  "ape": 1.0375,
+  "mass": 0.9759,
+  "label": "Jayson Tatum, listed 6-8, 210 lb, No. 0; 6-11 wingspan (2016 Hoop Summit)"
+ },
+ "loser_top": [
+  [
+   "Norman Powell",
+   17,
+   "3 of 5 from three · 3 steals"
+  ],
+  [
+   "Matas Buzelis",
+   16,
+   "7 rebounds · 3 threes"
+  ],
+  [
+   "Tre Jones",
+   13,
+   "off the bench · 7 of 8 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker for Boston's 115–100 win at Chicago on Dec 30, 2026. All 115 Boston points and all 100 Chicago points add up from the player lines, as do the shooting totals (39 of 90, 18 of 49 from three, 19 of 24 FT for Boston; 31 of 89, 14 of 49, 24 of 27 for Chicago), rebounds (50–46), assists (19–20) and steals (12–7). Quarter scores (28–29–38–20 to 26–25–32–17) and halftime 57–51 from the same page; the AP has 95–83 after three and the 21–7 third-quarter run. Biggest leads: Boston 17 (Pritchard's layup for 50–33 with 5:56 left in the second, Boston Globe); Chicago 4 (14–10 in the first quarter) from CBS Sports' play-by-play. Pritchard's 27 off the bench, George's 25, Tatum's 24 and 10 assists, Powell's 17, Buzelis' 16 and Jones' 13 match the AP. Records and ranks are from the site's standings.",
+  "Tatum scored 18 in the third quarter (AP), 15 of them in its last six minutes (Boston Globe; CBS Sports play-by-play). Chicago took a 76–74 lead midway through the third on Matas Buzelis' third three of a two-minute stretch; Boston answered with a 13–2 run capped by Tatum's three off Pritchard's pass with 1:57 left for 87–78, and Sam Hauser's corner three at the buzzer made it 95–83 (AP; CBS Sports play-by-play). Chicago got within seven early in the fourth; George and Neemias Queta pushed it to 105–90 with 6:15 left (Boston Globe). It was Boston's 13th straight regular-season win, its longest streak since 16 straight in 2017-18, and finished an unbeaten December; the last loss was Nov 29 at San Antonio (AP; Boston Globe). Chicago has lost five of six (AP). Next: Boston at Utah on Friday; Chicago hosts the Lakers on Saturday (AP).",
+  "The play of the game is an original illustration of Jayson Tatum's three off Payton Pritchard's pass with 1:57 left in the third (CBS Sports play-by-play: 'three point jump shot (Payton Pritchard assists)', 84–78 to 87–78; AP: the three that capped the 13–2 run). The board goes from Celtics +6 to Celtics +9. The spot of the three isn't described, so it is drawn with the house pull-up template, and the clock runs from 2:00 to 1:57 as an illustration. The defender isn't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Boston Celtics or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jayson Tatum's listed 6-foot-8 and 210 pounds with No. 0, arms scaled to a 6-foot-11 wingspan measured at the 2016 Hoop Summit, in the Celtics' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Boston Celtics vs. Chicago Bulls box score and play-by-play, Dec 30, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261230_BOS@CHI/",
+   "Full player box score, team totals, line score, play-by-play (the 13–2 run, Tatum's three at 1:57, Chicago's biggest lead)"
+  ],
+  [
+   "AP via Boston.com: Celtics complete a perfect December, winning 13th straight, 115-100 over the Bulls",
+   "https://www.boston.com/sports/boston-celtics/2026/12/30/celtics-complete-a-perfect-december-winning-13th-straight-115-100-over-the-bulls/",
+   "Stat lines, Tatum's 18 in the third, 21–7 and 13–2 runs, 95–83 after three, streak, next games"
+  ],
+  [
+   "Boston Globe: Celtics wrap up a perfect December by beating the Bulls for 13th straight win",
+   "https://www.bostonglobe.com/2026/12/30/sports/celtics-bulls-payton-pritchard/",
+   "50–33 lead at 5:56 of the second, Tatum's 15 in the last six minutes of the third, 105–90 at 6:15"
+  ]
+ ]
+}

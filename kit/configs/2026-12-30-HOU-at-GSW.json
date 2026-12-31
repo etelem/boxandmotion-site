@@ -1,0 +1,210 @@
+{
+ "team": "GSW",
+ "D": "  const D = {\n    date: 'Wed, Dec 30, 2026',\n    us: 106, them: 105, record: '17–17', usName: 'Warriors', themName: 'Rockets',\n    quarters: [[30, 30], [27, 24], [26, 30], [23, 21]],\n    leadUs: 6, leadThem: 7,\n    star: {name: 'Brandin Podziemski', stats: [['Points', 26, 30], ['Threes', 6, 10], ['Rebounds', 4, 5]]},\n    scorers: [\n      {name: 'Brandin Podziemski', pts: 26, note: '6 of 11 from three'},\n      {name: 'Yaxel Lendeborg', pts: 19, note: '7 rebounds · 6 of 9 at the line'},\n      {name: 'Brandon Williams', pts: 18, note: 'off the bench · 10 in the fourth'},\n      {name: 'Gui Santos', pts: 16, note: '5 of 9 · 4 of 4 at the line'},\n      {name: 'Georges Niang', pts: 10, note: 'off the bench · 4 of 7'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 33, them: 20},\n      {label: 'Rebounds', us: 51, them: 46},\n      {label: 'Free throws made', us: 20, them: 18},\n      {label: 'Threes made', us: 12, them: 11},\n    ],\n    gaps: [\n      {label: 'Assists', us: 22, them: 28},\n      {label: 'Field goals made', us: 37, them: 38},\n    ],\n    next: {opp: 'vs Nets', when: 'Sat, Jan 2', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Brandon Williams' driving finger roll layup and free throw with 5:57 left that made it 95–93, the go-ahead three-point play; the Warriors never trailed again. Drawn with the house drive-and-layup template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Williams’ and-one",
+  "subP": "Williams on the drive, 5:57 left",
+  "subL": "Brandon Williams on the drive, Rockets up 93–92 with 5:57 left",
+  "m0": "Rockets +1",
+  "m1": "Warriors +2",
+  "num": "12",
+  "cap1": "Williams’ and-one. Warriors by 2.",
+  "cap2": "5:57 left. They never trailed again.",
+  "clock": [
+   360,
+   357
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Rockets at Warriors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Warriors 106, Rockets 105 · Dec 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Rockets at', 'Warriors'] : ['Rockets at Warriors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Won by 1 without Curry.', 'Podziemski: 26.'] : ['Golden State won by one without Stephen Curry. Brandin Podziemski scored 26 with six threes.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Warriors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Opened a 7-game homestand'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Warriors down 1 after three,', 'won the fourth 23–21'] : ['Warriors up 57–54 at the half, down 84–83 after three, won the fourth 23–21']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Warriors ${D.leadUs}, Rockets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Warriors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Podziemski: 26 points,', '6 threes'] : ['Brandin Podziemski: 26 points, 6 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of the Warriors’', '12 threes were his.'] : ['Six of the Warriors’ 12 threes were his, before he left late with a left hip injury.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Podziemski and Lendeborg:', '45 of the 106'] : ['Brandin Podziemski and Yaxel Lendeborg combined for 45 of 106']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and on the glass'] : ['Won it off the bench and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in gray. Golden State’s bench', 'outscored Houston’s 33–20.'] : ['Rockets in gray. Golden State’s bench outscored Houston’s 33–20.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–21';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Curry missed his second straight', 'game (right knee bone bruise).'] : ['Stephen Curry missed his second straight game with a bone bruise in his right knee.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Warriors 106 · Rockets 105 · Dec 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Williams’ and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Podziemski'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 215, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 247, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Warriors' 106 to 105 win over the Rockets: Brandon Williams' go-ahead three-point play with 5:57 left for a 95 to 93 lead, quarter-by-quarter scoring as Golden State led 57 to 54 at the half, trailed 84 to 83 after three and won the fourth 23 to 21, Brandin Podziemski's 26 points and six threes, the top scorers, how the Warriors won it off the bench and on the glass, and the next game.",
+ "figure": {
+  "player": "Brandon Williams",
+  "home": true,
+  "tall": 0.9359,
+  "ape": 1.0685,
+  "mass": 0.9717,
+  "label": "Brandon Williams, listed 6-1, 190 lb (RotoWire), No. 12; reported 6-6 wingspan (The San Francisco Standard)"
+ },
+ "loser_top": [
+  [
+   "Jabari Smith Jr.",
+   28,
+   "11 of 17 · 4 of 6 from three · 3 blocks"
+  ],
+  [
+   "Alperen Şengün",
+   17,
+   "10 rebounds · 9 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker for Golden State's 106–105 home win over Houston on Dec 30, 2026. All 106 Golden State points and all 105 Houston points add up from the player lines, as do the shooting totals (37 of 91, 12 of 38 from three, 20 of 24 FT for Golden State; 38 of 93, 11 of 38, 18 of 27 for Houston), rebounds (51–46) and assists (22–28). Bench points (33–20) are added up from the lines (Williams, Niang, Cryer, Horford and Richard off the bench; Bogdanović, Capela, Crawford and Tate for Houston) and match NBC Sports Bay Area. Quarter scores (30–27–26–23 to 30–24–30–21), halftime 57–54 and 84–83 Houston after three from CBS Sports' play-by-play, NerdSports and NBC Sports Bay Area. Biggest leads from CBS Sports' play-by-play: Golden State 6 (47–41 in the second quarter), Houston 7 (82–75 with 2:30 left in the third); NerdSports also says neither team led by more than seven. Podziemski's 26 with six threes, Williams' 18, Lendeborg's 19 and 7, Smith's 28 and Şengün's 17, 10 and 9 match the AP. Records and ranks are from the site's standings.",
+  "Brandon Williams scored 10 of his 18 in the fourth quarter (CBS Sports play-by-play; Flashscore): the go-ahead three-point play with 5:57 left (driving finger roll and the free throw, 93–92 Houston to 95–93), another finger roll at 5:22, a technical free throw, two free throws at 2:12 and a 13-foot pull-up off Gui Santos' pass at 1:36 for 106–101 (AP; CBS Sports play-by-play). Golden State never trailed after 5:57. Alperen Şengün's tip-in at 0:32 made it 106–105, and Jabari Smith Jr.'s shot at the buzzer fell short (AP). Smith reached 600 career threes (AP). Podziemski left with a left hip injury and will get an MRI; Stephen Curry missed his second straight game with a bone bruise in his right knee and Kevin Durant sat out for Houston (AP; NBC Sports Bay Area). The win opened a seven-game homestand (NBC Sports Bay Area). Next: Golden State hosts Brooklyn on Saturday; Houston hosts Dallas on Friday (AP).",
+  "The play of the game is an original illustration of Brandon Williams' go-ahead three-point play with 5:57 left (AP: 'a go-ahead three-point play with 5:57 left'; CBS Sports play-by-play: 'driving finger roll layup' and the free throw, 93–92 to 95–93). The board goes from Rockets +1 to Warriors +2 after the free throw. It is drawn with the house drive template, and the clock runs from 6:00 to 5:57 as an illustration. The defender isn't described; the figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Golden State Warriors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Brandon Williams' listed 6-foot-1 and 190 pounds (RotoWire; Flashscore lists 6-foot-2) with No. 12 (game photo caption via Heavy), arms scaled to a reported 6-foot-6 wingspan (The San Francisco Standard), in the Warriors' home kit. He has no look on file yet, so he is drawn with the house default; it is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: Houston Rockets vs. Golden State Warriors box score and play-by-play, Dec 30, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261230_HOU@GS/",
+   "Full player box score, team totals, line score, play-by-play (Williams' three-point play at 5:57, biggest leads, last minutes)"
+  ],
+  [
+   "AP via Yahoo Sports: Brandin Podziemski scores 26 points as Warriors hold off Rockets 106-105",
+   "https://sports.yahoo.com/nba/articles/brandin-podziemski-scores-26-points-053810047.html",
+   "Stat lines, Williams' go-ahead three-point play at 5:57 and jumper at 1:36, Smith's last shot, injuries, next games"
+  ],
+  [
+   "NBC Sports Bay Area: What we learned as short-handed Warriors begin post-Draymond Green era with clutch win vs. Rockets",
+   "https://nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-houston-rockets/1992132",
+   "Halftime margin, bench 33–20, seven-game homestand, absences"
+  ],
+  [
+   "NerdSports: Warriors Edge Rockets 106-105 Behind Podziemski's 26",
+   "https://nerdsports.com/2026/12/30/warriors-rockets-recap-podziemski/",
+   "Quarter scores, halftime 57–54, no lead bigger than seven"
+  ],
+  [
+   "RotoWire: Brandon Williams",
+   "https://rotowire.com//basketball/player/brandon-williams-5588",
+   "Height, weight"
+  ],
+  [
+   "The San Francisco Standard: Brandon Williams signs with the Warriors",
+   "https://sfstandard.com/2026/08/25/brandon-williams-warriors-free-agent-signing/",
+   "Wingspan"
+  ],
+  [
+   "Heavy: Warriors' Steve Kerr Hopes to Make Change on Breakout Star",
+   "https://heavy.com/sports/steve-kerr-hopes-change-breakout-star/",
+   "Jersey number (photo caption)"
+  ]
+ ]
+}
