@@ -1,0 +1,103 @@
+{
+ "headline": "Barrett's season-high 35 carries Toronto past Washington",
+ "dek": "RJ Barrett scored a season-high 35, and the Raptors won the paint 60–36.",
+ "three": [
+  [
+   "RJ Barrett: 35 points, a season high",
+   "12 of 20, 9 of 13 at the line, and his third straight game with 25 or more."
+  ],
+  [
+   "Raptors led by 19, were up 64–58 at the half, then won the third 24–16",
+   "RJ Barrett, Jakob Poeltl and Jamal Shead combined for 71 of 113."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 60–36; rebounds 44–29. Toronto scored 60 in the paint to 36 and outrebounded Washington 44–29."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   60,
+   36
+  ],
+  [
+   "Rebounds",
+   44,
+   29
+  ],
+  [
+   "Field goals made",
+   42,
+   33
+  ],
+  [
+   "Assists",
+   28,
+   25
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "WAS"
+ ],
+ "top": [
+  [
+   "RJ Barrett",
+   "TOR",
+   "season high, 12 of 20",
+   35
+  ],
+  [
+   "Jakob Poeltl",
+   "TOR",
+   "9 of 14, 9 rebounds",
+   19
+  ],
+  [
+   "Jamal Shead",
+   "TOR",
+   "10 assists, 13 in the first quarter",
+   17
+  ],
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "7 rebounds, 5 assists",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   32,
+   16,
+   26
+  ],
+  "home": [
+   36,
+   28,
+   24,
+   25
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-WAS-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Alex Sarr",
+    "WAS",
+    "10 of 13 · 2 blocks",
+    24
+   ],
+   [
+    "AJ Dybantsa",
+    "WAS",
+    "7 rebounds · 9 of 12 at the line",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "out": "short-2026-12-30-NYK-UTA.html",
+ "team": "NYK",
+ "home": false,
+ "number": "11",
+ "player": "Jalen Brunson",
+ "play_type": "jumper",
+ "three": false,
+ "build": {
+  "tall": 0.9487,
+  "ape": 1.027,
+  "mass": 0.9651
+ },
+ "build_note": "Listed 6-2, 190 lb (Wikipedia); 6-4 wingspan at the 2018 draft combine (NBADraft.net); No. 11",
+ "kicker": "KNICKS 115 · JAZZ 111 · DEC 30",
+ "hook": [
+  "Jalen Brunson,",
+  "after a 20-point lead was gone."
+ ],
+ "clock": "Q4 · 56.2",
+ "us": "NYK",
+ "them": "UTA",
+ "score_before": [
+  109,
+  108
+ ],
+ "score_make": [
+  111,
+  108
+ ],
+ "stamp": "PULL-UP",
+ "beat": [
+  "Knicks by 3 with 56.2 left.",
+  "Utah had cut it to one at 1:14."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Knicks",
+  "them": "Jazz",
+  "us_pts": 115,
+  "them_pts": 111
+ },
+ "star": {
+  "name": "Jalen Brunson",
+  "big": 23,
+  "big_label": "points, 6 assists",
+  "lines": [
+   "OG Anunoby: 25",
+   "Karl-Anthony Towns: 20, 13 rebounds, 8 assists"
+  ]
+ },
+ "story": "The Knicks led Utah by 20 in the first half and trailed by 5 after three. A 13-0 run put them back in front, and after Lauri Markkanen's three cut it to 109-108, Jalen Brunson's pull-up jumper with 56.2 seconds left made it 111-108.",
+ "aria": "Animated Short: Jalen Brunson's pull-up jumper with 56.2 seconds left that made it 111 to 108, after Utah had erased a 20-point Knicks lead and cut it to one. The Knicks beat the Jazz 115 to 111. An original illustration, not traced from footage, not to scale."
+}

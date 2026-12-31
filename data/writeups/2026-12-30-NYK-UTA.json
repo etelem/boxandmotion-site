@@ -1,0 +1,109 @@
+{
+ "headline": "Knicks lose a 20-point lead, then win it late",
+ "dek": "The Knicks blew a 20-point lead, then won it with a 13–0 run in the fourth and Jalen Brunson’s late jumper.",
+ "three": [
+  [
+   "Karl-Anthony Towns: 20 points, 13 rebounds and 8 assists",
+   "6 of 8 from the field, 7 of 7 at the line, and the first points of the 13–0 run."
+  ],
+  [
+   "Knicks led 67–57 at the half, trailed 89–84 after three, then won the fourth 31–22",
+   "OG Anunoby, Jalen Brunson and Karl-Anthony Towns combined for 68 of 115."
+  ],
+  [
+   "Won it inside the arc and in the fourth",
+   "Two-pointers made 29–18; fourth-quarter points 31–22. Utah made 17 threes to 11, but New York made 29 twos to 18."
+  ]
+ ],
+ "battle": [
+  [
+   "Two-pointers made",
+   29,
+   18
+  ],
+  [
+   "Fourth-quarter points",
+   31,
+   22
+  ],
+  [
+   "Blocks",
+   5,
+   2
+  ],
+  [
+   "Threes made",
+   11,
+   17
+  ]
+ ],
+ "battle_labels": [
+  "NYK",
+  "UTA"
+ ],
+ "top": [
+  [
+   "OG Anunoby",
+   "NYK",
+   "10 of 17, 8 rebounds",
+   25
+  ],
+  [
+   "Jalen Brunson",
+   "NYK",
+   "6 assists, the late pull-up",
+   23
+  ],
+  [
+   "Karl-Anthony Towns",
+   "NYK",
+   "13 rebounds, 8 assists",
+   20
+  ],
+  [
+   "Josh Hart",
+   "NYK",
+   "7 rebounds, 6 assists",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   44,
+   23,
+   17,
+   31
+  ],
+  "home": [
+   29,
+   28,
+   32,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-NYK-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Lauri Markkanen",
+    "UTA",
+    "5 of 11 from three · 8 rebounds",
+    24
+   ],
+   [
+    "Svi Mykhailiuk",
+    "UTA",
+    "7 of 9 from three",
+    23
+   ],
+   [
+    "Keyonte George",
+    "UTA",
+    "11 assists · 11 of 11 at the line",
+    19
+   ]
+  ],
+  "source": "box score"
+ }
+}
