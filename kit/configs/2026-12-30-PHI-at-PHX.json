@@ -1,0 +1,215 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Wed, Dec 30, 2026',\n    us: 123, them: 117, record: '17–16', usName: 'Suns', themName: '76ers',\n    quarters: [[26, 33], [29, 25], [35, 32], [33, 27]],\n    leadUs: 14, leadThem: 9,\n    star: {name: 'Devin Booker', stats: [['Points', 36, 40], ['Assists', 6, 10], ['Threes', 5, 10]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 36, note: '20 in the first quarter · 5 threes'},\n      {name: 'Miles Bridges', pts: 33, note: 'season high · 6 of 8 from three'},\n      {name: 'Collin Gillespie', pts: 19, note: 'off the bench · the go-ahead three'},\n      {name: 'Dejounte Murray', pts: 9, note: '3 assists'},\n      {name: 'Luke Kennard', pts: 9, note: '3 of 4 from three'},\n    ],\n    edges: [\n      {label: 'Points from three', us: 63, them: 36},\n      {label: 'Fourth-quarter points', us: 33, them: 27},\n      {label: 'Bench points', us: 40, them: 32},\n      {label: 'Rebounds', us: 41, them: 37},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 32, them: 40},\n      {label: 'Fast-break points', us: 5, them: 15},\n    ],\n    next: {opp: 'vs Knicks', when: 'Thu, Dec 31, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Collin Gillespie's pull-up three with 51 seconds left that made it 116–115 Suns, after he grabbed the offensive rebound of Ryan Dunn's missed three and after Jaylen Brown's fadeaway had put Philadelphia up 115–113 at 1:12. Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Gillespie puts Phoenix ahead",
+  "subP": "Gillespie pulls up, 51 seconds left",
+  "subL": "Collin Gillespie off the offensive rebound, 76ers up 115–113 with under a minute left",
+  "m0": "76ers +2",
+  "m1": "Suns +1",
+  "num": "12",
+  "cap1": "Gillespie from three. Suns by 1.",
+  "cap2": "116–115 with 51 left. Phoenix never trailed again.",
+  "clock": [
+   54,
+   51
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Suns Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 123, 76ers 117 · Dec 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Suns'] : ['76ers at Suns']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 36, Bridges 33.', 'Gillespie put them ahead.'] : ['Devin Booker scored 36 and Miles Bridges 33, and Collin Gillespie’s pull-up three with 51 seconds left put the Suns ahead for good.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'7 wins in the last 9'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns tied 90–90 after 3,', 'won the 4th 33–27'] : ['Suns down 58–55 at the half, tied 90–90 after three, won the fourth 33–27']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, 76ers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 36 points', 'and 5 threes'] : ['Devin Booker: 36 points and 5 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['20 in the first quarter,', '11 of 20, 6 assists.'] : ['20 in the first quarter, 11 of 20 from the field, 5 of 9 from three, 6 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and Bridges:', '69 of the 123'] : ['Devin Booker and Miles Bridges combined for 69 of 123']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won from three', 'and off the bench'] : ['Won from three and off the bench']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['76ers in gray. Phoenix', 'made 21 threes to 12.'] : ['76ers in gray. Phoenix made 21 threes to Philadelphia’s 12.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Knicks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['LeBron James rested;', 'Joel Embiid was out.'] : ['LeBron James rested his back on his 42nd birthday; Joel Embiid was out with an ankle injury.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 123 · 76ers 117 · Dec 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Gillespie puts Phoenix ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 123 to 117 win over the 76ers: Collin Gillespie's pull-up three with 51 seconds left that turned a 115 to 113 deficit into a 116 to 115 lead, quarter-by-quarter scoring as Phoenix trailed 58 to 55 at the half, was tied 90 all after three and won the fourth 33 to 27, Devin Booker's 36 points with 20 in the first quarter, the top scorers, how Phoenix won from three and off the bench, and the next game.",
+ "figure": {
+  "player": "Collin Gillespie",
+  "home": true,
+  "tall": 0.9359,
+  "ape": 1.0,
+  "mass": 0.9844,
+  "label": "Collin Gillespie, listed 6-1, 195 lb, No. 12 (Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Jaylen Brown",
+   36,
+   "14 of 21 from the field"
+  ],
+  [
+   "Tyrese Maxey",
+   34,
+   "24 by halftime · 8 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from SI's final score and box score of Phoenix's 123–117 home win over Philadelphia on Dec 30, 2026. All 123 Phoenix points and all 117 Philadelphia points add up from the player lines, as do the shooting totals (40 of 82, 21 of 40 from three, 22 of 25 FT for Phoenix; 43 of 83, 12 of 36, 19 of 24 for Philadelphia). Quarter scores (26–29–35–33 to 33–25–32–27) are from SI, CBS Sports and NerdSports; CBS's play-by-play has Tyrese Maxey's fadeaway with 2 seconds left for 58–55 at the half (AP and TalkBasket print 58–53; the quarter scores and play-by-play give 55). Rebounds (41–37 from the player lines), points in the paint (32–40), fast-break points (5–15), bench points (40–32) and biggest leads (Phoenix 14, Philadelphia 9) are from uxscoreboard; NerdSports also gives 40 paint points for Philadelphia. Booker's 36 (11 of 20, 5 of 9, 9 of 11 FT, 6 assists) with 20 in the first quarter, Bridges' season-high 33 on 11 of 14 and 6 of 8 from three, Gillespie's 19 off the bench, Brown's 36 and Maxey's 34 (24 at halftime) match AP. Assists are left out (the player lines give 24–24; NerdSports and CBS give Philadelphia 20). Records and ranks are from the site's standings.",
+  "Philadelphia led 33–26 after one and 58–55 at the half (quarter scores). Booker's 12-footer at the end of the third tied it 90–90 (Bleacher Report). Booker was called for a flagrant 1 on VJ Edgecombe at 5:38 of the fourth; Edgecombe made both free throws (CBS play-by-play, Bleacher Report) and left the game about a minute later (Yahoo Sports). Philadelphia went ahead 111–110 on Maxey's jumper with 3:54 left; Booker's step-back three at 2:36 made it 113–111 Suns; Jaylen Brown tied it at the line and hit a fadeaway with 1:12 left for 115–113 (CBS play-by-play, Bleacher Report). Gillespie grabbed the offensive rebound of Ryan Dunn's missed three and hit a pull-up three with 51 seconds left for 116–115 (CBS play-by-play; Bleacher Report: 'a go-ahead triple with 51 seconds left'). After a Philadelphia turnover, Booker's step-back three with 18 seconds left made it a four-point game (AP, Bleacher Report, CBS: 119–115), and Gillespie and Booker closed it at the line (AP). Note: AP's story says Gillespie's three made it 118–117; the play-by-play and Bleacher Report (Brown's fadeaway for 115–113 at 1:12, the Suns up four at 0:18, Dominick Barlow's dunk at the buzzer for 117) give 116–115, which is what we use. LeBron James rested his back on his 42nd birthday, a day after a triple-double at Sacramento; Joel Embiid was out with an ankle injury (AP). Phoenix has won seven of its last nine; the loss ended Philadelphia's three-game winning streak (AP, Yahoo Sports). Next: Phoenix hosts New York on Thursday; Philadelphia visits Milwaukee on Friday (AP).",
+  "The play of the game is an original illustration of Collin Gillespie's go-ahead three: CBS Sports' play-by-play lists a three-point pull-up jump shot at 0:51 right after his offensive rebound at 0:56. Where on the floor he shot from isn't described, so the shot is drawn with the house pull-up template; the clock runs its last 3 seconds as an illustration. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Collin Gillespie's listed 6-foot-1 and 195 pounds with No. 12 (Wikipedia), arms at body proportion (no wingspan from a named source), in the Suns' home kit. He has no approved look yet; he is in kit/looks.json as proposed with the lighter skin tone (white-player rule). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "SI: Philadelphia 76ers vs Phoenix Suns Final Score & Box Score, December 30, 2026",
+   "https://www.si.com/nba/scoreboard/76ers-vs-suns-12-30-2026-1954",
+   "Final player box, quarter scores"
+  ],
+  [
+   "CBS Sports: Philadelphia 76ers vs. Phoenix Suns Gametracker, December 30, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261230_PHI@PHO/",
+   "Play-by-play: halftime 58–55, last five minutes (Gillespie's rebound and pull-up three at 0:51, Booker's threes), records"
+  ],
+  [
+   "ABC News (AP): Booker, Bridges help Suns hold off James-less 76ers, 123-117",
+   "https://abcnews.com/Sports/wireStory/booker-bridges-suns-hold-off-james-76ers-123-139276078",
+   "Lines, Gillespie's go-ahead three at 51 seconds, Booker's three at 18, absences, streaks, next games"
+  ],
+  [
+   "Bleacher Report: Suns Beat 76ers With LeBron & Brooks Out",
+   "https://bleacherreport.com/articles/25550823-suns-beat-76ers-lebron-brooks-out-box-score-stats-highlights-booker-brown-top-players",
+   "Halftime, 90–90 after three, flagrant at 5:38, Brown's fadeaway for 115–113 at 1:12, the go-ahead triple, Booker's step-back"
+  ],
+  [
+   "uxscoreboard: 76ers 117-123 Suns, Dec 30, 2026",
+   "https://uxscoreboard.com/nba/scores/game/0022600474",
+   "Paint, fast-break, bench, rebounds, biggest leads"
+  ],
+  [
+   "Yahoo Sports: 76ers' VJ Edgecombe leaves loss to Suns early after hard, scary foul from Devin Booker",
+   "https://sports.yahoo.com/nba/breaking-news/article/76ers-vj-edgecombe-leaves-loss-to-suns-early-after-hard-scary-foul-from-devin-booker-045649046.html",
+   "Edgecombe's exit, records"
+  ],
+  [
+   "NerdSports: Suns Beat 76ers 123-117 Behind Devin Booker's 36",
+   "https://nerdsports.com/2026/12/30/suns-76ers-recap-booker-36/",
+   "Quarter scores, paint, threes, records, next games"
+  ],
+  [
+   "Wikipedia: Collin Gillespie",
+   "https://en.wikipedia.org/wiki/Collin_Gillespie",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
