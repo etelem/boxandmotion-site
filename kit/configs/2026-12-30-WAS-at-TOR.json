@@ -1,0 +1,237 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Wed, Dec 30, 2026',\n    us: 113, them: 100, record: '14–19', usName: 'Raptors', themName: 'Wizards',\n    quarters: [[36, 26], [28, 32], [24, 16], [25, 26]],\n    leadUs: 19, leadThem: 2,\n    star: {name: 'RJ Barrett', stats: [['Points', 35, 40], ['Rebounds', 5, 10], ['Assists', 6, 10]]},\n    scorers: [\n      {name: 'RJ Barrett', pts: 35, note: 'season high · 12 of 20'},\n      {name: 'Jakob Poeltl', pts: 19, note: '9 of 14 · 9 rebounds'},\n      {name: 'Jamal Shead', pts: 17, note: '10 assists · 13 in the first quarter'},\n      {name: 'Collin Murray-Boyles', pts: 16, note: '7 rebounds · 5 assists'},\n      {name: 'Ja’Kobe Walter', pts: 9, note: '3 steals'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 60, them: 36},\n      {label: 'Rebounds', us: 44, them: 29},\n      {label: 'Field goals made', us: 42, them: 33},\n      {label: 'Assists', us: 28, them: 25},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 8, them: 10},\n      {label: 'Free throws made', us: 21, them: 24},\n      {label: 'Blocks', us: 3, them: 5},\n    ],\n    next: {opp: 'vs Clippers', when: 'Fri, Jan 1, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "RJ Barrett's dunk off Ja'Kobe Walter's pass with 5:59 left in the third that made it a 15-point game, after Walter stripped Tre Mann. A dunk is worth two, so the lead went from 13 to 15. Drawn as a plain finish from close range: an original illustration from written accounts; not traced from footage, not to scale.\n",
+  "head": "Walter’s steal, Barrett’s dunk",
+  "subP": "Barrett off Walter’s steal, 5:59 left in the 3rd",
+  "subL": "RJ Barrett off Ja’Kobe Walter’s steal, Raptors up 13 with 5:59 left in the 3rd",
+  "m0": "Raptors +13",
+  "m1": "Raptors +15",
+  "num": "9",
+  "cap1": "Barrett’s dunk. Raptors by 15.",
+  "cap2": "Toronto won the third 24–16.",
+  "clock": [
+   361,
+   359
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Wizards at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 113, Wizards 100 · Dec 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Wizards at', 'Raptors'] : ['Wizards at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Barrett’s season-high 35.', 'Won the paint 60–36.'] : ['RJ Barrett scored a season-high 35, and the Raptors won the paint 60–36.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors up 6 at the half,', 'won the third 24–16'] : ['Raptors led by 19, were up 64–58 at the half, then won the third 24–16']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Wizards ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Barrett: 35, a', 'season high'] : ['RJ Barrett: 35 points, a season high']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 of 20, 9 of 13 at the line.', 'Third straight game with 25+.'] : ['12 of 20, 9 of 13 at the line, and his third straight game with 25 or more.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Barrett, Poeltl, Shead:', '71 of the 113'] : ['RJ Barrett, Jakob Poeltl and Jamal Shead combined for 71 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in gray. Toronto scored', '60 in the paint to 36.'] : ['Wizards in gray. Toronto scored 60 in the paint to 36 and outrebounded Washington 44–29.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'11th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Clippers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '6–26';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Toronto’s fourth straight', 'win at home.'] : ['Toronto’s fourth straight win at home.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 113 · Wizards 100 · Dec 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Steal, then Barrett'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Barrett'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 113 to 100 home win over Washington: RJ Barrett's dunk off Ja'Kobe Walter's steal with 5:59 left in the third that made it a 15-point game, quarter-by-quarter scoring as Toronto led by 19 and was up 64 to 58 at the half before winning the third 24 to 16, Barrett's season-high 35 points, the top scorers, how the Raptors won it in the paint 60 to 36 and on the glass 44 to 29, and the next game.",
+ "figure": {
+  "player": "RJ Barrett",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 0.9977,
+  "label": "RJ Barrett, listed 6-6, 214 lb, No. 9 (Basketball-Reference; RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Alex Sarr",
+   24,
+   "10 of 13 · 2 blocks"
+  ],
+  [
+   "AJ Dybantsa",
+   19,
+   "7 rebounds · 9 of 12 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com (final) for Toronto's 113–100 home win over Washington on Wednesday, Dec 30, 2026. All 113 Toronto points (35+19+17+16+9+8+5+4+0+0+0) and all 100 Washington points (24+19+17+12+9+6+6+4+3+0) add up from the player lines, and the quarter scores (36–28–24–25 to 26–32–16–26) add up to the final. Team totals (Covers): field goals 42 of 83 and 33 of 72, threes 8 of 28 and 10 of 31, free throws 21 of 29 and 24 of 31, rebounds 44–29, assists 28–25, blocks 3–5. Points in the paint 60–36 and rebounds 44–29 also from TalkBasket, NerdSports and IBTimes. Toronto's biggest lead, 19, is from Yahoo Sports (Raptors HQ: 'as many as 19 points'), at 57–38 with 5:08 left in the second (Field Level Media via Yardbarker; IBTimes). Washington's only lead was 22–20 in the first quarter (Sportsnet via msnbctv.news), so its biggest lead is 2. The record, conference rank and the Clippers' record are from the site's standings.",
+  "RJ Barrett scored a season-high 35 on 12 of 20 shooting and 9 of 13 at the line (Field Level Media; TalkBasket); his previous high was 31 against Philadelphia on Nov 12, and it was his third straight game with 25 or more (The Canadian Press via Medicine Hat News and Castanet). Jakob Poeltl had 19 and 9 rebounds, Jamal Shead 17 and 10 assists with 13 in the first quarter, Collin Murray-Boyles 16 and 7 rebounds (FLM). Toronto led 36–26 after one and 57–38 with 5:08 left in the second; Washington closed the half on a 20–7 run to trail 64–58 (FLM; IBTimes). The Raptors won the third 24–16 for an 88–74 lead (TalkBasket; NerdSports). Alex Sarr scored 11 of Washington's first 13 points of the fourth to cut it to 97–87; Murray-Boyles scored and Barrett's reverse layup capped a 5–0 run (FLM). Sarr finished with 24 on 10 of 13, AJ Dybantsa 19 and 7 rebounds, Trae Young 17 and 9 assists. Washington played without Anthony Davis amid reports of a trade to Golden State, Kyshawn George (groin) and Will Riley (migraine); Toronto without Immanuel Quickley (sprained finger) (TalkBasket; FLM). It was Toronto's fourth straight home win (FLM). Next: Toronto hosts the Clippers and Washington hosts San Antonio on Friday (TalkBasket; NerdSports).",
+  "The play of the game is an original illustration of RJ Barrett's dunk in the third quarter: The Canadian Press calls it the key moment, Ja'Kobe Walter stripping Tre Mann with 5:59 left in the third, which led to a Barrett dunk and a 15-point Toronto lead; IBTimes says Walter stole the ball from Mann and passed to Barrett for a dunk that made it a 15-point game. A dunk is worth two, so the board goes from Raptors +13 to Raptors +15; the exact score is not given by the sources, so only the margin is shown. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to RJ Barrett's listed 6-foot-6 and 214 pounds (Basketball-Reference, RealGM), with arms at the default length because no wingspan from an allowed source was found, in the Raptors' home kit with No. 9. He has no look on file yet, so he is drawn with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Wizards vs Raptors game overview and player stats, Dec 30, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388958",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "Field Level Media via 107.5 The Game: RJ Barrett scores 35 points, Raptors defeat Wizards",
+   "https://www.1075thegame.com/2026/12/30/rj-barrett-scores-35-points-raptors-defeat-wizards/",
+   "Season high, 57-38 lead at 5:08 of the second, 20-7 run, Sarr's fourth quarter, 97-87, Barrett's reverse layup, home win streak, absences"
+  ],
+  [
+   "The Canadian Press via Medicine Hat News: Canada's RJ Barrett scores season-high 35 points as Raptors beat Wizards 113-100",
+   "https://medicinehatnews.com/sports/national-sports/2026/12/30/canadas-rj-barrett-scores-season-high-35-points-as-raptors-beat-wizards-113-100/",
+   "Key moment: Walter's steal at 5:59 of the third, Barrett's dunk, 15-point lead"
+  ],
+  [
+   "The Canadian Press via Castanet: Canada's RJ Barrett scores season-high 35 points as Raptors beat Wizards 113-100",
+   "https://www.castanet.net/news/Basketball/642598/Canada-s-RJ-Barrett-scores-season-high-35-points-as-Raptors-beat-Wizards-113-100",
+   "Previous high, three straight games with 25+"
+  ],
+  [
+   "IBTimes: RJ Barrett Scores 35 as Raptors Beat Wizards 113-100",
+   "https://www.ibtimes.com.au/rj-barrett-raptors-beat-wizards-113-100-1882517",
+   "Walter's steal and pass for Barrett's dunk, 64-58 at the half, 57-38, paint and rebounds"
+  ],
+  [
+   "TalkBasket: RJ Barrett scores season-high 35 as Raptors beat Wizards",
+   "https://www.talkbasket.net/237381-rj-barrett-scores-season-high-35-as-raptors-beat-wizards",
+   "Quarter flow, 88-74 after three, records, injuries, next games"
+  ],
+  [
+   "NerdSports: Raptors Beat Wizards 113-100 Behind RJ Barrett's 35",
+   "https://nerdsports.com/2026/12/30/raptors-wizards-recap-barrett-35-points/",
+   "Quarter scores, halftime 64-58, team stats, next games"
+  ],
+  [
+   "Yahoo Sports (Raptors HQ): RJ Barrett erupts for season-high 35 points as Raptors defeat Wizards",
+   "https://sports.yahoo.com/nba/articles/rj-barrett-erupts-season-high-045554509.html",
+   "Biggest lead of 19"
+  ],
+  [
+   "Sportsnet via msnbctv.news: Raptors' Shead flashes 'best version of himself' in guard-led win over Wizards",
+   "https://msnbctv.news/raptors-shead-flashes-best-version-of-himself-in-guard-led-win-over-wizards/",
+   "Washington's only lead, 22-20"
+  ],
+  [
+   "Basketball-Reference: RJ Barrett",
+   "https://www.basketball-reference.com/players/b/barrerj01.html",
+   "Height, weight, number"
+  ]
+ ]
+}

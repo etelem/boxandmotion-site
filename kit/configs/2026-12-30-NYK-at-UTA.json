@@ -1,0 +1,225 @@
+{
+ "team": "NYK",
+ "D": "  const D = {\n    date: 'Wed, Dec 30, 2026',\n    us: 115, them: 111, record: '17–16', usName: 'Knicks', themName: 'Jazz',\n    quarters: [[44, 29], [23, 28], [17, 32], [31, 22]],\n    leadUs: 20, leadThem: 7,\n    star: {name: 'Karl-Anthony Towns', stats: [['Points', 20, 25], ['Rebounds', 13, 15], ['Assists', 8, 10]]},\n    scorers: [\n      {name: 'OG Anunoby', pts: 25, note: '10 of 17 · 8 rebounds'},\n      {name: 'Jalen Brunson', pts: 23, note: '6 assists · the late pull-up'},\n      {name: 'Karl-Anthony Towns', pts: 20, note: '13 rebounds · 8 assists'},\n      {name: 'Josh Hart', pts: 15, note: '7 rebounds · 6 assists'},\n      {name: 'Mikal Bridges', pts: 14, note: '5 of 10'},\n    ],\n    edges: [\n      {label: 'Two-pointers made', us: 29, them: 18},\n      {label: 'Fourth-quarter points', us: 31, them: 22},\n      {label: 'Blocks', us: 5, them: 2},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 17},\n      {label: 'Rebounds', us: 41, them: 43},\n    ],\n    next: {opp: 'at Suns', when: 'Thu, Dec 31, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Jalen Brunson's pull-up jumper with 56.2 seconds left that made it 111–108, answering Lauri Markkanen's three that had cut the Knicks' lead to 109–108 with 1:14 left. Drawn with the house pull-up template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Brunson answers",
+  "subP": "Brunson’s pull-up, 56.2 left",
+  "subL": "Jalen Brunson, Knicks up 109–108 with 56.2 left",
+  "m0": "Knicks +1",
+  "m1": "Knicks +3",
+  "num": "11",
+  "cap1": "Brunson’s pull-up. Knicks by 3.",
+  "cap2": "111–108. Bridges and Brunson closed it at the line.",
+  "clock": [
+   59.0,
+   56.2
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Jazz Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Knicks 115, Jazz 111 · Dec 30, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Jazz'] : ['Knicks at Jazz']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Blew a 20-point lead,', 'then a 13–0 run.'] : ['The Knicks blew a 20-point lead, then won it with a 13–0 run in the fourth and Jalen Brunson’s late jumper.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Knicks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Two straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Knicks up 10 at the half,', 'won the fourth 31–22'] : ['Knicks led 67–57 at the half, trailed 89–84 after three, then won the fourth 31–22']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Knicks ${D.leadUs}, Jazz ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Knicks’ margin underneath. Won the fourth 31–22."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Towns: 20, 13', 'and 8 assists'] : ['Karl-Anthony Towns: 20 points, 13 rebounds and 8 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 8, 7 of 7 at the line.', 'Started the 13–0 run.'] : ['6 of 8 from the field, 7 of 7 at the line, and the first points of the 13–0 run.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Anunoby, Brunson, Towns:', '68 of the 115'] : ['OG Anunoby, Jalen Brunson and Karl-Anthony Towns combined for 68 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside the arc', 'and in the fourth'] : ['Won it inside the arc and in the fourth']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Jazz in gray. Utah made 17 threes;', 'New York made 29 twos to 18.'] : ['Jazz in gray. Utah made 17 threes to 11, but New York made 29 twos to 18.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'7th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Suns’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–16';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['A week after Utah won', '127–114 at the Garden.'] : ['A week after Utah won 127–114 at Madison Square Garden.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Knicks 115 · Jazz 111 · Dec 30'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brunson answers'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Towns'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 200 : 240) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Knicks' 115 to 111 win at Utah: Jalen Brunson's pull-up jumper with 56.2 seconds left that made it 111 to 108 after Lauri Markkanen's three had cut it to one, quarter-by-quarter scoring as New York scored 44 in the first, led 67 to 57 at the half, trailed 89 to 84 after a 32 to 17 third, then won the fourth 31 to 22 with a 13 to 0 run, Karl-Anthony Towns' 20 points, 13 rebounds and 8 assists, the top scorers, how the Knicks won it inside the arc and in the fourth, and the next game.",
+ "figure": {
+  "player": "Jalen Brunson",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.027,
+  "mass": 0.9651,
+  "label": "Jalen Brunson, listed 6-2, 190 lb (Wikipedia), No. 11; 6-4 wingspan at the 2018 draft combine (NBADraft.net)"
+ },
+ "loser_top": [
+  [
+   "Lauri Markkanen",
+   24,
+   "5 of 11 from three · 8 rebounds"
+  ],
+  [
+   "Svi Mykhailiuk",
+   23,
+   "7 of 9 from three"
+  ],
+  [
+   "Keyonte George",
+   19,
+   "11 assists · 11 of 11 at the line"
+  ]
+ ],
+ "notes": [
+  "Box score from CBS Sports' gametracker (final) for New York's 115–111 win at Utah on Wednesday, Dec 30, 2026. All 115 New York points (25+23+20+15+14+6+5+5+2+0) and all 111 Utah points (24+23+19+14+12+8+6+5+0+0) add up from the player lines, and the quarter scores (44–23–17–31 to 29–28–32–22) add up to the final. Team totals (CBS): field goals 40 of 84 and 35 of 84, threes 11 of 35 and 17 of 49 (so two-pointers 29 to 18), free throws 24 of 29 for both teams, rebounds 41–43, assists 27–27, blocks 5–2. Towns' rebounds are 13 in the box score (the AP says 14; the box score is used). New York's biggest lead, 20, came at 54–34 with 5:59 left in the second (AP via Fox Sports and TalkBasket; Razón y Saber). Utah's biggest lead, 7, is the AP's 89–82 late in the third (AP via Fox Sports; TalkBasket). The record, conference rank and the Suns' record are from the site's standings.",
+  "The Knicks made their first 11 shots, led 24–10 about five minutes in and scored 44 in the first quarter on 15 of 18 shooting (AP via Fox Sports; TalkBasket; Yahoo Sports says the 11 straight makes tied a franchise record to start a game). They led 67–57 at the half (Yahoo Sports; Razón y Saber). Coach Mike Brown was ejected with 6:55 left in the third after arguing a no-call and had to be held back; Utah won the third 32–17 and led 89–84 going into the fourth (Yahoo Sports; AP; Razón y Saber). Utah led 94–90 with 9:01 left on Cam Thomas' dunk and a Brice Sensabaugh technical free throw (Yahoo Sports; Razón y Saber); New York answered with a 13–0 run that Karl-Anthony Towns started and Landry Shamet's putback finished at 103–94 with 5:05 left (AP; TalkBasket; Archysport). Lauri Markkanen's three cut it to one with 1:14 left (AP). OG Anunoby led New York with 25, Jalen Brunson had 23 and Towns 20 with 13 rebounds and 8 assists; Markkanen had 24, Svi Mykhailiuk 23 on 7 of 9 from three, Keyonte George 19 and 11 assists. The Knicks had lost 9 of 12 before this two-game streak, and Utah had won 127–114 at Madison Square Garden a week earlier (Yahoo Sports; AP). Next: the Knicks visit Phoenix on Thursday; the Jazz host Boston on Friday (AP; Razón y Saber).",
+  "The play of the game is an original illustration of Jalen Brunson's pull-up jumper: the AP (via Fox Sports and TalkBasket) says Markkanen's three cut the margin to one with 1:14 left and Brunson answered with a pull-up jumper to make it 111–108; Razón y Saber gives the clock as 56.2 seconds and Yahoo Sports says a jumper with 55 seconds left gave New York a three-point edge. The board goes from Knicks +1 to Knicks +3. After it, Mikal Bridges made two free throws with 5.5 seconds left, George made three free throws, and Brunson made two with 2.4 seconds left (Yahoo Sports; Razón y Saber). The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the New York Knicks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Jalen Brunson's listed 6-foot-2 and 190 pounds (Wikipedia), with a 6-foot-4 wingspan measured at the 2018 draft combine (NBADraft.net), in the Knicks' road kit with No. 11, with his proposed look from the site's look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: New York Knicks vs. Utah Jazz box score, December 30, 2026",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261230_NY@UTA/",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "AP via Fox Sports: Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
+   "https://www.foxsports.com/articles/nba/knicks-rally-past-jazz-for-115111-victory-brown-ejected-in-third",
+   "Hot start, 20-point lead, Utah's run and 89-82 lead, 13-0 run, Markkanen's three at 1:14, Brunson's pull-up to 111-108, next games"
+  ],
+  [
+   "TalkBasket: Knicks erase 20-point deficit to edge Jazz in Utah",
+   "https://www.talkbasket.net/237389-knicks-erase-20-point-deficit-to-edge-jazz-in-utah",
+   "Quarter flow, 103-94 at 5:05, Markkanen's three, Brunson's pull-up"
+  ],
+  [
+   "Yahoo Sports: Knicks survive wild night for ugly — and much-needed — win over Jazz",
+   "https://sports.yahoo.com/nba/articles/knicks-survive-wild-night-ugly-052155170.html",
+   "11 straight makes, ejection, Brunson's late jumper, final free throws, records, 9 of 12 losses"
+  ],
+  [
+   "Yahoo Sports: Knicks head coach Mike Brown ejected, held back after blown 20-point lead in win over Jazz",
+   "https://sports.yahoo.com/nba/breaking-news/article/knicks-head-coach-mike-brown-ejected-held-back-after-blown-20-point-lead-in-win-over-jazz-045819365.html",
+   "Halftime 67-57, ejection at 6:55 of the third, 94-90 with nine minutes left"
+  ],
+  [
+   "Razón y Saber: Knicks 115–111 Jazz: Towns starts the rescue and Brunson protects it after Brown's ejection",
+   "https://www.razonysaber.com/en/2026/nba/knicks-jazz-match-report-december-30-2026/",
+   "Fourth-quarter sequence, 13-0 run, Brunson's jumper at 56.2, closing free throws"
+  ],
+  [
+   "Archysport: Knicks Erase 20-Point Deficit, Beat Jazz 115-111 Behind Anunoby's 25 Points",
+   "https://www.archysport.com/2026/12/knicks-erase-20-point-deficit-beat-jazz-115-111-behind-anunobys/",
+   "Shamet putback at 5:05, 89-84 after three"
+  ],
+  [
+   "Wikipedia: Jalen Brunson",
+   "https://en.wikipedia.org/wiki/Jalen_Brunson",
+   "Height, weight, number"
+  ],
+  [
+   "NBADraft.net: Jalen Brunson",
+   "https://www.nbadraft.net/players/jalen-brunson/",
+   "2018 combine wingspan"
+  ]
+ ]
+}
