@@ -1,0 +1,109 @@
+{
+ "headline": "Pistons win the third 34–14, pull away from New Orleans",
+ "dek": "Down 57–54 at the half, the Pistons won the third quarter 34–14 behind Isaiah Joe’s 20.",
+ "three": [
+  [
+   "Isaiah Joe: 20 points and 4 steals",
+   "5 of 11 from the field, 9 of 9 at the line, 4 rebounds, 4 assists, 4 steals."
+  ],
+  [
+   "Pistons down 57–54 at the half, won the third 34–14",
+   "Eight Pistons scored in double figures."
+  ],
+  [
+   "Won the third quarter and from three",
+   "Third-quarter points 34–14; points from three 45–12. Detroit made 15 threes to New Orleans’ 4."
+  ]
+ ],
+ "battle": [
+  [
+   "Third-quarter points",
+   34,
+   14
+  ],
+  [
+   "Points from three",
+   45,
+   12
+  ],
+  [
+   "Points off turnovers",
+   25,
+   12
+  ],
+  [
+   "Blocks",
+   11,
+   2
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Isaiah Joe",
+   "DET",
+   "9 of 9 at the line, 4 steals",
+   20
+  ],
+  [
+   "Daniss Jenkins",
+   "DET",
+   "7 assists, 3 of 8 from three",
+   15
+  ],
+  [
+   "Jalen Duren",
+   "DET",
+   "11 rebounds in 16 minutes",
+   12
+  ],
+  [
+   "Kevin Huerter",
+   "DET",
+   "off the bench, 5 of 6",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   34,
+   14,
+   26
+  ],
+  "home": [
+   31,
+   23,
+   34,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-NOP-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Bennedict Mathurin",
+    "NOP",
+    "10 of 13 at the line",
+    20
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "7 of 14 from the field",
+    19
+   ],
+   [
+    "Derik Queen",
+    "NOP",
+    "10 rebounds, 6 assists",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

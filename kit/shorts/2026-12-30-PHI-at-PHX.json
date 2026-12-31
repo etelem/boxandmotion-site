@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-30-PHI-PHX.html",
+  "team": "PHX",
+  "home": true,
+  "number": "12",
+  "player": "Collin Gillespie",
+  "play_type": "jumper",
+  "three": true,
+  "build": {
+    "tall": 0.9359,
+    "ape": 1.0,
+    "mass": 0.9844
+  },
+  "build_note": "Listed 6-1, 195 lb, No. 12 (Wikipedia); no wingspan from a named source",
+  "kicker": "SUNS 123 · 76ERS 117 · DEC 30",
+  "hook": [
+    "Collin Gillespie pulls up.",
+    "Phoenix was down 2."
+  ],
+  "clock": "Q4 · 0:51",
+  "us": "PHX",
+  "them": "PHI",
+  "score_before": [
+    113,
+    115
+  ],
+  "score_make": [
+    116,
+    115
+  ],
+  "stamp": "GO-AHEAD",
+  "beat": [
+    "Suns by 1, off his own rebound.",
+    "Booker's step-back made it 4."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Suns",
+    "them": "76ers",
+    "us_pts": 123,
+    "them_pts": 117
+  },
+  "star": {
+    "name": "Devin Booker",
+    "big": 36,
+    "big_label": "points",
+    "lines": [
+      "20 in the first quarter",
+      "Miles Bridges added 33"
+    ]
+  },
+  "story": "Jaylen Brown's fadeaway put Philadelphia up 115–113 with 1:12 left. Collin Gillespie grabbed the rebound of a missed three and hit a pull-up three with 51 seconds left, and Devin Booker's step-back three made it a four-point game.",
+  "aria": "Animated Short: Collin Gillespie's pull-up three with 51 seconds left, turning a 115–113 76ers lead into a 116–115 Suns lead in Phoenix's 123–117 win. Devin Booker had 36 points with 20 in the first quarter and Miles Bridges a season-high 33. An original illustration, not traced from footage, not to scale."
+}

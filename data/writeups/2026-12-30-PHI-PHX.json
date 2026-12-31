@@ -1,0 +1,103 @@
+{
+ "headline": "Gillespie's late three, Booker's 36 hold off the 76ers",
+ "dek": "Devin Booker scored 36 and Miles Bridges 33, and Collin Gillespie’s pull-up three with 51 seconds left put the Suns ahead for good.",
+ "three": [
+  [
+   "Devin Booker: 36 points and 5 threes",
+   "20 in the first quarter, 11 of 20 from the field, 5 of 9 from three, 6 assists."
+  ],
+  [
+   "Suns down 58–55 at the half, tied 90–90 after three, won the fourth 33–27",
+   "Devin Booker and Miles Bridges combined for 69 of 123."
+  ],
+  [
+   "Won from three and off the bench",
+   "Points from three 63–36; fourth-quarter points 33–27. Phoenix made 21 threes to Philadelphia’s 12."
+  ]
+ ],
+ "battle": [
+  [
+   "Points from three",
+   63,
+   36
+  ],
+  [
+   "Fourth-quarter points",
+   33,
+   27
+  ],
+  [
+   "Bench points",
+   40,
+   32
+  ],
+  [
+   "Rebounds",
+   41,
+   37
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "PHI"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "20 in the first quarter, 5 threes",
+   36
+  ],
+  [
+   "Miles Bridges",
+   "PHX",
+   "season high, 6 of 8 from three",
+   33
+  ],
+  [
+   "Collin Gillespie",
+   "PHX",
+   "off the bench, the go-ahead three",
+   19
+  ],
+  [
+   "Dejounte Murray",
+   "PHX",
+   "3 assists",
+   9
+  ]
+ ],
+ "linescore": {
+  "away": [
+   33,
+   25,
+   32,
+   27
+  ],
+  "home": [
+   26,
+   29,
+   35,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-PHI-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Jaylen Brown",
+    "PHI",
+    "14 of 21 from the field",
+    36
+   ],
+   [
+    "Tyrese Maxey",
+    "PHI",
+    "24 by halftime · 8 assists",
+    34
+   ]
+  ],
+  "source": "box score"
+ }
+}
