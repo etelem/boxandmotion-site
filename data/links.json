@@ -408,5 +408,34 @@
   "star": {
    "x": "https://x.com/NBA/status/2138160820341108773"
   }
+ },
+ "2026-12-28-CLE-BOS": {
+  "star": {
+   "x": "https://x.com/NBA/status/2137751432547963153"
+  }
+ },
+ "2026-12-28-MIN-DEN": {
+  "star": {
+   "x": "https://x.com/NBA/status/2137791446316986400"
+  },
+  "moment": {
+   "x": "https://x.com/NBA/status/2137799603810439354",
+   "tag": "Key Moments"
+  }
+ },
+ "2026-12-30-BOS-CHI": {
+  "game": {
+   "x": "https://x.com/NBA/status/2138481907440726160",
+   "title": "Tatum, George and Pritchard lead Boston to 13 straight."
+  },
+  "star": {
+   "x": "https://x.com/NBA/status/2138469931931111706"
+  }
+ },
+ "2026-12-30-PHI-PHX": {
+  "moment": {
+   "x": "https://x.com/NBA/status/2138494900282794289",
+   "tag": "Key Moments"
+  }
  }
 }
