@@ -1,0 +1,103 @@
+{
+ "headline": "Brandon Williams' and-one edges Houston",
+ "dek": "Golden State won by one without Stephen Curry. Brandin Podziemski scored 26 with six threes.",
+ "three": [
+  [
+   "Brandin Podziemski: 26 points, 6 threes",
+   "Six of the Warriors’ 12 threes were his, before he left late with a left hip injury."
+  ],
+  [
+   "Warriors up 57–54 at the half, down 84–83 after three, won the fourth 23–21",
+   "Brandin Podziemski and Yaxel Lendeborg combined for 45 of 106."
+  ],
+  [
+   "Won it off the bench and on the glass",
+   "Bench points 33–20; rebounds 51–46. Golden State’s bench outscored Houston’s 33–20."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   33,
+   20
+  ],
+  [
+   "Rebounds",
+   51,
+   46
+  ],
+  [
+   "Free throws made",
+   20,
+   18
+  ],
+  [
+   "Threes made",
+   12,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "GSW",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Brandin Podziemski",
+   "GSW",
+   "6 of 11 from three",
+   26
+  ],
+  [
+   "Yaxel Lendeborg",
+   "GSW",
+   "7 rebounds, 6 of 9 at the line",
+   19
+  ],
+  [
+   "Brandon Williams",
+   "GSW",
+   "off the bench, 10 in the fourth",
+   18
+  ],
+  [
+   "Gui Santos",
+   "GSW",
+   "5 of 9, 4 of 4 at the line",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   30,
+   24,
+   30,
+   21
+  ],
+  "home": [
+   30,
+   27,
+   26,
+   23
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-HOU-at-GSW.json",
+ "loser": {
+  "top": [
+   [
+    "Jabari Smith Jr.",
+    "HOU",
+    "11 of 17 · 4 of 6 from three · 3 blocks",
+    28
+   ],
+   [
+    "Alperen Şengün",
+    "HOU",
+    "10 rebounds · 9 assists",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

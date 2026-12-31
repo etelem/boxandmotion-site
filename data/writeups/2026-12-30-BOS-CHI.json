@@ -1,0 +1,109 @@
+{
+ "headline": "Tatum's third quarter makes it 13 straight",
+ "dek": "Boston won its 13th straight and finished December unbeaten. Jayson Tatum scored 18 in the third quarter.",
+ "three": [
+  [
+   "Jayson Tatum: 24 points and 10 assists",
+   "18 in the third quarter, 15 of them in its last six minutes."
+  ],
+  [
+   "Celtics up 57–51 at the half, won the third 38–32 with a 21–7 run",
+   "Payton Pritchard and Paul George combined for 52 of 115."
+  ],
+  [
+   "Won it from three and on defense",
+   "Threes made 18–14; field goals made 39–31. Boston made 18 threes to Chicago’s 14 and held the Bulls to 31 of 89."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   14
+  ],
+  [
+   "Field goals made",
+   39,
+   31
+  ],
+  [
+   "Steals",
+   12,
+   7
+  ],
+  [
+   "Rebounds",
+   50,
+   46
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "CHI"
+ ],
+ "top": [
+  [
+   "Payton Pritchard",
+   "BOS",
+   "off the bench, 5 threes",
+   27
+  ],
+  [
+   "Paul George",
+   "BOS",
+   "9 of 15, 4 of 7 from three",
+   25
+  ],
+  [
+   "Jayson Tatum",
+   "BOS",
+   "10 assists, 18 in the third",
+   24
+  ],
+  [
+   "Neemias Queta",
+   "BOS",
+   "4 of 4 at the line, 2 blocks",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   28,
+   29,
+   38,
+   20
+  ],
+  "home": [
+   26,
+   25,
+   32,
+   17
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-30-BOS-at-CHI.json",
+ "loser": {
+  "top": [
+   [
+    "Norman Powell",
+    "CHI",
+    "3 of 5 from three · 3 steals",
+    17
+   ],
+   [
+    "Matas Buzelis",
+    "CHI",
+    "7 rebounds · 3 threes",
+    16
+   ],
+   [
+    "Tre Jones",
+    "CHI",
+    "off the bench · 7 of 8 at the line",
+    13
+   ]
+  ],
+  "source": "box score"
+ }
+}

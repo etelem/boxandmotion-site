@@ -1,0 +1,57 @@
+{
+ "out": "short-2026-12-30-HOU-GSW.html",
+ "team": "GSW",
+ "home": true,
+ "number": "12",
+ "player": "Brandon Williams",
+ "play_type": "drive",
+ "build": {
+  "tall": 0.9359,
+  "ape": 1.0685,
+  "mass": 0.9717
+ },
+ "build_note": "Listed 6-1, 190 lb (RotoWire), No. 12 (game photo caption via Heavy), reported 6-6 wingspan (The San Francisco Standard)",
+ "kicker": "WARRIORS 106 · ROCKETS 105 · DEC 30",
+ "hook": [
+  "Brandon Williams' and-one.",
+  "Warriors never trailed again."
+ ],
+ "clock": "Q4 · 5:57",
+ "us": "GSW",
+ "them": "HOU",
+ "score_before": [
+  92,
+  93
+ ],
+ "score_make": [
+  94,
+  93
+ ],
+ "score_ft": [
+  95,
+  93
+ ],
+ "stamp": "AND-ONE",
+ "ft_line": [
+  "+1 at the line.",
+  "Warriors lead for good."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Warriors",
+  "them": "Rockets",
+  "us_pts": 106,
+  "them_pts": 105
+ },
+ "star": {
+  "name": "Brandin Podziemski",
+  "big": 26,
+  "big_label": "points, 6 of 11 from three",
+  "lines": [
+   "Brandon Williams: 18 off the bench",
+   "Bench outscored Houston's 33–20"
+  ]
+ },
+ "story": "Neither team led by more than seven. Brandon Williams' finger roll and free throw put Golden State ahead for good with 5:57 left, and Jabari Smith Jr.'s shot at the buzzer fell short.",
+ "aria": "Animated Short: Brandon Williams drives with 5:57 left in the fourth, Warriors down 93–92, and makes a finger roll through contact, then the free throw for a 95–93 lead. Golden State never trailed again and won 106–105; Brandin Podziemski scored 26 with six threes. An original illustration, not traced from footage, not to scale."
+}
