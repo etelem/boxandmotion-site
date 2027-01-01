@@ -1,0 +1,220 @@
+{
+ "team": "OKC",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 114, them: 109, record: '20–14', usName: 'Thunder', themName: 'Heat',\n    quarters: [[23, 24], [33, 30], [30, 33], [28, 22]],\n    star: {name: 'Shai Gilgeous-Alexander', stats: [['Points', 40, 45], ['Rebounds', 2, 5], ['Assists', 7, 10]]},\n    scorers: [\n      {name: 'Shai Gilgeous-Alexander', pts: 40, note: '14 of 16 at the line'},\n      {name: 'Jared McCain', pts: 24, note: '6 of 11 from three'},\n      {name: 'Kenrich Williams', pts: 14, note: '4 of 4 from three · 8 rebounds'},\n      {name: 'Bennett Stirtz', pts: 12, note: '5 of 8'},\n      {name: 'Alex Caruso', pts: 11, note: '3 of 8 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 18, them: 15},\n      {label: 'Free throws made', us: 22, them: 20},\n      {label: 'Steals', us: 5, them: 3},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 37, them: 40},\n      {label: 'Blocks', us: 1, them: 8},\n    ],\n    next: {opp: 'vs Jazz', when: 'Sat, Jan 2, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Shai Gilgeous-Alexander's driving floater over Giannis Antetokounmpo with 26 seconds left that made it 112–109, after Miami had cut a six-point lead to one. Drawn with the house drive template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Gilgeous-Alexander’s floater",
+  "subP": "Gilgeous-Alexander drives, 26 seconds left",
+  "subL": "Shai Gilgeous-Alexander on the drive, Thunder up 110–109 with 26 seconds left",
+  "m0": "Thunder +1",
+  "m1": "Thunder +3",
+  "num": "2",
+  "cap1": "Gilgeous-Alexander’s floater. Thunder by 3.",
+  "cap2": "26 seconds left.",
+  "clock": [
+   29,
+   26
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Heat at Thunder Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Thunder 114, Heat 109 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Heat at', 'Thunder'] : ['Heat at Thunder']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Gilgeous-Alexander: 40.', 'McCain: back-to-back threes.'] : ['Shai Gilgeous-Alexander scored 40, and Jared McCain’s back-to-back threes broke a 104–104 tie.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Thunder improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fifth straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Thunder down 1 after three,', 'won the fourth 28–22'] : ['Thunder up 56–54 at the half, down 87–86 after three, won the fourth 28–22']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "23 lead changes"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Thunder’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Gilgeous-Alexander:', '40 points'] : ['Shai Gilgeous-Alexander: 40 points']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['28 after halftime,', '14 of 16 at the line.'] : ['12 at the half, 28 after it, and 14 of 16 at the line.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Gilgeous-Alexander and', 'McCain: 64 of the 114'] : ['Shai Gilgeous-Alexander and Jared McCain combined for 64 of 114']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and at the line'] : ['Won it from three and at the line']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Heat in gray. Oklahoma City made', '18 threes to 15.'] : ['Heat in gray. Oklahoma City made 18 threes to 15 and 22 free throws to 20.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Jazz’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '9–25';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Miami has lost five straight;', 'the Thunder have won five.'] : ['Miami has lost five straight; the Thunder have won five straight.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Thunder 114 · Heat 109 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'The floater'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Gilgeous-Alexander'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 45;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 200, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 232, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Thunder's 114 to 109 home win over Miami: Shai Gilgeous-Alexander's driving floater with 26 seconds left that made it 112 to 109 after Miami cut a six-point lead to one, quarter-by-quarter scoring as Oklahoma City led 56 to 54 at the half, trailed 87 to 86 after three and won the fourth 28 to 22 in a game with 23 lead changes, Gilgeous-Alexander's 40 points, the top scorers, how the Thunder won it from three 18 to 15 and at the line 22 to 20, and the next game.",
+ "figure": {
+  "player": "Shai Gilgeous-Alexander",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0641,
+  "mass": 0.9523,
+  "label": "Shai Gilgeous-Alexander, listed 6-6, 195 lb, 6-11 wingspan (Wikipedia, Basketball-Reference), No. 2"
+ },
+ "loser_top": [
+  [
+   "Giannis Antetokounmpo",
+   27,
+   "13 rebounds · 8 assists"
+  ],
+  [
+   "Bam Adebayo",
+   18,
+   "6 rebounds · 7 of 17"
+  ],
+  [
+   "Ryan Conwell",
+   17,
+   "off the bench · 4 of 6 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from MySportSurge (final) for Oklahoma City's 114–109 home win over Miami on Thursday, Dec 31, 2026. All 114 Oklahoma City points (40+24+14+12+11+6+4+3+0+0) and all 109 Miami points (27+18+17+12+11+11+9+4+0) add up from the player lines, and the quarter scores (23–33–30–28 to 24–30–33–22; also Daily Thunder) add up to the final. Team totals (MySportSurge; shooting also Yahoo Sports player grades): field goals 37 of 84 and 37 of 75, threes 18 of 39 and 15 of 33, free throws 22 of 28 and 20 of 30, rebounds 37–40, assists 24–24, steals 5–3, blocks 1–8. Sources differ on turnovers (10–16 on MySportSurge, 7–15 on Daily Thunder), so they are left out. No source gives each team's biggest lead; Daily Thunder and Hot Hot Hoops give 23 lead changes, and Daily Thunder says neither team led by more than 8. Bam Adebayo's 18 is from the box score, AP and Hot Hot Hoops (Field Level Media printed 17). The record, conference rank and the Jazz's record are from the site's standings.",
+  "Shai Gilgeous-Alexander scored 40 on 12 of 30 and 14 of 16 at the line, 12 at halftime and 28 after it (NBC Sports; Hot Hot Hoops; Field Level Media). It was his sixth 40-point game of the season (Field Level Media). Jared McCain scored 24 with six threes, including back-to-back threes that made it 110–104 with 2:02 left after the game was tied 104–104 (AP via ABC News; Field Level Media; Daily Thunder). Isaiah Hartenstein's rebound of a missed three started the first of them (Field Level Media). Klay Thompson's three and Davion Mitchell's two free throws cut it to 110–109, Gilgeous-Alexander answered with a floater for 112–109, and Miami was called for a five-second violation on the inbound after a timeout (AP; Hot Hot Hoops). Giannis Antetokounmpo had 27, 13 rebounds and 8 assists for Miami. Oklahoma City has won five straight; Miami has lost five straight (Field Level Media; AP). Next: Oklahoma City hosts Utah and Miami visits New Orleans on Saturday (AP).",
+  "The play of the game is an original illustration of Shai Gilgeous-Alexander's drive with 26 seconds left: AP calls it a floater that made it 112–109 after Miami cut it to 110–109, Field Level Media says that with under 30 seconds left he drove and made a finger roll over Giannis Antetokounmpo for 112–109, and NBC Sports gives 26 seconds left. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Oklahoma City Thunder or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Shai Gilgeous-Alexander's listed 6-foot-6 and 195 pounds, with arms scaled to his reported 6-foot-11 wingspan (Wikipedia, Basketball-Reference), in the Thunder's home kit with No. 2, with his proposed look from the site's look sheet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "MySportSurge: Miami Heat vs Oklahoma City Thunder final score 109-114, box score",
+   "https://mysportsurge.us.com/nba/miami-heat-vs-oklahoma-city-thunder-17414",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "Daily Thunder: Scoreboard, Thunder beat Heat",
+   "https://www.dailythunder.com/scoreboard-0022600484-thunder-heat/",
+   "Final, quarter scores, 23 lead changes, 87-86 after three, late threes"
+  ],
+  [
+   "AP via ABC News: Thunder extend winning streak to five games with a 114-109 win over the Heat",
+   "https://abcnews.com/Sports/wireStory/thunder-extend-winning-streak-games-114-109-win-139295015",
+   "McCain's threes for 110-104 at 2:02, Thompson and Mitchell to 110-109, the floater, five-second call, halftime, next games"
+  ],
+  [
+   "Field Level Media: Shai Gilgeous-Alexander wills Thunder past Heat for 5th straight win",
+   "https://fieldlevelmedia.com/nba/shai-gilgeous-alexander-wills-thunder-past-heat-for-5th-straight-win/",
+   "Finger roll over Antetokounmpo under 30 seconds left, 40-point games, streaks"
+  ],
+  [
+   "Field Level Media via The Big 1050: Shai Gilgeous-Alexander wills Thunder past Heat",
+   "https://www.thebig1050.com/2026/12/31/shai-gilgeous-alexander-wills-thunder-past-heat-for-5th-straight-win/",
+   "Hartenstein's rebound to McCain, late sequence"
+  ],
+  [
+   "NBC Sports: Shai Gilgeous-Alexander drops 40 in win over Heat",
+   "https://nbcsports.com/fantasy/basketball/player-news/2026-12-31/shai-gilgeous-alexander-drops-40-in-win-over-heat",
+   "Stat line, 28 in the second half, drive with 26 seconds left"
+  ],
+  [
+   "Hot Hot Hoops: How Thunder squeaked past Heat with a 114-109 win",
+   "https://hothothoops.com/2026/12/31/shai-gilgeous-alexander-thunder-squeak-past-miami-heat-114-109-win/",
+   "Heat lines, 23 lead changes, five-second violation, records"
+  ],
+  [
+   "Yahoo Sports: Player grades, SGA's 40 points lead Thunder to 114-109 win over Heat",
+   "https://sports.yahoo.com/nba/articles/player-grades-sgas-40-points-052522077.html",
+   "Team shooting, player lines"
+  ]
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "team": "ATL",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 128, them: 111, record: '20–13', usName: 'Hawks', themName: 'Bucks',\n    quarters: [[31, 26], [25, 20], [37, 34], [35, 31]],\n    leadUs: 20, leadThem: 10,\n    star: {name: 'Nickeil Alexander-Walker', stats: [['Points', 32, 35], ['Assists', 9, 10], ['Threes', 6, 10]]},\n    scorers: [\n      {name: 'Nickeil Alexander-Walker', pts: 32, note: '6 of 7 from three · 9 assists'},\n      {name: 'Luguentz Dort', pts: 16, note: '6 of 11'},\n      {name: 'Corey Kispert', pts: 14, note: 'off the bench · 5 rebounds'},\n      {name: 'Onyeka Okongwu', pts: 13, note: '9 rebounds · 6 of 9'},\n      {name: 'CJ McCollum', pts: 13, note: 'off the bench · 5 assists'},\n    ],\n    edges: [\n      {label: 'Points in the paint', us: 54, them: 38},\n      {label: 'Rebounds', us: 49, them: 41},\n      {label: 'Assists', us: 34, them: 30},\n      {label: 'Fast-break points', us: 16, them: 9},\n      {label: 'Steals', us: 8, them: 3},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 10, them: 12},\n    ],\n    next: {opp: 'vs Mavericks', when: 'Sat, Jan 2, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Corey Kispert's 24-foot three off CJ McCollum's pass with 4.5 seconds left in the first quarter that made it 29–26, breaking a 26–26 tie; it was the game's last lead change and the Bucks never led again. Drawn with the house jump-shot template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Kispert breaks the tie",
+  "subP": "Kispert from deep, 4.5 left in the 1st",
+  "subL": "Corey Kispert off CJ McCollum’s pass, tied 26–26 with 4.5 seconds left in the 1st",
+  "m0": "Tied",
+  "m1": "Hawks +3",
+  "num": "24",
+  "cap1": "Kispert’s three. Hawks by 3.",
+  "cap2": "The Bucks never led again.",
+  "clock": [
+   7,
+   4.5
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Bucks at Hawks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Hawks 128, Bucks 111 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Bucks at', 'Hawks'] : ['Bucks at Hawks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Alexander-Walker: 32.', 'Eight Hawks in double figures.'] : ['Nickeil Alexander-Walker scored 32 with six threes, and eight Hawks scored in double figures.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Hawks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Second straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Hawks up 10 at the half,', 'led by as many as 20'] : ['Hawks erased a 10–0 start, led 56–46 at the half and by as many as 20']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Hawks ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Hawks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Alexander-Walker:', '32 points, 6 threes'] : ['Nickeil Alexander-Walker: 32 points, 6 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['6 of 7 from three,', '9 assists.'] : ['10 of 18, 6 of 7 from three, 6 of 6 at the line, and 9 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Eight Hawks scored', '10 or more'] : ['Eight Hawks scored 10 or more; the bench had 45']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it in the paint', 'and on the glass'] : ['Won it in the paint and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Atlanta scored', '54 in the paint to 38.'] : ['Bucks in gray. Atlanta scored 54 in the paint to 38 and outrebounded Milwaukee 49–41.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Mavericks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–11';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The Hawks have beaten', 'Milwaukee four straight times.'] : ['The Hawks have beaten Milwaukee four straight times.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Hawks 128 · Bucks 111 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Kispert’s three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Alexander-Walker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q1', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Hawks' 128 to 111 home win over Milwaukee: Corey Kispert's three off CJ McCollum's pass with 4.5 seconds left in the first quarter that broke a 26 to 26 tie and gave Atlanta the lead for good, quarter-by-quarter scoring as the Hawks erased a 10 to 0 start, led 56 to 46 at the half and by as many as 20, Nickeil Alexander-Walker's 32 points with six threes, the top scorers, how Atlanta won it in the paint 54 to 38 and on the glass 49 to 41, and the next game.",
+ "figure": {
+  "player": "Corey Kispert",
+  "home": true,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0207,
+  "label": "Corey Kispert, listed 6-6, 224 lb (Basketball-Reference; Wikipedia), No. 24; no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Kel'el Ware",
+   29,
+   "13 rebounds · 5 of 6 from three"
+  ],
+  [
+   "Brayden Burries",
+   26,
+   "4 of 7 from three · 5 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers.com (final) for Atlanta's 128–111 home win over Milwaukee on Thursday, Dec 31, 2026. All 128 Atlanta points (32+16+14+13+13+12+11+10+7) and all 111 Milwaukee points (29+26+17+13+9+9+5+3+0+0+0) add up from the player lines, and the quarter scores (31–25–37–35 to 26–20–34–31, also Hoops Nightly) add up to the final. Team totals (Covers): field goals 50 of 100 and 41 of 91, threes 18 of 39 and 17 of 41, free throws 10 of 13 and 12 of 15, rebounds 49–41, assists 34–30, steals 8–3, points in the paint 54–38, fast-break points 16–9 (paint and fast break also Hoops Nightly). Bench points 45 (Hoops Nightly; Roundtable via Yahoo Sports). Biggest leads, Atlanta 20 and Milwaukee 10, from Covers and Hoops Nightly. The record, conference rank and the Mavericks' record are from the site's standings.",
+  "Nickeil Alexander-Walker scored 32 on 10 of 18, 6 of 7 from three and 6 of 6 at the line, with 9 assists; eight Hawks scored in double figures (AP via Yahoo Sports; Covers). Milwaukee opened with a 10–0 run in under two minutes and Atlanta answered 14–3 (AP). Dyson Daniels had 10 points, 11 rebounds and 7 steals (AP; Covers). Kel'el Ware had 29 and 13 rebounds, his fifth straight double-double, and Brayden Burries 26, matching his season high (Field Level Media; Brew Hoop). It was Milwaukee's 12th straight loss (AP; Field Level Media; Brew Hoop), and Atlanta has beaten the Bucks four straight times (AP; Field Level Media). Jalen Johnson (left ankle) missed his ninth straight game (AP). Next: Milwaukee hosts Philadelphia on Friday; Atlanta hosts Dallas on Saturday (AP; Roundtable).",
+  "The play of the game is an original illustration of Corey Kispert's three with 4.5 seconds left in the first quarter: Roundtable via Yahoo Sports says Kispert's 24-footer with 4.5 seconds left broke the tie, Razon y Saber gives the three with 4.5 seconds left, and the Hoops Nightly play-by-play lists Kispert's three off CJ McCollum's assist at 0:04 of the first for 29–26 (26–26 before). AP calls it the game's final lead change, and Roundtable says the Bucks never led again; Dyson Daniels' steal and basket with 2.4 seconds left made it 31–26 at the end of the quarter. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Atlanta Hawks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Corey Kispert's listed 6-foot-6 and 224 pounds (Basketball-Reference, Wikipedia), with arms at the default length because no wingspan from an allowed source was found, in the Hawks' home kit with No. 24. He has no approved look yet, so he is drawn with the proposed lighter skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Bucks vs Hawks game overview and player stats, Dec 31, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388965",
+   "Player box for both teams, team totals, quarter scores, biggest leads"
+  ],
+  [
+   "Hoops Nightly: Bucks at Hawks, Dec 31, 2026",
+   "https://hoopsnightly.com/games/2026-12-31-mil-at-atl",
+   "Quarter scores, play-by-play (Kispert's three at 0:04, 26-29), paint, fast break, bench, biggest leads"
+  ],
+  [
+   "AP via Yahoo Sports: Hawks get double-digit scoring from 8 players, send the Bucks to their 12th straight loss",
+   "https://sports.yahoo.com/nba/articles/hawks-double-digit-scoring-8-223006894.html",
+   "Star lines, 10-0 start and 14-3 answer, final lead change, 12th straight loss, four straight over Milwaukee, injuries, next games"
+  ],
+  [
+   "Roundtable via Yahoo Sports: Hawks beat Bucks 128-111",
+   "https://sports.yahoo.com/nba/articles/hawks-beat-bucks-128-111-071003030.html",
+   "Kispert's 24-footer with 4.5 left, Bucks never led again, bench points, records, next games"
+  ],
+  [
+   "Field Level Media via Yardbarker: Hawks close out 2026 with win, extend Bucks' skid",
+   "https://www.yardbarker.com/nba/articles/hawks_close_out_2026_with_win_extend_bucks_skid/s1_17045_44784242",
+   "Ware's double-double streak, Burries' season high, series"
+  ],
+  [
+   "Razon y Saber: Bucks-Hawks match report, Dec 31, 2026",
+   "https://www.razonysaber.com/en/2026/nba/bucks-hawks-match-report-december-31-2026/",
+   "Kispert's three with 4.5 left, Daniels' steal and basket"
+  ],
+  [
+   "Brew Hoop via Yahoo Sports: Hawks 128, Bucks 111",
+   "https://sports.yahoo.com/nba/articles/hawks-128-bucks-111-young-224915117.html",
+   "Ware's fifth straight double-double, 12th straight loss"
+  ],
+  [
+   "Basketball-Reference: Corey Kispert",
+   "https://Basketball-Reference.com/players/k/kispeco01.html",
+   "Height, weight, number"
+  ]
+ ]
+}
