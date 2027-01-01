@@ -1,0 +1,103 @@
+{
+ "headline": "Nets hit 22 threes and rout the Kings",
+ "dek": "Brooklyn made 22 threes, seven of them by Trey Murphy III, and broke it open with a 20–0 run late in the second quarter.",
+ "three": [
+  [
+   "Trey Murphy III: 23 points on 7 threes",
+   "17 by halftime, and a season-high 7 of 12 from three."
+  ],
+  [
+   "Nets won the second quarter 41–21 with a 20–0 run and led 66–52 at the half",
+   "Trey Murphy III, Julius Randle and Mikel Brown Jr. combined for 61 of 129."
+  ],
+  [
+   "Won it from three and with the ball",
+   "Threes made 22–7; assists 30–20. Brooklyn made 22 of 52 threes to Sacramento’s 7 of 27 and had 7 turnovers to 16."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   22,
+   7
+  ],
+  [
+   "Assists",
+   30,
+   20
+  ],
+  [
+   "Field goals made",
+   46,
+   41
+  ],
+  [
+   "Steals",
+   7,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "BKN",
+  "SAC"
+ ],
+ "top": [
+  [
+   "Trey Murphy III",
+   "BKN",
+   "7 of 12 from three",
+   23
+  ],
+  [
+   "Julius Randle",
+   "BKN",
+   "5 rebounds, 5 assists",
+   19
+  ],
+  [
+   "Mikel Brown Jr.",
+   "BKN",
+   "7 of 13, 3 threes",
+   19
+  ],
+  [
+   "Danny Wolf",
+   "BKN",
+   "4 threes, 5 rebounds",
+   15
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   41,
+   31,
+   32
+  ],
+  "home": [
+   31,
+   21,
+   24,
+   29
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-BKN-at-SAC.json",
+ "loser": {
+  "top": [
+   [
+    "Zach LaVine",
+    "SAC",
+    "11 of 16 · game high",
+    29
+   ],
+   [
+    "Darius Acuff Jr.",
+    "SAC",
+    "10 of 23 · 5 assists",
+    25
+   ]
+  ],
+  "source": "box score"
+ }
+}

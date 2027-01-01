@@ -1,0 +1,103 @@
+{
+ "headline": "Booker's 37 and a 55-point bench beat the Knicks",
+ "dek": "Devin Booker scored 37 with 9 assists, and the Suns’ bench outscored the Knicks’ 55–18.",
+ "three": [
+  [
+   "Devin Booker: 37 points and 9 assists",
+   "The Suns’ first 8 points, 12 in the first quarter, 21 by halftime."
+  ],
+  [
+   "Suns up 71–52 at the half, and the Knicks never got within single digits after it",
+   "Devin Booker and the bench combined for 92 of 121."
+  ],
+  [
+   "Won it off the bench and on the glass",
+   "Bench points 55–18; rebounds 48–35. Phoenix’s bench outscored New York’s 55–18, and the Suns won the boards 48–35."
+  ]
+ ],
+ "battle": [
+  [
+   "Bench points",
+   55,
+   18
+  ],
+  [
+   "Rebounds",
+   48,
+   35
+  ],
+  [
+   "Assists",
+   28,
+   18
+  ],
+  [
+   "Field goals made",
+   44,
+   34
+  ]
+ ],
+ "battle_labels": [
+  "PHX",
+  "NYK"
+ ],
+ "top": [
+  [
+   "Devin Booker",
+   "PHX",
+   "12 of 24, 11 of 12 FT",
+   37
+  ],
+  [
+   "Jamaree Bouyea",
+   "PHX",
+   "off the bench, 6 of 6, 4 threes",
+   16
+  ],
+  [
+   "Oso Ighodaro",
+   "PHX",
+   "off the bench, 8 rebounds",
+   14
+  ],
+  [
+   "Jordan Goodwin",
+   "PHX",
+   "off the bench, 6 of 11",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   25,
+   27,
+   29,
+   21
+  ],
+  "home": [
+   33,
+   38,
+   23,
+   27
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-NYK-at-PHX.json",
+ "loser": {
+  "top": [
+   [
+    "Karl-Anthony Towns",
+    "NYK",
+    "20 rebounds · 11 of 11 FT",
+    24
+   ],
+   [
+    "Jalen Brunson",
+    "NYK",
+    "8 of 23 · 6 assists",
+    24
+   ]
+  ],
+  "source": "box score"
+ }
+}

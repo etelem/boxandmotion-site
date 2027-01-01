@@ -1,0 +1,54 @@
+{
+  "out": "short-2026-12-31-LAC-CLE.html",
+  "team": "CLE",
+  "home": true,
+  "number": "45",
+  "player": "Donovan Mitchell",
+  "play_type": "jumper",
+  "three": false,
+  "build": {
+    "tall": 0.9487,
+    "ape": 1.1081,
+    "mass": 1.0267
+  },
+  "build_note": "Listed 6-2, 215 lb, No. 45 (Basketball-Reference); 6-10 wingspan (2017 draft combine via Card Chronicle)",
+  "kicker": "CAVALIERS 135 · CLIPPERS 123 · DEC 31",
+  "hook": [
+    "Donovan Mitchell pulls up.",
+    "Then 13 straight."
+  ],
+  "clock": "Q3 · 7:56",
+  "us": "CLE",
+  "them": "LAC",
+  "score_before": [
+    76,
+    69
+  ],
+  "score_make": [
+    78,
+    69
+  ],
+  "stamp": "PULL-UP",
+  "beat": [
+    "Cavs by 9. Start of 13–0.",
+    "89–69 at 4:26 of the third."
+  ],
+  "final": {
+    "label": "FINAL",
+    "us": "Cavaliers",
+    "them": "Clippers",
+    "us_pts": 135,
+    "them_pts": 123
+  },
+  "star": {
+    "name": "Donovan Mitchell",
+    "big": 42,
+    "big_label": "points",
+    "lines": [
+      "Season high · 9 assists",
+      "28 in the second half"
+    ]
+  },
+  "story": "Cleveland led 65–63 at the half. Donovan Mitchell's pull-up jumper with 7:56 left in the third made it 78–69 and started a 13–0 run, and he finished with a season-high 42.",
+  "aria": "Animated Short: Donovan Mitchell's pull-up jumper with 7 minutes 56 seconds left in the third quarter that made it 78 to 69 and started a 13 to 0 Cleveland run in the Cavaliers' 135 to 123 win over the Clippers. Mitchell had a season-high 42 points and 9 assists, 28 in the second half. An original illustration, not traced from footage, not to scale."
+}

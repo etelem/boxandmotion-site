@@ -1,0 +1,103 @@
+{
+ "headline": "Mitchell's season-high 42 sinks the Clippers",
+ "dek": "Donovan Mitchell scored a season-high 42, and a 13–0 run in the third quarter put the Clippers away.",
+ "three": [
+  [
+   "Donovan Mitchell: 42 points and 9 assists",
+   "14 in the first half, 28 after it, 15 of them in the third quarter."
+  ],
+  [
+   "Cavaliers up 65–63 at the half, then won the third 36–22 with a 13–0 run",
+   "Donovan Mitchell and Evan Mobley combined for 63 of 135."
+  ],
+  [
+   "Won it inside and on the glass",
+   "Field goals made 51–43; rebounds 42–36. Cleveland made 51 of 89 shots and outrebounded the Clippers 42–36."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   51,
+   43
+  ],
+  [
+   "Rebounds",
+   42,
+   36
+  ],
+  [
+   "Assists",
+   29,
+   25
+  ],
+  [
+   "Blocks",
+   7,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "CLE",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Donovan Mitchell",
+   "CLE",
+   "16 of 26, 28 in the second half",
+   42
+  ],
+  [
+   "Evan Mobley",
+   "CLE",
+   "10 rebounds, 3 blocks",
+   21
+  ],
+  [
+   "James Harden",
+   "CLE",
+   "6 assists, 6 of 6 FT",
+   19
+  ],
+  [
+   "Jarrett Allen",
+   "CLE",
+   "7 of 12, 7 rebounds",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   39,
+   22,
+   38
+  ],
+  "home": [
+   35,
+   30,
+   36,
+   34
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-LAC-at-CLE.json",
+ "loser": {
+  "top": [
+   [
+    "Darius Garland",
+    "LAC",
+    "8 of 15 · back from an ankle injury",
+    23
+   ],
+   [
+    "Yanic Konan Niederhauser",
+    "LAC",
+    "career high · 9 rebounds",
+    21
+   ]
+  ],
+  "source": "box score"
+ }
+}
