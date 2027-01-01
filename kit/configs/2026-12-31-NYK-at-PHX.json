@@ -1,0 +1,217 @@
+{
+ "team": "PHX",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 121, them: 102, record: '18–16', usName: 'Suns', themName: 'Knicks',\n    quarters: [[33, 25], [38, 27], [23, 29], [27, 21]],\n    leadUs: 22, leadThem: 3,\n    star: {name: 'Devin Booker', stats: [['Points', 37, 40], ['Rebounds', 6, 10], ['Assists', 9, 10]]},\n    scorers: [\n      {name: 'Devin Booker', pts: 37, note: '12 of 24 · 11 of 12 FT'},\n      {name: 'Jamaree Bouyea', pts: 16, note: 'off the bench · 6 of 6, 4 threes'},\n      {name: 'Oso Ighodaro', pts: 14, note: 'off the bench · 8 rebounds'},\n      {name: 'Jordan Goodwin', pts: 14, note: 'off the bench · 6 of 11'},\n      {name: 'Miles Bridges', pts: 12, note: '5 rebounds · 5 assists'},\n    ],\n    edges: [\n      {label: 'Bench points', us: 55, them: 18},\n      {label: 'Rebounds', us: 48, them: 35},\n      {label: 'Assists', us: 28, them: 18},\n      {label: 'Field goals made', us: 44, them: 34},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 18, them: 23},\n      {label: 'Blocks', us: 1, them: 4},\n    ],\n    next: {opp: 'vs Kings', when: 'Sat, Jan 2, 9:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Devin Booker's long 3-pointer with 5:17 left that made it 114–94 and gave Phoenix its first 20-point lead. The sources don't describe the move, so it is drawn with the house pull-up template: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Booker makes it 20",
+  "subP": "Booker from deep, 5:17 left",
+  "subL": "Devin Booker from deep, Suns up 111–94 with 5:17 left",
+  "m0": "Suns +17",
+  "m1": "Suns +20",
+  "num": "15",
+  "cap1": "Booker from three. Suns by 20.",
+  "cap2": "Their first 20-point lead. 37 for Booker.",
+  "clock": [
+   319,
+   317
+  ],
+  "move": "pullup"
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Knicks at Suns Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Suns 121, Knicks 102 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Knicks at', 'Suns'] : ['Knicks at Suns']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Booker 37. The bench', 'added 55.'] : ['Devin Booker scored 37 with 9 assists, and the Suns’ bench outscored the Knicks’ 55–18.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Suns improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Third straight win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Suns up 19 at the half,', 'never let it get close'] : ['Suns up 71–52 at the half, and the Knicks never got within single digits after it']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Suns ${D.leadUs}, Knicks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Suns’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Booker: 37 points,', '9 assists'] : ['Devin Booker: 37 points and 9 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 in the first quarter,', '21 by halftime.'] : ['The Suns’ first 8 points, 12 in the first quarter, 21 by halftime.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Booker and the bench:', '92 of the 121'] : ['Devin Booker and the bench combined for 92 of 121']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it off the bench', 'and on the glass'] : ['Won it off the bench and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Knicks in gray. Phoenix’s bench', 'outscored New York’s 55–18.'] : ['Knicks in gray. Phoenix’s bench outscored New York’s 55–18, and the Suns won the boards 48–35.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'10th in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Kings’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '4–28';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Eight wins in their', 'last 10 games.'] : ['Phoenix has won three straight and eight of its last 10.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Suns 121 · Knicks 102 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Booker makes it 20'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Booker'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 375 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Suns' 121 to 102 win over the Knicks: Devin Booker's long three with 5 minutes 17 seconds left that made it 114 to 94, Phoenix's first 20-point lead, quarter-by-quarter scoring as the Suns led 71 to 52 at the half, Booker's 37 points and 9 assists, the top scorers, how Phoenix won it off the bench and on the glass, and the next game.",
+ "figure": {
+  "player": "Devin Booker",
+  "home": true,
+  "tall": 0.9872,
+  "ape": 1.0422,
+  "mass": 0.9852,
+  "label": "Devin Booker, listed 6-5, 206 lb (Basketball-Reference), No. 15 (Wikipedia); 6-8¼ wingspan (2015 combine, Tankathon)"
+ },
+ "loser_top": [
+  [
+   "Karl-Anthony Towns",
+   24,
+   "20 rebounds · 11 of 11 FT"
+  ],
+  [
+   "Jalen Brunson",
+   24,
+   "8 of 23 · 6 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box for Phoenix's 121–102 win over the Knicks on Dec 31, 2026, checked line by line against Hoops Nightly. All 121 Phoenix points (Booker 37, Bouyea 16, Ighodaro 14, Goodwin 14, Bridges 12, Dunn 9, Gillespie 8, Kennard 5, Fleming 5, Reath 1) and all 102 New York points (Towns 24, Brunson 24, Mikal Bridges 15, Dadiet 12, Wiseman 11, Hart 9, Alvarado 4, Clarkson 3) add up from the player lines, as do the team totals: 44 of 89, 15 of 43 from three, 18 of 23 FT, 48 rebounds, 28 assists, 1 block for Phoenix; 34 of 77, 11 of 31, 23 of 30, 35 rebounds, 18 assists, 4 blocks for New York. Rebounds are the players' totals (Hoops Nightly's team panel adds team rebounds). Bench points 55–18 (AP; Hoops Nightly). Quarter scores 33–38–23–27 to 25–27–29–21, halftime 71–52 and 94–81 after three (Hoops Nightly; AP; Yahoo). Biggest leads: Suns 22, Knicks 3 (Hoops Nightly). Records and ranks are from the site's standings.",
+  "Booker scored the Suns' first 8 points and 12 in the first quarter, which ended 33–25 (AP), and had 21 by halftime. Phoenix ran off 10 straight from 9:05 to 7:53 of the second (Hoops Nightly) and led 71–52 at the half; the Knicks never got back within single digits (AP) and trailed for the final 39 minutes (Yahoo). Booker's long three with 5:17 left made it 114–94, the Suns' first 20-point lead (AP; SportsHub has 114–94). He finished with 37 on 12 of 24, 11 of 12 at the line and 9 assists. Jamaree Bouyea made all six shots, four of them threes, for a season-high 16 (AP). Karl-Anthony Towns had 24 points and 20 rebounds, his 32nd straight double-double to start the season (AP). Phoenix has won three straight and eight of 10; New York has lost five of seven (AP). The Suns were without Dejounte Murray (illness); the Knicks without OG Anunoby (left toe sprain) and Landry Shamet (AP). Next: Phoenix hosts Sacramento on Saturday; the Knicks play at Denver on Saturday (AP).",
+  "The play of the game is an original illustration of Devin Booker's 3-pointer with 5:17 left that made it 114–94 (AP: 'Booker hit a long 3-pointer with 5:17 left to push the Suns' advantage to 20 points for the first time'). No source describes the move or a pass, so it is drawn with the house's plain pull-up template; not traced from footage, not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Phoenix Suns or the NBA, which is why it carries no logos.",
+  "The player in the play of the game is drawn to Devin Booker's listed 6-foot-5 and 206 pounds (Basketball-Reference) with No. 15 (Wikipedia), arms scaled to the 6-foot-8¼ wingspan measured at the 2015 draft combine (Tankathon). Face left blank."
+ ],
+ "sources": [
+  [
+   "Covers: Knicks vs Suns game overview and player stats, Dec 31, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388971",
+   "Final player box score, minutes, turnovers"
+  ],
+  [
+   "Hoops Nightly: Knicks at Suns, Dec 31, 2026",
+   "https://hoopsnightly.com/games/2026-12-31-nyk-at-phx",
+   "Second box check, line score, biggest leads, runs, bench points"
+  ],
+  [
+   "AP via CBS New York: Devin Booker continues scoring spree as Suns beat Knicks",
+   "https://www.cbsnews.com/newyork/news/suns-beat-knicks/",
+   "Booker's three at 5:17, first quarter, halftime, Bouyea, Towns, streaks, injuries, next games"
+  ],
+  [
+   "Yahoo Sports: Knicks end title-winning 2026 with ugly loss to Suns to fall to .500",
+   "https://sports.yahoo.com/nba/articles/knicks-end-title-winning-2026-054113166.html",
+   "Trailed for the final 39 minutes"
+  ],
+  [
+   "Yahoo Sports: Phoenix Suns end 2026 with lopsided victory",
+   "https://sports.yahoo.com/nba/articles/phoenix-suns-end-2026-lopsided-051658767.html",
+   "94–81 after three"
+  ],
+  [
+   "SportsHub: Suns vs Knicks final score and recap",
+   "https://www.sportshub.com/picks/nba/phoenix-suns-vs-new-york-knicks",
+   "114–94 after Booker's three"
+  ],
+  [
+   "Basketball-Reference: Devin Booker",
+   "https://www.basketball-reference.com/players/b/bookede01.html",
+   "Height and weight for the figure"
+  ],
+  [
+   "Wikipedia: Devin Booker",
+   "https://en.wikipedia.org/wiki/Devin_Booker",
+   "Number for the figure"
+  ],
+  [
+   "Tankathon: Devin Booker",
+   "https://www.tankathon.com/players/devin-booker",
+   "Wingspan for the figure"
+  ]
+ ]
+}

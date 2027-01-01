@@ -1,0 +1,211 @@
+{
+ "team": "CLE",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 135, them: 123, record: '16–18', usName: 'Cavaliers', themName: 'Clippers',\n    quarters: [[35, 24], [30, 39], [36, 22], [34, 38]],\n    leadUs: 22, leadThem: 1,\n    star: {name: 'Donovan Mitchell', stats: [['Points', 42, 45], ['Rebounds', 3, 5], ['Assists', 9, 10]]},\n    scorers: [\n      {name: 'Donovan Mitchell', pts: 42, note: '16 of 26 · 28 in the second half'},\n      {name: 'Evan Mobley', pts: 21, note: '10 rebounds · 3 blocks'},\n      {name: 'James Harden', pts: 19, note: '6 assists · 6 of 6 FT'},\n      {name: 'Jarrett Allen', pts: 17, note: '7 of 12 · 7 rebounds'},\n      {name: 'Meleek Thomas', pts: 14, note: 'off the bench · 3 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 51, them: 43},\n      {label: 'Rebounds', us: 42, them: 36},\n      {label: 'Assists', us: 29, them: 25},\n      {label: 'Blocks', us: 7, them: 3},\n    ],\n    gaps: [\n      {label: 'Free throws made', us: 20, them: 23},\n      {label: 'Threes made', us: 13, them: 14},\n    ],\n    next: {opp: 'at Hornets', when: 'Sat, Jan 2, 1:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Donovan Mitchell's pullup jump shot with 7:56 left in the third quarter that made it 78–69, the first basket of Cleveland's 13–0 run. Drawn with the house pull-up template from the play-by-play: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Mitchell starts the run",
+  "subP": "Mitchell pulls up, 7:56 left in the 3rd",
+  "subL": "Donovan Mitchell pulls up, Cavaliers up 76–69 with 7:56 left in the third",
+  "m0": "Cavaliers +7",
+  "m1": "Cavaliers +9",
+  "num": "45",
+  "cap1": "Mitchell’s pull-up. Cavs by 9.",
+  "cap2": "A 13–0 run. 89–69 at 4:26.",
+  "clock": [
+   478,
+   476
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Cavaliers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Cavaliers 135, Clippers 123 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Cavaliers'] : ['Clippers at Cavaliers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Mitchell 42. A 13–0 run', 'in the third did it.'] : ['Donovan Mitchell scored a season-high 42, and a 13–0 run in the third quarter put the Clippers away.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Cavaliers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Fourth straight home win'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Cavaliers up 2 at the half,', 'won the 3rd 36–22'] : ['Cavaliers up 65–63 at the half, then won the third 36–22 with a 13–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Cavaliers ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Cavaliers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Mitchell: 42 points,', '9 assists'] : ['Donovan Mitchell: 42 points and 9 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['14 in the first half,', '28 after it.'] : ['14 in the first half, 28 after it, 15 of them in the third quarter.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Mitchell and Mobley:', '63 of the 135'] : ['Donovan Mitchell and Evan Mobley combined for 63 of 135']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 45;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it inside', 'and on the glass'] : ['Won it inside and on the glass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. Cleveland made 51', 'of 89 and won the boards 42–36.'] : ['Clippers in gray. Cleveland made 51 of 89 shots and outrebounded the Clippers 42–36.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'8th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hornets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '14–19';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Kenny Atkinson’s 250th career', 'regular-season win.'] : ['It was Kenny Atkinson’s 250th career regular-season win as a head coach.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Cavaliers 135 · Clippers 123 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Mitchell starts the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Mitchell'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 240 : 280) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 170 * k, shotX + 120 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 182, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 214, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Cavaliers' 135 to 123 win over the Clippers: Donovan Mitchell's pull-up jumper with 7 minutes 56 seconds left in the third quarter that made it 78 to 69 and started a 13 to 0 run, quarter-by-quarter scoring as Cleveland led 65 to 63 at the half and won the third 36 to 22, Mitchell's season-high 42 points and 9 assists, the top scorers, how the Cavaliers won, and the next game.",
+ "figure": {
+  "player": "Donovan Mitchell",
+  "home": true,
+  "tall": 0.9487,
+  "ape": 1.1081,
+  "mass": 1.0267,
+  "label": "Donovan Mitchell, listed 6-2, 215 lb (Basketball-Reference), No. 45 (Basketball-Reference); 6-10 wingspan (2017 draft combine via Card Chronicle)"
+ },
+ "loser_top": [
+  [
+   "Darius Garland",
+   23,
+   "8 of 15 · back from an ankle injury"
+  ],
+  [
+   "Yanic Konan Niederhauser",
+   21,
+   "career high · 9 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box for Cleveland's 135–123 win over the Clippers on Dec 31, 2026. All 135 Cleveland points (Mitchell 42, Mobley 21, Harden 19, Allen 17, Thomas 14, Merrill 8, Watson 7, Porter 5, Bryant 2) and all 123 Clippers points (Garland 23, Konan Niederhauser 21, Wagler 15, Strus 12, Ingram 10, Lopez 9, Dick 8, Pickett 8, Gordon 7, Jackson 4, Sanders 3, Christie 3) add up from the player lines, as do the team totals: 51 of 89, 13 of 33 from three, 20 of 24 FT, 42 rebounds, 29 assists, 7 blocks for Cleveland; 43 of 87, 14 of 36, 23 of 27, 36 rebounds, 25 assists, 3 blocks for L.A. (Wire Report has the same shooting, assists and the 42–36 rebound edge). CBS Sports' box, saved with 2:35 left, matches it for every player then on the floor. Quarter scores 35–30–36–34 to 24–39–22–38 (Wire Report, Hoops Nightly, CBS Sports). Biggest leads: Cleveland 22 (121–99 on Jarrett Allen's driving layup off James Harden's pass with 6:34 left, CBS Sports play-by-play and Field Level Media); Clippers 1 (42–41 with 8:32 left in the second, CBS Sports; Field Level Media: they never led by more than one). Records and ranks are from the site's standings.",
+  "Mitchell scored a season-high 42 on 16 of 26 with 9 assists: 14 in the first half, 28 after it, 15 in the third quarter (Field Level Media). Darius Garland's step-back three with 5 seconds left in the first half made it 65–63 (CBS Sports play-by-play; SB Nation called it a logo jumper over Sam Merrill). Cleveland then went on a 24–4 run in the third (SB Nation via Yahoo), with a 13–0 burst from 7:56 to 4:26 that took a 76–69 lead to 89–69 (Wire Report; Hoops Nightly; CBS Sports play-by-play), and led 101–85 after three. Cleveland won its season-high fourth straight home game and is 6–2 since Dec 16; the Clippers have lost four in a row and are 1–16 on the road (Field Level Media). It was Kenny Atkinson's 250th career regular-season win (Field Level Media). Garland returned from a three-game absence with a sprained ankle (SB Nation via Yahoo). Next: Cleveland at Charlotte on Saturday; the Clippers at Toronto on Friday, the second night of a back-to-back.",
+  "The play of the game is an original illustration of Donovan Mitchell's two-point pullup jump shot, unassisted, with 7:56 left in the third quarter that made it 78–69 (CBS Sports play-by-play: 'Donovan Mitchell makes two point pullup jump shot'), the first basket of the 13–0 run. Drawn with the house pull-up template; not traced from footage, not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Cleveland Cavaliers or the NBA, which is why it carries no logos.",
+  "The player in the play of the game is drawn to Donovan Mitchell's listed 6-foot-2 and 215 pounds with No. 45 (Basketball-Reference), arms scaled to the 6-foot-10 wingspan measured at the 2017 draft combine (Card Chronicle). Face left blank."
+ ],
+ "sources": [
+  [
+   "Covers: Clippers vs Cavaliers game overview and player stats, Dec 31, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388964",
+   "Final player box score, team totals, injuries"
+  ],
+  [
+   "CBS Sports: Clippers vs. Cavaliers gametracker, Dec 31, 2026",
+   "https://www.cbssports.com/nba/gametracker/live/NBA_20261231_LAC@CLE/",
+   "Play-by-play (Mitchell's pull-up at 7:56 of the third, the 13–0 run, Garland's step-back at 0:05 of the second, Allen's layup for the 22-point lead), box check"
+  ],
+  [
+   "Wire Report: Donovan Mitchell's 42 Points Power Cavaliers Past Clippers in New Year's Eve Shootout",
+   "https://wire.report/article/lac-cle-recap-2026-12-31",
+   "Quarter scores, the 13–0 run from 7:56 to 4:26, team shooting, rebounds and assists"
+  ],
+  [
+   "Hoops Nightly: Clippers at Cavaliers, Dec 31, 2026",
+   "https://hoopsnightly.com/games/2026-12-31-lac-at-cle",
+   "Line score, biggest leads, runs"
+  ],
+  [
+   "Field Level Media via SRN News: NBA roundup: Donovan Mitchell drops 42 as Cavaliers down Clippers",
+   "https://srnnews.com/nba-roundup-donovan-mitchell-drops-42-as-cavaliers-down-clippers/",
+   "Stat lines, halves, 121–99 lead at 6:34, home streak, Clippers' road record, Atkinson's 250th win"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Cavs beat Clippers 135-123 behind Donovan Mitchell's season-high 42 points",
+   "https://sports.yahoo.com/nba/articles/cavs-beat-clippers-135-123-222357979.html",
+   "Garland's half-ending jumper over Merrill, the 24–4 third-quarter run, Garland's return"
+  ],
+  [
+   "Basketball-Reference: Donovan Mitchell",
+   "https://www.basketball-reference.com/players/m/mitchdo01.html",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Card Chronicle: Donovan Mitchell's measurements impress at NBA Draft combine",
+   "https://www.cardchronicle.com/2017/5/12/15628680/donovan-mitchell-nba-draft-combine-numbers",
+   "Wingspan for the figure"
+  ]
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "team": "BKN",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 129, them: 105, record: '13–21', usName: 'Nets', themName: 'Kings',\n    quarters: [[25, 31], [41, 21], [31, 24], [32, 29]],\n    leadUs: 24, leadThem: 9,\n    star: {name: 'Trey Murphy III', stats: [['Points', 23, 25], ['Rebounds', 4, 5], ['Threes made', 7, 10]]},\n    scorers: [\n      {name: 'Trey Murphy III', pts: 23, note: '7 of 12 from three'},\n      {name: 'Julius Randle', pts: 19, note: '5 rebounds · 5 assists'},\n      {name: 'Mikel Brown Jr.', pts: 19, note: '7 of 13 · 3 threes'},\n      {name: 'Danny Wolf', pts: 15, note: '4 threes · 5 rebounds'},\n      {name: 'Egor Dëmin', pts: 13, note: '5 of 8 · 3 of 5 from three'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 22, them: 7},\n      {label: 'Assists', us: 30, them: 20},\n      {label: 'Field goals made', us: 46, them: 41},\n      {label: 'Steals', us: 7, them: 3},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 34, them: 47},\n      {label: 'Free throws made', us: 15, them: 16},\n    ],\n    next: {opp: 'at Warriors', when: 'Sat, Jan 2, 8:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Mikel Brown Jr.'s 26-foot running pull-up 3-pointer off Julius Randle's pass with 3:31 left in the second quarter that made it 51–49 and put Brooklyn ahead for good, in the middle of a 20–0 run. Drawn with the house jumper template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Brown puts them ahead",
+  "subP": "Brown from 26, 3:31 left in the 2nd",
+  "subL": "Mikel Brown Jr. off Julius Randle’s pass, Nets down 49–48 with 3:31 left in the second",
+  "m0": "Kings +1",
+  "m1": "Nets +2",
+  "num": "0",
+  "cap1": "Brown’s three. Nets by 2.",
+  "cap2": "Ahead for good, in a 20–0 run.",
+  "clock": [
+   213,
+   211
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Nets at Kings Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Nets 129, Kings 105 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Nets at', 'Kings'] : ['Nets at Kings']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['22 threes, and a 20–0 run', 'in the second quarter.'] : ['Brooklyn made 22 threes, seven of them by Trey Murphy III, and broke it open with a 20–0 run late in the second quarter.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Nets improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Snapped a two-game skid'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Nets up 14 at the half,', 'won the 2nd 41–21'] : ['Nets won the second quarter 41–21 with a 20–0 run and led 66–52 at the half']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Nets ${D.leadUs}, Kings ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Nets’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Murphy: 23 points,', '7 threes'] : ['Trey Murphy III: 23 points on 7 threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['17 by halftime,', '7 of 12 from three.'] : ['17 by halftime, and a season-high 7 of 12 from three.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Murphy, Randle, Brown:', '61 of the 129'] : ['Trey Murphy III, Julius Randle and Mikel Brown Jr. combined for 61 of 129']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it from three', 'and with the ball'] : ['Won it from three and with the ball']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Kings in gray. Brooklyn made 22', 'of 52 threes to Sacramento’s 7.'] : ['Kings in gray. Brooklyn made 22 of 52 threes to Sacramento’s 7 of 27 and had 7 turnovers to 16.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'13th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Warriors’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '17–17';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Sacramento has lost six', 'straight, 0–4 on the homestand.'] : ['Sacramento has lost six straight and went 0–4 on its homestand.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Nets 129 · Kings 105 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Brown puts them ahead'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Murphy'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 45;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 370 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Nets' 129 to 105 win at Sacramento: Mikel Brown Jr.'s 26-foot running pull-up three off Julius Randle's pass with 3 minutes 31 seconds left in the second quarter that put Brooklyn ahead 51 to 49 for good, quarter-by-quarter scoring as the Nets won the second quarter 41 to 21 with a 20 to 0 run, Trey Murphy III's 23 points on seven threes, the top scorers, how Brooklyn won it from three and with the ball, and the next game.",
+ "figure": {
+  "player": "Mikel Brown Jr.",
+  "home": false,
+  "tall": 0.9744,
+  "ape": 1.0,
+  "mass": 0.9524,
+  "label": "Mikel Brown Jr., listed 6-4, 190 lb, No. 0 (RealGM); no sourced wingspan"
+ },
+ "loser_top": [
+  [
+   "Zach LaVine",
+   29,
+   "11 of 16 · game high"
+  ],
+  [
+   "Darius Acuff Jr.",
+   25,
+   "10 of 23 · 5 assists"
+  ]
+ ],
+ "notes": [
+  "Box score from SI's final scoreboard for Brooklyn's 129–105 win at Sacramento on Dec 31, 2026, checked line by line against DigestSports' final box. All 129 Brooklyn points (Murphy 23, Randle 19, Brown 19, Wolf 15, Dëmin 13, Poole 8, Sharpe 7, Nelson 6, Jefferson 6, Wagner 6, Bilodeau 4, Clowney 3) and all 105 Sacramento points (LaVine 29, Acuff 25, Karaban 11, Monk 10, Sabonis 8, Raynaud 8, Murray 6, Achiuwa 2, Pedulla 2, Plowden 2, Mogbo 2) add up from the player lines, as do the team totals: 46 of 94, 22 of 52 from three, 15 of 20 FT, 34 rebounds, 30 assists, 7 steals, 5 blocks, 7 turnovers for Brooklyn; 41 of 89, 7 of 27, 16 of 18, 47 rebounds, 20 assists, 3 steals, 4 blocks, 16 turnovers for Sacramento (the AP has the 47–34 rebounds, 16 turnovers to 7 and 22 of 52 threes). Quarter scores 25–41–31–32 to 31–21–24–29 and halftime 66–52 (Hoops Nightly; SI). Biggest leads: Nets 24, Kings 9 (Hoops Nightly). Records and ranks are from the site's standings.",
+  "Sacramento opened on a 9–0 run and led 31–25 after one (Sports Radio Service; Hoops Nightly). The Kings led 41–32 in the second before Brooklyn answered with nine straight, then a 20–0 run from 4:43 to 0:57 of the second turned 46–49 into 66–49 (Hoops Nightly; the 20–0 run also from Field Level Media and Sports Radio Service). The Nets took the lead for good with 3:31 left in the second (AP) and never let the lead shrink below 12 in the second half (Field Level Media). Trey Murphy III had 23 points with a season-high seven threes, 17 of them by halftime (Field Level Media; Sports Radio Service). Brooklyn snapped a two-game skid; Sacramento has lost six straight and finished an 0–4 homestand (AP; Field Level Media). Next: Brooklyn at Golden State on Saturday; Sacramento at Phoenix on Saturday (AP).",
+  "The play of the game is an original illustration of Mikel Brown Jr.'s 26-foot running pull-up 3-pointer off Julius Randle's pass with 3:31 left in the second quarter that made it 51–49 (Hoops Nightly play-by-play: 'M. Brown Jr. 26' 3PT running pullup (J. Randle 1 AST)'); the AP has the Nets ahead for good from 3:31 of the second. Drawn with the house jumper template; not traced from footage, not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Brooklyn Nets or the NBA, which is why it carries no logos.",
+  "The player in the play of the game is drawn to Mikel Brown Jr.'s listed 6-foot-4 and 190 pounds with No. 0 (RealGM); no wingspan from a named source, so his arms are drawn to scale with his height. Face left blank."
+ ],
+ "sources": [
+  [
+   "SI: Nets vs Kings final box score, Dec 31, 2026",
+   "https://www.si.com/nba/scoreboard/nets-vs-kings-12-31-2026-1962",
+   "Final player box score and line score"
+  ],
+  [
+   "DigestSports: Nets vs Kings box score, Dec 31, 2026",
+   "https://digestsports.com/nba/games/nets-vs-kings-2026-12-31/",
+   "Second final box score check"
+  ],
+  [
+   "Hoops Nightly: Nets at Kings, Dec 31, 2026",
+   "https://hoopsnightly.com/games/2026-12-31-bkn-at-sac",
+   "Line score, biggest leads, runs with clocks, Brown's three at 3:31 of the second"
+  ],
+  [
+   "AP via CBS Sacramento: Trey Murphy III leads Nets to 129-105 victory over skidding Kings",
+   "https://www.cbsnews.com/sacramento/news/nets-129-105-victory-skidding-kings/",
+   "Lead for good at 3:31 of the second, rebounds, turnovers, threes, records, next games"
+  ],
+  [
+   "Field Level Media via 95.3 The Score: Trey Murphy III leads Nets' long-range barrage against Kings",
+   "https://www.953thescore.com/2026/12/31/trey-murphy-iii-leads-nets-long-range-barrage-against-kings/",
+   "20–0 run, season-high seven threes, homestand"
+  ],
+  [
+   "Sports Radio Service: Kings Suffer Another Blowout Loss, Fall to Nets 129-105 on New Year's Eve",
+   "https://sportsradioservice.com/2026/12/31/kings-suffer-another-blowout-loss-fall-to-nets-129-105-on-new-years-eve/",
+   "Opening 9–0 run, Murphy's 17 at the half"
+  ],
+  [
+   "RealGM: Mikel Brown Jr.",
+   "https://basketball.realgm.com/player/Mikel-Brown-Jr/Bio/198014",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}
