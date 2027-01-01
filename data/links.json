@@ -440,5 +440,57 @@
  },
  "2026-12-31-MIL-ATL": {
   "highlights": "dX_cwzb4IqY"
+ },
+ "2026-12-31-SAS-CHA": {
+  "star": {
+   "x": "https://x.com/spurs/status/2138745551076106407"
+  },
+  "game": {
+   "x": "https://x.com/NBA/status/2138736729183998423",
+   "title": "Wembanyama’s 31 and Castle’s 28 make it seven straight."
+  }
+ },
+ "2026-12-31-LAC-CLE": {
+  "star": {
+   "x": "https://x.com/NBA/status/2138767729465462892"
+  }
+ },
+ "2026-12-31-DEN-MIN": {
+  "star": {
+   "x": "https://x.com/NBA/status/2138771725424934972"
+  }
+ },
+ "2026-12-31-BKN-SAC": {
+  "star": {
+   "x": "https://x.com/BrooklynNets/status/2138779831785697654"
+  },
+  "moment": {
+   "x": "https://x.com/BrooklynNets/status/2138789863541420369",
+   "tag": "Key Moments"
+  }
+ },
+ "2026-12-31-LAL-NOP": {
+  "game": {
+   "x": "https://x.com/NBA/status/2138856709154365902",
+   "title": "Dončić’s 36 and Reaves’ 33 win a third straight."
+  },
+  "moment": {
+   "x": "https://x.com/NBA/status/2138851563154325962",
+   "tag": "Key Moments"
+  }
+ },
+ "2026-12-31-MIA-OKC": {
+  "star": {
+   "x": "https://x.com/NBA/status/2138847474530041884"
+  },
+  "moment": {
+   "x": "https://x.com/NBA/status/2138858695891247326",
+   "tag": "Key Moments"
+  }
+ },
+ "2026-12-31-NYK-PHX": {
+  "star": {
+   "x": "https://x.com/NBA/status/2138862416775565740"
+  }
  }
 }
