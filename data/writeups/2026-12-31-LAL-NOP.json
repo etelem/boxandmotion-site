@@ -1,0 +1,103 @@
+{
+ "headline": "Reaves' late three holds off the Pelicans",
+ "dek": "Luka Dončić scored 36 with 11 assists, and Austin Reaves added 33 and iced it with a three with 23 seconds left.",
+ "three": [
+  [
+   "Luka Dončić: 36 points and 11 assists",
+   "24 by halftime, 13 of 27 from the field, 5 threes, 8 rebounds."
+  ],
+  [
+   "Lakers up 69–59 at the half, led by 19, held off a 33–26 fourth",
+   "Luka Dončić and Austin Reaves combined for 69 of 116."
+  ],
+  [
+   "Won from three, 13 to 5, and on the break",
+   "Threes made 13–5; assists 26–17. New Orleans scored 68 in the paint but made only 5 threes."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   13,
+   5
+  ],
+  [
+   "Assists",
+   26,
+   17
+  ],
+  [
+   "Fast-break points",
+   23,
+   7
+  ],
+  [
+   "Blocks",
+   6,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "LAL",
+  "NOP"
+ ],
+ "top": [
+  [
+   "Luka Dončić",
+   "LAL",
+   "11 assists, 8 rebounds",
+   36
+  ],
+  [
+   "Austin Reaves",
+   "LAL",
+   "13 of 13 at the line, the clinching three",
+   33
+  ],
+  [
+   "Jake LaRavia",
+   "LAL",
+   "season high, 2 blocks",
+   16
+  ],
+  [
+   "Quentin Grimes",
+   "LAL",
+   "off the bench, 3 of 3 at the line",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   37,
+   21,
+   26
+  ],
+  "home": [
+   28,
+   31,
+   19,
+   33
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-LAL-at-NOP.json",
+ "loser": {
+  "top": [
+   [
+    "Jeremiah Fears",
+    "NOP",
+    "12 of 22 · 5 steals",
+    27
+   ],
+   [
+    "Jalen Green",
+    "NOP",
+    "8 of 12 from the field",
+    24
+   ]
+  ],
+  "source": "box score"
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "team": "LAL",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 116, them: 111, record: '26–8', usName: 'Lakers', themName: 'Pelicans',\n    quarters: [[32, 28], [37, 31], [21, 19], [26, 33]],\n    leadUs: 19, leadThem: 4,\n    star: {name: 'Luka Dončić', stats: [['Points', 36, 40], ['Rebounds', 8, 10], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Luka Dončić', pts: 36, note: '11 assists · 8 rebounds'},\n      {name: 'Austin Reaves', pts: 33, note: '13 of 13 at the line · the clinching three'},\n      {name: 'Jake LaRavia', pts: 16, note: 'season high · 2 blocks'},\n      {name: 'Quentin Grimes', pts: 12, note: 'off the bench · 3 of 3 at the line'},\n      {name: 'Carson Cooper', pts: 6, note: 'first NBA start · 7 rebounds'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 13, them: 5},\n      {label: 'Assists', us: 26, them: 17},\n      {label: 'Fast-break points', us: 23, them: 7},\n      {label: 'Blocks', us: 6, them: 4},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 46, them: 68},\n      {label: 'Rebounds', us: 35, them: 44},\n    ],\n    next: {opp: 'at Bulls', when: 'Sat, Jan 2, 8:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Austin Reaves' step-back three with 23 seconds left that made it 113–105, after New Orleans had cut a 19-point lead to five. Drawn with the house step-back from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Reaves ices it",
+  "subP": "Reaves steps back, 23 seconds left",
+  "subL": "Austin Reaves, Lakers up 110–105 with 23 seconds left",
+  "m0": "Lakers +5",
+  "m1": "Lakers +8",
+  "num": "15",
+  "cap1": "Reaves from three. Lakers by 8.",
+  "cap2": "113–105. New Orleans got no closer than 5.",
+  "move": "stepback",
+  "clock": [
+   26,
+   23
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Lakers at Pelicans Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Lakers 116, Pelicans 111 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Lakers at', 'Pelicans'] : ['Lakers at Pelicans']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Dončić 36, Reaves 33.', 'Reaves closed it.'] : ['Luka Dončić scored 36 with 11 assists, and Austin Reaves added 33 and iced it with a three with 23 seconds left.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Lakers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'3 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Lakers up 10 at the half,', 'held off a 33–26 4th'] : ['Lakers up 69–59 at the half, led by 19, held off a 33–26 fourth']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Lakers ${D.leadUs}, Pelicans ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Lakers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Dončić: 36 points', 'and 11 assists'] : ['Luka Dončić: 36 points and 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['24 by halftime,', '13 of 27, 8 rebounds.'] : ['24 by halftime, 13 of 27 from the field, 5 threes, 8 rebounds.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Dončić and Reaves:', '69 of the 116'] : ['Luka Dončić and Austin Reaves combined for 69 of 116']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 40;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won from three', 'and on the break'] : ['Won from three, 13 to 5, and on the break']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pelicans in gray. New Orleans', 'scored 68 in the paint, 5 threes.'] : ['Pelicans in gray. New Orleans scored 68 in the paint but made only 5 threes.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Bulls’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '13–20';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Kessler out ill; no Zion', 'or Porter Jr. for N.O.'] : ['Walker Kessler was out ill; New Orleans played without Zion Williamson and Michael Porter Jr.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Lakers 116 · Pelicans 111 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Reaves ices it'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Dončić'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Lakers' 116 to 111 win at New Orleans: Austin Reaves' step-back three with 23 seconds left that made it 113 to 105, quarter-by-quarter scoring as Los Angeles led 69 to 59 at the half and by as many as 19, then held off a 33 to 26 fourth quarter, Luka Dončić's 36 points and 11 assists, the top scorers, how Los Angeles won from three and on the break, and the next game.",
+ "figure": {
+  "player": "Austin Reaves",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0,
+  "mass": 0.9634,
+  "label": "Austin Reaves, listed 6-5, 197 lb, No. 15 (Basketball-Reference); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Jeremiah Fears",
+   27,
+   "12 of 22 · 5 steals"
+  ],
+  [
+   "Jalen Green",
+   24,
+   "8 of 12 from the field"
+  ]
+ ],
+ "notes": [
+  "Box score from SI's final box of the Lakers' 116–111 win at New Orleans on Dec 31, 2026, matched by Covers on every scoring line. All 116 Lakers points and all 111 Pelicans points add up from the player lines, as do the shooting totals (40 of 83, 13 of 39 from three, 23 of 29 FT for Los Angeles; 42 of 88, 5 of 25, 22 of 28 for New Orleans). Quarter scores (32–37–21–26 to 28–31–19–33) are from SI and Covers; halftime 69–59 from AP and the California Post. Rebounds 35–44, assists 26–17 and blocks 6–4 are from SI; points in the paint (46–68), fast-break points (23–7) and biggest leads (Lakers 19, Pelicans 4) are from Covers (68 paint points also in Fadeaway World). Reaves' assists are left out (SI 7, Covers 8). Records and ranks are from the site's standings.",
+  "The Lakers led for good from 5–4 in the first quarter (SI: one lead change). Dončić had 24 by halftime (AP), 10 of them in the last 2:44 of the second (SB Nation). Los Angeles led by as many as 19 in the third (Sporting Tribune, Covers). New Orleans cut it to 102–97 on Jeremiah Fears' steal and layup with 3:12 left (AP); Reaves answered with a pull-up over Fears, then layups by Quentin Grimes (Dončić assisting, 2:02) and Dončić (1:39) and two Reaves free throws made it 110–101 with 1:14 left (SI play-by-play, California Post). Four straight Pelicans free throws made it 110–105 with 43 seconds left (SI play-by-play, SB Nation). Walker Kessler was out ill and rookie Carson Cooper made his first start; New Orleans played without Zion Williamson and Michael Porter Jr. (AP, California Post). The win was the Lakers' third straight and the loss New Orleans' 10th straight (AP). Next: the Lakers visit Chicago on Saturday; the Pelicans host Miami on Saturday (AP).",
+  "The play of the game is an original illustration of Austin Reaves' clinching three: SI's play-by-play lists 'Austin Reaves makes three point pullup jump shot' at 0:23 for 113–105; SB Nation: 'Reaves iced the game with a stepback three with 23.3 left to put LA up by eight'; AP and the California Post say 22 seconds; we use 23 (play-by-play, SB Nation, Sporting Tribune). No assist is listed. Drawn with the house step-back; the clock runs its last 3 seconds as an illustration. Figures are stylized, not traced from footage, and not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Los Angeles Lakers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Austin Reaves' listed 6-foot-5 and 197 pounds with No. 15 (Basketball-Reference), arms at body proportion (no wingspan from a named source), in the Lakers' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "SI: Los Angeles Lakers vs New Orleans Pelicans Final Score & Box Score, December 31, 2026",
+   "https://www.si.com/nba/scoreboard/lakers-vs-pelicans-12-31-2026-1963",
+   "Final player box, quarter scores, play-by-play of the last 3:30 (Reaves' three at 0:23)"
+  ],
+  [
+   "Covers: Lakers vs Pelicans Game Overview, December 31, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388969",
+   "Player box check, paint and fast-break points, biggest leads"
+  ],
+  [
+   "theScore (AP): Doncic scores 36 points as Lakers hold off Pelicans",
+   "https://www.thescore.com/nba/news/3697798/doncic-scores-36-points-as-lakers-hold-off-pelicans",
+   "Fears' layup for 102–97 at 3:12, Reaves' pull-up and game-sealing three, absences, streaks, next games"
+  ],
+  [
+   "Yahoo Sports (SB Nation): Austin Reaves, Luka Dončić carry Lakers into new year with win",
+   "https://sports.yahoo.com/nba/articles/austin-reaves-luka-don-carry-033855058.html",
+   "Step-back three with 23.3 left, free throws at 43.8, Dončić's second quarter, Grimes off the bench"
+  ],
+  [
+   "Yahoo Sports (California Post): Lakers squeak by Pelicans on New Year's Eve to close out 2026",
+   "https://sports.yahoo.com/nba/articles/lakers-squeak-pelicans-eve-close-034531980.html",
+   "110–101 at 1:14, 113–105, Cooper's first start"
+  ],
+  [
+   "Yahoo Sports (Sporting Tribune): Dončić, Reaves combine for 69 as Lakers survive Pelicans",
+   "https://sports.yahoo.com/nba/articles/don-reaves-combine-69-lakers-054005529.html",
+   "19-point lead, the three with 23.3 left"
+  ],
+  [
+   "Fadeaway World: Lakers player ratings vs Pelicans",
+   "https://fadeawayworld.net/nba/los-angeles-lakers/lakers-player-ratings-luka-doncic-austin-reaves-combine-69-points-win-over-pelicans",
+   "LaRavia's season high, paint points"
+  ],
+  [
+   "Basketball-Reference: Austin Reaves",
+   "https://www.basketball-reference.com/players/r/reaveau01.html",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

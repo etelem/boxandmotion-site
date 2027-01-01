@@ -1,0 +1,103 @@
+{
+ "headline": "Bane sets a Magic three-point record in a 40-assist rout",
+ "dek": "Desmond Bane scored 22 with a Magic-record 57th three of December, and Orlando had 40 assists and never trailed.",
+ "three": [
+  [
+   "Desmond Bane: 22 points and a Magic record",
+   "57 threes in December, the most by a Magic player in any month. 9 of 16 from the field."
+  ],
+  [
+   "Magic up 61–46 at the half, led by as many as 35",
+   "Eight Magic players scored in double figures."
+  ],
+  [
+   "Won from three, 20 to 7, and with 40 assists",
+   "Threes made 20–7; assists 40–34. Orlando made 20 threes to Indiana’s 7 and never trailed."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   20,
+   7
+  ],
+  [
+   "Assists",
+   40,
+   34
+  ],
+  [
+   "Bench points",
+   65,
+   53
+  ],
+  [
+   "Rebounds",
+   41,
+   35
+  ]
+ ],
+ "battle_labels": [
+  "ORL",
+  "IND"
+ ],
+ "top": [
+  [
+   "Desmond Bane",
+   "ORL",
+   "9 of 16, 57 threes in December, a Magic record",
+   22
+  ],
+  [
+   "Anthony Black",
+   "ORL",
+   "off the bench, 7 rebounds, 3 steals",
+   17
+  ],
+  [
+   "Wendell Carter Jr.",
+   "ORL",
+   "5 of 6, 3 of 4 from three",
+   16
+  ],
+  [
+   "Jamal Cain",
+   "ORL",
+   "off the bench, 5 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   29,
+   36,
+   38
+  ],
+  "home": [
+   19,
+   27,
+   26,
+   38
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-ORL-at-IND.json",
+ "loser": {
+  "top": [
+   [
+    "Aaron Nesmith",
+    "IND",
+    "8 of 9 from the field",
+    20
+   ],
+   [
+    "T.J. McConnell",
+    "IND",
+    "off the bench · 7 of 9",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}

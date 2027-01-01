@@ -1,0 +1,232 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 115, them: 93, record: '30–6', usName: 'Spurs', themName: 'Hornets',\n    quarters: [[24, 29], [31, 29], [27, 14], [33, 21]],\n    leadUs: 24, leadThem: 10,\n    star: {name: 'Victor Wembanyama', stats: [['Points', 31, 35], ['Rebounds', 13, 15], ['Blocks', 4, 5]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 31, note: '13 rebounds · 4 blocks'},\n      {name: 'Stephon Castle', pts: 28, note: '14 assists, tying his career high'},\n      {name: 'Devin Vassell', pts: 16, note: '6 of 11 · 3 steals'},\n      {name: 'Tobias Harris', pts: 13, note: 'off the bench · 6 of 6'},\n      {name: 'Julian Champagnie', pts: 11, note: '3 of 7 from three'},\n    ],\n    edges: [\n      {label: 'Third-quarter points', us: 27, them: 14},\n      {label: 'Assists', us: 31, them: 20},\n      {label: 'Rebounds', us: 44, them: 37},\n      {label: 'Free throws made', us: 21, them: 15},\n    ],\n    gaps: [\n      {label: 'Bench points', us: 23, them: 31},\n    ],\n    next: {opp: 'at Wizards', when: 'Fri, Jan 1, 5:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Victor Wembanyama's two-handed cutting dunk off Ja'Kobi Gillespie's pass with 11:37 left that made it 84–72, the basket that took him past 25 points for the 19th straight game and past George Gervin's franchise record. The template has no dunk, so it is drawn as a plain finish from close range: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Wembanyama passes Gervin",
+  "subP": "Wembanyama cuts, 11:37 left",
+  "subL": "Victor Wembanyama off Ja’Kobi Gillespie’s pass, Spurs up 82–72 early in the 4th",
+  "m0": "Spurs +10",
+  "m1": "Spurs +12",
+  "num": "1",
+  "cap1": "Wembanyama’s dunk. Spurs by 12.",
+  "cap2": "His 19th straight game with 25+, a Spurs record.",
+  "clock": [
+   700,
+   697
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Hornets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 115, Hornets 93 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Hornets'] : ['Spurs at Hornets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Wembanyama 31, Castle 28.', 'Seven straight wins.'] : ['Victor Wembanyama scored 31, Stephon Castle added 28 with 14 assists, and the Spurs won their seventh straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'7 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs down 3 at the half,', 'won the 2nd half 60–35'] : ['Spurs down 58–55 at the half, won the second half 60–35']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Hornets ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Wembanyama: 31 points', 'and 13 rebounds'] : ['Victor Wembanyama: 31 points, 13 rebounds, 4 blocks']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['19th straight game with 25+,', 'a Spurs record. 4 blocks.'] : ['His 19th straight game with 25 or more, past George Gervin’s Spurs record. 12 of 22, 4 blocks.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Wembanyama and Castle:', '59 of the 115'] : ['Victor Wembanyama and Stephon Castle combined for 59 of 115']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the third 27–14', 'and the glass'] : ['Won the third quarter 27–14 and the glass 44–37']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Hornets in gray. San Antonio', 'assisted on 31 of 40 baskets.'] : ['Hornets in gray. San Antonio assisted on 31 of its 40 baskets.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Wizards’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '12–22';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['30 wins before New Year’s,', 'a first for the Spurs.'] : ['The Spurs reached 30 wins before New Year’s for the first time in franchise history.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 115 · Hornets 93 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Wembanyama passes Gervin'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Wembanyama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 115 to 93 win at Charlotte: Victor Wembanyama's two-handed dunk off Ja'Kobi Gillespie's pass with 11:37 left that made it 84 to 72 and gave him 25 or more for the 19th straight game, a franchise record, quarter-by-quarter scoring as San Antonio trailed 58 to 55 at the half and won the second half 60 to 35, Wembanyama's 31 points, 13 rebounds and 4 blocks, the top scorers, how San Antonio won the third quarter and the glass, and the next game.",
+ "figure": {
+  "player": "Victor Wembanyama",
+  "home": false,
+  "tall": 1.1282,
+  "ape": 1.0,
+  "mass": 0.9843,
+  "label": "Victor Wembanyama, listed 7-4, 235 lb, No. 1 (RealGM, Wikipedia); wingspan only estimated, so arms at body proportion"
+ },
+ "loser_top": [
+  [
+   "Grayson Allen",
+   18,
+   "7 of 14 · 3 of 7 from three"
+  ],
+  [
+   "Naz Reid",
+   15,
+   "5 of 15 in 40 minutes"
+  ]
+ ],
+ "notes": [
+  "Box score from StatMuse's final box of San Antonio's 115–93 win at Charlotte on Dec 31, 2026. All 115 Spurs points and all 93 Hornets points add up from the player lines, as do the shooting totals (40 of 81, 14 of 38 from three, 21 of 25 FT for San Antonio; 33 of 78, 12 of 34, 15 of 18 for Charlotte) and assists (31–20). Quarter scores (24–31–27–33 to 29–29–14–21) are from StatMuse, digestsports and Razón y Saber. Rebounds 44–37 are from AP (the player lines give 43–36; the difference is team rebounds). Bench points 23–31 are from digestsports and match the StatMuse lines. Biggest leads (Spurs 24 at 112–88 with 2:14 left, Hornets 10 at 37–27 in the second quarter) are from the CBS Sports and Fox Sports play-by-play and Razón y Saber. Wembanyama's 31 points, 13 rebounds and 4 blocks (12 of 22) match AP and StatMuse; digestsports and Fox list 14 rebounds, AP's 13 is used. Castle's 28 points and 14 assists (tying his career high) are from AP. Records and ranks are from the site's standings.",
+  "Charlotte led 29–24 after one and by 10 early in the second; a 12–0 Spurs run (Wembanyama's three, Castle's steal and dunk, Castle's free throws, Ja'Kobi Gillespie's three) made it 39–37 (Fox Sports play-by-play, Razón y Saber). Wembanyama's alley-oop dunk from Castle with 22.9 seconds left in the half made it 58–55 Charlotte at the break. The game was tied 68–68 midway through the third; Luke Kornet's free throws at 3:35 put San Antonio ahead 72–70 for good, and the Spurs closed the quarter on a 14–2 run from 70–68 down to lead 82–72 (Razón y Saber, AFP, play-by-play). AFP counts 21 lead changes. Castle scored 11 of his 28 in the fourth (AFP). The win was San Antonio's seventh straight and its 30th before New Year's for the first time in franchise history (AP, AFP); it ended Charlotte's five-game winning streak (AP). Next: the Spurs visit Washington on Friday (ClutchPoints).",
+  "The play of the game is an original illustration of Victor Wembanyama's record-setting basket: the CBS Sports play-by-play lists 'Victor Wembanyama makes two point cutting dunk (Ja'Kobi Gillespie assists)' at 11:37 of the fourth for 84–72 (digestsports agrees), and AFP describes a two-handed jam over Tidjane Salaün as the basket that passed George Gervin's franchise record (Gervin's 18 straight 25-point games, 1979-80). His scoring plays put him at 24 after three quarters, so this dunk took him past 25. The template has no dunk, so it is drawn as a plain finish from close range; the clock runs its last 3 seconds as an illustration. Figures are stylized, not traced from footage, and not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The finisher in the play of the game is drawn to Victor Wembanyama's listed 7-foot-4 and 235 pounds with No. 1 (RealGM, Wikipedia), arms at body proportion (his wingspan is only an estimate), in the Spurs' road kit with his approved look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "StatMuse: Spurs 115-93 Hornets (Dec 31, 2026)",
+   "https://www.statmuse.com/nba/game/12-31-2026-sas-at-cha-79038",
+   "Final player box, quarter scores"
+  ],
+  [
+   "CBS Sports: Spurs vs. Hornets Gametracker, December 31, 2026",
+   "https://www.cbssports.com/nba/gametracker/recap/NBA_20261231_SA@CHA/",
+   "Play-by-play: Wembanyama's dunk at 11:37 of the fourth, his scoring plays, 24-point lead"
+  ],
+  [
+   "digestsports: Spurs vs Hornets NBA Box Score, Dec 31, 2026",
+   "https://digestsports.com/nba/games/spurs-vs-hornets-2026-12-31/",
+   "Starters, bench points, play-by-play"
+  ],
+  [
+   "Fox Sports: Spurs vs. Hornets, Dec 31, 2026",
+   "https://www.foxsports.com/nba/san-antonio-spurs-vs-charlotte-hornets-dec-31-2026-game-boxscore-106998",
+   "Play-by-play: second-quarter 12–0 run, Charlotte's 10-point lead, third quarter"
+  ],
+  [
+   "Yahoo Sports (AP): Spurs beat Hornets 115-93 for their 7th straight win",
+   "https://sports.yahoo.com/nba/articles/spurs-beat-hornets-115-93-044957572.html",
+   "Gervin record, rebounds 44–37, 31 assists on 40 baskets, Castle's career-high-tying assists, streaks"
+  ],
+  [
+   "Yahoo Sports (AFP): Wembanyama makes Spurs history in win over Hornets",
+   "https://sports.yahoo.com/nba/articles/wembanyama-makes-spurs-history-win-210732737.html",
+   "The two-handed jam over Salaün, 14–2 run, 21 lead changes, 30 wins before New Year's"
+  ],
+  [
+   "Razón y Saber: Spurs 115–93 Hornets match report",
+   "https://www.razonysaber.com/en/2026/nba/spurs-hornets-match-report-december-31-2026/",
+   "Kornet's go-ahead free throws, runs, biggest leads, quarter scores"
+  ],
+  [
+   "ClutchPoints: Stephon Castle speaks up on Victor Wembanyama's character after Spurs down Hornets",
+   "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-stephon-castle-speaks-up-victor-wembanyamas-character-downing-hornets",
+   "Streak, record, next game"
+  ],
+  [
+   "RealGM: Victor Wembanyama",
+   "https://basketball.realgm.com/player/Victor-Wembanyama/Bio/136048",
+   "Height, weight and number for the figure"
+  ]
+ ]
+}

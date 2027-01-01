@@ -1,0 +1,103 @@
+{
+ "headline": "Wembanyama's 19th straight 25-point game sets a Spurs record",
+ "dek": "Victor Wembanyama scored 31, Stephon Castle added 28 with 14 assists, and the Spurs won their seventh straight.",
+ "three": [
+  [
+   "Victor Wembanyama: 31 points, 13 rebounds, 4 blocks",
+   "His 19th straight game with 25 or more, past George Gervin’s Spurs record. 12 of 22, 4 blocks."
+  ],
+  [
+   "Spurs down 58–55 at the half, won the second half 60–35",
+   "Victor Wembanyama and Stephon Castle combined for 59 of 115."
+  ],
+  [
+   "Won the third quarter 27–14 and the glass 44–37",
+   "Third-quarter points 27–14; assists 31–20. San Antonio assisted on 31 of its 40 baskets."
+  ]
+ ],
+ "battle": [
+  [
+   "Third-quarter points",
+   27,
+   14
+  ],
+  [
+   "Assists",
+   31,
+   20
+  ],
+  [
+   "Rebounds",
+   44,
+   37
+  ],
+  [
+   "Free throws made",
+   21,
+   15
+  ]
+ ],
+ "battle_labels": [
+  "SAS",
+  "CHA"
+ ],
+ "top": [
+  [
+   "Victor Wembanyama",
+   "SAS",
+   "13 rebounds, 4 blocks",
+   31
+  ],
+  [
+   "Stephon Castle",
+   "SAS",
+   "14 assists, tying his career high",
+   28
+  ],
+  [
+   "Devin Vassell",
+   "SAS",
+   "6 of 11, 3 steals",
+   16
+  ],
+  [
+   "Tobias Harris",
+   "SAS",
+   "off the bench, 6 of 6",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   31,
+   27,
+   33
+  ],
+  "home": [
+   29,
+   29,
+   14,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-SAS-at-CHA.json",
+ "loser": {
+  "top": [
+   [
+    "Grayson Allen",
+    "CHA",
+    "7 of 14 · 3 of 7 from three",
+    18
+   ],
+   [
+    "Naz Reid",
+    "CHA",
+    "5 of 15 in 40 minutes",
+    15
+   ]
+  ],
+  "source": "box score"
+ }
+}

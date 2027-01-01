@@ -1,0 +1,225 @@
+{
+ "team": "ORL",
+ "D": "  const D = {\n    date: 'Thu, Dec 31, 2026',\n    us: 135, them: 110, record: '18–15', usName: 'Magic', themName: 'Pacers',\n    quarters: [[32, 19], [29, 27], [36, 26], [38, 38]],\n    leadUs: 35, leadThem: 0,\n    star: {name: 'Desmond Bane', stats: [['Points', 22, 25], ['Rebounds', 2, 5], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Desmond Bane', pts: 22, note: '9 of 16 · 57 threes in December, a Magic record'},\n      {name: 'Anthony Black', pts: 17, note: 'off the bench · 7 rebounds, 3 steals'},\n      {name: 'Wendell Carter Jr.', pts: 16, note: '5 of 6 · 3 of 4 from three'},\n      {name: 'Jamal Cain', pts: 16, note: 'off the bench · 5 rebounds'},\n      {name: 'Kevin Porter Jr.', pts: 15, note: 'off the bench · 8 assists'},\n    ],\n    edges: [\n      {label: 'Threes made', us: 20, them: 7},\n      {label: 'Assists', us: 40, them: 34},\n      {label: 'Bench points', us: 65, them: 53},\n      {label: 'Rebounds', us: 41, them: 35},\n    ],\n    gaps: [\n      {label: 'Points in the paint', us: 50, them: 60},\n    ],\n    next: {opp: 'at Pistons', when: 'Fri, Jan 1, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Desmond Bane's pull-up three off Jalen Suggs' pass with 7:26 left in the third that made it 80–57, his 57th three of December, the most by a Magic player in a month (the old mark, 56, was his own from November and Tracy McGrady's from January 2004). Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Bane’s record three",
+  "subP": "Bane off Suggs’ pass, 7:26 in the 3rd",
+  "subL": "Desmond Bane off Jalen Suggs’ pass, Magic up 77–57 in the 3rd",
+  "m0": "Magic +20",
+  "m1": "Magic +23",
+  "num": "3",
+  "cap1": "Bane from three. Magic by 23.",
+  "cap2": "No. 57 in December, a Magic record for a month.",
+  "clock": [
+   449,
+   446
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Magic at Pacers Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Magic 135, Pacers 110 · Dec 31, 2026</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Magic at', 'Pacers'] : ['Magic at Pacers']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Bane 22, a record three.', '40 assists, never trailed.'] : ['Desmond Bane scored 22 with a Magic-record 57th three of December, and Orlando had 40 assists and never trailed.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Magic improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'First 40-assist game since 2016'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Magic up 15 at the half,', 'led by as many as 35'] : ['Magic up 61–46 at the half, led by as many as 35']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Magic ${D.leadUs}, Pacers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Magic’s margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Bane: 22 points', 'and a Magic record'] : ['Desmond Bane: 22 points and a Magic record']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['57 threes in December,', 'most in any month.'] : ['57 threes in December, the most by a Magic player in any month. 9 of 16 from the field.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Eight Magic players', 'in double figures'] : ['Eight Magic players scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won from three', 'and with the pass'] : ['Won from three, 20 to 7, and with 40 assists']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Pacers in gray. Orlando', 'made 20 threes to 7.'] : ['Pacers in gray. Orlando made 20 threes to Indiana’s 7 and never trailed.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'6th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Pistons’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['No Banchero, no Wagner;', 'no Haliburton for Indiana.'] : ['Orlando played without Paolo Banchero and Franz Wagner; Indiana was without Tyrese Haliburton.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Magic 135 · Pacers 110 · Dec 31'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Bane’s record three'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Bane'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 70;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Magic's 135 to 110 win at Indiana: Desmond Bane's pull-up three off Jalen Suggs' pass with 7:26 left in the third that made it 80 to 57, his 57th three of December and a Magic record for a month, quarter-by-quarter scoring as Orlando led 61 to 46 at the half and by as many as 35, Bane's 22 points, the top scorers, how Orlando won from three and with 40 assists, and the next game.",
+ "figure": {
+  "player": "Desmond Bane",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0,
+  "label": "Desmond Bane, listed 6-6, 215 lb, No. 3 (Basketball-Reference, RealGM, Wikipedia); no current wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Aaron Nesmith",
+   20,
+   "8 of 9 from the field"
+  ],
+  [
+   "T.J. McConnell",
+   14,
+   "off the bench · 7 of 9"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box of Orlando's 135–110 win at Indiana on Dec 31, 2026. All 135 Magic points and all 110 Pacers points add up from the player lines, as do the shooting totals (50 of 88, 20 of 42 from three, 15 of 22 FT for Orlando; 43 of 85, 7 of 25, 17 of 23 for Indiana), rebounds (41–35) and assists (40–34). Quarter scores (32–29–36–38 to 19–27–26–38) are from Covers, uxscoreboard and Bleacher Report. Points in the paint (50–60), bench points (65–53, which match the box) and biggest leads (Orlando 35, Indiana none) are from uxscoreboard, with Hoops Nightly agreeing. AP's story says 37 assists and six players in double figures; the box, uxscoreboard, Bleacher Report and Magic On SI give 40 assists, and the box has eight in double figures, which is what we use. Records and ranks are from the site's standings.",
+  "Orlando never trailed (SI play-by-play: no lead changes) and led 32–19 after one and 61–46 at the half; Indiana's best run was 10–0 midway through the second (Hoops Nightly). Orlando won the third 36–26 to lead 97–72 and was up 131–96 with 2:47 left (Hoops Nightly). 40 assists were a season high and the first 40-assist game for Orlando since March 29, 2016 (Bleacher Report); 20 threes (Magic On SI). Orlando played without Paolo Banchero and Franz Wagner; Indiana was without Tyrese Haliburton (Magic On SI preview, Covers). Next: Orlando visits Detroit on Friday; Indiana hosts Minnesota on Saturday (AP).",
+  "The play of the game is an original illustration of Desmond Bane's record three: SI's play-by-play lists 'Desmond Bane makes three point pullup jump shot (Jalen Suggs assists)' at 7:26 of the third for 80–57 (FantasyTeamAdvice: a 25-foot three, same clock and score). Magic On SI and NBC Sports report that his third three of the game gave him 57 in December, the Magic record for a month, past the 56 he made in November and Tracy McGrady made in January 2004; this was his third. Drawn with the house pull-up template; the clock runs its last 3 seconds as an illustration. Figures are stylized, not traced from footage, and not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Orlando Magic or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Desmond Bane's listed 6-foot-6 and 215 pounds with No. 3 (Basketball-Reference, RealGM, Wikipedia), arms at body proportion (the only wingspan on record is from 2017), in the Magic's road kit. He has no approved look yet, so he is drawn with the default skin tone. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Magic vs Pacers Game Overview, December 31, 2026",
+   "https://www.covers.com/sport/basketball/nba/matchup/388966",
+   "Final player box, quarter scores"
+  ],
+  [
+   "SI: Orlando Magic vs Indiana Pacers Box Score, December 31, 2026",
+   "https://www.si.com/nba/scoreboard/magic-vs-pacers-12-31-2026-1960",
+   "Play-by-play: Bane's pull-up three off Suggs at 7:26 of the third, no lead changes"
+  ],
+  [
+   "uxscoreboard: Magic 135-110 Pacers, Dec 31, 2026",
+   "https://uxscoreboard.com/nba/scores/game/0022600480",
+   "Paint, bench, rebounds, assists, biggest leads, records"
+  ],
+  [
+   "Hoops Nightly: Magic at Pacers, Dec 31, 2026",
+   "https://hoopsnightly.com/games/2026-12-31-orl-at-ind",
+   "Runs, biggest lead"
+  ],
+  [
+   "Yahoo Sports (AP): Magic beat the Pacers 135-110 as Desmond Bane leads 6 players in double figures",
+   "https://sports.yahoo.com/nba/articles/magic-beat-pacers-135-110-224528477.html",
+   "Game story, next games"
+  ],
+  [
+   "Yahoo Sports (Magic On SI): Jalen Suggs, Desmond Bane Host New Years Eve Blowout in Indiana",
+   "https://sports.yahoo.com/nba/articles/jalen-suggs-desmond-bane-host-020000200.html",
+   "Bane's record 57th three of December, 20 threes"
+  ],
+  [
+   "NBC Sports: Desmond Bane has 22 points, three threes in win",
+   "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/desmond-bane-has-22-points-three-threes-in-win",
+   "Bane's record"
+  ],
+  [
+   "Bleacher Report: Orlando Magic vs Indiana Pacers, Dec 31, 2026",
+   "https://bleacherreport.com/game/orlando-magic-vs-indiana-pacers-2026-12-31-15-00",
+   "40 assists, first since 2016, records"
+  ],
+  [
+   "FantasyTeamAdvice: Magic vs Pacers, December 31, 2026",
+   "https://fantasyteamadvice.com/nba/scores/magic-vs-pacers-december-31-2026",
+   "Play-by-play check of the 7:26 three, 97–72 after three"
+  ],
+  [
+   "Basketball-Reference: Desmond Bane",
+   "https://www.basketball-reference.com/players/b/banede01.html",
+   "Height, weight for the figure"
+  ]
+ ]
+}
