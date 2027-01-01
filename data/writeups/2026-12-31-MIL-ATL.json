@@ -1,0 +1,103 @@
+{
+ "headline": "Alexander-Walker's six threes send the Bucks to a 12th straight loss",
+ "dek": "Nickeil Alexander-Walker scored 32 with six threes, and eight Hawks scored in double figures.",
+ "three": [
+  [
+   "Nickeil Alexander-Walker: 32 points, 6 threes",
+   "10 of 18, 6 of 7 from three, 6 of 6 at the line, and 9 assists."
+  ],
+  [
+   "Hawks erased a 10–0 start, led 56–46 at the half and by as many as 20",
+   "Eight Hawks scored 10 or more; the bench had 45."
+  ],
+  [
+   "Won it in the paint and on the glass",
+   "Points in the paint 54–38; rebounds 49–41. Atlanta scored 54 in the paint to 38 and outrebounded Milwaukee 49–41."
+  ]
+ ],
+ "battle": [
+  [
+   "Points in the paint",
+   54,
+   38
+  ],
+  [
+   "Rebounds",
+   49,
+   41
+  ],
+  [
+   "Assists",
+   34,
+   30
+  ],
+  [
+   "Fast-break points",
+   16,
+   9
+  ]
+ ],
+ "battle_labels": [
+  "ATL",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Nickeil Alexander-Walker",
+   "ATL",
+   "6 of 7 from three, 9 assists",
+   32
+  ],
+  [
+   "Luguentz Dort",
+   "ATL",
+   "6 of 11",
+   16
+  ],
+  [
+   "Corey Kispert",
+   "ATL",
+   "off the bench, 5 rebounds",
+   14
+  ],
+  [
+   "Onyeka Okongwu",
+   "ATL",
+   "9 rebounds, 6 of 9",
+   13
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   20,
+   34,
+   31
+  ],
+  "home": [
+   31,
+   25,
+   37,
+   35
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-MIL-at-ATL.json",
+ "loser": {
+  "top": [
+   [
+    "Kel'el Ware",
+    "MIL",
+    "13 rebounds · 5 of 6 from three",
+    29
+   ],
+   [
+    "Brayden Burries",
+    "MIL",
+    "4 of 7 from three · 5 assists",
+    26
+   ]
+  ],
+  "source": "box score"
+ }
+}

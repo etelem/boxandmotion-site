@@ -1,0 +1,109 @@
+{
+ "headline": "Gilgeous-Alexander's 40 makes it five straight for the Thunder",
+ "dek": "Shai Gilgeous-Alexander scored 40, and Jared McCain’s back-to-back threes broke a 104–104 tie.",
+ "three": [
+  [
+   "Shai Gilgeous-Alexander: 40 points",
+   "12 at the half, 28 after it, and 14 of 16 at the line."
+  ],
+  [
+   "Thunder up 56–54 at the half, down 87–86 after three, won the fourth 28–22",
+   "Shai Gilgeous-Alexander and Jared McCain combined for 64 of 114."
+  ],
+  [
+   "Won it from three and at the line",
+   "Threes made 18–15; free throws made 22–20. Oklahoma City made 18 threes to 15 and 22 free throws to 20."
+  ]
+ ],
+ "battle": [
+  [
+   "Threes made",
+   18,
+   15
+  ],
+  [
+   "Free throws made",
+   22,
+   20
+  ],
+  [
+   "Steals",
+   5,
+   3
+  ],
+  [
+   "Rebounds",
+   37,
+   40
+  ]
+ ],
+ "battle_labels": [
+  "OKC",
+  "MIA"
+ ],
+ "top": [
+  [
+   "Shai Gilgeous-Alexander",
+   "OKC",
+   "14 of 16 at the line",
+   40
+  ],
+  [
+   "Jared McCain",
+   "OKC",
+   "6 of 11 from three",
+   24
+  ],
+  [
+   "Kenrich Williams",
+   "OKC",
+   "4 of 4 from three, 8 rebounds",
+   14
+  ],
+  [
+   "Bennett Stirtz",
+   "OKC",
+   "5 of 8",
+   12
+  ]
+ ],
+ "linescore": {
+  "away": [
+   24,
+   30,
+   33,
+   22
+  ],
+  "home": [
+   23,
+   33,
+   30,
+   28
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-MIA-at-OKC.json",
+ "loser": {
+  "top": [
+   [
+    "Giannis Antetokounmpo",
+    "MIA",
+    "13 rebounds · 8 assists",
+    27
+   ],
+   [
+    "Bam Adebayo",
+    "MIA",
+    "6 rebounds · 7 of 17",
+    18
+   ],
+   [
+    "Ryan Conwell",
+    "MIA",
+    "off the bench · 4 of 6 from three",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}

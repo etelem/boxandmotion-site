@@ -1,0 +1,103 @@
+{
+ "headline": "Murray's 16-point third lifts the Nuggets in Minnesota",
+ "dek": "Jamal Murray scored 32, 16 of them in the third, and Cam Johnson added a season-high 27.",
+ "three": [
+  [
+   "Jamal Murray: 32 points, 16 in the third",
+   "11 of 24, 7 of 8 at the line, and 8 assists."
+  ],
+  [
+   "Nuggets tied 53–53 at the half, won the third 38–30 with Jokić in foul trouble",
+   "Jamal Murray and Cam Johnson combined for 59 of 123."
+  ],
+  [
+   "Won it at the line and on the break",
+   "Free throws made 26–11; fast-break points 23–13. Denver made 26 free throws to 11 and scored 23 fast-break points to 13."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   26,
+   11
+  ],
+  [
+   "Fast-break points",
+   23,
+   13
+  ],
+  [
+   "Steals",
+   14,
+   9
+  ],
+  [
+   "Blocks",
+   6,
+   4
+  ]
+ ],
+ "battle_labels": [
+  "DEN",
+  "MIN"
+ ],
+ "top": [
+  [
+   "Jamal Murray",
+   "DEN",
+   "16 in the third quarter",
+   32
+  ],
+  [
+   "Cam Johnson",
+   "DEN",
+   "season high, 8 of 13",
+   27
+  ],
+  [
+   "Nikola Jokić",
+   "DEN",
+   "10 rebounds, in foul trouble",
+   19
+  ],
+  [
+   "Christian Braun",
+   "DEN",
+   "7 of 10, 6 rebounds",
+   16
+  ]
+ ],
+ "linescore": {
+  "away": [
+   32,
+   21,
+   38,
+   32
+  ],
+  "home": [
+   25,
+   28,
+   30,
+   31
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2026-12-31-DEN-at-MIN.json",
+ "loser": {
+  "top": [
+   [
+    "LaMelo Ball",
+    "MIN",
+    "4 of 11 from three · fouled out",
+    23
+   ],
+   [
+    "Rudy Gobert",
+    "MIN",
+    "16 rebounds · 4 blocks",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}

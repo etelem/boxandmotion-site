@@ -1,0 +1,53 @@
+{
+ "out": "short-2026-12-31-MIA-OKC.html",
+ "team": "OKC",
+ "home": true,
+ "number": "2",
+ "player": "Shai Gilgeous-Alexander",
+ "play_type": "drive",
+ "build": {
+  "tall": 1.0,
+  "ape": 1.0641,
+  "mass": 0.9523
+ },
+ "build_note": "Listed 6-6, 195 lb, 6-11 wingspan (Wikipedia, Basketball-Reference), No. 2",
+ "kicker": "THUNDER 114 · HEAT 109 · DEC 31",
+ "hook": [
+  "Shai Gilgeous-Alexander drives.",
+  "Miami had cut it to one."
+ ],
+ "clock": "Q4 · 0:26",
+ "us": "OKC",
+ "them": "MIA",
+ "score_before": [
+  110,
+  109
+ ],
+ "score_make": [
+  112,
+  109
+ ],
+ "stamp": "FLOATER",
+ "beat": [
+  "Thunder by 3, 26 left.",
+  "Then a five-second call on Miami."
+ ],
+ "final": {
+  "label": "FINAL",
+  "us": "Thunder",
+  "them": "Heat",
+  "us_pts": 114,
+  "them_pts": 109
+ },
+ "star": {
+  "name": "Shai Gilgeous-Alexander",
+  "big": 40,
+  "big_label": "points, 14 of 16 at the line",
+  "lines": [
+   "Jared McCain: 24, six threes",
+   "Fifth straight win"
+  ]
+ },
+ "story": "The lead changed hands 23 times. Jared McCain's back-to-back threes broke a 104–104 tie, Miami cut it to 110–109, and Shai Gilgeous-Alexander's floater with 26 seconds left made it a three-point game.",
+ "aria": "Animated Short: Shai Gilgeous-Alexander drives with 26 seconds left in the fourth, Thunder up 110–109, and makes a floater for a 112–109 lead. Miami then drew a five-second violation on the inbound, and Oklahoma City won 114–109 for its fifth straight win; Gilgeous-Alexander scored 40. An original illustration, not traced from footage, not to scale."
+}
