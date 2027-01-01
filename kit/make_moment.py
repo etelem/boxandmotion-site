@@ -1,5 +1,5 @@
 """The deciding play in the inked style, for every game page (the owner, Dec 30, 2026: the inked drawing replaces the old one as the backup
-to real clips). Reads only the recap config, so it needs no extra file and says nothing the recap doesn't.
+to real clips; from Jan 1, 2027 only for games with no clip of that play, see PROCEDURE.md "Real clips first"). Reads only the recap config, so it needs no extra file and says nothing the recap doesn't.
 
   python3 kit/make_moment.py 2026-12-29-SAS-MEM [more keys]     -> reels/<key>/moment.mp4 + moment.jpg   (about 20 seconds a game)
      --stills out.jpg   a few frames of each game in one picture instead (look at these)
