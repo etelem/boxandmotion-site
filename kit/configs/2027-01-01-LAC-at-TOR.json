@@ -1,0 +1,237 @@
+{
+ "team": "TOR",
+ "D": "  const D = {\n    date: 'Fri, Jan 1, 2027',\n    us: 130, them: 95, record: '15–19', usName: 'Raptors', themName: 'Clippers',\n    quarters: [[33, 29], [27, 18], [28, 25], [42, 23]],\n    leadUs: 41, leadThem: 1,\n    star: {name: 'Collin Murray-Boyles', stats: [['Points', 28, 30], ['Rebounds', 5, 10], ['Steals', 9, 10]]},\n    scorers: [\n      {name: 'Collin Murray-Boyles', pts: 28, note: 'career high · 11 of 15 · 9 steals'},\n      {name: 'RJ Barrett', pts: 25, note: '9 of 16 · 5 assists'},\n      {name: 'Immanuel Quickley', pts: 19, note: '8 assists · 3 steals'},\n      {name: 'Ja’Kobe Walter', pts: 18, note: '5 of 7 from three'},\n      {name: 'Alijah Martin', pts: 9, note: 'off the bench · 3 of 3'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 45, them: 33},\n      {label: 'Assists', us: 34, them: 22},\n      {label: 'Free throws made', us: 23, them: 18},\n      {label: 'Threes made', us: 17, them: 11},\n      {label: 'Steals', us: 16, them: 3},\n    ],\n    gaps: [\n    ],\n    next: {opp: 'vs Lakers', when: 'Sun, Jan 3, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Collin Murray-Boyles' running dunk off his own steal of Keaton Wagler's pass with 8:44 left in the third that made it 73–51. Fox Sports' play-by-play has the steal at 8:47 and 'makes two point running dunk' at 8:44; Reuters calls it a windmill dunk on a breakaway. Drawn as a plain finish from close range: an original illustration from the play-by-play and written accounts; not traced from footage, not to scale.\n",
+  "head": "Murray-Boyles’ steal and dunk",
+  "subP": "Murray-Boyles off his own steal, 8:44 left in the 3rd",
+  "subL": "Collin Murray-Boyles off his own steal, Raptors up 71–51 with 8:44 left in the 3rd",
+  "m0": "Raptors +20",
+  "m1": "Raptors +22",
+  "num": "30",
+  "cap1": "Murray-Boyles’ dunk. Raptors by 22.",
+  "cap2": "73–51. The Clippers called time out.",
+  "clock": [
+   526,
+   524
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Clippers at Raptors Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Raptors 130, Clippers 95 · Jan 1, 2027</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Clippers at', 'Raptors'] : ['Clippers at Raptors']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Murray-Boyles: 28 and', 'nine steals. Won by 35.'] : ['Collin Murray-Boyles had career highs of 28 points and nine steals, and the Raptors won by 35.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Raptors improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'First three-game win streak this season'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Raptors up 13 at the half,', 'won the fourth 42–23'] : ['Raptors up 60–47 at the half, then won the fourth 42–23 and led by as many as 41']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Raptors ${D.leadUs}, Clippers ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Raptors’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Murray-Boyles: 28', 'and 9 steals'] : ['Collin Murray-Boyles: 28 points and 9 steals, both career highs']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['11 of 15, 17 by halftime.', 'Nine steals tied the team record.'] : ['11 of 15 from the field, 17 points by halftime, and nine steals to tie the franchise record.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Murray-Boyles, Barrett,', 'Quickley: 72 of 130'] : ['Collin Murray-Boyles, RJ Barrett and Immanuel Quickley combined for 72 of 130']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Took it away', 'and passed it'] : ['Took it away and passed it']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Clippers in gray. L.A. turned it', 'over 20 times; Toronto stole 16.'] : ['Clippers in gray. L.A. turned it over 20 times, and Toronto had 16 steals to 3.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'9th in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Lakers’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '26–8';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['The Clippers have lost five straight', 'and 13 of their last 14.'] : ['The Clippers have lost five straight and 13 of their last 14.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Raptors 130 · Clippers 95 · Jan 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Steal, then the dunk'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Murray-Boyles'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 60;"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),",
+   "S('line', {x1: hoopX - 330 * k, x2: hoopX - 330 * k, y1: floor - 6, y2: floor + 14}, court),"
+  ],
+  [
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',",
+   "const tag = T(g, hoopX - 330 * k, floor + 56 * k + 10, '3-pt line',"
+  ],
+  [
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);",
+   "defender.g.style.opacity = 0.75 * prog(lt, 1, 0.6);"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);",
+   "lift = lt < 6.3 ? 54 * up : 54 * (1 - down * down);"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ]
+ ],
+ "aria": "Animated recap of the Raptors' 130 to 95 home win over the Clippers: Collin Murray-Boyles' running dunk off his own steal with 8 minutes 44 seconds left in the third quarter that made it 73 to 51, quarter-by-quarter scoring as Toronto led 60 to 47 at the half and won the fourth 42 to 23, Murray-Boyles' career-high 28 points and nine steals, the top scorers, how the Raptors won with 16 steals and 34 assists, and the next game.",
+ "figure": {
+  "player": "Collin Murray-Boyles",
+  "home": true,
+  "tall": 1.0128,
+  "ape": 1.0728,
+  "mass": 1.0607,
+  "label": "Collin Murray-Boyles, listed 6-7, 245 lb, No. 30 (Basketball-Reference); 7-0¾ wingspan at the 2025 draft combine (Bleacher Report)"
+ },
+ "loser_top": [
+  [
+   "Keaton Wagler",
+   27,
+   "career-high 6 threes, on 11 tries"
+  ],
+  [
+   "Jalen Pickett",
+   11,
+   "off the bench · all 11 in the first quarter"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box for Toronto's 130–95 win over the Clippers on Jan 1, 2027. All 130 Toronto points (Murray-Boyles 28, Barrett 25, Quickley 19, Walter 18, Battle 9, Martin 9, Graves 8, Bittle 5, Smith 5, Shead 2, Bradley 2, Anderson 0) and all 95 Clippers points (Wagler 27, Pickett 11, Gordon 9, Strus 9, Konan Niederhauser 9, Ingram 8, Jackson 7, Dick 7, Christie 3, Nnaji 3, Sanders 2, Lopez 0) add up from the player lines, as do the team totals: 45 of 93, 17 of 45 from three, 23 of 27 FT, 34 assists, 16 steals, 6 blocks for Toronto; 33 of 81, 11 of 34, 18 of 23, 22 assists, 3 steals, 3 blocks and 20 turnovers for L.A. StatMuse's box, saved with 29 seconds left, has the same points, field goals, threes and free throws for every player. Quarter scores 33–27–28–42 to 29–18–25–23 (Covers, FOX Sports, Sportbusy; Raptors HQ via Yahoo has 33–29, 60–47 and 88–72 after one, two and three). Biggest leads: Toronto 41 (128–87 on Jaden Bradley's layup with 2:03 left, FOX Sports play-by-play; Sportbusy has 128–87 at 2:04); Clippers 1 (2–1 and 16–15 in the first quarter, Sportbusy). Records and ranks are from the site's standings.",
+  "Murray-Boyles had career highs of 28 points and nine steals, which tied the franchise single-game record, on 11 of 15 shooting (Reuters); he had 17 by halftime (Raptors HQ via Yahoo; Digest Sports' box with 5.9 seconds left in the half). RJ Barrett scored 25, Immanuel Quickley 19 and Ja'Kobe Walter 18; Allen Graves had a career-high 14 rebounds (Reuters). Keaton Wagler led the Clippers with 27 and a career-best six threes (Reuters). Toronto went up 31–18 on a 16–2 run, the Clippers answered 11–2, and Gradey Dick's free throws cut it to 11 with 10:14 left, as close as L.A. got after that (Reuters; FOX Sports play-by-play: 90–79). Toronto then scored 10 straight, from 90–79 to 100–79 at 7:57 (FOX Sports play-by-play). It was Toronto's first three-game winning streak of the season; the Clippers have lost five straight and 13 of their last 14 (Reuters). Scottie Barnes (knee) didn't play for Toronto and Darius Garland (ankle) didn't play for L.A. (Reuters). Next: Toronto hosts the Lakers on Sunday (Raptors HQ via Yahoo; TickPick lists 7:00 PM).",
+  "The play of the game is an original illustration of Collin Murray-Boyles' running dunk off his own steal with 8:44 left in the third quarter that made it 73–51: FOX Sports' play-by-play has 'Keaton Wagler turnover (bad pass) (Collin Murray-Boyles steals)' at 8:47, 'Collin Murray-Boyles makes two point running dunk' at 8:44 and a Clippers timeout at 8:44; Reuters has the windmill breakaway dunk for 73–51. Drawn as a plain finish from close range; not traced from footage, not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Toronto Raptors or the NBA, which is why it carries no logos.",
+  "The player in the play of the game is drawn to Collin Murray-Boyles' listed 6-foot-7 and 245 pounds with No. 30 (Basketball-Reference's 2026-27 Raptors roster), arms scaled to the 7-foot-0¾ wingspan measured at the 2025 draft combine (Bleacher Report), in the Raptors' home kit with the default figure (no approved look yet). It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Clippers vs Raptors game overview and player stats, Jan 1, 2027",
+   "https://www.covers.com/sport/basketball/nba/matchup/388973",
+   "Final player box score, team totals, quarter scores"
+  ],
+  [
+   "StatMuse: Clippers vs. Raptors (Jan 1, 2027)",
+   "https://www.statmuse.com/nba/game/1-1-2027-lac-at-tor-79048",
+   "Box check (saved with 29 seconds left)"
+  ],
+  [
+   "FOX Sports: Clippers vs. Raptors, Jan 1, 2027 play-by-play",
+   "https://www.foxsports.com/nba/la-clippers-vs-toronto-raptors-jan-01-2027-game-boxscore-107008?tab=playbyplay",
+   "The steal at 8:47 and the running dunk at 8:44, the 41-point lead, the 10–0 run in the fourth, quarter scores"
+  ],
+  [
+   "Sportbusy: Los Angeles Clippers at Toronto Raptors, 2027-01-01",
+   "https://www.sportbusy.com/games/nba/14330507-los-angeles-clippers-at-toronto-raptors-2027-01-01/",
+   "Scoring log: end-of-quarter scores, biggest leads for both teams"
+  ],
+  [
+   "Reuters via The Galveston County Daily News: Collin Murray-Boyles' career game guides Raptors past Clippers",
+   "https://www.galvnews.com/news_reuters/sports/collin-murray-boyles-career-game-guides-raptors-past-clippers/article_f36104c0-e007-5ee9-b8a6-5c590a797f24.html",
+   "Stat lines, franchise steals record, windmill dunk for 73–51, runs, streaks, injuries"
+  ],
+  [
+   "Raptors HQ via Yahoo Sports: Collin Murray-Boyles dunks the Raptors into a happy new year win",
+   "https://sports.yahoo.com/nba/articles/collin-murray-boyles-dunks-raptors-043243847.html",
+   "Halftime and third-quarter scores, 17 at the half, next game"
+  ],
+  [
+   "Digest Sports: Clippers vs Raptors box score, Jan 1, 2027",
+   "https://digestsports.com/nba/games/clippers-vs-raptors-2027-01-01/",
+   "First-half box check"
+  ],
+  [
+   "TickPick: Toronto Raptors vs. Los Angeles Lakers, Sunday, January 3, 2027",
+   "https://www.tickpick.com/buy-tickets/8205597/?quantity=1",
+   "Next game time"
+  ],
+  [
+   "Basketball-Reference: 2026-27 Toronto Raptors Roster and Stats",
+   "https://www.basketball-reference.com/teams/TOR/2027.html",
+   "Number, height, weight for the figure"
+  ],
+  [
+   "Bleacher Report: Collin Murray-Boyles 2025 NBA Draft scouting report",
+   "https://bleacherreport.com/articles/25212310-2025-nba-draft-scouting-report-toronto-raptors-no-9-pick-collin-murray-boyles",
+   "Wingspan for the figure"
+  ]
+ ]
+}
