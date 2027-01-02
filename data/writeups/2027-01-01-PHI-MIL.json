@@ -1,0 +1,103 @@
+{
+ "headline": "James' triple-double at 42, Maxey closes out Milwaukee",
+ "dek": "LeBron James had 17 points, 11 rebounds and 11 assists at 42, Jaylen Brown scored 30, and Tyrese Maxey’s late three-point play started a closing 9–0 run.",
+ "three": [
+  [
+   "LeBron James at 42: 17 points, 11 rebounds, 11 assists",
+   "The oldest triple-double in NBA history, breaking his own mark from Dec 29. His 128th."
+  ],
+  [
+   "76ers up 53–51 at the half and 83–80 after three, closed on a 9–0 run",
+   "Brown, Maxey, Embiid and James combined for 101 of 113."
+  ],
+  [
+   "Won at the line, 25 to 17, and the fourth quarter 30–21",
+   "Free throws made 25–17; assists 25–17. Milwaukee made 1 of 14 threes in the fourth quarter."
+  ]
+ ],
+ "battle": [
+  [
+   "Free throws made",
+   25,
+   17
+  ],
+  [
+   "Assists",
+   25,
+   17
+  ],
+  [
+   "Fourth-quarter points",
+   30,
+   21
+  ],
+  [
+   "First-quarter points",
+   29,
+   19
+  ]
+ ],
+ "battle_labels": [
+  "PHI",
+  "MIL"
+ ],
+ "top": [
+  [
+   "Jaylen Brown",
+   "PHI",
+   "13 of 22, 4 of 6 from three",
+   30
+  ],
+  [
+   "Tyrese Maxey",
+   "PHI",
+   "9 of 9 at the line",
+   28
+  ],
+  [
+   "Joel Embiid",
+   "PHI",
+   "9 of 14, 8 rebounds",
+   26
+  ],
+  [
+   "LeBron James",
+   "PHI",
+   "11 rebounds, 11 assists",
+   17
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   24,
+   30,
+   30
+  ],
+  "home": [
+   19,
+   32,
+   29,
+   21
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2027-01-01-PHI-at-MIL.json",
+ "loser": {
+  "top": [
+   [
+    "Tyler Herro",
+    "MIL",
+    "13 of 19 · 6 of 9 from three",
+    35
+   ],
+   [
+    "Kel'el Ware",
+    "MIL",
+    "11 rebounds",
+    17
+   ]
+  ],
+  "source": "box score"
+ }
+}
