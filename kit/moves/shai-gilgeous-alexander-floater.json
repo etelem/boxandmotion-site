@@ -1,0 +1,41 @@
+{
+  "out": "shai-gilgeous-alexander-floater.html",
+  "team": "OKC",
+  "number": "2",
+  "name": "Shai Gilgeous-Alexander",
+  "title": "The floater",
+  "sub": "40.0 points a game, Dec 26–Jan 1",
+  "kicker": "Scouting report · Shai Gilgeous-Alexander",
+  "build": {
+    "tall": 1.0,
+    "ape": 1.0705,
+    "mass": 0.9524,
+    "skin": "#7a5038",
+    "hair": "crop",
+    "hairColor": "#121010"
+  },
+  "build_note": "Listed 6-6, 195 lb (Basketball-Reference); 6-11 1/2 wingspan measured at the 2018 draft combine (as in his November report). Drawn with his proposed look from kit/looks.json (not yet approved).",
+  "kit": {
+    "jersey": "#007AC1",
+    "number": "#FFFFFF"
+  },
+  "steps": [
+    [
+      "1",
+      "Downhill",
+      "Into the lane. The big waits at the rim."
+    ],
+    [
+      "2",
+      "Up early",
+      "Stops short. Up before the big is set."
+    ],
+    [
+      "3",
+      "The float",
+      "High and soft, over the reach."
+    ]
+  ],
+  "styled": "floater",
+  "aria": "Animated illustration of Shai Gilgeous-Alexander's floater: he drives downhill into the lane while the opposing big man waits at the rim, stops short of him and goes up early, then lofts a high, soft one-handed floater over the big's late reach. Afterimages show his speed and bunch up as he stops. An original drawing, not traced from footage, not to scale."
+}

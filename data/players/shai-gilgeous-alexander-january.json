@@ -1,0 +1,129 @@
+{
+ "slug": "shai-gilgeous-alexander-january",
+ "name": "Shai Gilgeous-Alexander",
+ "team": "OKC",
+ "published": "2027-01-02",
+ "week": "Week of Dec 26",
+ "lede": "Back from a sprained ankle, he scored 40 against Milwaukee on 17-of-25 shooting, then 40 more against Miami two nights later, with the floater over Giannis Antetokounmpo that put the Thunder up three with 26 seconds left.",
+ "dek": "Two games back from a sprained ankle, two 40s, and the floater that closed out Miami.",
+ "bio": "No. 2 · Thunder · 6-6 · 9th NBA season",
+ "card": "40.0 points a game this week",
+ "stats": [
+  [
+   "40.0",
+   "points per game"
+  ],
+  [
+   "2",
+   "games, both wins"
+  ],
+  [
+   "29–55",
+   "from the field"
+  ],
+  [
+   "3–0",
+   "Thunder this week"
+  ]
+ ],
+ "move": {
+  "kicker": "How he finishes",
+  "title": "The floater",
+  "text": "He doesn't need to get all the way to the rim. He “will simply shoot a floater from any and every angle off of either leg,” Austin Ngaruiya wrote for Uproxx, and “shot blockers are never quite sure when Gilgeous-Alexander will go up.” Daily Thunder called his finishes “tricky banks, scoops, and floaters.” On Dec 31, with Miami within one and 26 seconds left, it was a floater over Giannis Antetokounmpo for 112–109.",
+  "anim": "shai-gilgeous-alexander-floater.html",
+  "steps": [
+   [
+    "Downhill",
+    "Into the lane. The big waits at the rim."
+   ],
+   [
+    "Up early",
+    "Stops short. Up before the big is set."
+   ],
+   [
+    "The float",
+    "High and soft, over the reach."
+   ]
+  ]
+ },
+ "note": "The Thunder played three times this week; he missed Dec 27 at Houston with a sprained right ankle, and Oklahoma City won without him. He played Dec 29 and Dec 31.",
+ "log": [
+  [
+   "Dec 31",
+   "vs. Heat",
+   "W 114–109",
+   40,
+   2,
+   7,
+   "12–30",
+   "2–7"
+  ],
+  [
+   "Dec 29",
+   "vs. Bucks",
+   "W 116–104",
+   40,
+   2,
+   9,
+   "17–25",
+   "3–3"
+  ]
+ ],
+ "sources": [
+  [
+   "FantasyData: Bucks vs Thunder box score, Dec 29, 2026",
+   "https://fantasydata.com/nba/boxscore/24344-milwaukee-bucks-vs-oklahoma-city-thunder-dec-29-2026",
+   "Dec 29 line: 40 pts, 2 reb, 9 ast, 17–25 FG, 3–3 3PT, 3–4 FT; 116–104 final"
+  ],
+  [
+   "RotoWire via CBS Sports: Thunder's Shai Gilgeous-Alexander erupts for 40 points with nine dimes",
+   "https://www.cbssports.com/fantasy/basketball/news/thunders-shai-gilgeous-alexander-erupts-for-40-points-with-nine-dimes/",
+   "Dec 29 line checked: 40 points, 17–25, 3–3, nine assists"
+  ],
+  [
+   "AP via ABC News: Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
+   "https://abcnews.com/Sports/wireStory/gilgeous-alexander-scores-40-thunder-beat-bucks-116-139252602",
+   "Written check: 40 points in his return from injury"
+  ],
+  [
+   "CBS Sports: Heat at Thunder box score, Dec 31, 2026",
+   "https://www.cbssports.com/nba/gametracker/NBA_20261231_MIA@OKC/",
+   "Dec 31 line: 40 pts, 2 reb, 7 ast, 12–30 FG, 2–7 3PT, 14–16 FT; 114–109 final"
+  ],
+  [
+   "NBC Sports: Shai Gilgeous-Alexander drops 40 in win over Heat",
+   "https://nbcsports.com/fantasy/basketball/player-news/2026-12-31/shai-gilgeous-alexander-drops-40-in-win-over-heat",
+   "Written check: 40 points, 12 of 30, 14 of 16 at the line; the floater with 26 seconds left"
+  ],
+  [
+   "AP via ABC News: Thunder extend winning streak to five games with a 114-109 win over the Heat",
+   "https://abcnews.com/Sports/wireStory/thunder-extend-winning-streak-games-114-109-win-139295015",
+   "The floater for 112–109 after Miami cut it to 110–109"
+  ],
+  [
+   "Field Level Media: Shai Gilgeous-Alexander wills Thunder past Heat for 5th straight win",
+   "https://fieldlevelmedia.com/nba/shai-gilgeous-alexander-wills-thunder-past-heat-for-5th-straight-win/",
+   "The drive and finish over Giannis Antetokounmpo for 112–109"
+  ],
+  [
+   "AP via theScore: McCain scores 29 as injury-depleted Thunder beat Rockets",
+   "https://www.thescore.com/nba/news/3694228/mc-cain-scores-29-as-injury-depleted-thunder-beat-rockets",
+   "He missed Dec 27 at Houston (right ankle sprain); Thunder won 119–102"
+  ],
+  [
+   "Uproxx: Shai Gilgeous-Alexander has become one of the NBA's best two-point scorers",
+   "https://uproxx.com/dimemag/shai-gilgeous-alexander-dominant-two-point-scorer",
+   "Floaters from any angle off either leg; shot blockers never sure when he goes up"
+  ],
+  [
+   "Daily Thunder: SGA's drive",
+   "https://www.dailythunder.com/sgas-drive/",
+   "“Tricky banks, scoops, and floaters” against rim protection"
+  ],
+  [
+   "Basketball-Reference: Shai Gilgeous-Alexander",
+   "https://www.basketball-reference.com/players/g/gilgesh01.html",
+   "Listed 6-6, 195 lb; 2018 draft; season count"
+  ]
+ ]
+}
