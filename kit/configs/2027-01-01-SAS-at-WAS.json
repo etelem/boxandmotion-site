@@ -1,0 +1,200 @@
+{
+ "team": "SAS",
+ "D": "  const D = {\n    date: 'Fri, Jan 1, 2027',\n    us: 120, them: 101, record: '31–6', usName: 'Spurs', themName: 'Wizards',\n    quarters: [[38, 31], [24, 22], [37, 20], [21, 28]],\n    leadUs: 34, leadThem: 4,\n    star: {name: 'Dylan Harper', stats: [['Points', 21, 25], ['Rebounds', 9, 10], ['Assists', 12, 15]]},\n    scorers: [\n      {name: 'Victor Wembanyama', pts: 24, note: '10 rebounds · 2 blocks, 2 steals'},\n      {name: 'Dylan Harper', pts: 21, note: '12 assists, tying his career high'},\n      {name: 'Devin Vassell', pts: 19, note: '7 of 10 · 3 of 5 from three'},\n      {name: 'Tobias Harris', pts: 18, note: 'off the bench · 7 of 12'},\n      {name: 'Ja’Kobi Gillespie', pts: 10, note: '4 of 5 · 2 of 3 from three'},\n    ],\n    edges: [\n      {label: 'Third-quarter points', us: 37, them: 20},\n      {label: 'Rebounds', us: 46, them: 39},\n      {label: 'Assists', us: 31, them: 25},\n      {label: 'Steals', us: 11, them: 7},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 11, them: 12},\n    ],\n    next: {opp: 'at Timberwolves', when: 'Sun, Jan 3, 7:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Devin Vassell's three off Dylan Harper's pass with 9:46 left in the third that made it 72–53, the Spurs' first 10 points of the second half on the way to a 14–0 run. Drawn with the house pull-up template from the play-by-play and written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Vassell from deep",
+  "subP": "Vassell off Harper’s pass, 9:46 in the 3rd",
+  "subL": "Devin Vassell off Dylan Harper’s pass, Spurs up 69–53 in the 3rd",
+  "m0": "Spurs +16",
+  "m1": "Spurs +19",
+  "num": "24",
+  "cap1": "Vassell from three. Spurs by 19.",
+  "cap2": "10–0 to open the half, on the way to 14–0.",
+  "clock": [
+   589,
+   586
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Spurs at Wizards Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Spurs 120, Wizards 101 · Jan 1, 2027</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Spurs at', 'Wizards'] : ['Spurs at Wizards']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Harper 21 and 12 assists.', 'Eighth straight win.'] : ['Dylan Harper had 21 points and 12 assists, Victor Wembanyama added 24 and 10 rebounds, and the Spurs won their eighth straight.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Spurs improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'8 straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Spurs up 9 at the half,', 'opened the 3rd on a 14–0 run'] : ['Spurs up 62–53 at the half, opened the third quarter on a 14–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Spurs ${D.leadUs}, Wizards ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Spurs’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Harper: 21 points,', '12 assists'] : ['Dylan Harper: 21 points, 9 rebounds, 12 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['12 assists, tying his career high.', 'A rebound from a triple-double.'] : ['His 12 assists tied his career high, and he was one rebound short of a triple-double. 7 of 12 from the field.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Six Spurs', 'in double figures'] : ['Six Spurs scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won the third 37–20', 'and the glass'] : ['Won the third quarter 37–20 and the glass 46–39']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Wizards in gray. San Antonio', 'assisted on 31 of 44 baskets.'] : ['Wizards in gray. San Antonio assisted on 31 of its 44 baskets.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'1st in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Timberwolves’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '22–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Swept a back-to-back', 'at Charlotte and Washington.'] : ['San Antonio swept a back-to-back at Charlotte and Washington.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Spurs 120 · Wizards 101 · Jan 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Vassell from deep'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Harper'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q3', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Spurs' 120 to 101 win at Washington: Devin Vassell's three off Dylan Harper's pass with 9:46 left in the third that made it 72 to 53 during a 14 to 0 run to open the second half, quarter-by-quarter scoring as San Antonio led 62 to 53 at the half and by as many as 34, Dylan Harper's 21 points, 9 rebounds and 12 assists, the top scorers, how San Antonio won the third quarter and the glass, and the next game.",
+ "figure": {
+  "player": "Devin Vassell",
+  "home": false,
+  "tall": 0.9872,
+  "ape": 1.0649,
+  "mass": 0.9707,
+  "label": "Devin Vassell, listed 6-5, 200 lb, No. 24 (Wikipedia); 6-10 wingspan (Sportskeeda, from his 2020 draft profile)"
+ },
+ "loser_top": [
+  [
+   "AJ Dybantsa",
+   23,
+   "6 of 12 · 11 of 12 at the line"
+  ],
+  [
+   "Tre Johnson",
+   21,
+   "8 of 13 · 4 of 5 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from the CBS Sports gametracker of San Antonio's 120–101 win at Washington on Jan 1, 2027. All 120 Spurs points and all 101 Wizards points add up from the player lines, as do the shooting totals (44 of 84, 11 of 31 from three, 21 of 27 FT for San Antonio; 34 of 83, 12 of 43, 21 of 22 for Washington), rebounds (46–39), assists (31–25) and steals (11–7). Quarter scores (38–24–37–21 to 31–22–20–28) are from CBS and match the halftime score (62–53) in TalkBasket and WOAI. Biggest leads (Spurs 34 at 111–77 with 8:52 left; Wizards 4 in the first quarter) are from the CBS play-by-play; WOAI also gives the 34-point lead. Dylan Harper's 12 assists tying his career high are from TalkBasket; Tobias Harris off the bench is from WOAI. Records and ranks are from the site's standings.",
+  "San Antonio led 62–53 at the half, then opened the third quarter with 14 straight points (TalkBasket, WOAI): Vassell's running layup, two free throws, Carter Bryant's three, Vassell's three off Harper's pass at 9:46 for 72–53, Ja'Kobi Gillespie's reverse layup and two Wembanyama free throws (CBS play-by-play). TalkBasket: Vassell scored seven of the first 10 points of the half. The Spurs won the third 37–20. The win was their eighth straight, swept a back-to-back at Charlotte and Washington, and left them 31–6, the NBA's best record (TalkBasket, WOAI). De'Aaron Fox and Keldon Johnson were out; Stephon Castle and Julian Champagnie rested (WOAI). Next: at Minnesota on Sunday (TalkBasket, WOAI).",
+  "The play of the game is an original illustration of Devin Vassell's three: the CBS Sports play-by-play lists 'Devin Vassell makes 3-pt jump shot (Dylan Harper assists)' at 9:46 of the third for 72–53, and TalkBasket says his triple made it 72–53. The move isn't described beyond that, so it is drawn with the template's plain pull-up; the clock runs its last 3 seconds as an illustration. Figures are stylized, not traced from footage, and not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the San Antonio Spurs or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The shooter in the play of the game is drawn to Devin Vassell's listed 6-foot-5 and 200 pounds with No. 24 (Wikipedia) and a 6-10 wingspan (Sportskeeda, from his 2020 draft profile), in the Spurs' road kit. He has no look on file yet, so he is drawn with the default skin tone and no invented features. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "CBS Sports: San Antonio Spurs vs. Washington Wizards, January 1, 2027 Gametracker",
+   "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20270101_SA@WAS/",
+   "Final player box, quarter scores, play-by-play (Vassell's three at 9:46 of the third, the 14–0 run, biggest leads)"
+  ],
+  [
+   "TalkBasket: Harper, Wembanyama lead Spurs to dominate Wizards 120-101",
+   "https://www.talkbasket.net/237784-harper-wembanyama-lead-spurs-to-dominate-wizards-120-101",
+   "Halftime score, 14–0 run, Vassell's 72–53 three, Harper's career-high-tying assists, streak, record"
+  ],
+  [
+   "WOAI: Spurs Ring in New Year With 120-101 Win Over Wizards",
+   "https://woai.iheart.com/featured/san-antonios-first-news/content/2027-01-02-spurs-ring-in-new-year-with-120-101-win-over-wizards/",
+   "34-point lead, records, absences, next game"
+  ],
+  [
+   "Wikipedia: Devin Vassell",
+   "https://en.wikipedia.org/wiki/Devin_Vassell",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Sportskeeda: Devin Vassell wingspan",
+   "https://www.sportskeeda.com/basketball/devin-vassell-wingspan",
+   "Wingspan for the figure"
+  ]
+ ]
+}

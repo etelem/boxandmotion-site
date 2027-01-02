@@ -1,0 +1,210 @@
+{
+ "team": "PHI",
+ "D": "  const D = {\n    date: 'Fri, Jan 1, 2027',\n    us: 113, them: 101, record: '23–12', usName: '76ers', themName: 'Bucks',\n    quarters: [[29, 19], [24, 32], [30, 29], [30, 21]],\n    leadUs: 13, leadThem: 5,\n    star: {name: 'LeBron James', stats: [['Points', 17, 20], ['Rebounds', 11, 15], ['Assists', 11, 15]]},\n    scorers: [\n      {name: 'Jaylen Brown', pts: 30, note: '13 of 22 · 4 of 6 from three'},\n      {name: 'Tyrese Maxey', pts: 28, note: '9 of 9 at the line'},\n      {name: 'Joel Embiid', pts: 26, note: '9 of 14 · 8 rebounds'},\n      {name: 'LeBron James', pts: 17, note: '11 rebounds · 11 assists'},\n      {name: 'Dominick Barlow', pts: 10, note: 'off the bench · 3 of 4'},\n    ],\n    edges: [\n      {label: 'Free throws made', us: 25, them: 17},\n      {label: 'Assists', us: 25, them: 17},\n      {label: 'Fourth-quarter points', us: 30, them: 21},\n      {label: 'First-quarter points', us: 29, them: 19},\n    ],\n    gaps: [\n      {label: 'Rebounds', us: 36, them: 43},\n      {label: 'Threes made', us: 8, them: 12},\n    ],\n    next: {opp: 'vs Hawks', when: 'Mon, Jan 4', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Tyrese Maxey's driving layup and free throw with 1:34 left that made it 107–101, the three-point play that started a game-ending 9–0 run after Milwaukee missed three shots to tie. Drawn with the house drive-and-layup template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Maxey’s and-one",
+  "subP": "Maxey on the drive, 1:34 left",
+  "subL": "Tyrese Maxey on the drive, 76ers up 104–101 with 1:34 left",
+  "m0": "76ers +3",
+  "m1": "76ers +6",
+  "num": "0",
+  "cap1": "Maxey’s and-one. 76ers by 6.",
+  "cap2": "Started a 9–0 run to end it.",
+  "clock": [
+   97,
+   94
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>76ers at Bucks Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">76ers 113, Bucks 101 · Jan 1, 2027</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['76ers at', 'Bucks'] : ['76ers at Bucks']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['James at 42: a triple-double.', 'Brown 30, Maxey sealed it.'] : ['LeBron James had 17 points, 11 rebounds and 11 assists at 42, Jaylen Brown scored 30, and Tyrese Maxey’s late three-point play started a closing 9–0 run.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`76ers improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'4–1 on the road trip'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['76ers up 3 after three,', 'closed on a 9–0 run'] : ['76ers up 53–51 at the half and 83–80 after three, closed on a 9–0 run']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "76ers ${D.leadUs}, Bucks ${D.leadThem}"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "76ers’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['James at 42:', '17, 11 and 11'] : ['LeBron James at 42: 17 points, 11 rebounds, 11 assists']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['The oldest triple-double ever,', 'his second straight.'] : ['The oldest triple-double in NBA history, breaking his own mark from Dec 29. His 128th.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Four stars:', '101 of the 113'] : ['Brown, Maxey, Embiid and James combined for 101 of 113']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 35;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won at the line', 'and in the fourth'] : ['Won at the line, 25 to 17, and the fourth quarter 30–21']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Bucks in gray. Milwaukee made', '1 of 14 threes in the 4th.'] : ['Bucks in gray. Milwaukee made 1 of 14 threes in the fourth quarter.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'2nd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['James: the first triple-double', 'by a 42-year-old.'] : ['LeBron James became the first player with a triple-double at 42, his second in a row.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'76ers 113 · Bucks 101 · Jan 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Maxey’s and-one'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'James'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 45;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the 76ers' 113 to 101 win at Milwaukee: Tyrese Maxey's driving three-point play with 1:34 left for a 107 to 101 lead, the start of a game-ending 9 to 0 run, quarter-by-quarter scoring as Philadelphia led 53 to 51 at the half and 83 to 80 after three and won the fourth 30 to 21, LeBron James' 17 points, 11 rebounds and 11 assists at age 42, the top scorers, how Philadelphia won at the line and in the fourth quarter, and the next game.",
+ "figure": {
+  "player": "Tyrese Maxey",
+  "home": false,
+  "tall": 0.9487,
+  "ape": 1.0541,
+  "mass": 0.9902,
+  "label": "Tyrese Maxey, listed 6-2, 200 lb (Wikipedia), No. 0; 6-6 wingspan at the 2020 draft combine (Sportskeeda)"
+ },
+ "loser_top": [
+  [
+   "Tyler Herro",
+   35,
+   "13 of 19 · 6 of 9 from three"
+  ],
+  [
+   "Kel'el Ware",
+   17,
+   "11 rebounds"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers' final box of Philadelphia's 113–101 win at Milwaukee on Jan 1, 2027. All 113 76ers points and all 101 Bucks points add up from the player lines, as do the shooting totals (40 of 76, 8 of 28 from three, 25 of 29 FT for Philadelphia; 36 of 85, 12 of 44, 17 of 22 for Milwaukee), rebounds (36–43) and assists (25–17). Quarter scores (29–24–30–30 to 19–32–29–21) are from Covers and match Yardbarker. LeBron James' 17 points, 11 rebounds and 11 assists, Jaylen Brown's 30, Tyrese Maxey's 28 and Joel Embiid's 26 match AP, Yardbarker and SI. Biggest leads (76ers 13 in the second quarter, on a Maxey driving layup; Bucks 5 at 9–4 in the first) are from SB Nation's recap on Yahoo. Bench points (12) are from SI. Records and ranks are from the site's standings.",
+  "Philadelphia led 53–51 at the half and 83–80 after three (Covers, Yardbarker). Milwaukee's 7–0 run cut the lead to two with 5:16 left (SB Nation), and the Bucks trailed 104–101 with about two minutes left when they missed three potential tying threes, one by Nate Ament and two by AJ Green (AP). Maxey's three-point play with 1:34 left started a game-ending 9–0 run (AP); SB Nation describes it as 'a driving layup plus the foul.' The Bucks went scoreless over the last 2:54 (SB Nation) and made 1 of 14 threes in the fourth (AP). James' triple-double, his second straight and 128th, made him the first player with one at 42, breaking his own record from Dec 29 (Yardbarker, SI, AP). The win finished a 4–1 road trip; Milwaukee has lost 13 straight (AP). Next: the 76ers host Atlanta on Monday (AP, Yahoo).",
+  "The play of the game is an original illustration of Tyrese Maxey's driving three-point play, from AP ('Maxey then converted a three-point play with 1:34 left to start a game-ending 9-0 run', after Milwaukee trailed 104–101) and SB Nation ('a driving layup plus the foul'). The clock runs its last 3 seconds as an illustration. Figures are stylized, not traced from footage, and not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Philadelphia 76ers or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The finisher in the play of the game is drawn to Tyrese Maxey's listed 6-foot-2 and 200 pounds with No. 0 (Wikipedia) and his 6-6 wingspan at the 2020 draft combine (Sportskeeda), in the 76ers' road kit with his proposed look. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: 76ers vs Bucks Game Overview, Match Player Stats, January 01, 2027",
+   "https://www.covers.com/sport/basketball/nba/matchup/388975",
+   "Final player box, quarter scores"
+  ],
+  [
+   "AP (via FOX 11): Brown scores 30 and James gets another triple-double as the 76ers beat the Bucks 113-101",
+   "https://fox11online.com/sports/sports-newsletter/brown-scores-30-and-james-gets-another-triple-double-as-the-76ers-beat-the-bucks-113-101",
+   "Maxey's three-point play at 1:34, 104–101, the 9–0 run, missed tying threes, 1 of 14 in the fourth"
+  ],
+  [
+   "SB Nation (via Yahoo Sports): 76ers 113, Bucks 101: “They were right there!”",
+   "https://sports.yahoo.com/nba/articles/76ers-113-bucks-101-were-035523697.html",
+   "Maxey's driving layup plus the foul, 7–0 run, biggest leads, scoreless last 2:54"
+  ],
+  [
+   "Yardbarker: 76ers Beat Bucks As LeBron James Breaks His Own NBA Record",
+   "https://www.yardbarker.com/nba/articles/76ers_beat_bucks_as_lebron_james_breaks_his_own_nba_record/s1_17810_44788193",
+   "Quarter scores, James' triple-double record and 128th"
+  ],
+  [
+   "SI: 3 Most Eye-Catching 76ers Box Score Numbers From Win Over Bucks",
+   "https://www.si.com/nba/76ers/onsi/3-most-eye-catching-76ers-box-score-numbers-win-bucks-01mba5ekq3d9",
+   "Record 23–12, bench points, Brown's shooting"
+  ],
+  [
+   "Wikipedia: Tyrese Maxey",
+   "https://en.wikipedia.org/wiki/Tyrese_Maxey",
+   "Height, weight and number for the figure"
+  ],
+  [
+   "Sportskeeda: Tyrese Maxey combine measurements",
+   "https://www.sportskeeda.com/basketball/tyrese-maxey-combine-measurements",
+   "Wingspan for the figure"
+  ]
+ ]
+}
