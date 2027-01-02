@@ -1,0 +1,109 @@
+{
+ "headline": "Mavericks' bench wins it without the starters",
+ "dek": "Without their usual starting five, the Mavericks got 60 bench points, 23 from Santi Aldama and 20 from Marcus Sasser.",
+ "three": [
+  [
+   "Santi Aldama: 23 points off the bench",
+   "9 of 13 from the field, 7 rebounds and 5 assists."
+  ],
+  [
+   "Mavericks up 64–47 at the half, held on after Houston’s late 10–2 run",
+   "Santi Aldama and Marcus Sasser scored 43 off the bench."
+  ],
+  [
+   "Won it at the line and with 16 steals",
+   "Rebounds 45–37; free throws made 23–13. Dallas made 23 free throws to 13, and Houston turned it over 18 times."
+  ]
+ ],
+ "battle": [
+  [
+   "Rebounds",
+   45,
+   37
+  ],
+  [
+   "Free throws made",
+   23,
+   13
+  ],
+  [
+   "Steals",
+   16,
+   5
+  ],
+  [
+   "Threes made",
+   7,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "DAL",
+  "HOU"
+ ],
+ "top": [
+  [
+   "Santi Aldama",
+   "DAL",
+   "off the bench, 9 of 13",
+   23
+  ],
+  [
+   "Marcus Sasser",
+   "DAL",
+   "off the bench, 5 steals",
+   20
+  ],
+  [
+   "Zaccharie Risacher",
+   "DAL",
+   "7 of 9, 7 rebounds",
+   15
+  ],
+  [
+   "Naji Marshall",
+   "DAL",
+   "4 of 5 at the line",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   26,
+   38,
+   26,
+   24
+  ],
+  "home": [
+   20,
+   27,
+   31,
+   26
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2027-01-01-DAL-at-HOU.json",
+ "loser": {
+  "top": [
+   [
+    "Alperen Sengun",
+    "HOU",
+    "9 of 18 · 7 rebounds",
+    21
+   ],
+   [
+    "Kevin Durant",
+    "HOU",
+    "6 assists · 7 turnovers",
+    18
+   ],
+   [
+    "Jabari Smith Jr.",
+    "HOU",
+    "3 of 8 from three",
+    18
+   ]
+  ],
+  "source": "box score"
+ }
+}

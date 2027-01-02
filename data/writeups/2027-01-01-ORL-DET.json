@@ -1,0 +1,109 @@
+{
+ "headline": "Jenkins and a deep bench take Orlando",
+ "dek": "Daniss Jenkins scored 25 with five threes, and seven Pistons scored in double figures.",
+ "three": [
+  [
+   "Daniss Jenkins: 25 points, five threes",
+   "16 in the first half, 10 of 16 from the field, 5 of 9 from three."
+  ],
+  [
+   "Pistons up 65–54 at the half and 97–86 after three, won the fourth 22–18",
+   "Seven Pistons scored in double figures."
+  ],
+  [
+   "Won it on the glass and with the pass",
+   "Field goals made 47–36; rebounds 44–36. Detroit had 34 assists to Orlando’s 28 and won the boards 44–36."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   47,
+   36
+  ],
+  [
+   "Rebounds",
+   44,
+   36
+  ],
+  [
+   "Assists",
+   34,
+   28
+  ],
+  [
+   "Threes made",
+   12,
+   14
+  ]
+ ],
+ "battle_labels": [
+  "DET",
+  "ORL"
+ ],
+ "top": [
+  [
+   "Daniss Jenkins",
+   "DET",
+   "10 of 16, 5 of 9 from three",
+   25
+  ],
+  [
+   "Ausar Thompson",
+   "DET",
+   "10 rebounds, 6 assists",
+   14
+  ],
+  [
+   "Isaiah Joe",
+   "DET",
+   "6 rebounds, 6 assists",
+   14
+  ],
+  [
+   "Kevin Huerter",
+   "DET",
+   "off the bench, 6 of 9",
+   14
+  ]
+ ],
+ "linescore": {
+  "away": [
+   23,
+   31,
+   32,
+   18
+  ],
+  "home": [
+   34,
+   31,
+   32,
+   22
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2027-01-01-ORL-at-DET.json",
+ "loser": {
+  "top": [
+   [
+    "Wendell Carter Jr.",
+    "ORL",
+    "4 of 6 from three · 6 rebounds",
+    20
+   ],
+   [
+    "Desmond Bane",
+    "ORL",
+    "7 rebounds · 7 of 9 at the line",
+    20
+   ],
+   [
+    "Kevin Porter Jr.",
+    "ORL",
+    "off the bench · 4 of 5 from three",
+    20
+   ]
+  ],
+  "source": "box score"
+ }
+}
