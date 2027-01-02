@@ -1,0 +1,103 @@
+{
+ "headline": "Murray-Boyles' 28 and nine steals run the Clippers out",
+ "dek": "Collin Murray-Boyles had career highs of 28 points and nine steals, and the Raptors won by 35.",
+ "three": [
+  [
+   "Collin Murray-Boyles: 28 points and 9 steals, both career highs",
+   "11 of 15 from the field, 17 points by halftime, and nine steals to tie the franchise record."
+  ],
+  [
+   "Raptors up 60–47 at the half, then won the fourth 42–23 and led by as many as 41",
+   "Collin Murray-Boyles, RJ Barrett and Immanuel Quickley combined for 72 of 130."
+  ],
+  [
+   "Took it away and passed it",
+   "Field goals made 45–33; assists 34–22. L.A. turned it over 20 times, and Toronto had 16 steals to 3."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   45,
+   33
+  ],
+  [
+   "Assists",
+   34,
+   22
+  ],
+  [
+   "Free throws made",
+   23,
+   18
+  ],
+  [
+   "Threes made",
+   17,
+   11
+  ]
+ ],
+ "battle_labels": [
+  "TOR",
+  "LAC"
+ ],
+ "top": [
+  [
+   "Collin Murray-Boyles",
+   "TOR",
+   "career high, 11 of 15, 9 steals",
+   28
+  ],
+  [
+   "RJ Barrett",
+   "TOR",
+   "9 of 16, 5 assists",
+   25
+  ],
+  [
+   "Immanuel Quickley",
+   "TOR",
+   "8 assists, 3 steals",
+   19
+  ],
+  [
+   "Ja’Kobe Walter",
+   "TOR",
+   "5 of 7 from three",
+   18
+  ]
+ ],
+ "linescore": {
+  "away": [
+   29,
+   18,
+   25,
+   23
+  ],
+  "home": [
+   33,
+   27,
+   28,
+   42
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2027-01-01-LAC-at-TOR.json",
+ "loser": {
+  "top": [
+   [
+    "Keaton Wagler",
+    "LAC",
+    "career-high 6 threes, on 11 tries",
+    27
+   ],
+   [
+    "Jalen Pickett",
+    "LAC",
+    "off the bench · all 11 in the first quarter",
+    11
+   ]
+  ],
+  "source": "box score"
+ }
+}

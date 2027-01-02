@@ -1,0 +1,109 @@
+{
+ "headline": "George's 33 and a 12–0 run make it 14 straight",
+ "dek": "Paul George scored 33 and Derrick White 28, and a 12–0 run early in the fourth put the Jazz away.",
+ "three": [
+  [
+   "Paul George: 33 points, 25 of them in the first half",
+   "7 of 7 from the field in the first half. He left with 4:41 to go after a fall."
+  ],
+  [
+   "Celtics up 74–64 at the half, then a 12–0 run early in the fourth made it 109–90",
+   "Paul George and Derrick White combined for 61 of 121."
+  ],
+  [
+   "Won it inside and on the glass",
+   "Field goals made 42–36; rebounds 46–38. Both teams made 16 threes; Boston made 26 of 39 inside the arc, Utah 20 of 41."
+  ]
+ ],
+ "battle": [
+  [
+   "Field goals made",
+   42,
+   36
+  ],
+  [
+   "Rebounds",
+   46,
+   38
+  ],
+  [
+   "Free throws made",
+   21,
+   19
+  ],
+  [
+   "Blocks",
+   5,
+   3
+  ]
+ ],
+ "battle_labels": [
+  "BOS",
+  "UTA"
+ ],
+ "top": [
+  [
+   "Paul George",
+   "BOS",
+   "10 of 16, 25 in the first half",
+   33
+  ],
+  [
+   "Derrick White",
+   "BOS",
+   "9 rebounds, 7 assists",
+   28
+  ],
+  [
+   "Jordan Walsh",
+   "BOS",
+   "5 of 9",
+   12
+  ],
+  [
+   "Luka Garza",
+   "BOS",
+   "off the bench, 4 of 6",
+   11
+  ]
+ ],
+ "linescore": {
+  "away": [
+   35,
+   39,
+   23,
+   24
+  ],
+  "home": [
+   28,
+   36,
+   24,
+   19
+  ],
+  "ot": false
+ },
+ "source": "kit/configs/2027-01-01-BOS-at-UTA.json",
+ "loser": {
+  "top": [
+   [
+    "Cam Thomas",
+    "UTA",
+    "off the bench · 7 of 13",
+    17
+   ],
+   [
+    "Svi Mykhailiuk",
+    "UTA",
+    "4 of 10 from three",
+    14
+   ],
+   [
+    "Keyonte George",
+    "UTA",
+    "4 of 12 from the field",
+    14
+   ]
+  ],
+  "source": "box score"
+ }
+}
