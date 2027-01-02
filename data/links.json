@@ -508,5 +508,21 @@
    "x": "https://x.com/NBA/status/2139221275683742116",
    "title": "Down five starters, the Mavericks' whole team won it."
   }
+ },
+ "2027-01-01-PHI-MIL": {
+  "game": {
+   "x": "https://x.com/NBA/status/2139205653545791659",
+   "title": "Brown, Maxey and Embiid combine for 84 in Philadelphia’s win."
+  }
+ },
+ "2027-01-01-SAS-WAS": {
+  "moment": {
+   "x": "https://x.com/spurs/status/2139142387968413941",
+   "tag": "Key Moments"
+  },
+  "game": {
+   "x": "https://x.com/NBA/status/2139159014319559119",
+   "title": "Wembanyama and Harper lead the Spurs’ eighth straight win."
+  }
  }
 }
