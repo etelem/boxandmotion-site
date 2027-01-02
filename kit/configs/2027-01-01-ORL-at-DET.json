@@ -1,0 +1,230 @@
+{
+ "team": "DET",
+ "D": "  const D = {\n    date: 'Fri, Jan 1, 2027',\n    us: 119, them: 104, record: '21–13', usName: 'Pistons', themName: 'Magic',\n    quarters: [[34, 23], [31, 31], [32, 32], [22, 18]],\n    star: {name: 'Daniss Jenkins', stats: [['Points', 25, 30], ['Threes made of 9', 5, 9], ['Assists', 3, 5]]},\n    scorers: [\n      {name: 'Daniss Jenkins', pts: 25, note: '10 of 16 · 5 of 9 from three'},\n      {name: 'Ausar Thompson', pts: 14, note: '10 rebounds · 6 assists'},\n      {name: 'Isaiah Joe', pts: 14, note: '6 rebounds · 6 assists'},\n      {name: 'Kevin Huerter', pts: 14, note: 'off the bench · 6 of 9'},\n      {name: 'Jalen Duren', pts: 13, note: '7 rebounds · 4 blocks'},\n    ],\n    edges: [\n      {label: 'Field goals made', us: 47, them: 36},\n      {label: 'Rebounds', us: 44, them: 36},\n      {label: 'Assists', us: 34, them: 28},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 12, them: 14},\n      {label: 'Free throws made', us: 13, them: 18},\n    ],\n    next: {opp: 'at Nuggets', when: 'Sun, Jan 3, 5:00 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Ron Holland II's three with 8:59 left in the second quarter that made it 49–28, Detroit's biggest lead at 21. Drawn with the house three-point jumper template from the written accounts (the sources don't describe the set or the pass): an original illustration, not traced from footage, not to scale.\n",
+  "head": "Holland’s three, up 21",
+  "subP": "Holland from three, 8:59 in the 2nd",
+  "subL": "Ron Holland II from three, Pistons up 46–28 in the second quarter",
+  "m0": "Pistons +18",
+  "m1": "Pistons +21",
+  "num": "5",
+  "cap1": "Holland’s three. Pistons by 21.",
+  "cap2": "49–28, Detroit’s biggest lead.",
+  "clock": [
+   542,
+   539
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Magic at Pistons Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Pistons 119, Magic 104 · Jan 1, 2027</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Magic at', 'Pistons'] : ['Magic at Pistons']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['Jenkins: 25 and five threes.', 'Seven Pistons in double figures.'] : ['Daniss Jenkins scored 25 with five threes, and seven Pistons scored in double figures.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Pistons improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Four straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Pistons up 11 at the half,', 'up 11 after three'] : ['Pistons up 65–54 at the half and 97–86 after three, won the fourth 22–18']"
+  ],
+  [
+   "Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Pistons 21, in the second quarter"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Pistons’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Jenkins: 25 points,', 'five threes'] : ['Daniss Jenkins: 25 points, five threes']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['16 in the first half,', '10 of 16 shooting.'] : ['16 in the first half, 10 of 16 from the field, 5 of 9 from three.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Seven Pistons', 'in double figures'] : ['Seven Pistons scored in double figures']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 30;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it on the glass', 'and with the pass'] : ['Won it on the glass and with the pass']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Magic in gray. Detroit had', '34 assists to 28.'] : ['Magic in gray. Detroit had 34 assists to Orlando’s 28 and won the boards 44–36.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the East'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Nuggets’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '19–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Detroit leads the series 2–1.', 'Next: a four-game West trip.'] : ['Detroit leads the season series 2–1 and opens a four-game Western trip in Denver.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Pistons 119 · Magic 104 · Jan 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Holland’s three, up 21'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Jenkins'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q2', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - 380 * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+3', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 160, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 192, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Pistons' 119 to 104 home win over Orlando: Ron Holland II's three with 8:59 left in the second quarter that made it 49 to 28, Detroit's biggest lead, quarter-by-quarter scoring as Detroit led 65 to 54 at the half and 97 to 86 after three, Daniss Jenkins' 25 points with five threes, the top scorers as seven Pistons reached double figures, how Detroit won it on the glass 44 to 36 and with 34 assists to 28, and the next game.",
+ "figure": {
+  "player": "Ron Holland II",
+  "home": true,
+  "tall": 1.0256,
+  "ape": 1.0,
+  "mass": 0.9665,
+  "label": "Ron Holland II, listed 6-8, 206 lb, No. 5 (RealGM, Wikipedia); no wingspan from a named source"
+ },
+ "loser_top": [
+  [
+   "Wendell Carter Jr.",
+   20,
+   "4 of 6 from three · 6 rebounds"
+  ],
+  [
+   "Desmond Bane",
+   20,
+   "7 rebounds · 7 of 9 at the line"
+  ],
+  [
+   "Kevin Porter Jr.",
+   20,
+   "off the bench · 4 of 5 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Covers (final) for Detroit's 119–104 home win over Orlando on Friday, Jan 1, 2027. All 119 Detroit points (25+14+14+14+13+11+10+8+5+3+2) and all 104 Orlando points (20+20+20+15+12+7+6+4) add up from the player lines, and the quarter scores (34–31–32–22 to 23–31–32–18; also NerdSports, and 65–54 at the half and 97–86 after three in Razon y Saber) add up to the final. Team totals (Covers): field goals 47 of 90 and 36 of 79, threes 12 of 28 and 14 of 37, free throws 13 of 18 and 18 of 24, rebounds 44–36 (also SI), assists 34–28 (also NerdSports), turnovers 7–11. AP printed 98–87 entering the fourth and Sports Illustrated gave Kevin Huerter 12 points; the box score, MLive and the Detroit News give 97–86 and 14, which are used. The biggest lead, 21 at 8:59 of the second quarter, is from the Orlando Sentinel, Sports Illustrated and the Detroit News (MLive printed 19). The record, conference rank and the Nuggets' record are from the site's standings.",
+  "Daniss Jenkins scored 25 on 10 of 16 with 5 of 9 from three, 16 of them in the first half (box score; Sports Illustrated; Detroit News). Ausar Thompson had 14 points, 10 rebounds and 6 assists, and seven Pistons scored in double figures (AP; Field Level Media). Jalen Duren had 13, 7 rebounds and 4 blocks in 16½ minutes in his second game back from a hamstring injury (Detroit Free Press; MLive). Paul Reed left with a head injury late in the first half and did not return (Detroit Free Press; MLive). Orlando cut it to 97–91 with 10:52 left (Detroit News) and got within nine with 8:44 left, then made no field goal until 2:51 remained (Orlando Sentinel). Orlando was without Paolo Banchero and Franz Wagner (AP; Orlando Sentinel). It was Detroit's fourth straight win and gave it a 2–1 lead in the season series (AP). Next: Detroit opens a four-game Western trip at Denver on Sunday (Detroit Free Press; MLive).",
+  "The play of the game is an original illustration of Ron Holland II's three with 8:59 left in the second quarter: the Orlando Sentinel says Detroit led by 21 at that mark after Holland hit one of his two threes, and Razon y Saber gives the score as 49–28. The sources don't describe the set or the pass, so it is drawn with the house three-point jumper. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Detroit Pistons or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Ron Holland II's listed 6-foot-8 and 206 pounds with No. 5 (RealGM; Wikipedia); no wingspan from a named measurement was found, so his arms use the default length. He is drawn in Detroit's home kit with the default look, as he has no approved look on file yet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Covers: Magic vs Pistons game overview and box score, Jan 1, 2027",
+   "https://www.covers.com/sport/basketball/nba/matchup/388974",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "AP via WRAL: Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic",
+   "https://www.wral.com/news/ap/5dd20-daniss-jenkins-leads-balanced-scoring-for-pistons-in-119-104-win-over-magic/",
+   "Final, seven in double figures, season series, Banchero and Wagner out, next games"
+  ],
+  [
+   "Orlando Sentinel via Yahoo Sports: Beede's Breakdown, Magic run out of gas",
+   "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-run-gas-031600591.html",
+   "Biggest lead 21 at 8:59 of the second after Holland's three, 8:44 cut to nine, records"
+  ],
+  [
+   "Razon y Saber: Pistons 119-104 Magic match report",
+   "https://www.razonysaber.com/en/2027/nba/magic-pistons-match-report-january-1-2027/",
+   "49-28 at 8:59 of the second, halftime and three-quarter scores"
+  ],
+  [
+   "The Detroit News via Yahoo Sports: Pistons open 2027 calendar year with home win vs. Magic",
+   "https://sports.yahoo.com/nba/articles/pistons-open-2027-calendar-home-030629986.html",
+   "97-91 at 10:52 of the fourth, once-21-point lead, player lines"
+  ],
+  [
+   "Detroit Free Press via Yahoo Sports: New year, another injury, but a Pistons win",
+   "https://sports.yahoo.com/nba/articles/another-injury-pistons-win-detroit-031920521.html",
+   "Duren's minutes, Reed's injury, next games"
+  ],
+  [
+   "MLive via Yahoo Sports: Pistons open 2027 hot with fourth straight win",
+   "https://sports.yahoo.com/nba/articles/pistons-open-2027-hot-fourth-031033243.html",
+   "Fourth straight win, Duren, Reed, road trip"
+  ],
+  [
+   "Sports Illustrated: 4 eye-catching box score numbers from Pistons' win over Magic",
+   "https://www.si.com/nba/pistons/onsi/4-eye-catching-box-score-numbers-from-pistons-win-over-magic-01mba08z7z6j",
+   "Jenkins' first half, rebounds, bench points, biggest lead"
+  ],
+  [
+   "Field Level Media via 95.3 The Score: Balanced Pistons down Magic",
+   "https://www.953thescore.com/2027/01/01/balanced-pistons-down-magic-to-extend-winning-streak-to-4-games/",
+   "Player lines, halftime"
+  ],
+  [
+   "RealGM: Ron Holland player profile",
+   "https://basketball.realgm.com/player/Ron-Holland/Summary/162288",
+   "Height, weight, number for the figure"
+  ]
+ ]
+}

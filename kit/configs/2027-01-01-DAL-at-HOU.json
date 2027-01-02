@@ -1,0 +1,220 @@
+{
+ "team": "DAL",
+ "D": "  const D = {\n    date: 'Fri, Jan 1, 2027',\n    us: 114, them: 104, record: '21–11', usName: 'Mavericks', themName: 'Rockets',\n    quarters: [[26, 20], [38, 27], [26, 31], [24, 26]],\n    star: {name: 'Santi Aldama', stats: [['Points', 23, 25], ['Rebounds', 7, 10], ['Assists', 5, 10]]},\n    scorers: [\n      {name: 'Santi Aldama', pts: 23, note: 'off the bench · 9 of 13'},\n      {name: 'Marcus Sasser', pts: 20, note: 'off the bench · 5 steals'},\n      {name: 'Zaccharie Risacher', pts: 15, note: '7 of 9 · 7 rebounds'},\n      {name: 'Naji Marshall', pts: 14, note: '4 of 5 at the line'},\n      {name: 'Sergio De Larrea', pts: 12, note: 'off the bench · 3 assists'},\n    ],\n    edges: [\n      {label: 'Rebounds', us: 45, them: 37},\n      {label: 'Free throws made', us: 23, them: 13},\n      {label: 'Steals', us: 16, them: 5},\n    ],\n    gaps: [\n      {label: 'Threes made', us: 7, them: 11},\n      {label: 'Assists', us: 25, them: 29},\n    ],\n    next: {opp: 'at Hawks', when: 'Sat, Jan 2, 7:30 PM ET', pUs: 0},\n  };\n",
+ "play": {
+  "comment": "Naji Marshall's driving reverse layup with 1:20 left that made it 112–102, after Houston's 10–2 run had cut a 16-point lead to 110–102 and Morez Johnson grabbed the offensive rebound of Marcus Sasser's missed three. Drawn with the house drive template from the written accounts: an original illustration, not traced from footage, not to scale.\n",
+  "head": "Marshall stops the run",
+  "subP": "Marshall drives, 1:20 left",
+  "subL": "Naji Marshall on the drive, Mavericks up 110–102 with 1:20 left",
+  "m0": "Mavericks +8",
+  "m1": "Mavericks +10",
+  "num": "13",
+  "cap1": "Marshall’s reverse layup. Mavericks by 10.",
+  "cap2": "Houston never got closer.",
+  "clock": [
+   83,
+   80
+  ]
+ },
+ "subs": [
+  [
+   "<title>Lakers vs Blazers Recap</title>",
+   "<title>Mavericks at Rockets Recap</title>"
+  ],
+  [
+   "<h1 class=\"page-title\">Blazers 136, Lakers 129 · Oct 27, 2026</h1>",
+   "<h1 class=\"page-title\">Mavericks 114, Rockets 104 · Jan 1, 2027</h1>"
+  ],
+  [
+   "['Lakers vs.', 'Blazers'] : ['Lakers vs. Blazers']",
+   "['Mavericks at', 'Rockets'] : ['Mavericks at Rockets']"
+  ],
+  [
+   "['Luka scored 41. Portland', 'had four 20-point scorers.'] : ['Luka scored 41. Portland answered with four 20-point scorers.']",
+   "['No usual starters. Bench: 60.', 'Aldama 23, Sasser 20.'] : ['Without their usual starting five, the Mavericks got 60 bench points, 23 from Santi Aldama and 20 from Marcus Sasser.']"
+  ],
+  [
+   "`Lakers fall to ${D.record}`",
+   "`Mavericks improve to ${D.record}`"
+  ],
+  [
+   "'Portland stays unbeaten at 3–0'",
+   "'Six straight wins'"
+  ],
+  [
+   "['Up 5 at the half,', 'outscored 68–56 after'] : ['Up 5 at the half, outscored 68–56 after it']",
+   "['Mavericks up 17 at the half,', 'held on after a 10–2 run'] : ['Mavericks up 64–47 at the half, held on after Houston’s late 10–2 run']"
+  ],
+  [
+   "Biggest lead: Lakers ${D.leadUs}, Blazers ${D.leadThem}",
+   "Bench points: Mavericks 60, Rockets 29"
+  ],
+  [
+   "Lakers’ margin in each quarter, then the game score after it.",
+   "Mavericks’ margin in each quarter, then the game score after it."
+  ],
+  [
+   "['Luka’s 41', 'wasn’t enough'] : ['Luka’s 41 wasn’t enough']",
+   "['Aldama: 23 points', 'off the bench'] : ['Santi Aldama: 23 points off the bench']"
+  ],
+  [
+   "['16 in the first quarter,', '24 by halftime.'] : ['16 in the first quarter, 24 by halftime, 41 by the end.']",
+   "['9 of 13 from the field,', '7 rebounds, 5 assists.'] : ['9 of 13 from the field, 7 rebounds and 5 assists.']"
+  ],
+  [
+   "['Luka and Reaves:', '67 of the 129'] : ['Luka and Reaves combined for 67 of 129']",
+   "['Aldama and Sasser:', '43 off the bench'] : ['Santi Aldama and Marcus Sasser scored 43 off the bench']"
+  ],
+  [
+   "th = 18, max = 45;",
+   "th = 18, max = 25;"
+  ],
+  [
+   "['Lost at the line', 'and off the bench'] : ['Lost at the line and off the bench']",
+   "['Won it at the line', 'and with 16 steals'] : ['Won it at the line and with 16 steals']"
+  ],
+  [
+   "['Lakers in gold, Blazers in gray. L.A.', 'committed 29 fouls to Portland’s 23.'] : ['Lakers in gold, Blazers in gray. L.A. committed 29 fouls to Portland’s 23.']",
+   "['Rockets in gray. Dallas made', '23 free throws to 13.'] : ['Rockets in gray. Dallas made 23 free throws to 13, and Houston turned it over 18 times.']"
+  ],
+  [
+   "'First loss of the season'",
+   "'3rd in the West'"
+  ],
+  [
+   "'Clippers’ record so far'",
+   "'Hawks’ record so far'"
+  ],
+  [
+   "oddsNum.textContent = '1–2';",
+   "oddsNum.textContent = '20–13';"
+  ],
+  [
+   "(P ? ['Second night of a back-to-back.', 'L.A. won the first meeting 125–117.'] : ['Second night of a back-to-back. L.A. won the first meeting 125–117.'])",
+   "(P ? ['Houston’s fourth straight loss,', 'its longest of the season.'] : ['Houston lost its fourth straight, its longest losing streak of the season.'])"
+  ],
+  [
+   "'Blazers 136 · Lakers 129 · Oct 27'",
+   "'Mavericks 114 · Rockets 104 · Jan 1'"
+  ],
+  [
+   "{id: 'play', name: 'Dame Time'",
+   "{id: 'play', name: 'Marshall stops the run'"
+  ],
+  [
+   "{id: 'edge', name: 'How it slipped'",
+   "{id: 'edge', name: 'How they won'"
+  ],
+  [
+   "{id: 'triple', name: 'Luka'",
+   "{id: 'triple', name: 'Aldama'"
+  ],
+  [
+   "const max = 60;",
+   "const max = 50;"
+  ],
+  [
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);",
+   "T(board, bx + 24, by + 38, 'Q4', 'b m', 24);"
+  ],
+  [
+   "const shotX = hoopX - (P ? 500 : 600) * k, startX = shotX - 90 * k;",
+   "const shotX = hoopX - (P ? 170 : 200) * k, startX = shotX - 90 * k;"
+  ],
+  [
+   "'+3', 'd w', 72, 'end');",
+   "'+2', 'd w', 72, 'end');"
+  ],
+  [
+   "const defX = (lt) => lerp(shotX + 200 * k, shotX + 145 * k, prog(lt, T_JAB, 1.4));",
+   "const defX = (lt) => lerp(shotX + 165 * k, shotX + 118 * k, prog(lt, T_JAB, 1.4));"
+  ],
+  [
+   "S('rect', {x: lx + 160, y: ly - 18,",
+   "S('rect', {x: lx + 200, y: ly - 18,"
+  ],
+  [
+   "T(legend, lx + 192, ly, D.themName",
+   "T(legend, lx + 232, ly, D.themName"
+  ],
+  [
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;",
+   "const cs = Math.ceil(clk - 1e-6); qClock.textContent = clk < 60 ? clk.toFixed(1) : `${Math.floor(cs / 60)}:${String(cs % 60).padStart(2, '0')}`;"
+  ]
+ ],
+ "aria": "Animated recap of the Mavericks' 114 to 104 road win at Houston without their usual starting five: Naji Marshall's driving reverse layup with 1:20 left that made it 112 to 102 after Houston's 10 to 2 run, quarter-by-quarter scoring as Dallas led 64 to 47 at the half and 90 to 78 after three, Santi Aldama's 23 points off the bench, the top scorers, how Dallas won it at the line 23 to 13 and with 16 steals, and the next game.",
+ "figure": {
+  "player": "Naji Marshall",
+  "home": false,
+  "tall": 1.0,
+  "ape": 1.0,
+  "mass": 1.0116,
+  "label": "Naji Marshall, listed 6-6, 220 lb, No. 13 (Sportskeeda, citing his NBA profile); no wingspan used"
+ },
+ "loser_top": [
+  [
+   "Alperen Sengun",
+   21,
+   "9 of 18 · 7 rebounds"
+  ],
+  [
+   "Kevin Durant",
+   18,
+   "6 assists · 7 turnovers"
+  ],
+  [
+   "Jabari Smith Jr.",
+   18,
+   "3 of 8 from three"
+  ]
+ ],
+ "notes": [
+  "Box score from Digest Sports (final) for Dallas' 114–104 road win at Houston on Friday, Jan 1, 2027. All 114 Dallas points (23+20+15+14+12+9+8+8+5+0) and all 104 Houston points (21+18+18+16+15+5+5+4+2) add up from the player lines, and the quarter scores (26–38–26–24 to 20–27–31–26; also Mcgoo Magazine, with 64–47 at the half and 90–78 after three in AP, Dallas Sports Journal and Field Level Media) add up to the final. Team totals (Digest Sports): field goals 42 of 85 and 40 of 81, threes 7 of 28 and 11 of 37, free throws 23 of 29 and 13 of 17 (also AP), rebounds 45–37, assists 25–29, steals 16–5, turnovers 11–18 (Houston's 18 also AP). Bench points 60–29 are from Dallas Sports Journal. Kevin Durant's seven turnovers are from Dallas Sports Journal and SB Nation. No two sources give the same biggest lead, so it is left out. The record, conference rank and the Hawks' record are from the site's standings.",
+  "Dallas played without its usual starting five: Cooper Flagg, Kyrie Irving, Daniel Gafford, Caleb Martin and P.J. Washington (AP). Santi Aldama scored 23 off the bench on 9 of 13 with 7 rebounds and 5 assists, Marcus Sasser had 20 and 5 steals, and Zaccharie Risacher 15 (box score; AP; Dallas Sports Journal). Dallas went on a 13–2 run late in the second quarter, from 44–39 to 57–41 (Dallas Sports Journal). Aldama's three with 4:16 left made it 108–92, Houston answered with a 10–2 run to 110–102 with 1:58 left, and Marshall's reverse layup with 1:20 left made it 112–102; Houston never got closer (Dallas Sports Journal; Mcgoo Magazine; Time News). It was Dallas' sixth straight win, a season high, and Houston's fourth straight loss, its longest of the season (AP). Next: Dallas visits Atlanta on Saturday and Houston hosts Cleveland on Sunday (AP).",
+  "The play of the game is an original illustration of Naji Marshall's basket with 1:20 left: Dallas Sports Journal (twice) and Mcgoo Magazine call it a driving reverse layup that made it 112–102 after Morez Johnson's offensive rebound of Marcus Sasser's missed three; Field Level Media calls it a jumper with 1:20 remaining that sealed the win. It is drawn with the house drive template. The figures are stylized and not traced from footage, and the spacing is not to scale.",
+  "The music is an original beat made for this page. No existing recordings or melodies are used. This is an unofficial fan recap, not affiliated with the Dallas Mavericks or the NBA, which is why it carries a plain basketball mark and the team's colors but not the team's logo.",
+  "The player in the play of the game is drawn to Naji Marshall's listed 6-foot-6 and 220 pounds with No. 13 (Sportskeeda, citing his NBA profile), arms at body proportion (no wingspan used), in the Mavericks' road kit with the default look, as he has no approved look on file yet. It is an original figure with a featureless face, not a portrait or a trace of footage."
+ ],
+ "sources": [
+  [
+   "Digest Sports: Mavericks vs Rockets NBA box score, Jan 1, 2027",
+   "https://digestsports.com/nba/games/mavericks-vs-rockets-2027-01-01/",
+   "Player box for both teams, team totals, quarter scores"
+  ],
+  [
+   "AP via WRAL: Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters",
+   "https://www.wral.com/news/ap/43ec8-mavericks-reserves-notch-a-114-104-win-over-the-rockets-despite-missing-all-5-usual-starters/",
+   "Final, who was out, streaks, shooting, turnovers, next games"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks' bench outscores Rockets 60-29 in 114-104 win",
+   "https://dallassportsjournal.com/mavericks-beat-rockets-114-104-aldama-sasser/",
+   "Late plays with clock and score, 13-2 run, bench points, records"
+  ],
+  [
+   "Dallas Sports Journal: Mavericks' Morez Johnson Jr. punishes Rockets on the glass",
+   "https://dallassportsjournal.com/morez-johnson-offensive-rebounds-mavericks-rockets/",
+   "Johnson's offensive rebound at 1:34, Marshall's reverse layup at 1:20"
+  ],
+  [
+   "Mcgoo Magazine: Dallas Mavericks vs Houston Rockets timeline",
+   "https://www.mcgoo.com.au/dallas-mavericks-vs-houston-rockets-timeline-114-104-win-and-player-stats/",
+   "Aldama's three at 4:16, Marshall's driving reverse layup, quarter scores"
+  ],
+  [
+   "Field Level Media via WJOX: Mavericks, minus multiple top scorers, power to win over Rockets",
+   "https://www.joxfm.com/2027/01/01/mavericks-minus-multiple-top-scorers-power-to-win-over-rockets/",
+   "Quarter flow, Marshall's basket at 1:20, player lines"
+  ],
+  [
+   "Time News: Mavericks reserves beat Rockets 114-104 in Houston, extend streak to six",
+   "https://time.news/mavericks-reserves-beat-rockets-114-104-houston-extend-streak-six",
+   "Houston's 10-2 run to 110-102, Marshall's answer"
+  ],
+  [
+   "SB Nation via Yahoo Sports: Rockets dumped by depleted Dallas 114-104",
+   "https://sports.yahoo.com/nba/articles/rockets-dumped-depleted-dallas-114-062426281.html",
+   "Durant's turnovers, Houston's losing streak"
+  ]
+ ]
+}
